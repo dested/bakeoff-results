@@ -1,0 +1,27 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html, body, #root {
+  height: 100%;
+  margin: 0;
+  background: #020308;
+  overflow: hidden;
+  font-family: ui-monospace, Menlo, monospace;
+  color: #dfe8ff;
+}
+
+.neon-title {
+  text-shadow: 0 0 8px #6ef3ff, 0 0 24px #ff2ea6, 0 0 48px #ff2ea6;
+}
+.neon-score {
+  text-shadow: 0 0 6px #6ef3ff, 0 0 18px #6ef3ff;
+}
+.neon-dim {
+  text-shadow: 0 0 8px rgba(110, 243, 255, 0.6);
+}
+
+canvas {
+  display: block;
+  touch-action: none;
+}

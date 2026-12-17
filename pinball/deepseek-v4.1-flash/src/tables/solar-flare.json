@@ -1,0 +1,67 @@
+{
+  "schema": 1,
+  "id": "solar-flare",
+  "name": "Solar Flare",
+  "tagline": "Four bumpers. One corona. No brakes.",
+  "description": "A hot, fast table built around a four-bumper diamond and the Corona saucer. High gravity, high tempo.",
+  "theme": {
+    "art": "solar",
+    "emblem": "sun",
+    "music": { "bpm": 120, "root": 40, "mode": "minor" },
+    "colors": {
+      "bgTop": "#120509",
+      "bgBottom": "#2c0d05",
+      "surface": "#1d0a08",
+      "surfaceAlt": "#36140a",
+      "primary": "#ff7a1a",
+      "secondary": "#4fc3ff",
+      "accent": "#ffe66d",
+      "danger": "#ff3b5c",
+      "wall": "#ffd08a",
+      "wallGlow": "#ff6a00",
+      "text": "#fff6e8",
+      "muted": "#d5a78b",
+      "panel": "#150706",
+      "panelBorder": "#5a2a1c",
+      "ball": "#fff5e6"
+    }
+  },
+  "physics": {
+    "gravity": 1540,
+    "drag": 0.15,
+    "maxSpeed": 3100,
+    "launchSpeed": 2820,
+    "launchJitter": 32,
+    "nextBallDelay": 1.25
+  },
+  "elements": [
+    { "type": "lane", "x": 206, "y": 142, "r": 18, "label": "S", "color": "primary", "points": 300 },
+    { "type": "lane", "x": 268, "y": 142, "r": 18, "label": "O", "color": "accent", "points": 300 },
+    { "type": "lane", "x": 330, "y": 142, "r": 18, "label": "L", "color": "secondary", "points": 300 },
+
+    { "type": "bumper", "id": "flare-top", "x": 268, "y": 278, "r": 25, "label": "FLARE", "color": "accent", "points": 160, "kick": 600 },
+    { "type": "bumper", "id": "flare-left", "x": 186, "y": 356, "r": 25, "label": "FLARE", "color": "primary", "points": 160, "kick": 600 },
+    { "type": "bumper", "id": "flare-right", "x": 350, "y": 356, "r": 25, "label": "FLARE", "color": "secondary", "points": 160, "kick": 600 },
+    { "type": "bumper", "id": "flare-bottom", "x": 268, "y": 432, "r": 26, "label": "FLARE", "color": "primary", "points": 160, "kick": 630 },
+
+    { "type": "saucer", "id": "corona", "x": 268, "y": 544, "r": 21, "hold": 0.7, "points": 2500, "ejectAngle": 200, "ejectSpeed": 550, "jackpotEvery": 3, "jackpot": 30000, "color": "accent", "label": "CORONA" },
+
+    { "type": "dropTarget", "x": 72, "y": 428, "angle": 90, "length": 38, "thickness": 8, "bank": "solar", "label": "SOLAR", "color": "secondary", "points": 500 },
+    { "type": "dropTarget", "x": 72, "y": 486, "angle": 90, "length": 38, "thickness": 8, "bank": "solar", "label": "SOLAR", "color": "secondary", "points": 500 },
+    { "type": "dropTarget", "x": 464, "y": 428, "angle": 90, "length": 38, "thickness": 8, "bank": "solar", "label": "SOLAR", "color": "primary", "points": 500 },
+    { "type": "dropTarget", "x": 464, "y": 486, "angle": 90, "length": 38, "thickness": 8, "bank": "solar", "label": "SOLAR", "color": "primary", "points": 500 },
+
+    { "type": "post", "x": 122, "y": 404, "r": 8, "color": "accent", "bounce": 0.9 },
+    { "type": "post", "x": 414, "y": 404, "r": 8, "color": "accent", "bounce": 0.9 },
+
+    { "type": "standup", "x": 182, "y": 626, "angle": 24, "length": 38, "thickness": 9, "label": "BURN", "color": "primary", "points": 450 },
+    { "type": "standup", "x": 354, "y": 626, "angle": 156, "length": 38, "thickness": 9, "label": "BURN", "color": "secondary", "points": 450 },
+    { "type": "standup", "x": 268, "y": 672, "angle": 0, "length": 42, "thickness": 9, "label": "NOVA", "color": "accent", "points": 700 },
+
+    { "type": "spinner", "x": 118, "y": 634, "angle": 0, "width": 52, "label": "SPIN", "color": "accent", "points": 220 },
+    { "type": "spinner", "x": 418, "y": 634, "angle": 0, "width": 52, "label": "SPIN", "color": "accent", "points": 220 },
+
+    { "type": "slingshot", "face": [[98, 706], [158, 786]], "back": [92, 784], "kick": 800, "points": 80, "color": "accent" },
+    { "type": "slingshot", "face": [[438, 706], [378, 786]], "back": [444, 784], "kick": 800, "points": 80, "color": "accent" }
+  ]
+}

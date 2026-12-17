@@ -1,0 +1,275 @@
+{
+  "schema": 1,
+  "id": "atlantis-deep",
+  "name": "Atlantis Deep",
+  "tagline": "Sink into the pearl. Wake the maelstrom.",
+  "description": "A bioluminescent deep-sea table. Feed the Maelstrom saucer, finish the reef banks and light the A-T-L lanes.",
+  "theme": {
+    "art": "abyss",
+    "emblem": "wave",
+    "music": {
+      "bpm": 100,
+      "root": 38,
+      "mode": "minor"
+    },
+    "colors": {
+      "bgTop": "#02101c",
+      "bgBottom": "#042b3d",
+      "surface": "#052130",
+      "surfaceAlt": "#0a3b4e",
+      "primary": "#22f5c8",
+      "secondary": "#4aa8ff",
+      "accent": "#ffd166",
+      "danger": "#ff6b7a",
+      "wall": "#8bffe8",
+      "wallGlow": "#0fb8ff",
+      "text": "#eafff8",
+      "muted": "#80b9c1",
+      "panel": "#03141f",
+      "panelBorder": "#175269",
+      "ball": "#eefcff"
+    }
+  },
+  "physics": {
+    "gravity": 1420,
+    "drag": 0.165,
+    "maxSpeed": 3000,
+    "launchSpeed": 2790,
+    "launchJitter": 30,
+    "nextBallDelay": 1.35
+  },
+  "elements": [
+    {
+      "type": "lane",
+      "x": 206,
+      "y": 142,
+      "r": 18,
+      "label": "A",
+      "color": "secondary",
+      "points": 300
+    },
+    {
+      "type": "lane",
+      "x": 268,
+      "y": 142,
+      "r": 18,
+      "label": "T",
+      "color": "primary",
+      "points": 300
+    },
+    {
+      "type": "lane",
+      "x": 330,
+      "y": 142,
+      "r": 18,
+      "label": "L",
+      "color": "accent",
+      "points": 300
+    },
+    {
+      "type": "bumper",
+      "id": "tide-left",
+      "x": 158,
+      "y": 342,
+      "r": 26,
+      "label": "TIDE",
+      "color": "primary",
+      "points": 150,
+      "kick": 600
+    },
+    {
+      "type": "bumper",
+      "id": "tide-top",
+      "x": 268,
+      "y": 274,
+      "r": 25,
+      "label": "TIDE",
+      "color": "secondary",
+      "points": 150,
+      "kick": 590
+    },
+    {
+      "type": "bumper",
+      "id": "tide-right",
+      "x": 378,
+      "y": 342,
+      "r": 26,
+      "label": "TIDE",
+      "color": "accent",
+      "points": 150,
+      "kick": 600
+    },
+    {
+      "type": "saucer",
+      "id": "maelstrom",
+      "x": 268,
+      "y": 468,
+      "r": 22,
+      "hold": 0.8,
+      "points": 2500,
+      "ejectAngle": 168,
+      "ejectSpeed": 570,
+      "jackpotEvery": 3,
+      "jackpot": 25000,
+      "color": "secondary",
+      "label": "MAELSTROM"
+    },
+    {
+      "type": "dropTarget",
+      "x": 72,
+      "y": 418,
+      "angle": 90,
+      "length": 40,
+      "thickness": 8,
+      "bank": "reef",
+      "label": "PEARL",
+      "color": "secondary",
+      "points": 600
+    },
+    {
+      "type": "dropTarget",
+      "x": 72,
+      "y": 478,
+      "angle": 90,
+      "length": 40,
+      "thickness": 8,
+      "bank": "reef",
+      "label": "PEARL",
+      "color": "secondary",
+      "points": 600
+    },
+    {
+      "type": "dropTarget",
+      "x": 464,
+      "y": 418,
+      "angle": 90,
+      "length": 40,
+      "thickness": 8,
+      "bank": "reef",
+      "label": "PEARL",
+      "color": "primary",
+      "points": 600
+    },
+    {
+      "type": "dropTarget",
+      "x": 464,
+      "y": 478,
+      "angle": 90,
+      "length": 40,
+      "thickness": 8,
+      "bank": "reef",
+      "label": "PEARL",
+      "color": "primary",
+      "points": 600
+    },
+    {
+      "type": "post",
+      "x": 122,
+      "y": 402,
+      "r": 8,
+      "color": "primary",
+      "bounce": 0.9
+    },
+    {
+      "type": "post",
+      "x": 414,
+      "y": 402,
+      "r": 8,
+      "color": "secondary",
+      "bounce": 0.9
+    },
+    {
+      "type": "standup",
+      "x": 186,
+      "y": 598,
+      "angle": 22,
+      "length": 38,
+      "thickness": 9,
+      "label": "TIDE",
+      "color": "primary",
+      "points": 400
+    },
+    {
+      "type": "standup",
+      "x": 350,
+      "y": 598,
+      "angle": 158,
+      "length": 38,
+      "thickness": 9,
+      "label": "TIDE",
+      "color": "secondary",
+      "points": 400
+    },
+    {
+      "type": "standup",
+      "x": 268,
+      "y": 654,
+      "angle": 0,
+      "length": 42,
+      "thickness": 9,
+      "label": "TRIDENT",
+      "color": "accent",
+      "points": 700
+    },
+    {
+      "type": "spinner",
+      "x": 118,
+      "y": 632,
+      "angle": 0,
+      "width": 52,
+      "label": "CURRENT",
+      "color": "accent",
+      "points": 200
+    },
+    {
+      "type": "spinner",
+      "x": 418,
+      "y": 632,
+      "angle": 0,
+      "width": 52,
+      "label": "CURRENT",
+      "color": "accent",
+      "points": 200
+    },
+    {
+      "type": "slingshot",
+      "face": [
+        [
+          98,
+          706
+        ],
+        [
+          158,
+          786
+        ]
+      ],
+      "back": [
+        92,
+        784
+      ],
+      "kick": 780,
+      "points": 75,
+      "color": "primary"
+    },
+    {
+      "type": "slingshot",
+      "face": [
+        [
+          438,
+          706
+        ],
+        [
+          378,
+          786
+        ]
+      ],
+      "back": [
+        444,
+        784
+      ],
+      "kick": 780,
+      "points": 75,
+      "color": "primary"
+    }
+  ]
+}

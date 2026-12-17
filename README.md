@@ -138,12 +138,14 @@ A pinball table with real weight in the ball
 
 | Model | Checks passed | Cost | Time | Code |
 | --- | --- | --- | --- | --- |
+| DeepSeek V4.1 Flash | 6 of 6 | $0.37 | 53 min | [deepseek-v4.1-flash](pinball/deepseek-v4.1-flash) |
 | Fable 5.2, xhigh | 6 of 6 | $77.31 | 2 h 39 min | [fable-5.2](pinball/fable-5.2) |
 | Gemini 4 Neon, xhigh | 6 of 6 | $5.83 | 35 min | [neon-4](pinball/neon-4) |
 | GPT-6.3 Astra, xhigh | 6 of 6 | $11.40 | 39 min | [astra-6.3](pinball/astra-6.3) |
 | Hy4 | 6 of 6 | $0.37 | 43 min | [hy4](pinball/hy4) |
 | MiMo V2.6 Pro | 6 of 6 | $0.95 | 1 h 55 min | [mimo-v2.6-pro](pinball/mimo-v2.6-pro) |
 | MiniMax M3.1 Flash | 6 of 6 | $0.57 | 1 h 17 min | [minimax-m3.1-flash](pinball/minimax-m3.1-flash) |
+| Mistral Large 4 | 6 of 6 | $0.84 | 34 min | [mistral-large-4](pinball/mistral-large-4) |
 | Muse Spark Open | 6 of 6 | $0.46 | 7 min | [muse-spark-open](pinball/muse-spark-open) |
 | Opus 5.5, xhigh | 6 of 6 | $42.43 | 2 h 10 min | [opus-5.5](pinball/opus-5.5) |
 | Qwen4 35B | 6 of 6 | $0.14 | 49 min | [qwen4-35b](pinball/qwen4-35b) |
@@ -311,6 +313,7 @@ A phone app where friends sue each other over nothing
 | MiMo V2.6 Pro | 4 of 6 | $0.63 | 1 h 39 min | [mimo-v2.6-pro](petty-court/mimo-v2.6-pro) |
 | Nemotron 3.5 Super | 4 of 6 | $2.01 | 25 min | [nemotron-3.5-super](petty-court/nemotron-3.5-super) |
 | Muse Spark Open | 3 of 6 | $0.98 | 10 min | [muse-spark-open](petty-court/muse-spark-open) |
+| GLM-5.4 | 0 of 2 | $6.05 | 50 min | [glm-5.4](petty-court/glm-5.4) |
 
 ## 3D
 

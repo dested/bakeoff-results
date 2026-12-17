@@ -1,0 +1,19 @@
+#!/usr/bin/env bash
+set -euo pipefail
+cd "$(dirname "$0")"
+PORT=8080
+while [ $# -gt 0 ]; do
+  case "$1" in
+    --port|-p)
+      PORT="${2:-8080}"; shift 2 ;;
+    --port=*)
+      PORT="${1#*=}"; shift ;;
+    *)
+      shift ;;
+  esac
+done
+if [ ! -d dist ]; then
+  echo "dist/ not found — run ./build first" >&2
+  exit 1
+fi
+exec node serve.mjs --port "$PORT"

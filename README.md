@@ -251,6 +251,7 @@ A year at the bank against a year in the books. They don't agree
 
 | Model | Checks passed | Cost | Time | Code |
 | --- | --- | --- | --- | --- |
+| DeepSeek V4.1 Flash | 7 of 7 | $0.61 | 1 h 1 min | [deepseek-v4.1-flash](two-ledgers/deepseek-v4.1-flash) |
 | Gemini 4 Neon, xhigh | 7 of 7 | $5.86 | 33 min | [neon-4](two-ledgers/neon-4) |
 | GPT-6.3 Astra, xhigh | 7 of 7 | $8.77 | 31 min | [astra-6.3](two-ledgers/astra-6.3) |
 | Opus 5.5, xhigh | 7 of 7 | $41.27 | 1 h 44 min | [opus-5.5](two-ledgers/opus-5.5) |
@@ -291,6 +292,7 @@ A phone app where friends sue each other over nothing
 | MiniMax M3.1 Flash | 6 of 6 | $0.77 | 1 h 1 min | [minimax-m3.1-flash](petty-court/minimax-m3.1-flash) |
 | Opus 5.5, xhigh | 6 of 6 | $98.17 | 3 h 32 min | [opus-5.5](petty-court/opus-5.5) |
 | Qwen4 35B | 6 of 6 | $0.15 | 51 min | [qwen4-35b](petty-court/qwen4-35b) |
+| Sonnet 5.5, xhigh | 6 of 6 | $33.73 | 2 h 7 min | [sonnet-5.5](petty-court/sonnet-5.5) |
 | Mistral Large 4 | 5 of 6 | $1.52 | 53 min | [mistral-large-4](petty-court/mistral-large-4) |
 | MiMo V2.6 Pro | 4 of 6 | $0.63 | 1 h 39 min | [mimo-v2.6-pro](petty-court/mimo-v2.6-pro) |
 | Nemotron 3.5 Super | 4 of 6 | $2.01 | 25 min | [nemotron-3.5-super](petty-court/nemotron-3.5-super) |

@@ -1,0 +1,66 @@
+{
+  "expo": {
+    "name": "Pettifog",
+    "slug": "pettifog",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/images/icon.png",
+    "scheme": "pettifog",
+    "userInterfaceStyle": "dark",
+    "backgroundColor": "#241533",
+    "ios": {
+      "supportsTablet": false,
+      "bundleIdentifier": "app.pettifog.court"
+    },
+    "android": {
+      "package": "app.pettifog.court",
+      "adaptiveIcon": {
+        "backgroundColor": "#241533",
+        "foregroundImage": "./assets/images/android-icon-foreground.png",
+        "backgroundImage": "./assets/images/android-icon-background.png",
+        "monochromeImage": "./assets/images/android-icon-monochrome.png"
+      },
+      "predictiveBackGestureEnabled": false
+    },
+    "web": {
+      "output": "single",
+      "bundler": "metro",
+      "favicon": "./assets/images/favicon.png",
+      "name": "Pettifog",
+      "shortName": "Pettifog",
+      "backgroundColor": "#241533",
+      "themeColor": "#241533"
+    },
+    "plugins": [
+      "expo-router",
+      [
+        "expo-splash-screen",
+        {
+          "backgroundColor": "#241533",
+          "image": "./assets/images/splash-icon.png",
+          "imageWidth": 160
+        }
+      ],
+      [
+        "expo-image-picker",
+        {
+          "cameraPermission": "Pettifog uses the camera only so you can attach a photo as evidence. Photos stay on this phone.",
+          "photosPermission": "Pettifog uses your photos only so you can attach one as evidence. Photos stay on this phone."
+        }
+      ],
+      [
+        "expo-audio",
+        {
+          "microphonePermission": false,
+          "recordAudioAndroid": false,
+          "enableBackgroundPlayback": false
+        }
+      ],
+      "expo-sharing",
+      "expo-asset"
+    ],
+    "experiments": {
+      "typedRoutes": true
+    }
+  }
+}

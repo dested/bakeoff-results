@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="%LANG_ISO_CODE%">
+  <head>
+    <meta charset="utf-8" />
+    <meta httpEquiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover" />
+    <meta name="theme-color" content="#241533" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="mobile-web-app-capable" content="yes" />
+    <meta name="description" content="Pettifog: the court for crimes too small for a real court." />
+    <title>%WEB_TITLE%</title>
+    <style id="expo-reset">
+      html, body { height: 100%; }
+      body { overflow: hidden; }
+      #root { display: flex; height: 100%; flex: 1; }
+    </style>
+    <style id="pettifog-shell">
+      html, body { background: #160B22; margin: 0; overscroll-behavior: none; -webkit-tap-highlight-color: transparent; -webkit-text-size-adjust: 100%; }
+      body { -webkit-font-smoothing: antialiased; -webkit-user-select: none; user-select: none; touch-action: manipulation; }
+      input, textarea { -webkit-user-select: text; user-select: text; }
+      * { -webkit-touch-callout: none; }
+      ::-webkit-scrollbar { display: none; }
+      #boot { position: fixed; inset: 0; background: #160B22; display: flex; align-items: center; justify-content: center; z-index: 0; }
+      #boot div { width: 14px; height: 14px; border-radius: 50%; background: #FFC83D; animation: bp 0.8s ease-in-out infinite alternate; }
+      @keyframes bp { from { transform: scale(0.6); opacity: 0.5; } to { transform: scale(1.1); opacity: 1; } }
+    </style>
+  </head>
+
+  <body>
+    <noscript> You need to enable JavaScript to run this app. </noscript>
+    <div id="boot"><div></div></div>
+    <div id="root"></div>
+  </body>
+</html>

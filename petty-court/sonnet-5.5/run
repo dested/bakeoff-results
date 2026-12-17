@@ -1,0 +1,5 @@
+#!/usr/bin/env bash
+# Usage: ./run --port <n>   — serves the exported web app (run ./build first)
+cd "$(dirname "$0")"
+if [ ! -d dist ]; then echo "dist/ not found - run ./build first" >&2; exit 1; fi
+exec node server.js "$@"

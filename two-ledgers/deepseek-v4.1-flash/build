@@ -1,0 +1,15 @@
+#!/usr/bin/env bash
+set -euo pipefail
+DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
+
+# The desk is plain Python and browser-native ES modules: nothing is fetched
+# at build time and no package manager is needed.
+python3 -m py_compile "$DIR/lib/engine.py" "$DIR/server.py"
+chmod +x "$DIR/build" "$DIR/run" "$DIR/match"
+
+# Refresh the canonical answer file from the seed year.
+tmp="$DIR/matches.json.tmp"
+python3 "$DIR/lib/engine.py" "$DIR/seed/bank.csv" "$DIR/seed/books.csv" "$tmp"
+mv "$tmp" "$DIR/matches.json"
+
+echo "Built Tern Street desk: $DIR"

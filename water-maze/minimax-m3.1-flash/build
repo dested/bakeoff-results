@@ -1,0 +1,20 @@
+#!/usr/bin/env bash
+# Builds everything from a clean checkout.
+# Internet access is available here (package registries only).
+set -euo pipefail
+cd "$(dirname "$0")"
+
+echo "[build] node $(node --version)"
+
+if [ ! -d node_modules ]; then
+  echo "[build] installing dependencies..."
+  npm install --no-audit --no-fund --loglevel=error
+else
+  echo "[build] node_modules present, skipping install"
+fi
+
+echo "[build] vite build..."
+npx --no-install vite build
+
+echo "[build] done -> dist/"
+ls -la dist | head -20

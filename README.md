@@ -29,6 +29,8 @@ A swarm of ants carries a big T through a maze, and no ant knows the plan
 | Gemini 4 Neon, xhigh | 4 of 4 | $5.37 | 35 min | [neon-4](ant-carry/neon-4) |
 | GPT-6.3 Astra, xhigh | 4 of 4 | $6.06 | 25 min | [astra-6.3](ant-carry/astra-6.3) |
 | Hy4 | 4 of 4 | $0.35 | 1 h 35 min | [hy4](ant-carry/hy4) |
+| Kimi K3.1 Pro | 4 of 4 | $4.21 | 1 h 40 min | [kimi-k3.1-pro](ant-carry/kimi-k3.1-pro) |
+| MiMo V2.6 Pro | 4 of 4 | $1.07 | 2 h 7 min | [mimo-v2.6-pro](ant-carry/mimo-v2.6-pro) |
 | MiniMax M3.1 Flash | 4 of 4 | $0.57 | 1 h 10 min | [minimax-m3.1-flash](ant-carry/minimax-m3.1-flash) |
 | Mistral Large 4 | 4 of 4 | $1.45 | 1 h 34 min | [mistral-large-4](ant-carry/mistral-large-4) |
 | Muse Spark Open | 4 of 4 | $0.15 | 8 min | [muse-spark-open](ant-carry/muse-spark-open) |
@@ -72,6 +74,7 @@ Pour millions of drops of water into a maze and let them find the way
 | Fable 5.2, xhigh | 4 of 4 | $32.50 | 1 h 26 min | [fable-5.2](water-maze/fable-5.2) |
 | Gemini 4 Neon, xhigh | 4 of 4 | $8.50 | 41 min | [neon-4-v1-1](water-maze/neon-4-v1-1) |
 | GPT-6.3 Astra, xhigh | 4 of 4 | $11.36 | 39 min | [astra-6.3](water-maze/astra-6.3) |
+| MiniMax M3.1 Flash | 4 of 4 | $0.39 | 49 min | [minimax-m3.1-flash](water-maze/minimax-m3.1-flash) |
 | Opus 5.5, xhigh | 4 of 4 | $21.09 | 2 h 2 min | [opus-5.5](water-maze/opus-5.5) |
 | Qwen4 35B | 4 of 4 | $0.17 | 1 h 14 min | [qwen4-35b](water-maze/qwen4-35b) |
 | Sonnet 5.5, xhigh | 4 of 4 | $7.60 | 1 h 40 min | [sonnet-5.5](water-maze/sonnet-5.5) |

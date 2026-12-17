@@ -1,0 +1,363 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<title>Water Audio Engine</title>
+<style>html,body{margin:0;height:100%;background:#000;overflow:hidden}</style>
+</head>
+<body>
+<script>
+/* Procedural water-sound engine. Lives in an iframe with allow="autoplay" so the
+   AudioContext can start without user activation.
+   Parent -> iframe: {type:'init'|'flow'|'splash'|'drain'|'tank'|'event', ...}
+   Iframe -> parent: {type:'ready'} / {type:'state', state, ctxState} */
+(() => {
+  'use strict';
+
+  const clamp01 = (v) => (typeof v === 'number' && isFinite(v) ? (v < 0 ? 0 : v > 1 ? 1 : v) : 0);
+  const rand = (a, b) => a + Math.random() * (b - a);
+  const post = (m) => { try { parent.postMessage(m, '*'); } catch (e) {} };
+
+  const vals = { flow: 0, splash: 0, drain: 0, tank: 0 };
+  const SPLASH_TAU = 900;
+  let splashAt = performance.now();
+  let ctx = null, E = null, lastState = null, dropRate = 0, nextDrop = 0;
+
+  function stateName(s) {
+    return s === 'running' ? 'running' : s === 'closed' ? 'closed' : 'suspended';
+  }
+
+  function reportState() {
+    if (!ctx) return;
+    const s = stateName(ctx.state);
+    if (s === lastState) return;
+    lastState = s;
+    post({ type: 'state', state: s, ctxState: ctx.state });
+  }
+
+  function makeNoise(seconds) {
+    const len = Math.max(1024, Math.floor(ctx.sampleRate * seconds));
+    const buf = ctx.createBuffer(1, len, ctx.sampleRate);
+    const d = buf.getChannelData(0);
+    for (let i = 0; i < len; i++) d[i] = Math.random() * 2 - 1;
+    const fade = Math.min(4096, Math.floor(len / 8));
+    for (let i = 0; i < fade; i++) d[len - fade + i] = d[i];
+    let peak = 0;
+    for (let i = 0; i < len; i++) { const a = Math.abs(d[i]); if (a > peak) peak = a; }
+    const s = 0.85 / (peak || 1);
+    for (let i = 0; i < len; i++) d[i] *= s;
+    return buf;
+  }
+
+  function buildEngine(rate) {
+    const AC = window.AudioContext || window.webkitAudioContext;
+    if (!AC) return false;
+    const opts = {};
+    if (typeof rate === 'number' && rate >= 8000 && rate <= 96000) opts.sampleRate = rate;
+    try { ctx = new AC(opts); } catch (e) { ctx = null; return false; }
+    ctx.onstatechange = reportState;
+
+    const eng = { ctx };
+    E = eng;
+    eng.bufA = makeNoise(4);
+    eng.bufB = makeNoise(4);
+    eng.dropBuf = makeNoise(0.3);
+    eng.sweepBuf = makeNoise(1.4);
+
+    const stereoNoise = (offA, offB) => {
+      const sa = ctx.createBufferSource();
+      sa.buffer = eng.bufA; sa.loop = true;
+      const sb = ctx.createBufferSource();
+      sb.buffer = eng.bufB; sb.loop = true;
+      const ga = ctx.createGain(); ga.gain.value = 0.62;
+      const gb = ctx.createGain(); gb.gain.value = 0.62;
+      const merge = ctx.createChannelMerger(2);
+      sa.connect(ga); ga.connect(merge, 0, 0);
+      sb.connect(gb); gb.connect(merge, 0, 1);
+      sa.start(0, offA % 4);
+      sb.start(0, offB % 4);
+      return merge;
+    };
+
+    eng.bus = ctx.createGain(); eng.bus.gain.value = 1;
+    eng.master = ctx.createGain(); eng.master.gain.value = 0.9;
+    eng.comp = ctx.createDynamicsCompressor();
+    eng.comp.threshold.value = -16;
+    eng.comp.knee.value = 18;
+    eng.comp.ratio.value = 4;
+    eng.comp.attack.value = 0.004;
+    eng.comp.release.value = 0.25;
+    eng.bus.connect(eng.master).connect(eng.comp).connect(ctx.destination);
+
+    eng.spaceIn = ctx.createGain(); eng.spaceIn.gain.value = 0.16;
+    eng.bus.connect(eng.spaceIn);
+    const mkSpace = (time, cut, fb, lvl) => {
+      const d = ctx.createDelay(1.2); d.delayTime.value = time;
+      const lp = ctx.createBiquadFilter(); lp.type = 'lowpass'; lp.frequency.value = cut;
+      const fbG = ctx.createGain(); fbG.gain.value = fb;
+      const out = ctx.createGain(); out.gain.value = lvl;
+      eng.spaceIn.connect(d);
+      d.connect(lp); lp.connect(fbG); fbG.connect(d);
+      d.connect(out);
+      return out;
+    };
+    eng.spaceOut = ctx.createGain(); eng.spaceOut.gain.value = 0.55;
+    mkSpace(0.137, 2600, 0.35, 0.9).connect(eng.spaceOut);
+    mkSpace(0.211, 2000, 0.30, 0.8).connect(eng.spaceOut);
+    eng.spaceOut.connect(eng.comp);
+
+    eng.flowLP = ctx.createBiquadFilter();
+    eng.flowLP.type = 'lowpass'; eng.flowLP.frequency.value = 900; eng.flowLP.Q.value = 0.6;
+    eng.flowHP = ctx.createBiquadFilter();
+    eng.flowHP.type = 'highpass'; eng.flowHP.frequency.value = 200; eng.flowHP.Q.value = 0.7;
+    eng.flowGain = ctx.createGain(); eng.flowGain.gain.value = 0;
+    stereoNoise(0.0, 1.73).connect(eng.flowLP).connect(eng.flowHP).connect(eng.flowGain).connect(eng.bus);
+
+    eng.cutLfo = ctx.createOscillator(); eng.cutLfo.type = 'sine'; eng.cutLfo.frequency.value = 0.12;
+    const cutDepth = ctx.createGain(); cutDepth.gain.value = 180;
+    eng.cutLfo.connect(cutDepth).connect(eng.flowLP.frequency);
+    eng.cutLfo.start();
+
+    eng.bodyBP = ctx.createBiquadFilter();
+    eng.bodyBP.type = 'bandpass'; eng.bodyBP.frequency.value = 220; eng.bodyBP.Q.value = 0.9;
+    eng.bodyGain = ctx.createGain(); eng.bodyGain.gain.value = 0;
+    stereoNoise(2.41, 0.55).connect(eng.bodyBP).connect(eng.bodyGain).connect(eng.bus);
+
+    eng.drainBP = ctx.createBiquadFilter();
+    eng.drainBP.type = 'bandpass'; eng.drainBP.frequency.value = 1200; eng.drainBP.Q.value = 1.1;
+    eng.drainLP = ctx.createBiquadFilter();
+    eng.drainLP.type = 'lowpass'; eng.drainLP.frequency.value = 2800;
+    eng.drainGain = ctx.createGain(); eng.drainGain.gain.value = 0;
+    stereoNoise(3.11, 1.29).connect(eng.drainBP).connect(eng.drainLP).connect(eng.drainGain).connect(eng.bus);
+
+    eng.sprayHP = ctx.createBiquadFilter();
+    eng.sprayHP.type = 'highpass'; eng.sprayHP.frequency.value = 2200; eng.sprayHP.Q.value = 0.7;
+    eng.sprayGain = ctx.createGain(); eng.sprayGain.gain.value = 0;
+    stereoNoise(0.61, 2.05).connect(eng.sprayHP).connect(eng.sprayGain).connect(eng.bus);
+
+    eng.gurgleBP = ctx.createBiquadFilter();
+    eng.gurgleBP.type = 'bandpass'; eng.gurgleBP.frequency.value = 700; eng.gurgleBP.Q.value = 11;
+    eng.gurgleEnv = ctx.createGain(); eng.gurgleEnv.gain.value = 0;
+    eng.gurgleDepth = ctx.createGain(); eng.gurgleDepth.gain.value = 0.9;
+    eng.gurgleLfo = ctx.createOscillator(); eng.gurgleLfo.type = 'sine'; eng.gurgleLfo.frequency.value = 1.1;
+    const gFreqDepth = ctx.createGain(); gFreqDepth.gain.value = 420;
+    const gAmpDepth = ctx.createGain(); gAmpDepth.gain.value = 0.45;
+    eng.gurgleLfo.connect(gFreqDepth).connect(eng.gurgleBP.frequency);
+    eng.gurgleLfo.connect(gAmpDepth).connect(eng.gurgleDepth.gain);
+    stereoNoise(1.97, 0.19).connect(eng.gurgleBP).connect(eng.gurgleEnv).connect(eng.gurgleDepth).connect(eng.bus);
+    eng.gurgleLfo.start();
+
+    nextDrop = 0;
+    post({ type: 'ready' });
+    reportState();
+    update();
+    return true;
+  }
+
+  function teardown() {
+    if (!ctx) return;
+    const c = ctx;
+    ctx = null; E = null;
+    try { c.onstatechange = null; c.close(); } catch (e) {}
+  }
+
+  function ensureEngine(rate) {
+    if (ctx && ctx.state !== 'closed') {
+      if (typeof rate === 'number' && Math.abs(ctx.sampleRate - rate) > 2) teardown();
+      else return;
+    }
+    buildEngine(rate);
+  }
+
+  function ramp(param, value, tau) {
+    if (!ctx || !param) return;
+    try { param.setTargetAtTime(value, ctx.currentTime, tau); } catch (e) {}
+  }
+
+  function update() {
+    if (!E || !ctx) return;
+    const flow = vals.flow;
+    const drain = vals.drain;
+    const tank = vals.tank;
+    const age = performance.now() - splashAt;
+    const splash = vals.splash * Math.exp(-age / SPLASH_TAU);
+
+    ramp(E.flowGain.gain, Math.pow(flow, 1.15) * 0.85, 0.09);
+    ramp(E.flowLP.frequency, Math.max(320, 700 + flow * 2800 - tank * 380), 0.12);
+    ramp(E.sprayGain.gain, Math.pow(flow, 3) * 0.2 + splash * 0.12, 0.1);
+    ramp(E.bodyGain.gain, flow * 0.4 + splash * 0.22, 0.1);
+    ramp(E.bodyBP.frequency, 180 + flow * 220, 0.15);
+    ramp(E.drainGain.gain, drain * 0.5, 0.15);
+    ramp(E.drainBP.frequency, 1100 + drain * 700, 0.2);
+    ramp(E.gurgleEnv.gain, tank * tank * 0.55, 0.35);
+
+    dropRate = flow * 16 + splash * 30 + drain * 6 + tank * 2;
+  }
+
+  function scheduleDroplet(t) {
+    if (!E) return;
+    const dur = rand(0.005, 0.04);
+    const f = rand(900, 4000);
+    const peak = rand(0.08, 0.3) * (0.55 + vals.flow * 0.6);
+    const src = ctx.createBufferSource();
+    src.buffer = E.dropBuf;
+    src.playbackRate.value = rand(0.8, 1.5);
+    const bp = ctx.createBiquadFilter();
+    bp.type = 'bandpass'; bp.Q.value = rand(3, 9);
+    bp.frequency.setValueAtTime(f, t);
+    bp.frequency.exponentialRampToValueAtTime(Math.min(f * 2.2, 11000), t + dur);
+    const g = ctx.createGain();
+    g.gain.setValueAtTime(0.0001, t);
+    g.gain.linearRampToValueAtTime(peak, t + 0.002);
+    g.gain.exponentialRampToValueAtTime(0.0001, t + dur);
+    const pan = ctx.createStereoPanner();
+    pan.pan.value = rand(-0.9, 0.9);
+    src.connect(bp).connect(g).connect(pan).connect(E.bus);
+    const stopAt = t + dur + 0.02;
+    src.start(t, rand(0, Math.max(0.001, E.dropBuf.duration - dur - 0.01)));
+    src.stop(stopAt);
+    src.onended = () => {
+      try { src.disconnect(); bp.disconnect(); g.disconnect(); pan.disconnect(); } catch (e) {}
+    };
+  }
+
+  function schedulerTick() {
+    if (!E || !ctx || ctx.state !== 'running') return;
+    const now = ctx.currentTime;
+    if (nextDrop < now) nextDrop = now + 0.05;
+    if (dropRate < 0.05) { nextDrop = now + 0.1; return; }
+    const horizon = now + 0.12;
+    let guard = 0;
+    while (nextDrop < horizon && guard++ < 64) {
+      if (Math.random() < 0.92) scheduleDroplet(nextDrop);
+      nextDrop += -Math.log(Math.max(0.0001, 1 - Math.random())) / dropRate;
+    }
+    if (nextDrop > now + 1) nextDrop = now + 0.5;
+  }
+
+  function noiseSweep(t, dur, f0, f1, peak, rate0, rate1, q) {
+    if (!E) return;
+    const src = ctx.createBufferSource();
+    src.buffer = E.sweepBuf;
+    src.playbackRate.setValueAtTime(rate0, t);
+    src.playbackRate.linearRampToValueAtTime(rate1, t + dur);
+    const bp = ctx.createBiquadFilter();
+    bp.type = 'bandpass'; bp.Q.value = q;
+    bp.frequency.setValueAtTime(f0, t);
+    bp.frequency.exponentialRampToValueAtTime(Math.max(60, f1), t + dur);
+    const g = ctx.createGain();
+    g.gain.setValueAtTime(0.0001, t);
+    g.gain.linearRampToValueAtTime(peak, t + Math.min(0.08, dur * 0.15));
+    g.gain.exponentialRampToValueAtTime(0.0001, t + dur);
+    src.connect(bp).connect(g).connect(E.bus);
+    src.start(t);
+    src.stop(t + dur + 0.05);
+    src.onended = () => {
+      try { src.disconnect(); bp.disconnect(); g.disconnect(); } catch (e) {}
+    };
+  }
+
+  function evSolve() {
+    if (!E || !ctx) return;
+    const t = ctx.currentTime + 0.03;
+    const parts = [[660, 0.2], [990, 0.12], [1320, 0.07]];
+    parts.forEach((p, i) => {
+      const osc = ctx.createOscillator();
+      osc.type = 'sine';
+      osc.frequency.value = p[0];
+      osc.detune.value = rand(-6, 6);
+      const g = ctx.createGain();
+      const s = t + i * 0.012;
+      g.gain.setValueAtTime(0.0001, s);
+      g.gain.linearRampToValueAtTime(p[1], s + 0.012);
+      g.gain.exponentialRampToValueAtTime(0.0001, s + 1.2);
+      osc.connect(g).connect(E.bus);
+      osc.start(s);
+      osc.stop(s + 1.3);
+      osc.onended = () => { try { osc.disconnect(); g.disconnect(); } catch (e) {} };
+    });
+    noiseSweep(t, 0.6, 700, 3600, 0.16, 0.9, 1.4, 1.1);
+  }
+
+  function evReset() {
+    if (!E || !ctx) return;
+    noiseSweep(ctx.currentTime + 0.02, 0.8, 3800, 180, 0.45, 1.35, 0.65, 1.4);
+  }
+
+  function evStart() {
+    if (!E || !ctx) return;
+    const t = ctx.currentTime + 0.02;
+    noiseSweep(t, 0.9, 300, 3200, 0.3, 0.7, 1.4, 1.2);
+    for (let i = 0; i < 5; i++) scheduleDroplet(t + 0.05 + rand(0, 0.5));
+  }
+
+  function handleEvent(name) {
+    if (name === 'solve') evSolve();
+    else if (name === 'reset') evReset();
+    else if (name === 'start') evStart();
+  }
+
+  function onMessage(raw) {
+    let d = raw;
+    if (typeof d === 'string') {
+      try { d = JSON.parse(d); } catch (e) { return; }
+    }
+    if (!d || typeof d !== 'object') return;
+    switch (d.type) {
+      case 'init':
+        ensureEngine(d.sampleRate);
+        break;
+      case 'flow':
+        vals.flow = clamp01(d.value);
+        update();
+        break;
+      case 'splash':
+        vals.splash = clamp01(d.value);
+        splashAt = performance.now();
+        update();
+        break;
+      case 'drain':
+        vals.drain = clamp01(d.value);
+        update();
+        break;
+      case 'tank':
+        vals.tank = clamp01(d.value);
+        update();
+        break;
+      case 'event':
+        handleEvent(d.name);
+        break;
+      default:
+        break;
+    }
+  }
+
+  function ensureRunning() {
+    if (!ctx || ctx.state === 'running' || ctx.state === 'closed') return;
+    try {
+      const p = ctx.resume();
+      if (p && typeof p.catch === 'function') p.catch(() => {});
+    } catch (e) {}
+  }
+
+  window.addEventListener('message', (e) => onMessage(e.data));
+  ['pointerdown', 'mousedown', 'touchstart', 'keydown', 'click', 'wheel'].forEach((t) => {
+    window.addEventListener(t, ensureRunning, { passive: true });
+  });
+  document.addEventListener('visibilitychange', () => { if (!document.hidden) ensureRunning(); });
+
+  setInterval(ensureRunning, 250);
+  setInterval(update, 100);
+  setInterval(schedulerTick, 25);
+  setInterval(() => {
+    if (!E || !ctx) return;
+    E.cutLfo.frequency.setTargetAtTime(rand(0.06, 0.22), ctx.currentTime, 0.4);
+    E.gurgleLfo.frequency.setTargetAtTime(rand(0.7, 2.2), ctx.currentTime, 0.35);
+  }, 500);
+
+  ensureEngine();
+  ensureRunning();
+})();
+</script>
+</body>
+</html>

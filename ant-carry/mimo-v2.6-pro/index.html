@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ants carry a T</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Crect width='16' height='16' fill='%23141110'/%3E%3Ccircle cx='8' cy='8' r='3' fill='%23e8a33d'/%3E%3C/svg%3E">
+<style>
+  html, body {
+    margin: 0; padding: 0; height: 100%; overflow: hidden;
+    background: #141110; color: #d8cfc2;
+    font-family: "Segoe UI", system-ui, -apple-system, sans-serif;
+    -webkit-font-smoothing: antialiased;
+  }
+  #stage { position: fixed; inset: 0; }
+  canvas { display: block; width: 100%; height: 100%; cursor: crosshair; }
+  #ui {
+    position: fixed; top: 14px; left: 14px; z-index: 10;
+    background: rgba(22, 18, 15, 0.82);
+    border: 1px solid rgba(200, 160, 100, 0.18);
+    border-radius: 10px;
+    padding: 12px 14px;
+    backdrop-filter: blur(6px);
+    font-size: 12.5px;
+    line-height: 1.45;
+    max-width: 320px;
+    user-select: none;
+  }
+  #ui h1 {
+    margin: 0 0 6px 0; font-size: 15px; font-weight: 600;
+    letter-spacing: 0.02em; color: #f0d9b0;
+  }
+  #ui .row { display: flex; gap: 6px; flex-wrap: wrap; align-items: center; margin: 6px 0; }
+  #ui button {
+    background: #2c241c; color: #e8d5b5; border: 1px solid #4a3b28;
+    border-radius: 6px; padding: 4px 9px; font-size: 12px; cursor: pointer;
+  }
+  #ui button:hover { background: #3a2f22; }
+  #ui button.active { background: #5a4426; border-color: #8a6a38; color: #ffe6bb; }
+  #ui input[type="range"] { width: 110px; accent-color: #c8873c; }
+  #ui .stat { color: #b9a88e; }
+  #ui .stat b { color: #f0d9b0; font-weight: 600; }
+  #ui .legend { display: flex; gap: 10px; margin-top: 4px; font-size: 11px; color: #a89880; }
+  #ui .dot { display: inline-block; width: 8px; height: 8px; border-radius: 50%; margin-right: 3px; vertical-align: middle; }
+  #ui .hint { color: #8a7c68; font-size: 11px; margin-top: 6px; }
+  body.film #ui { display: none; }
+  #vignette {
+    position: fixed; inset: 0; pointer-events: none; z-index: 5;
+    background: radial-gradient(ellipse at center, rgba(0,0,0,0) 55%, rgba(0,0,0,0.38) 100%);
+    display: none;
+  }
+  body.film #vignette { display: block; }
+  #fade {
+    display: none; position: fixed; inset: 0; z-index: 30;
+    background: #000; opacity: 0; pointer-events: none;
+  }
+  body.film #fade { display: block; }
+</style>
+</head>
+<body>
+<div id="stage"><canvas id="c"></canvas></div>
+<div id="vignette"></div>
+<div id="fade"></div>
+<div id="ui">
+  <h1>Ants carry a T</h1>
+  <div class="stat">
+    seed <b id="st-seed">–</b>  ·  time <b id="st-time">–</b><br>
+    slits cleared <b id="st-through">0 / 2</b>  ·  ants <b id="st-ants">–</b>
+     ·  <b id="st-state">working</b>
+  </div>
+  <div class="row">
+    <button id="b-pause">Pause</button>
+    <button id="b-restart">Restart</button>
+    <button id="b-new">New seed</button>
+    <button id="b-mute">Sound</button>
+  </div>
+  <div class="row">
+    <span class="stat">speed</span>
+    <input id="r-speed" type="range" min="0" max="5" step="1" value="1">
+    <b id="st-speed" class="stat">1×</b>
+  </div>
+  <div class="row">
+    <button id="b-minus">− ants</button>
+    <button id="b-plus">+ ants</button>
+    <input id="r-ants" type="range" min="8" max="180" step="1" value="72">
+  </div>
+  <div class="row">
+    <button id="b-vectors" class="active">Vectors</button>
+    <button id="b-scent">Scent</button>
+  </div>
+  <div class="legend">
+    <span><span class="dot" style="background:#f0b445"></span>pulling</span>
+    <span><span class="dot" style="background:#e2603c"></span>straining</span>
+    <span><span class="dot" style="background:#b9ab97"></span>searching</span>
+    <span><span class="dot" style="background:#6d6459"></span>resting</span>
+  </div>
+  <div class="hint">click: add ant · shift/right-click: remove · space: pause · N: new seed · R: restart</div>
+</div>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>

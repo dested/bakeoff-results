@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#101916">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%23101916'/%3E%3Cpath d='M7 10h18v5h-6v9h-6v-9H7z' fill='%23d7e77c'/%3E%3C/svg%3E">
+  <title>FORMIC — Two slits, one collective</title>
+  <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+  <div id="app">
+    <header class="masthead">
+      <div class="brand">
+        <svg class="brand-mark" viewBox="0 0 44 44" aria-hidden="true">
+          <path d="M9 22h26M22 9v26" opacity=".22"/>
+          <circle cx="22" cy="22" r="17" fill="none" stroke="currentColor" stroke-width="1"/>
+          <path d="M14 23c4-9 12-9 16 0-4 9-12 9-16 0Z" fill="currentColor"/>
+          <circle cx="22" cy="22" r="3" fill="#101916"/>
+        </svg>
+        <div><strong>FORMIC</strong><span>COLLECTIVE TRANSPORT STUDY</span></div>
+      </div>
+      <div class="experiment-title"><span>EXPERIMENT 04</span><strong>Two slits. One collective.</strong></div>
+      <div class="live-block"><span class="live-dot"></span><span id="live-label">LIVE SIMULATION</span><span class="header-divider"></span><span class="mono" id="header-seed">SEED 009</span></div>
+    </header>
+
+    <main>
+      <section class="arena-shell" aria-label="Ant colony simulation">
+        <canvas id="world"></canvas>
+        <div class="arena-topline">
+          <div><span class="eyebrow">ARENA / TOP VIEW</span><span class="coordinate">120 × 70 cm</span></div>
+          <div class="view-tools">
+            <button id="vectors-btn" class="icon-button active" title="Toggle intent vectors (V)"><span class="vector-icon">↗</span><span>INTENT</span></button>
+            <button id="sound-btn" class="icon-button" title="Toggle generative sound"><span id="sound-icon">◖))</span><span id="sound-label">SOUND</span></button>
+          </div>
+        </div>
+        <div class="arena-bottomline">
+          <div class="scale"><span></span><small>10 cm</small></div>
+          <span id="pointer-hint">CLICK TO ADD · CLICK AN ANT TO REMOVE · SHIFT + CLICK ADDS 5</span>
+          <span class="mono" id="physics-label">RIGID BODY · 120 HZ</span>
+        </div>
+      </section>
+
+      <aside>
+        <section class="panel clock-panel">
+          <div class="panel-kicker"><span>ELAPSED / SIMULATED</span><span id="speed-readout">1×</span></div>
+          <div class="clock mono" id="clock">00:00<span>.0</span></div>
+          <div class="journey">
+            <div class="journey-track"><div id="journey-fill"></div><i id="load-marker"></i></div>
+            <div class="journey-labels"><span>START</span><span>WALL 01</span><span>WALL 02</span><span>NEST</span></div>
+          </div>
+        </section>
+
+        <section class="panel">
+          <div class="panel-kicker"><span>PASSAGE</span><span id="passage-count">0 / 2</span></div>
+          <div class="slit-row" id="slit-1"><span class="slit-number">01</span><div><strong>First slit</strong><small id="slit-1-state">APPROACHING</small></div><span class="slit-state">○</span></div>
+          <div class="slit-row" id="slit-2"><span class="slit-number">02</span><div><strong>Second slit</strong><small id="slit-2-state">WAITING</small></div><span class="slit-state">○</span></div>
+        </section>
+
+        <section class="panel colony-panel">
+          <div class="panel-kicker"><span>COLONY / <span id="ant-total">44</span> ANTS</span><span>LIVE</span></div>
+          <div class="state-bar" id="state-bar"><i class="pull"></i><i class="sidle"></i><i class="search"></i><i class="yield"></i></div>
+          <div class="state-list">
+            <div><span><i class="legend-dot pull"></i>Pulling</span><strong class="mono" id="count-pull">0</strong></div>
+            <div><span><i class="legend-dot sidle"></i>Side-pulling</span><strong class="mono" id="count-sidle">0</strong></div>
+            <div><span><i class="legend-dot search"></i>Searching</span><strong class="mono" id="count-search">0</strong></div>
+            <div><span><i class="legend-dot yield"></i>Yielding</span><strong class="mono" id="count-yield">0</strong></div>
+          </div>
+          <div class="force-readout"><span>COLLECTIVE GRIP FORCE</span><div class="force-track"><i id="force-fill"></i></div><strong class="mono" id="force-value">0.0</strong></div>
+        </section>
+
+        <section class="panel senses-panel">
+          <div class="panel-kicker"><span>WHAT AN ANT KNOWS</span><span>LOCAL ONLY</span></div>
+          <div class="sense-row"><span class="sense-glyph">≋</span><div><strong>Scent</strong><small>A faint gradient, through walls</small></div></div>
+          <div class="sense-row"><span class="sense-glyph">⌁</span><div><strong>Touch</strong><small>Five body lengths, no map</small></div></div>
+          <div class="sense-row"><span class="sense-glyph">↯</span><div><strong>Strain</strong><small>Its own grip, pull and movement</small></div></div>
+        </section>
+      </aside>
+    </main>
+
+    <footer class="control-dock">
+      <div class="transport-controls">
+        <button id="pause-btn" class="primary-control" title="Pause / resume (Space)"><span id="pause-icon">Ⅱ</span><span id="pause-label">PAUSE</span></button>
+        <div class="speed-control" role="group" aria-label="Simulation speed">
+          <button data-speed="1" class="selected">1×</button><button data-speed="4">4×</button><button data-speed="20">20×</button><button data-speed="max">MAX</button>
+        </div>
+      </div>
+      <div class="population-control">
+        <div><span>COLONY SIZE</span><strong class="mono" id="population-value">44</strong></div>
+        <input id="population" type="range" min="12" max="90" value="44" aria-label="Number of ants">
+      </div>
+      <div class="seed-controls">
+        <button id="restart-btn" class="secondary-control" title="Restart this seed">↺ <span>RESTART</span></button>
+        <button id="new-seed-btn" class="secondary-control accent">NEW SEED <span>→</span></button>
+      </div>
+    </footer>
+    <div id="toast" role="status"></div>
+  </div>
+  <script src="./app.js"></script>
+</body>
+</html>

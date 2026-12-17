@@ -1,0 +1,16 @@
+{
+  "name": "formic-two-slits",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "test": "node scripts/test-seeds.mjs"
+  },
+  "dependencies": {
+    "matter-js": "^0.20.0"
+  },
+  "devDependencies": {
+    "esbuild": "^0.25.0"
+  }
+}

@@ -1,0 +1,287 @@
+{
+  "id": "neon-classic",
+  "name": "Neon Classic",
+  "description": "The reference table. Three bumpers, twin slingshots, standup banks and a proper one-way shooter lane.",
+  "width": 560,
+  "height": 980,
+  "gravity": 1950,
+  "ballRadius": 13,
+  "airDrag": 0.075,
+  "drainY": 942,
+  "drainX": [118, 470],
+  "walls": [
+    {
+      "kind": "wall",
+      "radius": 7,
+      "restitution": 0.5,
+      "friction": 0.05,
+      "pts": [
+        { "x": 118, "y": 926 },
+        { "x": 104, "y": 892 },
+        { "x": 76, "y": 830 },
+        { "x": 52, "y": 750 },
+        { "x": 40, "y": 660 },
+        { "x": 40, "y": 300 }
+      ]
+    },
+    {
+      "kind": "wall",
+      "radius": 7,
+      "restitution": 0.52,
+      "friction": 0.04,
+      "pts": [
+        { "x": 40, "y": 300 },
+        { "x": 44, "y": 248 },
+        { "x": 58, "y": 202 },
+        { "x": 84, "y": 160 },
+        { "x": 122, "y": 126 },
+        { "x": 172, "y": 100 },
+        { "x": 232, "y": 82 },
+        { "x": 298, "y": 74 },
+        { "x": 364, "y": 80 },
+        { "x": 422, "y": 98 },
+        { "x": 470, "y": 128 },
+        { "x": 502, "y": 168 },
+        { "x": 520, "y": 212 },
+        { "x": 528, "y": 246 }
+      ]
+    },
+    {
+      "kind": "wall",
+      "radius": 7,
+      "restitution": 0.5,
+      "friction": 0.05,
+      "pts": [
+        { "x": 528, "y": 246 },
+        { "x": 528, "y": 460 },
+        { "x": 528, "y": 680 },
+        { "x": 528, "y": 930 }
+      ]
+    },
+    {
+      "kind": "wall",
+      "radius": 7,
+      "restitution": 0.35,
+      "pts": [
+        { "x": 528, "y": 930 },
+        { "x": 470, "y": 930 }
+      ]
+    },
+    {
+      "kind": "wall",
+      "radius": 7,
+      "restitution": 0.5,
+      "friction": 0.05,
+      "pts": [
+        { "x": 470, "y": 258 },
+        { "x": 470, "y": 520 },
+        { "x": 470, "y": 780 },
+        { "x": 470, "y": 930 }
+      ]
+    },
+    {
+      "kind": "gate",
+      "radius": 6,
+      "restitution": 0.32,
+      "friction": 0.02,
+      "oneWay": "up",
+      "color": "#7cf9ff",
+      "pts": [
+        { "x": 470, "y": 258 },
+        { "x": 528, "y": 246 }
+      ]
+    },
+    {
+      "kind": "sling",
+      "radius": 9,
+      "restitution": 0.92,
+      "friction": 0.04,
+      "kick": 1020,
+      "points": 30,
+      "color": "#ff4d9e",
+      "pts": [
+        { "x": 194, "y": 688 },
+        { "x": 242, "y": 776 }
+      ]
+    },
+    {
+      "kind": "wall",
+      "radius": 8,
+      "restitution": 0.5,
+      "color": "#ff4d9e",
+      "pts": [
+        { "x": 242, "y": 776 },
+        { "x": 194, "y": 788 },
+        { "x": 194, "y": 688 }
+      ]
+    },
+    {
+      "kind": "sling",
+      "radius": 9,
+      "restitution": 0.92,
+      "friction": 0.04,
+      "kick": 1020,
+      "points": 30,
+      "color": "#ff4d9e",
+      "pts": [
+        { "x": 366, "y": 688 },
+        { "x": 318, "y": 776 }
+      ]
+    },
+    {
+      "kind": "wall",
+      "radius": 8,
+      "restitution": 0.5,
+      "color": "#ff4d9e",
+      "pts": [
+        { "x": 318, "y": 776 },
+        { "x": 366, "y": 788 },
+        { "x": 366, "y": 688 }
+      ]
+    },
+    {
+      "kind": "target",
+      "radius": 8,
+      "restitution": 0.62,
+      "friction": 0.1,
+      "points": 500,
+      "color": "#ffd166",
+      "pts": [
+        { "x": 47, "y": 407 },
+        { "x": 78, "y": 418 }
+      ]
+    },
+    {
+      "kind": "target",
+      "radius": 8,
+      "restitution": 0.62,
+      "friction": 0.1,
+      "points": 500,
+      "color": "#ffd166",
+      "pts": [
+        { "x": 78, "y": 418 },
+        { "x": 78, "y": 500 }
+      ]
+    },
+    {
+      "kind": "target",
+      "radius": 8,
+      "restitution": 0.62,
+      "friction": 0.1,
+      "points": 500,
+      "color": "#ffd166",
+      "pts": [
+        { "x": 78, "y": 488 },
+        { "x": 78, "y": 568 }
+      ]
+    },
+    {
+      "kind": "target",
+      "radius": 8,
+      "restitution": 0.62,
+      "friction": 0.1,
+      "points": 500,
+      "color": "#ffd166",
+      "pts": [
+        { "x": 470, "y": 407 },
+        { "x": 424, "y": 418 }
+      ]
+    },
+    {
+      "kind": "target",
+      "radius": 8,
+      "restitution": 0.62,
+      "friction": 0.1,
+      "points": 500,
+      "color": "#ffd166",
+      "pts": [
+        { "x": 424, "y": 418 },
+        { "x": 424, "y": 500 }
+      ]
+    },
+    {
+      "kind": "target",
+      "radius": 8,
+      "restitution": 0.62,
+      "friction": 0.1,
+      "points": 500,
+      "color": "#ffd166",
+      "pts": [
+        { "x": 424, "y": 488 },
+        { "x": 424, "y": 568 }
+      ]
+    },
+    {
+      "kind": "rubber",
+      "radius": 6,
+      "restitution": 0.78,
+      "friction": 0.08,
+      "points": 40,
+      "color": "#7c5cff",
+      "pts": [
+        { "x": 150, "y": 330 },
+        { "x": 176, "y": 300 }
+      ]
+    },
+    {
+      "kind": "rubber",
+      "radius": 6,
+      "restitution": 0.78,
+      "friction": 0.08,
+      "points": 40,
+      "color": "#7c5cff",
+      "pts": [
+        { "x": 398, "y": 300 },
+        { "x": 424, "y": 330 }
+      ]
+    }
+  ],
+  "bumpers": [
+    { "x": 196, "y": 352, "r": 33, "points": 120, "restitution": 0.9, "kick": 1120, "color": "#ffd166", "ring": "#ff9b1a" },
+    { "x": 300, "y": 288, "r": 33, "points": 120, "restitution": 0.9, "kick": 1120, "color": "#ff7ad9", "ring": "#ff3ec8" },
+    { "x": 404, "y": 352, "r": 33, "points": 120, "restitution": 0.9, "kick": 1120, "color": "#7ad9ff", "ring": "#2ab6ff" },
+    { "x": 248, "y": 620, "r": 11, "points": 40, "restitution": 0.72, "kick": 0, "color": "#7c5cff", "ring": "#5b3dff" },
+    { "x": 352, "y": 620, "r": 11, "points": 40, "restitution": 0.72, "kick": 0, "color": "#7c5cff", "ring": "#5b3dff" }
+  ],
+  "flippers": [
+    {
+      "side": "left",
+      "x": 178,
+      "y": 838,
+      "length": 96,
+      "radius": 11,
+      "restAngle": 0.52,
+      "upAngle": -0.42,
+      "upSpeed": 30,
+      "downSpeed": 16,
+      "color": "#ff4d9e"
+    },
+    {
+      "side": "right",
+      "x": 382,
+      "y": 838,
+      "length": 96,
+      "radius": 11,
+      "restAngle": 2.6216,
+      "upAngle": 3.5616,
+      "upSpeed": 30,
+      "downSpeed": 16,
+      "color": "#ff4d9e"
+    }
+  ],
+  "plunger": { "x": 499, "y": 898, "maxPower": 2450, "minPower": 1550 },
+  "score": { "bumper": 120, "target": 500, "sling": 30, "post": 40 },
+  "theme": {
+    "bg": ["#05060f", "#0a0e24", "#141a3c"],
+    "playfield": ["#0c1234", "#131c4e", "#1b2664"],
+    "wall": "#66f2ff",
+    "wallGlow": "#00c2ff",
+    "flipper": "#ff4d9e",
+    "ball": "#e9f3ff",
+    "bumper": "#ffd166",
+    "bumperRing": "#ff9b1a",
+    "accent": "#7c5cff",
+    "text": "#eaf2ff",
+    "trail": "#5ef1ff"
+  }
+}

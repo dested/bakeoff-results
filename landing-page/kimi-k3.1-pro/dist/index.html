@@ -1,0 +1,322 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Porchlight is a small brass lamp with one switch for everyone in the family. Press yours when you get home, and your light glows. No app, account, or internet.">
+  <meta name="theme-color" content="#172820">
+  <title>Porchlight — A little light that says “I’m home.”</title>
+  <link rel="preload" href="/assets/fonts/newsreader-latin-opsz-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/assets/fonts/dm-sans-latin-opsz-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/styles.css">
+  <script src="/app.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to the light</a>
+
+  <header class="site-header">
+    <div class="shell header-inner">
+      <a class="brand" href="#top" aria-label="Porchlight, back to top">
+        <svg class="brand-mark" viewBox="0 0 36 40" aria-hidden="true">
+          <path d="M8 15.5h20M10.5 15.5v15h15v-15M7 33h22" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/>
+          <path d="M13 20v7M18 20v7M23 20v7" stroke="currentColor" stroke-width="3.2" stroke-linecap="round"/>
+          <path d="M13 11.5a5 5 0 0 1 10 0" fill="none" stroke="currentColor" stroke-width="1.6"/>
+        </svg>
+        <span>PORCHLIGHT</span>
+      </a>
+      <nav class="main-nav" aria-label="Main navigation">
+        <a href="#how">How it works</a>
+        <a href="#details">The lamp</a>
+        <a href="#story">Our story</a>
+      </nav>
+      <a class="header-cta" href="#notify">Tell me when <span aria-hidden="true">↗</span></a>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero" id="top" aria-labelledby="hero-title">
+      <div class="shell hero-grid">
+        <div class="hero-copy">
+          <p class="eyebrow light"><span class="status-dot"></span> A small signal for your favorite people</p>
+          <h1 id="hero-title">A little light<br>that says <em>I’m home.</em></h1>
+          <p class="hero-intro">One switch for everyone in the family. Press yours when you come in. Press it again when you go. That’s all.</p>
+          <div class="hero-actions">
+            <a class="button button-glow" href="#notify">Know when orders open <span aria-hidden="true">↗</span></a>
+            <p class="hero-price"><strong>$140</strong><span>or $250 for two</span></p>
+          </div>
+          <p class="order-note">
+            <svg viewBox="0 0 20 20" aria-hidden="true"><rect x="3" y="4.5" width="14" height="12" rx="2" fill="none" stroke="currentColor"/><path d="M6.5 2.5v4M13.5 2.5v4M3 8.5h14" stroke="currentColor"/></svg>
+            Orders open on the first of next month · Ships next month
+          </p>
+        </div>
+
+        <div class="hero-product" aria-label="Interactive Porchlight lamp demonstration">
+          <div class="product-meta" aria-hidden="true"><span>THE PORCHLIGHT</span><span>BRASS · SIX LIGHTS</span></div>
+          <div class="lamp-halo" aria-hidden="true"></div>
+          <svg class="hero-lamp" viewBox="0 0 600 630" role="img" aria-labelledby="lamp-title lamp-desc">
+            <title id="lamp-title">Porchlight in brushed brass</title>
+            <desc id="lamp-desc">A small cylindrical brass lamp with six vertical lights and six push switches. Three lights are glowing warmly.</desc>
+            <defs>
+              <linearGradient id="brass-top" x1="0" y1="0" x2="1" y2="1">
+                <stop offset="0" stop-color="#8e622e"/><stop offset=".2" stop-color="#e2be73"/><stop offset=".43" stop-color="#b78a46"/><stop offset=".7" stop-color="#f0d28c"/><stop offset="1" stop-color="#8c602e"/>
+              </linearGradient>
+              <linearGradient id="brass-side" x1="0" y1="0" x2="1" y2="0">
+                <stop offset="0" stop-color="#6d4825"/><stop offset=".09" stop-color="#a47739"/><stop offset=".25" stop-color="#d1a85b"/><stop offset=".43" stop-color="#a77a3b"/><stop offset=".7" stop-color="#d8b465"/><stop offset=".9" stop-color="#9b6e34"/><stop offset="1" stop-color="#604020"/>
+              </linearGradient>
+              <linearGradient id="brass-lip" x1="0" y1="0" x2="0" y2="1">
+                <stop stop-color="#f2d796"/><stop offset=".3" stop-color="#b1813e"/><stop offset="1" stop-color="#63401e"/>
+              </linearGradient>
+              <linearGradient id="glass-on" x1="0" y1="0" x2="1" y2="0">
+                <stop stop-color="#e8a74c"/><stop offset=".25" stop-color="#ffe8a7"/><stop offset=".55" stop-color="#fff4c9"/><stop offset="1" stop-color="#e7a14a"/>
+              </linearGradient>
+              <linearGradient id="glass-off" x1="0" y1="0" x2="1" y2="0">
+                <stop stop-color="#4b4938"/><stop offset=".5" stop-color="#77745a"/><stop offset="1" stop-color="#464536"/>
+              </linearGradient>
+              <radialGradient id="button-metal" cx="35%" cy="25%" r="75%">
+                <stop stop-color="#f5d995"/><stop offset=".45" stop-color="#bd8e46"/><stop offset="1" stop-color="#68431f"/>
+              </radialGradient>
+              <filter id="soft-glow" x="-200%" y="-60%" width="500%" height="220%"><feGaussianBlur stdDeviation="12"/></filter>
+              <filter id="floor-blur" x="-40%" y="-200%" width="180%" height="500%"><feGaussianBlur stdDeviation="15"/></filter>
+              <filter id="body-shadow" x="-30%" y="-20%" width="160%" height="160%"><feDropShadow dx="0" dy="16" stdDeviation="16" flood-color="#080d0a" flood-opacity=".55"/></filter>
+            </defs>
+            <ellipse cx="300" cy="557" rx="179" ry="22" fill="#060b08" opacity=".7" filter="url(#floor-blur)"/>
+            <ellipse class="floor-glow" cx="300" cy="548" rx="152" ry="22" fill="#eeb457" opacity=".14" filter="url(#floor-blur)"/>
+            <g filter="url(#body-shadow)">
+              <path d="M176 179h248v310c0 28-55 51-124 51s-124-23-124-51z" fill="url(#brass-side)"/>
+              <path d="M187 199h226v274c0 24-50 43-113 43s-113-19-113-43z" fill="#322e22" opacity=".72"/>
+              <g class="lamp-windows">
+                <g class="lamp-light is-on" data-light="1"><rect class="light-glow" x="190" y="222" width="25" height="238" rx="12.5" fill="#ffc66f" filter="url(#soft-glow)"/><rect x="190" y="222" width="25" height="238" rx="12.5" fill="url(#glass-off)"/><rect class="light-core" x="190" y="222" width="25" height="238" rx="12.5" fill="url(#glass-on)"/><path class="light-shine" d="M197 238v196" stroke="#fff8dc" stroke-width="3" stroke-linecap="round" opacity=".5"/></g>
+                <g class="lamp-light is-on" data-light="2"><rect class="light-glow" x="229" y="216" width="25" height="250" rx="12.5" fill="#ffc66f" filter="url(#soft-glow)"/><rect x="229" y="216" width="25" height="250" rx="12.5" fill="url(#glass-off)"/><rect class="light-core" x="229" y="216" width="25" height="250" rx="12.5" fill="url(#glass-on)"/><path class="light-shine" d="M236 233v205" stroke="#fff8dc" stroke-width="3" stroke-linecap="round" opacity=".5"/></g>
+                <g class="lamp-light" data-light="3"><rect class="light-glow" x="268" y="213" width="25" height="256" rx="12.5" fill="#ffc66f" filter="url(#soft-glow)"/><rect x="268" y="213" width="25" height="256" rx="12.5" fill="url(#glass-off)"/><rect class="light-core" x="268" y="213" width="25" height="256" rx="12.5" fill="url(#glass-on)"/><path class="light-shine" d="M275 230v211" stroke="#fff8dc" stroke-width="3" stroke-linecap="round" opacity=".5"/></g>
+                <g class="lamp-light is-on" data-light="4"><rect class="light-glow" x="307" y="213" width="25" height="256" rx="12.5" fill="#ffc66f" filter="url(#soft-glow)"/><rect x="307" y="213" width="25" height="256" rx="12.5" fill="url(#glass-off)"/><rect class="light-core" x="307" y="213" width="25" height="256" rx="12.5" fill="url(#glass-on)"/><path class="light-shine" d="M314 230v211" stroke="#fff8dc" stroke-width="3" stroke-linecap="round" opacity=".5"/></g>
+                <g class="lamp-light" data-light="5"><rect class="light-glow" x="346" y="216" width="25" height="250" rx="12.5" fill="#ffc66f" filter="url(#soft-glow)"/><rect x="346" y="216" width="25" height="250" rx="12.5" fill="url(#glass-off)"/><rect class="light-core" x="346" y="216" width="25" height="250" rx="12.5" fill="url(#glass-on)"/><path class="light-shine" d="M353 233v205" stroke="#fff8dc" stroke-width="3" stroke-linecap="round" opacity=".5"/></g>
+                <g class="lamp-light" data-light="6"><rect class="light-glow" x="385" y="222" width="25" height="238" rx="12.5" fill="#ffc66f" filter="url(#soft-glow)"/><rect x="385" y="222" width="25" height="238" rx="12.5" fill="url(#glass-off)"/><rect class="light-core" x="385" y="222" width="25" height="238" rx="12.5" fill="url(#glass-on)"/><path class="light-shine" d="M392 238v196" stroke="#fff8dc" stroke-width="3" stroke-linecap="round" opacity=".5"/></g>
+              </g>
+              <path d="M176 477c24 18 69 28 124 28s100-10 124-28v18c0 28-55 51-124 51s-124-23-124-51z" fill="url(#brass-side)" opacity=".82"/>
+              <ellipse cx="300" cy="488" rx="124" ry="38" fill="none" stroke="#efd18b" stroke-opacity=".32"/>
+              <g class="physical-buttons" fill="url(#button-metal)" stroke="#5e3e20" stroke-width="1.2">
+                <circle cx="202.5" cy="500" r="10"/><circle cx="241.5" cy="507" r="10"/><circle cx="280.5" cy="511" r="10"/><circle cx="319.5" cy="511" r="10"/><circle cx="358.5" cy="507" r="10"/><circle cx="397.5" cy="500" r="10"/>
+              </g>
+              <g fill="none" stroke="#f5d68f" stroke-opacity=".48"><path d="M197 495l4-2"/><path d="M236 502l4-2"/><path d="M275 506l4-2"/><path d="M314 506l4-2"/><path d="M353 502l4-2"/><path d="M392 495l4-2"/></g>
+              <path d="M154 168h292v25c0 31-65 56-146 56s-146-25-146-56z" fill="url(#brass-side)"/>
+              <ellipse cx="300" cy="167" rx="146" ry="58" fill="url(#brass-top)"/>
+              <ellipse cx="300" cy="167" rx="132" ry="48" fill="none" stroke="#fff0bb" stroke-opacity=".22"/>
+              <path d="M166 181c35 25 178 42 261-3" fill="none" stroke="#fff0bb" stroke-opacity=".23" stroke-width="2"/>
+              <ellipse cx="300" cy="122" rx="31" ry="12" fill="url(#brass-top)"/>
+              <path d="M269 122v10c0 7 14 12 31 12s31-5 31-12v-10c0 7-14 12-31 12s-31-5-31-12z" fill="url(#brass-lip)"/>
+              <ellipse cx="300" cy="121" rx="31" ry="12" fill="url(#brass-top)"/>
+              <path d="M154 190c0 31 65 56 146 56s146-25 146-56" fill="none" stroke="#5d3c1d" stroke-opacity=".55"/>
+              <path d="M157 519c0 26 64 47 143 47s143-21 143-47v17c0 26-64 47-143 47s-143-21-143-47z" fill="url(#brass-lip)"/>
+              <ellipse cx="300" cy="518" rx="143" ry="48" fill="none" stroke="#f0cf86" stroke-opacity=".4"/>
+            </g>
+          </svg>
+          <div class="demo-control">
+            <div class="demo-label"><span>Go on, press your switch</span><span id="light-count" aria-live="polite">3 lights glowing</span></div>
+            <div class="demo-switches" role="group" aria-label="Try the six lamp switches">
+              <button type="button" class="demo-switch" data-switch="1" aria-pressed="true" aria-label="Switch 1, light on"><span>1</span></button>
+              <button type="button" class="demo-switch" data-switch="2" aria-pressed="true" aria-label="Switch 2, light on"><span>2</span></button>
+              <button type="button" class="demo-switch" data-switch="3" aria-pressed="false" aria-label="Switch 3, light off"><span>3</span></button>
+              <button type="button" class="demo-switch" data-switch="4" aria-pressed="true" aria-label="Switch 4, light on"><span>4</span></button>
+              <button type="button" class="demo-switch" data-switch="5" aria-pressed="false" aria-label="Switch 5, light off"><span>5</span></button>
+              <button type="button" class="demo-switch" data-switch="6" aria-pressed="false" aria-label="Switch 6, light off"><span>6</span></button>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="shell hero-facts" aria-label="Porchlight essentials">
+        <p><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 3h10v18H7zM10 6h4M10 18h4"/></svg><span><strong>No app. No account.</strong> No internet.</span></p>
+        <p><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="7" y="5" width="10" height="16" rx="3"/><path d="M10 2h4v3M10 9v8M14 9v8"/></svg><span>A whole year on <strong>four AA batteries</strong></span></p>
+        <p><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s7-6.1 7-12A7 7 0 0 0 5 9c0 5.9 7 12 7 12Z"/><circle cx="12" cy="9" r="2.3"/></svg><span>Made by eleven people in <strong>Duluth, Minnesota</strong></span></p>
+      </div>
+    </section>
+
+    <section class="how section" id="how" aria-labelledby="how-title">
+      <div class="shell">
+        <div class="section-heading split-heading">
+          <div><p class="eyebrow">THE SIMPLEST THING IN YOUR HOME</p><h2 id="how-title">Everyone has<br>a light of their own.</h2></div>
+          <p>No messages to send. Nothing to charge every night. Just a warm little yes, waiting by the front door.</p>
+        </div>
+        <ol class="steps">
+          <li>
+            <div class="step-art step-door" aria-hidden="true">
+              <svg viewBox="0 0 180 130"><path d="M50 112V25h75v87M42 112h95M59 112V35h57v77"/><circle cx="105" cy="76" r="2.5"/><path class="accent-stroke" d="M135 31v81M130 36l5-5 5 5"/><path d="M19 112h18"/></svg>
+            </div>
+            <p class="step-number">01 / ARRIVE</p><h3>Come through the door.</h3><p>Porchlight sits right where you come and go.</p>
+          </li>
+          <li>
+            <div class="step-art step-press" aria-hidden="true">
+              <svg viewBox="0 0 180 130"><ellipse cx="90" cy="106" rx="44" ry="10"/><path d="M54 99V65c0-12 16-22 36-22s36 10 36 22v34c0 12-16 19-36 19s-36-7-36-19Z"/><ellipse cx="90" cy="65" rx="36" ry="22"/><circle class="accent-fill" cx="90" cy="93" r="6"/><path class="accent-stroke" d="M90 4v23M84 20l6 7 6-7"/></svg>
+            </div>
+            <p class="step-number">02 / PRESS</p><h3>Find your switch.</h3><p>One press turns your light on. Another turns it off.</p>
+          </li>
+          <li>
+            <div class="step-art step-glow" aria-hidden="true">
+              <svg viewBox="0 0 180 130"><path d="M54 40h72v64c0 9-16 16-36 16s-36-7-36-16z"/><ellipse cx="90" cy="40" rx="36" ry="15"/><path class="glow-stroke" d="M69 57v42M84 55v47M99 55v47M114 57v42"/><path class="accent-stroke" d="M43 52l-11-6M137 52l11-6M90 16V4"/></svg>
+            </div>
+            <p class="step-number">03 / EXHALE</p><h3>Let your light say it.</h3><p>A glance from the top of the stairs is enough.</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <section class="connection section" aria-labelledby="connection-title">
+      <div class="shell connection-card">
+        <div class="connection-copy">
+          <p class="eyebrow light">A LITTLE FURTHER FROM HOME</p>
+          <h2 id="connection-title">Same light.<br><em>Two front doors.</em></h2>
+          <p>If grandma lives two streets away, her Porchlight can show the same lights as yours. The pair talks over its own radio, up to three kilometres.</p>
+          <div class="pair-price"><span>THE PAIR</span><strong>$250</strong><a href="#notify">Two lamps, one little hello <span aria-hidden="true">↗</span></a></div>
+        </div>
+        <div class="radio-scene">
+          <svg viewBox="0 0 680 460" role="img" aria-labelledby="radio-title radio-desc">
+            <title id="radio-title">Two homes sharing the same family lights</title>
+            <desc id="radio-desc">A drawing of two houses with a Porchlight inside each one. Dotted radio waves connect the homes.</desc>
+            <defs>
+              <linearGradient id="scene-sky" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#263b31"/><stop offset="1" stop-color="#1b2e25"/></linearGradient>
+              <radialGradient id="window-light"><stop stop-color="#ffe6a3"/><stop offset="1" stop-color="#dba653"/></radialGradient>
+            </defs>
+            <rect x="1" y="1" width="678" height="458" rx="4" fill="url(#scene-sky)" stroke="#ffffff" stroke-opacity=".08"/>
+            <g fill="#f7e6bb" opacity=".55"><circle cx="72" cy="60" r="1"/><circle cx="141" cy="94" r="1"/><circle cx="269" cy="47" r="1.2"/><circle cx="399" cy="85" r="1"/><circle cx="578" cy="53" r="1"/><circle cx="622" cy="124" r="1.2"/></g>
+            <path d="M561 56a25 25 0 1 1-23-39 28 28 0 0 0 23 39Z" fill="#f3d795" opacity=".75"/>
+            <g class="radio-waves" fill="none" stroke="#e6b66c" stroke-linecap="round">
+              <path d="M261 142c43-38 112-38 155 0" stroke-opacity=".35"/>
+              <path d="M282 160c33-27 81-27 114 0" stroke-opacity=".55"/>
+              <path d="M306 181c20-15 48-15 68 0" stroke-opacity=".9"/>
+              <circle cx="340" cy="195" r="3" fill="#e6b66c" stroke="none"/>
+            </g>
+            <g class="house house-left">
+              <path d="M45 249 164 156l119 93v137H45Z" fill="#cbbfa6"/>
+              <path d="m28 254 136-108 136 108" fill="none" stroke="#ebddc3" stroke-width="14" stroke-linejoin="round"/>
+              <path d="M75 265h69v121H75z" fill="#284336"/>
+              <path d="M83 274h53v112H83z" fill="#385849"/>
+              <circle cx="126" cy="330" r="3" fill="#d6b570"/>
+              <path d="M178 268h72v65h-72z" fill="url(#window-light)"/>
+              <path d="M214 268v65M178 300h72" stroke="#7c684a" stroke-width="4"/>
+              <path d="M162 386h102M169 386v-22h88v22" fill="#a99b82"/>
+              <g class="mini-lamp" transform="translate(194 326)"><ellipse cx="20" cy="35" rx="26" ry="6" fill="#28372d" opacity=".25"/><path d="M3 7h34v27c0 5-8 9-17 9S3 39 3 34Z" fill="#b68c4d"/><ellipse cx="20" cy="7" rx="17" ry="7" fill="#dfbd78"/><path d="M10 14v18M17 14v19M24 14v19M31 14v18" stroke="#ffe7a7" stroke-width="3" stroke-linecap="round"/></g>
+              <path d="M31 386h266" stroke="#9f937d" stroke-width="5"/>
+              <path d="M51 398h215" stroke="#5e715f" stroke-opacity=".35"/>
+            </g>
+            <g class="house house-right">
+              <path d="M402 249 521 156l119 93v137H402Z" fill="#cbbfa6"/>
+              <path d="m385 254 136-108 136 108" fill="none" stroke="#ebddc3" stroke-width="14" stroke-linejoin="round"/>
+              <path d="M432 265h69v121h-69z" fill="#284336"/>
+              <path d="M440 274h53v112h-53z" fill="#385849"/>
+              <circle cx="483" cy="330" r="3" fill="#d6b570"/>
+              <path d="M535 268h72v65h-72z" fill="url(#window-light)"/>
+              <path d="M571 268v65M535 300h72" stroke="#7c684a" stroke-width="4"/>
+              <path d="M519 386h102M526 386v-22h88v22" fill="#a99b82"/>
+              <g class="mini-lamp" transform="translate(551 326)"><ellipse cx="20" cy="35" rx="26" ry="6" fill="#28372d" opacity=".25"/><path d="M3 7h34v27c0 5-8 9-17 9S3 39 3 34Z" fill="#b68c4d"/><ellipse cx="20" cy="7" rx="17" ry="7" fill="#dfbd78"/><path d="M10 14v18M17 14v19M24 14v19M31 14v18" stroke="#ffe7a7" stroke-width="3" stroke-linecap="round"/></g>
+              <path d="M388 386h266" stroke="#9f937d" stroke-width="5"/>
+            </g>
+            <g font-family="DM Sans, sans-serif" font-size="11" letter-spacing="2" fill="#f4ead7"><text x="64" y="429">YOUR FRONT DOOR</text><text x="421" y="429">GRANDMA’S HALL</text></g>
+            <g transform="translate(319 352)" fill="none" stroke="#e8bd75"><circle cx="21" cy="21" r="20" stroke-opacity=".25"/><path d="M13 21h16M25 17l4 4-4 4M17 17l-4 4 4 4"/></g>
+          </svg>
+          <p><span class="signal-dot"></span> Same six lights, in both homes <span>UP TO 3 KM</span></p>
+        </div>
+      </div>
+    </section>
+
+    <section class="details section" id="details" aria-labelledby="details-title">
+      <div class="shell">
+        <div class="section-heading details-heading"><p class="eyebrow">SMALL BY DESIGN</p><h2 id="details-title">Nothing extra.<br>Nothing missing.</h2><p>A warm glow, a satisfying press, and a place by the door. Made to be understood the first time you use it.</p></div>
+        <div class="detail-grid">
+          <article class="finish-card">
+            <div class="finish-art" role="img" aria-label="Porchlight is available in brass and black">
+              <div class="finish-orbit" aria-hidden="true"></div>
+              <svg class="finish-lamp finish-brass" viewBox="0 0 200 260" aria-hidden="true"><ellipse cx="100" cy="234" rx="63" ry="9" fill="#8c826e" opacity=".18"/><path d="M51 69h98v146c0 14-22 25-49 25s-49-11-49-25z" fill="#b18a4d"/><path d="M58 84h84v113c0 11-19 20-42 20s-42-9-42-20z" fill="#514b3a"/><path d="M66 97v90M81 93v101M96 92v103M111 93v101M126 97v90" stroke="#ffdda0" stroke-width="9" stroke-linecap="round"/><ellipse cx="100" cy="68" rx="53" ry="24" fill="#d8b672"/><path d="M47 66v15c0 14 24 25 53 25s53-11 53-25V66c0 14-24 25-53 25S47 80 47 66Z" fill="#a27b42"/><ellipse cx="100" cy="64" rx="53" ry="23" fill="#ddbd7a"/><path d="M49 216v8c0 14 23 25 51 25s51-11 51-25v-8c0 14-23 25-51 25s-51-11-51-25Z" fill="#9c753e"/></svg>
+              <svg class="finish-lamp finish-black" viewBox="0 0 200 260" aria-hidden="true"><ellipse cx="100" cy="234" rx="63" ry="9" fill="#282c27" opacity=".2"/><path d="M51 69h98v146c0 14-22 25-49 25s-49-11-49-25z" fill="#272b28"/><path d="M58 84h84v113c0 11-19 20-42 20s-42-9-42-20z" fill="#151a17"/><path d="M66 97v90M81 93v101M96 92v103M111 93v101M126 97v90" stroke="#ffdda0" stroke-width="9" stroke-linecap="round"/><ellipse cx="100" cy="68" rx="53" ry="24" fill="#373c38"/><path d="M47 66v15c0 14 24 25 53 25s53-11 53-25V66c0 14-24 25-53 25S47 80 47 66Z" fill="#202521"/><ellipse cx="100" cy="64" rx="53" ry="23" fill="#414641"/><path d="M49 216v8c0 14 23 25 51 25s51-11 51-25v-8c0 14-23 25-51 25s-51-11-51-25Z" fill="#1d221e"/></svg>
+            </div>
+            <div class="finish-caption"><div><p class="mini-label">TWO FINISHES</p><h3>Brass, or black.</h3></div><div class="swatches" aria-hidden="true"><span class="swatch brass"></span><span class="swatch black"></span></div></div>
+          </article>
+          <div class="spec-list">
+            <article><span class="spec-icon"><svg viewBox="0 0 32 32" aria-hidden="true"><circle cx="16" cy="16" r="12"/><path d="M16 9v7l5 3"/></svg></span><div><h3>A year between battery changes</h3><p>Four AA batteries keep Porchlight going for a year.</p></div><span class="spec-value">1 YEAR</span></article>
+            <article><span class="spec-icon"><svg viewBox="0 0 32 32" aria-hidden="true"><circle cx="16" cy="16" r="3"/><circle cx="16" cy="6" r="3"/><circle cx="16" cy="26" r="3"/><circle cx="7" cy="11" r="3"/><circle cx="25" cy="11" r="3"/><circle cx="7" cy="21" r="3"/><circle cx="25" cy="21" r="3"/></svg></span><div><h3>Room for the whole family</h3><p>Up to six people, each with their own switch and light.</p></div><span class="spec-value">6 PEOPLE</span></article>
+            <article><span class="spec-icon"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M4 25h24M7 25V13l9-7 9 7v12M12 25v-7h8v7"/><path d="M25 5c2 2 2 5 0 7M28 2c4 4 4 9 0 13"/></svg></span><div><h3>Close, even across town</h3><p>A second Porchlight shares the same lights over its own radio.</p></div><span class="spec-value">UP TO 3 KM</span></article>
+            <article><span class="spec-icon"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="m16 3 3.4 7 7.6 1.1-5.5 5.4 1.3 7.5-6.8-3.6L9.2 24l1.3-7.5L5 11.1l7.6-1.1Z"/></svg></span><div><h3>Made where it began</h3><p>Built in a workshop of eleven people in Duluth, Minnesota.</p></div><span class="spec-value">DULUTH, MN</span></article>
+          </div>
+        </div>
+        <div class="buy-strip">
+          <div class="buy-intro"><p class="mini-label">WHEN ORDERS OPEN</p><h3>Choose your light.</h3></div>
+          <div class="buy-option"><span>One Porchlight</span><strong>$140</strong><small>Brass or black</small></div>
+          <div class="buy-option featured"><span>Two Porchlights</span><strong>$250</strong><small>For two homes, up to 3 km apart</small></div>
+          <a class="round-link" href="#notify" aria-label="Get an email when orders open"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M7 25 25 7M10 7h15v15"/></svg></a>
+        </div>
+      </div>
+    </section>
+
+    <section class="story section" id="story" aria-labelledby="story-title">
+      <div class="shell story-grid">
+        <div class="story-scene">
+          <svg viewBox="0 0 600 610" role="img" aria-labelledby="story-art-title story-art-desc">
+            <title id="story-art-title">A warm light waiting at home after a night shift</title>
+            <desc id="story-art-desc">A line drawing of a front door, a staircase, and a small glowing lamp on a hall table under a night sky.</desc>
+            <rect x="1" y="1" width="598" height="608" fill="none" stroke="#f0e4cd" stroke-opacity=".13"/>
+            <g fill="#e9c988" opacity=".5"><circle cx="79" cy="70" r="1.4"/><circle cx="170" cy="112" r="1"/><circle cx="271" cy="58" r="1.5"/><circle cx="420" cy="100" r="1"/><circle cx="514" cy="52" r="1.4"/></g>
+            <path d="M462 86a39 39 0 1 1-37-60 43 43 0 0 0 37 60Z" fill="none" stroke="#e9c988" stroke-opacity=".5"/>
+            <path d="M71 536V177h223v359M88 536V196h187v340" fill="none" stroke="#eee2cc" stroke-opacity=".45" stroke-width="2"/>
+            <circle cx="248" cy="366" r="4" fill="#d4ab69"/>
+            <path d="M41 536h310M313 536h249M361 500h201M383 466h179M407 432h155M429 398h133M453 364h109M477 330h85M501 296h61" fill="none" stroke="#eee2cc" stroke-opacity=".34" stroke-width="2"/>
+            <path d="m361 500 22-34 24-34 22-34 24-34 24-34 24-34" fill="none" stroke="#eee2cc" stroke-opacity=".34" stroke-width="2"/>
+            <path d="M332 350h164M350 350v-15h128v15M355 350v122M472 350v122" fill="none" stroke="#eee2cc" stroke-opacity=".45" stroke-width="2"/>
+            <ellipse class="story-glow" cx="413" cy="316" rx="112" ry="95" fill="#e8b35f" opacity=".06"/>
+            <g transform="translate(374 253)"><path d="M6 25h66v63c0 10-15 18-33 18S6 98 6 88Z" fill="#b48b50"/><ellipse cx="39" cy="24" rx="36" ry="15" fill="#d4b372"/><path d="M5 24v10c0 10 15 18 34 18s34-8 34-18V24c0 10-15 18-34 18S5 34 5 24Z" fill="#98713e"/><path d="M18 51v34M30 49v40M43 49v40M56 51v34" stroke="#ffe4a4" stroke-width="7" stroke-linecap="round"/><path d="M4 90v6c0 10 16 18 35 18s35-8 35-18v-6c0 10-16 18-35 18S4 100 4 90Z" fill="#8c683c"/></g>
+            <path d="M316 138v94M316 138h114M430 138v94" fill="none" stroke="#eee2cc" stroke-opacity=".17"/>
+            <path d="M327 224V150h92v74" fill="#e8b35f" opacity=".04"/>
+            <g font-family="DM Sans, sans-serif" font-size="10" letter-spacing="2.5" fill="#eee2cc" opacity=".48"><text x="70" y="573">HOME, WITHOUT HAVING TO ASK</text></g>
+          </svg>
+        </div>
+        <div class="story-copy">
+          <p class="eyebrow light">WHY PORCHLIGHT EXISTS</p>
+          <h2 id="story-title">It started on<br>a <em>night shift.</em></h2>
+          <p class="story-lead">Ines Okafor is a nurse. Her kids wanted to know whether she was home—without waking her up.</p>
+          <p>So she made Porchlight: a way for her family to leave a little light on for one another, and see the answer with just a glance.</p>
+          <p>No phone by the bed. No “are you awake?” Just a small, warm part of the room that says someone you love made it home.</p>
+          <div class="maker-note"><span class="maker-monogram" aria-hidden="true">IO</span><p><strong>Made by Ines Okafor</strong><span>Now built with a workshop of eleven in Duluth, Minnesota.</span></p></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="notify section" id="notify" aria-labelledby="notify-title">
+      <div class="shell">
+        <div class="notify-card">
+          <div class="notify-copy">
+            <p class="eyebrow">THE DOOR OPENS SOON</p>
+            <h2 id="notify-title">Be there for<br>the <em>first light.</em></h2>
+            <p>Orders open on the first of next month. Leave your email and we’ll let you know.</p>
+            <div class="notify-price"><span>ONE FOR $140</span><i aria-hidden="true"></i><span>TWO FOR $250</span></div>
+          </div>
+          <div class="form-wrap">
+            <form id="notify-form" novalidate>
+              <label for="email">Where should we send the opening note?</label>
+              <div class="email-row">
+                <div class="input-wrap"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m4 7 8 6 8-6"/></svg><input id="email" name="email" type="email" inputmode="email" autocomplete="email" autocapitalize="none" spellcheck="false" placeholder="you@example.com" maxlength="254" required aria-describedby="form-message form-note"></div>
+                <button class="button button-dark" type="submit"><span>Keep me posted</span><span aria-hidden="true">↗</span></button>
+              </div>
+              <p id="form-message" class="form-message" role="status" aria-live="polite"></p>
+              <p id="form-note" class="form-note">Just the opening note. No account, and nothing to set up.</p>
+            </form>
+            <div class="form-success" id="form-success" hidden tabindex="-1">
+              <svg viewBox="0 0 48 48" aria-hidden="true"><circle cx="24" cy="24" r="22"/><path d="m14 24 7 7 14-15"/></svg>
+              <div><h3>You’re on the list.</h3><p>We’ll be in touch when orders open. Until then, we’ll leave the light on.</p><button type="button" id="use-another">Use another email</button></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="shell footer-top">
+      <a class="brand footer-brand" href="#top" aria-label="Porchlight, back to top">
+        <svg class="brand-mark" viewBox="0 0 36 40" aria-hidden="true"><path d="M8 15.5h20M10.5 15.5v15h15v-15M7 33h22" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/><path d="M13 20v7M18 20v7M23 20v7" stroke="currentColor" stroke-width="3.2" stroke-linecap="round"/><path d="M13 11.5a5 5 0 0 1 10 0" fill="none" stroke="currentColor" stroke-width="1.6"/></svg>
+        <span>PORCHLIGHT</span>
+      </a>
+      <p>A small light for the people<br>who make a place home.</p>
+      <a class="back-top" href="#top">Back to the light <span aria-hidden="true">↑</span></a>
+    </div>
+    <div class="shell footer-bottom"><span>Designed with care. Made in Duluth, Minnesota.</span><span>NO APP · NO ACCOUNT · NO INTERNET</span></div>
+  </footer>
+</body>
+</html>

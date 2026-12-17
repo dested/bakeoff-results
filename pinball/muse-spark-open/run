@@ -1,0 +1,28 @@
+#!/usr/bin/env bash
+set -e
+PORT=""
+while [[ $# -gt 0 ]]; do
+  case "$1" in
+    --port) PORT="$2"; shift 2 ;;
+    *) shift ;;
+  esac
+done
+if [ -z "$PORT" ]; then echo "usage: ./run --port <n>"; exit 1; fi
+cd "$(dirname "$0")"
+PORT_NUM="$PORT" node --input-type=module <<'NODEEOF'
+import http from 'http';
+import fs from 'fs';
+import path from 'path';
+const PORT_NUM = parseInt(process.env.PORT_NUM,10);
+const root = path.resolve("dist");
+const mime={".html":"text/html",".js":"text/javascript",".css":"text/css",".json":"application/json",".svg":"image/svg+xml",".png":"image/png",".woff2":"font/woff2"};
+http.createServer((req,res)=>{
+  let url = req.url.split('?')[0];
+  if(url==="/") url="/index.html";
+  let fp = path.join(root, url);
+  if(!fs.existsSync(fp) || fs.statSync(fp).isDirectory()) fp=path.join(root,"index.html");
+  const ext=path.extname(fp);
+  res.writeHead(200,{"Content-Type": mime[ext]||"application/octet-stream"});
+  fs.createReadStream(fp).pipe(res);
+}).listen(PORT_NUM, "127.0.0.1", ()=>console.log("serving on http://127.0.0.1:"+PORT_NUM));
+NODEEOF

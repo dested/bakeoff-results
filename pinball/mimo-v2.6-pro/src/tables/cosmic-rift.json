@@ -1,0 +1,349 @@
+{
+  "id": "cosmic-rift",
+  "name": "Cosmic Rift",
+  "description": "Fast and bouncy. Five bumpers in a rift cluster, a mid-field target row, and heavy gravity that rewards quick hands.",
+  "width": 560,
+  "height": 980,
+  "gravity": 2320,
+  "ballRadius": 12,
+  "airDrag": 0.06,
+  "drainY": 942,
+  "drainX": [118, 470],
+  "walls": [
+    {
+      "kind": "wall",
+      "radius": 7,
+      "restitution": 0.52,
+      "friction": 0.05,
+      "pts": [
+        { "x": 118, "y": 926 },
+        { "x": 104, "y": 892 },
+        { "x": 76, "y": 830 },
+        { "x": 52, "y": 750 },
+        { "x": 40, "y": 660 },
+        { "x": 40, "y": 300 }
+      ]
+    },
+    {
+      "kind": "wall",
+      "radius": 7,
+      "restitution": 0.54,
+      "friction": 0.04,
+      "pts": [
+        { "x": 40, "y": 300 },
+        { "x": 44, "y": 248 },
+        { "x": 58, "y": 202 },
+        { "x": 84, "y": 160 },
+        { "x": 122, "y": 126 },
+        { "x": 172, "y": 100 },
+        { "x": 232, "y": 82 },
+        { "x": 298, "y": 74 },
+        { "x": 364, "y": 80 },
+        { "x": 422, "y": 98 },
+        { "x": 470, "y": 128 },
+        { "x": 502, "y": 168 },
+        { "x": 520, "y": 212 },
+        { "x": 528, "y": 246 }
+      ]
+    },
+    {
+      "kind": "wall",
+      "radius": 7,
+      "restitution": 0.52,
+      "friction": 0.05,
+      "pts": [
+        { "x": 528, "y": 246 },
+        { "x": 528, "y": 460 },
+        { "x": 528, "y": 680 },
+        { "x": 528, "y": 930 }
+      ]
+    },
+    {
+      "kind": "wall",
+      "radius": 7,
+      "restitution": 0.35,
+      "pts": [
+        { "x": 528, "y": 930 },
+        { "x": 470, "y": 930 }
+      ]
+    },
+    {
+      "kind": "wall",
+      "radius": 7,
+      "restitution": 0.52,
+      "friction": 0.05,
+      "pts": [
+        { "x": 470, "y": 258 },
+        { "x": 470, "y": 520 },
+        { "x": 470, "y": 780 },
+        { "x": 470, "y": 930 }
+      ]
+    },
+    {
+      "kind": "gate",
+      "radius": 6,
+      "restitution": 0.32,
+      "friction": 0.02,
+      "oneWay": "up",
+      "color": "#ff5ce1",
+      "pts": [
+        { "x": 470, "y": 258 },
+        { "x": 528, "y": 246 }
+      ]
+    },
+    {
+      "kind": "sling",
+      "radius": 9,
+      "restitution": 0.94,
+      "friction": 0.04,
+      "kick": 1120,
+      "points": 35,
+      "color": "#ff5ce1",
+      "pts": [
+        { "x": 194, "y": 688 },
+        { "x": 242, "y": 776 }
+      ]
+    },
+    {
+      "kind": "wall",
+      "radius": 8,
+      "restitution": 0.5,
+      "color": "#ff5ce1",
+      "pts": [
+        { "x": 242, "y": 776 },
+        { "x": 194, "y": 788 },
+        { "x": 194, "y": 688 }
+      ]
+    },
+    {
+      "kind": "sling",
+      "radius": 9,
+      "restitution": 0.94,
+      "friction": 0.04,
+      "kick": 1120,
+      "points": 35,
+      "color": "#ff5ce1",
+      "pts": [
+        { "x": 366, "y": 688 },
+        { "x": 318, "y": 776 }
+      ]
+    },
+    {
+      "kind": "wall",
+      "radius": 8,
+      "restitution": 0.5,
+      "color": "#ff5ce1",
+      "pts": [
+        { "x": 318, "y": 776 },
+        { "x": 366, "y": 788 },
+        { "x": 366, "y": 688 }
+      ]
+    },
+    {
+      "kind": "target",
+      "radius": 8,
+      "restitution": 0.64,
+      "friction": 0.1,
+      "points": 750,
+      "color": "#6ee7ff",
+      "pts": [
+        { "x": 220, "y": 452 },
+        { "x": 220, "y": 486 }
+      ]
+    },
+    {
+      "kind": "target",
+      "radius": 8,
+      "restitution": 0.64,
+      "friction": 0.1,
+      "points": 750,
+      "color": "#6ee7ff",
+      "pts": [
+        { "x": 300, "y": 452 },
+        { "x": 300, "y": 486 }
+      ]
+    },
+    {
+      "kind": "target",
+      "radius": 8,
+      "restitution": 0.64,
+      "friction": 0.1,
+      "points": 750,
+      "color": "#6ee7ff",
+      "pts": [
+        { "x": 380, "y": 452 },
+        { "x": 380, "y": 486 }
+      ]
+    },
+    {
+      "kind": "target",
+      "radius": 8,
+      "restitution": 0.62,
+      "friction": 0.1,
+      "points": 500,
+      "color": "#fbbf24",
+      "pts": [
+        { "x": 47, "y": 419 },
+        { "x": 78, "y": 430 }
+      ]
+    },
+    {
+      "kind": "target",
+      "radius": 8,
+      "restitution": 0.62,
+      "friction": 0.1,
+      "points": 500,
+      "color": "#fbbf24",
+      "pts": [
+        { "x": 78, "y": 430 },
+        { "x": 78, "y": 522 }
+      ]
+    },
+    {
+      "kind": "target",
+      "radius": 8,
+      "restitution": 0.62,
+      "friction": 0.1,
+      "points": 500,
+      "color": "#fbbf24",
+      "pts": [
+        { "x": 78, "y": 510 },
+        { "x": 78, "y": 610 }
+      ]
+    },
+    {
+      "kind": "target",
+      "radius": 8,
+      "restitution": 0.62,
+      "friction": 0.1,
+      "points": 500,
+      "color": "#fbbf24",
+      "pts": [
+        { "x": 470, "y": 419 },
+        { "x": 424, "y": 430 }
+      ]
+    },
+    {
+      "kind": "target",
+      "radius": 8,
+      "restitution": 0.62,
+      "friction": 0.1,
+      "points": 500,
+      "color": "#fbbf24",
+      "pts": [
+        { "x": 424, "y": 430 },
+        { "x": 424, "y": 522 }
+      ]
+    },
+    {
+      "kind": "target",
+      "radius": 8,
+      "restitution": 0.62,
+      "friction": 0.1,
+      "points": 500,
+      "color": "#fbbf24",
+      "pts": [
+        { "x": 424, "y": 510 },
+        { "x": 424, "y": 610 }
+      ]
+    },
+    {
+      "kind": "rubber",
+      "radius": 6,
+      "restitution": 0.82,
+      "friction": 0.08,
+      "points": 55,
+      "color": "#a78bfa",
+      "pts": [
+        { "x": 120, "y": 330 },
+        { "x": 146, "y": 300 }
+      ]
+    },
+    {
+      "kind": "rubber",
+      "radius": 6,
+      "restitution": 0.82,
+      "friction": 0.08,
+      "points": 55,
+      "color": "#a78bfa",
+      "pts": [
+        { "x": 398, "y": 300 },
+        { "x": 424, "y": 330 }
+      ]
+    },
+    {
+      "kind": "rubber",
+      "radius": 6,
+      "restitution": 0.82,
+      "friction": 0.08,
+      "points": 55,
+      "color": "#a78bfa",
+      "pts": [
+        { "x": 128, "y": 560 },
+        { "x": 156, "y": 588 }
+      ]
+    },
+    {
+      "kind": "rubber",
+      "radius": 6,
+      "restitution": 0.82,
+      "friction": 0.08,
+      "points": 55,
+      "color": "#a78bfa",
+      "pts": [
+        { "x": 432, "y": 560 },
+        { "x": 404, "y": 588 }
+      ]
+    }
+  ],
+  "bumpers": [
+    { "x": 300, "y": 300, "r": 30, "points": 150, "restitution": 0.92, "kick": 1180, "color": "#ff5ce1", "ring": "#ff2ec2" },
+    { "x": 226, "y": 352, "r": 28, "points": 150, "restitution": 0.92, "kick": 1180, "color": "#6ee7ff", "ring": "#22c8ff" },
+    { "x": 374, "y": 352, "r": 28, "points": 150, "restitution": 0.92, "kick": 1180, "color": "#6ee7ff", "ring": "#22c8ff" },
+    { "x": 256, "y": 226, "r": 24, "points": 150, "restitution": 0.92, "kick": 1180, "color": "#fbbf24", "ring": "#ff9b1a" },
+    { "x": 344, "y": 226, "r": 24, "points": 150, "restitution": 0.92, "kick": 1180, "color": "#fbbf24", "ring": "#ff9b1a" },
+    { "x": 190, "y": 640, "r": 12, "points": 45, "restitution": 0.74, "kick": 0, "color": "#a78bfa", "ring": "#7c5cff" },
+    { "x": 410, "y": 640, "r": 12, "points": 45, "restitution": 0.74, "kick": 0, "color": "#a78bfa", "ring": "#7c5cff" }
+  ],
+  "flippers": [
+    {
+      "side": "left",
+      "x": 178,
+      "y": 838,
+      "length": 96,
+      "radius": 11,
+      "restAngle": 0.52,
+      "upAngle": -0.42,
+      "upSpeed": 33,
+      "downSpeed": 18,
+      "color": "#ff5ce1"
+    },
+    {
+      "side": "right",
+      "x": 382,
+      "y": 838,
+      "length": 96,
+      "radius": 11,
+      "restAngle": 2.6216,
+      "upAngle": 3.5616,
+      "upSpeed": 33,
+      "downSpeed": 18,
+      "color": "#ff5ce1"
+    }
+  ],
+  "plunger": { "x": 499, "y": 898, "maxPower": 2560, "minPower": 1650 },
+  "score": { "bumper": 150, "target": 750, "sling": 35, "post": 45 },
+  "theme": {
+    "bg": ["#0b0416", "#170a2e", "#241247"],
+    "playfield": ["#150a2c", "#221145", "#2f185c"],
+    "wall": "#c79bff",
+    "wallGlow": "#8b5cf6",
+    "flipper": "#ff5ce1",
+    "ball": "#f3e8ff",
+    "bumper": "#6ee7ff",
+    "bumperRing": "#22c8ff",
+    "accent": "#ff5ce1",
+    "text": "#f5edff",
+    "trail": "#d8b4fe"
+  }
+}

@@ -1,0 +1,24 @@
+#!/usr/bin/env bash
+# Build everything from a clean checkout (needs internet for npm).
+set -euo pipefail
+cd "$(dirname "$0")"
+
+echo "==> installing dependencies"
+if [ -f package-lock.json ]; then
+  npm ci --no-audit --no-fund
+else
+  npm install --no-audit --no-fund
+fi
+
+echo "==> type-checking"
+npx tsc --noEmit
+
+echo "==> building"
+npx vite build
+
+if [ ! -f dist/index.html ]; then
+  echo "build failed: dist/index.html missing" >&2
+  exit 1
+fi
+
+echo "==> done.  run ./run --port 8080"

@@ -142,7 +142,9 @@ A pinball table with real weight in the ball
 | Gemini 4 Neon, xhigh | 6 of 6 | $5.83 | 35 min | [neon-4](pinball/neon-4) |
 | GPT-6.3 Astra, xhigh | 6 of 6 | $11.40 | 39 min | [astra-6.3](pinball/astra-6.3) |
 | Hy4 | 6 of 6 | $0.37 | 43 min | [hy4](pinball/hy4) |
+| MiMo V2.6 Pro | 6 of 6 | $0.95 | 1 h 55 min | [mimo-v2.6-pro](pinball/mimo-v2.6-pro) |
 | MiniMax M3.1 Flash | 6 of 6 | $0.57 | 1 h 17 min | [minimax-m3.1-flash](pinball/minimax-m3.1-flash) |
+| Muse Spark Open | 6 of 6 | $0.46 | 7 min | [muse-spark-open](pinball/muse-spark-open) |
 | Opus 5.5, xhigh | 6 of 6 | $42.43 | 2 h 10 min | [opus-5.5](pinball/opus-5.5) |
 | Qwen4 35B | 6 of 6 | $0.14 | 49 min | [qwen4-35b](pinball/qwen4-35b) |
 | Sonnet 5.5, xhigh | 6 of 6 | $20.16 | 2 h 34 min | [sonnet-5.5](pinball/sonnet-5.5) |
@@ -371,6 +373,7 @@ Sell a small brass lamp that knows who is home
 | Fable 5.2, xhigh | 6 of 6 | $7.35 | 22 min | [fable-5.2](landing-page/fable-5.2) |
 | Gemini 4 Neon, xhigh | 6 of 6 | $3.95 | 25 min | [neon-4](landing-page/neon-4) |
 | GPT-6.3 Astra, xhigh | 6 of 6 | $10.68 | 35 min | [astra-6.3](landing-page/astra-6.3) |
+| Kimi K3.1 Pro | 6 of 6 | $1.24 | 25 min | [kimi-k3.1-pro](landing-page/kimi-k3.1-pro) |
 | Qwen4 35B | 6 of 6 | $0.026 | 12 min | [qwen4-35b](landing-page/qwen4-35b) |
 | Sonnet 5.5, xhigh | 6 of 6 | $2.86 | 19 min | [sonnet-5.5](landing-page/sonnet-5.5) |
 | Opus 5.5, xhigh | 5 of 6 | $2.01 | 9 min | [opus-5.5](landing-page/opus-5.5) |

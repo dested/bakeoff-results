@@ -1,0 +1,12 @@
+#!/bin/sh
+# Builds everything from a clean checkout. There is nothing to download:
+# the app is plain Node (no packages) and plain files in public/.
+set -e
+cd "$(dirname "$0")"
+command -v node >/dev/null 2>&1 || { echo "node is needed (any version from 18)"; exit 1; }
+chmod +x run match build 2>/dev/null || true
+mkdir -p data
+# the answer for the seed year, made fresh by the same matcher ./match uses
+./match seed/bank.csv seed/books.csv matches.json
+node test/selftest.js
+echo "built. ./run --port 8080"

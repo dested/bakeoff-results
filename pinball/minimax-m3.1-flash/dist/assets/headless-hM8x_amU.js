@@ -1,0 +1,1 @@
+import{n as e,r as t,t as n}from"./index-DtdTVaFW.js";function r(r,i,a,o={}){let s=o.maxSeconds??900,c=new t(r,{seed:i,balls:a}),l=new n(i^0x51ed270b),u=Math.ceil(s/e),d=0;for(;c.phase!==`gameOver`&&d<u;)l.update(c,e),c.step(e),d++,o.onStep&&o.onStep(c);return{score:c.score,drained:c.drained,escaped:c.escaped,seconds:Math.round(c.time*1e3)/1e3}}export{r as playGame};

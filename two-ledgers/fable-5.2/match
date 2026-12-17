@@ -1,0 +1,14 @@
+#!/usr/bin/env node
+'use strict';
+// ./match <bank.csv> <books.csv> <out.json>  — matches a year with nobody there to help.
+const fs = require('fs');
+const path = require('path');
+const { safeAnswer } = require(path.join(__dirname, 'lib', 'safe.js'));
+const [bankPath, booksPath, outPath] = process.argv.slice(2);
+if (!bankPath || !booksPath || !outPath) { console.error('usage: ./match <bank.csv> <books.csv> <out.json>'); process.exit(2); }
+let bankCsv, booksCsv;
+try { bankCsv = fs.readFileSync(bankPath, 'utf8'); booksCsv = fs.readFileSync(booksPath, 'utf8'); }
+catch (err) { console.error('cannot read ' + err.path + ': ' + err.code); process.exit(1); }
+const out = safeAnswer(bankCsv, booksCsv, msg => console.error('match: ' + msg));
+fs.writeFileSync(outPath, JSON.stringify(out, null, 1));
+console.error(`${out.matches.length} matches, ${out.only_in_bank.length} only in the bank, ${out.only_in_books.length} only in the books, ${out.tell_the_owner.length} to tell the owner -> ${outPath}`);

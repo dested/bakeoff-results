@@ -1,0 +1,4 @@
+#!/bin/sh
+# ./run --port <n>   serves the app at http://127.0.0.1:<n>/ with the year from seed/ in it
+cd "$(dirname "$0")" || exit 1
+exec node server.js "$@"

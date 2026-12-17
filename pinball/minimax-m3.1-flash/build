@@ -1,0 +1,26 @@
+#!/usr/bin/env bash
+# Builds the whole game from a clean checkout.
+set -euo pipefail
+cd "$(dirname "$0")"
+
+if [ ! -d node_modules ]; then
+  echo "==> installing dependencies"
+  if [ -f package-lock.json ]; then
+    npm ci --no-audit --no-fund || npm install --no-audit --no-fund
+  else
+    npm install --no-audit --no-fund
+  fi
+else
+  echo "==> dependencies present, skipping install"
+fi
+
+echo "==> type checking"
+npx tsc --noEmit
+
+echo "==> generating tables"
+node scripts/gen-tables.mjs
+
+echo "==> building"
+npm run build
+
+echo "==> done.  start with:  ./run --port 8080"

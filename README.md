@@ -76,6 +76,7 @@ Pour millions of drops of water into a maze and let them find the way
 | GPT-6.3 Astra, xhigh | 4 of 4 | $11.36 | 39 min | [astra-6.3](water-maze/astra-6.3) |
 | MiMo V2.6 Pro | 4 of 4 | $0.22 | 38 min | [mimo-v2.6-pro](water-maze/mimo-v2.6-pro) |
 | MiniMax M3.1 Flash | 4 of 4 | $0.39 | 49 min | [minimax-m3.1-flash](water-maze/minimax-m3.1-flash) |
+| Mistral Large 4 | 4 of 4 | $1.60 | 1 h 34 min | [mistral-large-4](water-maze/mistral-large-4) |
 | Opus 5.5, xhigh | 4 of 4 | $21.09 | 2 h 2 min | [opus-5.5](water-maze/opus-5.5) |
 | Qwen4 35B | 4 of 4 | $0.17 | 1 h 14 min | [qwen4-35b](water-maze/qwen4-35b) |
 | Sonnet 5.5, xhigh | 4 of 4 | $7.60 | 1 h 40 min | [sonnet-5.5](water-maze/sonnet-5.5) |
@@ -137,6 +138,7 @@ A pinball table with real weight in the ball
 | Fable 5.2, xhigh | 6 of 6 | $77.31 | 2 h 39 min | [fable-5.2](pinball/fable-5.2) |
 | Gemini 4 Neon, xhigh | 6 of 6 | $5.83 | 35 min | [neon-4](pinball/neon-4) |
 | GPT-6.3 Astra, xhigh | 6 of 6 | $11.40 | 39 min | [astra-6.3](pinball/astra-6.3) |
+| MiniMax M3.1 Flash | 6 of 6 | $0.57 | 1 h 17 min | [minimax-m3.1-flash](pinball/minimax-m3.1-flash) |
 | Opus 5.5, xhigh | 6 of 6 | $42.43 | 2 h 10 min | [opus-5.5](pinball/opus-5.5) |
 | Qwen4 35B | 6 of 6 | $0.14 | 49 min | [qwen4-35b](pinball/qwen4-35b) |
 | Sonnet 5.5, xhigh | 6 of 6 | $20.16 | 2 h 34 min | [sonnet-5.5](pinball/sonnet-5.5) |
@@ -255,6 +257,7 @@ A year at the bank against a year in the books. They don't agree
 | Model | Checks passed | Cost | Time | Code |
 | --- | --- | --- | --- | --- |
 | DeepSeek V4.1 Flash | 7 of 7 | $0.61 | 1 h 1 min | [deepseek-v4.1-flash](two-ledgers/deepseek-v4.1-flash) |
+| Fable 5.2, xhigh | 7 of 7 | $39.00 | 1 h 6 min | [fable-5.2](two-ledgers/fable-5.2) |
 | Gemini 4 Neon, xhigh | 7 of 7 | $5.86 | 33 min | [neon-4](two-ledgers/neon-4) |
 | GPT-6.3 Astra, xhigh | 7 of 7 | $8.77 | 31 min | [astra-6.3](two-ledgers/astra-6.3) |
 | Opus 5.5, xhigh | 7 of 7 | $41.27 | 1 h 44 min | [opus-5.5](two-ledgers/opus-5.5) |

@@ -1,0 +1,147 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Pinwheel · Shop desk</title>
+<link rel="stylesheet" href="/assets/tokens.css">
+<link rel="stylesheet" href="/assets/status.css">
+</head>
+<body>
+<header class="bar">
+  <a class="brand" id="brand" href="./">
+    <svg viewBox="0 0 40 40" width="30" height="30" aria-hidden="true">
+      <g transform="translate(20 20)">
+        <path d="M0 0 L0 -17 A8.5 8.5 0 0 1 8.5 -8.5 Z" fill="#e5532d"/>
+        <path d="M0 0 L17 0 A8.5 8.5 0 0 1 8.5 8.5 Z" fill="#f0b429"/>
+        <path d="M0 0 L0 17 A8.5 8.5 0 0 1 -8.5 8.5 Z" fill="#2f6fde"/>
+        <path d="M0 0 L-17 0 A8.5 8.5 0 0 1 -8.5 -8.5 Z" fill="#18263a"/>
+        <circle r="2.2" fill="#fffdf8" stroke="#18263a" stroke-width="1"/>
+      </g>
+    </svg>
+    <span class="brand-name">Pinwheel</span>
+    <span class="brand-sub">Shop desk</span>
+  </a>
+  <form class="find" id="find" role="search" autocomplete="off">
+    <svg viewBox="0 0 20 20" width="15" height="15" aria-hidden="true"><circle cx="8.500" cy="8.500" r="5.500" fill="none" stroke="currentColor" stroke-width="1.800"/><path d="M13 13l4.500 4.500" stroke="currentColor" stroke-width="1.800" stroke-linecap="round"/></svg>
+    <input id="find-q" type="search" placeholder="Find an order: number, name, last 4 of the card" aria-label="Find an order">
+  </form>
+  <div class="bar-right">
+    <span class="svc" id="svc"><i></i><span>connecting…</span></span>
+    <button class="sound" id="sound" type="button" aria-pressed="false" title="Quiet chimes when orders are paid and when Tollgate falls over or comes back">
+      <svg viewBox="0 0 20 20" width="16" height="16" aria-hidden="true"><path d="M3 8h3l4-3.5v11L6 12H3z" fill="currentColor"/><path class="waves" d="M13 7.2c1 .8 1.5 1.7 1.5 2.8s-.5 2-1.5 2.8M15 5c1.7 1.3 2.5 3 2.5 5s-.8 3.700-2.500 5" fill="none" stroke="currentColor" stroke-width="1.500" stroke-linecap="round"/></svg>
+      <span>Sound is off</span>
+    </button>
+    <time class="clock num" id="clock">--:--:--</time>
+  </div>
+</header>
+
+<main class="page" id="page" data-tone="calm" data-ready="0">
+  <section class="hero" id="hero">
+    <div class="hero-main">
+      <div class="hero-kicker" id="kicker">Right now</div>
+      <h1 class="hero-head" id="head" aria-live="polite">Looking…</h1>
+      <p class="hero-say" id="say"></p>
+      <p class="hero-note" id="note"></p>
+    </div>
+    <aside class="hero-do" id="todo">
+      <div class="do-label">For you to do</div>
+      <div class="do-what" id="do-what">Nothing</div>
+      <div class="do-sub" id="do-sub"></div>
+    </aside>
+  </section>
+
+  <section class="row">
+    <article class="card tollgate" id="tollgate">
+      <header class="card-head">
+        <h2>Tollgate, right now</h2>
+        <span class="chip" id="tg-chip" data-state="checking"><i></i><span>Checking</span></span>
+      </header>
+      <div class="strip-wrap">
+        <svg class="strip" id="strip" viewBox="0 0 900 96" preserveAspectRatio="none" aria-label="Every request to Tollgate in the last three minutes"></svg>
+        <div class="strip-labels" id="strip-labels"></div>
+        <div class="strip-axis"><span>3 min ago</span><span>2 min</span><span>1 min</span><span>now</span></div>
+      </div>
+      <div class="legend">
+        <span><i class="k ok"></i>answered</span>
+        <span><i class="k wrong"></i>answered wrongly (error, busy)</span>
+        <span><i class="k gone"></i>no answer</span>
+        <span class="legend-right" id="tg-facts"></span>
+      </div>
+    </article>
+
+    <article class="card today" id="today">
+      <header class="card-head"><h2 id="today-title">Today</h2><span class="muted" id="today-since"></span></header>
+      <button class="big" data-set="all" type="button"><span class="big-n num" id="t-orders">0</span><span class="big-l">orders taken</span></button>
+      <div class="split" id="t-split"></div>
+      <ul class="facts" id="t-facts"></ul>
+    </article>
+  </section>
+
+  <section class="tiles">
+    <article class="tile" id="tile-waiting" data-tone="calm">
+      <h2>Waiting</h2>
+      <button class="tile-n num" data-set="waiting" type="button" id="w-n">0</button>
+      <div class="tile-l" id="w-l">Nobody is waiting</div>
+      <div class="tile-rows" id="w-rows"></div>
+    </article>
+    <article class="tile" id="tile-doubt" data-tone="calm">
+      <h2>Money in doubt</h2>
+      <button class="tile-n num" data-set="doubt" type="button" id="d-n">$0.00</button>
+      <div class="tile-l" id="d-l">Every cent is accounted for</div>
+      <div class="tile-rows" id="d-rows"></div>
+    </article>
+    <article class="tile" id="tile-righted" data-tone="calm">
+      <h2>Put right today</h2>
+      <button class="tile-n num" data-set="righted" type="button" id="r-n">0</button>
+      <div class="tile-l" id="r-l">Nothing has needed putting right</div>
+      <div class="tile-rows" id="r-rows"></div>
+    </article>
+    <article class="tile" id="tile-person" data-tone="calm">
+      <h2>Needs a person</h2>
+      <button class="tile-n num" data-set="person" type="button" id="p-n">0</button>
+      <div class="tile-l" id="p-l">Nobody needs you</div>
+      <div class="tile-rows" id="p-rows"></div>
+    </article>
+  </section>
+
+  <section class="row lists">
+    <article class="card list" id="list-waiting">
+      <header class="card-head"><h2>Who is waiting, longest first</h2><button class="link" data-set="waiting" type="button" id="lw-all"></button></header>
+      <div class="table" id="lw"></div>
+    </article>
+    <article class="card list" id="list-righted">
+      <header class="card-head"><h2>Tollgate's mistakes, put right</h2><button class="link" data-set="righted" type="button" id="lr-all"></button></header>
+      <div class="table" id="lr"></div>
+    </article>
+  </section>
+
+  <footer class="foot" id="foot">How this desk knows: after every try to charge a card it reads Tollgate's own records, and it never tries again until those records prove that nothing was taken. Every order's full story is one click away.</footer>
+
+  <section class="demo" id="demo" hidden>
+    <div class="demo-what"><b>Practice Tollgate.</b> This desk is running its own copy of Tollgate from <span class="mono">vendor/</span>, so you can make its day worse and watch.</div>
+    <div class="demo-group" id="demo-weather">
+      <span>Tollgate's day</span>
+      <button type="button" data-weather="fair">Fair</button>
+      <button type="button" data-weather="day">Bad day</button>
+      <button type="button" data-weather="down">Pull the plug</button>
+    </div>
+    <div class="demo-group">
+      <span>Customers</span>
+      <button type="button" id="demo-traffic">Send a Saturday crowd</button>
+    </div>
+  </section>
+</main>
+
+<aside class="drawer" id="drawer" aria-hidden="true">
+  <header class="drawer-head">
+    <button class="back" id="drawer-back" type="button" hidden>← <span id="drawer-back-label">Back</span></button>
+    <h2 id="drawer-title">Orders</h2>
+    <button class="close" id="drawer-close" type="button" aria-label="Close">×</button>
+  </header>
+  <div class="drawer-body" id="drawer-body"></div>
+</aside>
+<div class="pointer" id="pointer" hidden><svg viewBox="0 0 24 24" width="26" height="26"><path d="M5 3l14 8-6 1.500L10 19z" fill="#18263a" stroke="#fffdf8" stroke-width="1.500" stroke-linejoin="round"/></svg></div>
+<script type="module" src="/assets/status.js"></script>
+</body>
+</html>

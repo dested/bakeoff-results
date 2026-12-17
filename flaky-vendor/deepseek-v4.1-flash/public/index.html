@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Pinwheel Kites</title>
+    <meta name="description" content="Pinwheel Kites — kites for windy Saturdays, and a shop floor that tells the truth about every payment." />
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="/styles.css" />
+    <script src="/app.js" defer></script>
+  </head>
+  <body>
+    <div id="app">
+      <header class="topbar">
+        <a class="brand" href="/" id="brandLink">
+          <span class="brand-mark" aria-hidden="true">
+            <svg viewBox="0 0 48 48" width="40" height="40">
+              <g fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round">
+                <path d="M24 24 L24 4 L39 13 L24 24" fill="#e8a13a" fill-opacity=".9" />
+                <path d="M24 24 L39 13 L44 27 L24 24" fill="#d96b4a" fill-opacity=".85" />
+                <path d="M24 24 L44 27 L33 38 L24 24" fill="#2f8f76" fill-opacity=".85" />
+                <path d="M24 24 L33 38 L19 37 L24 24" fill="#3d6f96" fill-opacity=".85" />
+                <path d="M24 24 L19 37 L8 27 L24 24" fill="#d6b14a" fill-opacity=".9" />
+                <path d="M24 24 L8 27 L4 13 L24 24" fill="#c65a3e" fill-opacity=".8" />
+                <path d="M24 24 L4 13 L17 6 L24 24" fill="#559c8a" fill-opacity=".85" />
+                <path d="M24 24 C25 33 20 39 24 46" stroke-linecap="round" />
+              </g>
+              <circle cx="24" cy="24" r="2.1" fill="#1d2a33" />
+            </svg>
+          </span>
+          <span class="brand-text">
+            <strong>Pinwheel</strong>
+            <small>Kites for windy Saturdays</small>
+          </span>
+        </a>
+        <nav class="nav" aria-label="Main">
+          <a href="/" class="nav-link" id="navFloor">Shop floor</a>
+          <a href="/shop" class="nav-link" id="navShop">Order a kite</a>
+        </nav>
+        <div class="topbar-right">
+          <span class="film-badge" id="filmBadge" hidden>film · live shop</span>
+          <span class="clock" id="clock" aria-hidden="true"></span>
+        </div>
+      </header>
+      <main id="main" class="main"></main>
+    </div>
+    <div id="drawerBackdrop" class="drawer-backdrop" hidden></div>
+    <aside id="drawer" class="drawer" aria-hidden="true" aria-label="Order details">
+      <div id="drawerInner" class="drawer-inner"></div>
+    </aside>
+    <div id="srLive" class="sr-only" aria-live="polite"></div>
+  </body>
+</html>

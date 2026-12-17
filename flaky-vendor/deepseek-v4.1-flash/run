@@ -1,0 +1,9 @@
+#!/usr/bin/env bash
+set -euo pipefail
+cd "$(dirname "$0")"
+export PINWHEEL_ROOT="$PWD"
+if [ -f dist/server.js ]; then
+  exec bun dist/server.js "$@"
+else
+  exec bun src/server.ts "$@"
+fi

@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Pinwheel — kites for any wind</title>
+  <meta name="description" content="Pinwheel is a small kite shop. Six good kites, easy to order.">
+  <meta name="theme-color" content="#f6f1e7">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='-60 -60 120 120'%3E%3Cg%3E%3Cpath fill='%23e5532d' d='M0 0L50-50H0z'/%3E%3Cpath fill='%23f0b429' d='M0 0L50 50V0z'/%3E%3Cpath fill='%232f6fde' d='M0 0L-50 50H0z'/%3E%3Cpath fill='%2318263a' d='M0 0L-50-50V0z'/%3E%3C/g%3E%3Ccircle r='7' fill='%23fffdf8'/%3E%3C/svg%3E">
+  <link rel="preload" href="/assets/fonts/fraunces.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/assets/fonts/inter.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="/assets/tokens.css">
+  <link rel="stylesheet" href="/assets/shop.css">
+  <script type="module" src="/assets/shop.js"></script>
+</head>
+<body data-view="empty">
+  <div class="page">
+    <header class="top">
+      <a class="brand" href="#kites" aria-label="Pinwheel, kite shop">
+        <span class="brand__mark" data-logo></span>
+        <span class="brand__word">Pinwheel</span>
+        <span class="brand__tag">kites for any wind</span>
+      </a>
+      <a class="orders-pill" href="#orders" data-orders-pill hidden>
+        <span class="orders-pill__dot"></span>
+        <span>Your orders</span>
+        <span class="orders-pill__n num" data-orders-count>0</span>
+      </a>
+    </header>
+
+    <main class="layout">
+      <section class="catalogue" id="kites" aria-labelledby="kites-title">
+        <div class="hero">
+          <h1 id="kites-title">Six good kites. <em>Pick one, go outside.</em></h1>
+          <p>Sewn in small batches, tested on a windy hill, sent the next morning.</p>
+        </div>
+        <div class="grid" data-grid></div>
+      </section>
+
+      <aside class="side">
+        <section class="panel" id="panel" aria-live="polite" aria-label="Checkout"></section>
+
+        <section class="orders" id="orders" aria-labelledby="orders-title">
+          <div class="orders__head">
+            <h2 id="orders-title">Your orders</h2>
+            <p class="orders__reach" data-orders-reach hidden>Can't reach the shop right now — this page will catch up by itself.</p>
+          </div>
+          <ol class="orders__list" data-orders-list></ol>
+          <p class="orders__empty" data-orders-empty>Nothing yet. Orders you place on this device show up here, so you can always find them again.</p>
+          <button class="linkish" type="button" data-orders-more hidden></button>
+        </section>
+      </aside>
+    </main>
+
+    <footer class="foot">
+      <p>Pinwheel Kites · a small shop that likes windy days</p>
+      <a class="foot__desk" href="/status" data-desk>Shop desk</a>
+    </footer>
+  </div>
+
+  <noscript><p class="noscript">This shop needs JavaScript to take your order.</p></noscript>
+</body>
+</html>

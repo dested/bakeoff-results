@@ -1,0 +1,26 @@
+#!/usr/bin/env bash
+# Builds everything from a clean checkout. There is nothing to download: the service runs on Bun's own
+# SQLite and HTTP server, and the pages use two small libraries and one font that are committed in ui/.
+# What this does is make sure all of it is there and parses, so that ./run cannot fail later for a silly reason.
+set -euo pipefail
+cd "$(dirname "$(readlink -f "$0")")"
+BUN="$(command -v bun || true)"
+[ -z "$BUN" ] && [ -x "$HOME/.bun/bin/bun" ] && BUN="$HOME/.bun/bin/bun"
+[ -z "$BUN" ] && [ -x /w/bin/bun ] && BUN=/w/bin/bun
+if [ -z "$BUN" ]; then echo "build: bun is needed (https://bun.sh)" >&2; exit 1; fi
+echo "build: using bun $("$BUN" --version)"
+
+for f in vendor/vendor.ts vendor/day.json film/day.json ui/index.html ui/app.js ui/status.js ui/film.js ui/sound.js ui/kites.js ui/util.js ui/style.css ui/lib/preact-htm.js ui/fonts/inter-latin-wght-normal.woff2; do
+  [ -f "$f" ] || { echo "build: missing $f" >&2; exit 1; }
+done
+
+OUT="$(mktemp -d)"
+trap 'rm -rf "$OUT"' EXIT
+# The server, bundled (this resolves every import and catches syntax errors)...
+"$BUN" build src/main.ts --target bun --outfile "$OUT/server.js" >/dev/null
+"$BUN" build src/vendor-runner.ts --target bun --outfile "$OUT/vendor-runner.js" >/dev/null
+# ...and the pages, parsed.
+"$BUN" build --no-bundle ui/app.js ui/status.js ui/film.js ui/sound.js ui/kites.js ui/util.js --outdir "$OUT/ui" >/dev/null
+chmod +x run build 2>/dev/null || true
+mkdir -p data
+echo "build: ok. Start it with ./run --port 8080"

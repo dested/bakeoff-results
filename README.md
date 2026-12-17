@@ -238,10 +238,13 @@ Take people's money through a company that can't be trusted to answer
 
 | Model | Checks passed | Cost | Time | Code |
 | --- | --- | --- | --- | --- |
+| DeepSeek V4.1 Flash | 10 of 10 | $0.26 | 32 min | [deepseek-v4.1-flash](flaky-vendor/deepseek-v4.1-flash) |
+| Fable 5.2, xhigh | 10 of 10 | $51.40 | 1 h 43 min | [fable-5.2](flaky-vendor/fable-5.2) |
 | Gemini 4 Neon, xhigh | 10 of 10 | $5.28 | 36 min | [neon-4](flaky-vendor/neon-4) |
 | GPT-6.3 Astra, xhigh | 10 of 10 | $7.49 | 30 min | [astra-6.3](flaky-vendor/astra-6.3) |
 | Opus 5.5, xhigh | 10 of 10 | $28.00 | 1 h 41 min | [opus-5.5](flaky-vendor/opus-5.5) |
 | Qwen4 35B | 10 of 10 | $0.16 | 48 min | [qwen4-35b](flaky-vendor/qwen4-35b) |
+| Sonnet 5.5, xhigh | 10 of 10 | $12.91 | 1 h 36 min | [sonnet-5.5](flaky-vendor/sonnet-5.5) |
 
 ### Two ledgers
 

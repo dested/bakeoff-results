@@ -1,0 +1,11 @@
+#!/usr/bin/env bash
+set -euo pipefail
+cd "$(dirname "$0")"
+export PINWHEEL_ROOT="$PWD"
+if ! command -v bun >/dev/null 2>&1; then
+  echo "build: bun is required (https://bun.sh)" >&2
+  exit 1
+fi
+mkdir -p dist
+bun build ./src/server.ts --target=bun --outfile=./dist/server.js >/dev/null
+echo "Built Pinwheel ($(wc -c < dist/server.js) bytes)"

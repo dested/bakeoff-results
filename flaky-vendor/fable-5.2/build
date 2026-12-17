@@ -1,0 +1,18 @@
+#!/bin/sh
+# Nothing to compile: the service is plain Node (no packages) and the pages are plain HTML, CSS and JS.
+# This checks that what is needed is here and that every file parses. It warns; it never stops a build.
+cd "$(dirname "$0")" || exit 1
+chmod +x run build 2>/dev/null || true
+command -v bun >/dev/null 2>&1 || echo "warning: bun not found. It is needed to run the Tollgate in vendor/ (./run without --vendor)."
+if command -v node >/dev/null 2>&1; then
+  bad=0
+  for f in server/*.mjs web/*.js; do
+    [ -f "$f" ] || continue
+    node --check "$f" 2>/dev/null || { echo "warning: $f does not parse with $(node --version)"; bad=1; }
+  done
+  [ "$bad" = 0 ] && echo "node $(node --version): all files parse"
+else
+  echo "node not found: the service will run on bun instead"
+fi
+echo "built"
+exit 0

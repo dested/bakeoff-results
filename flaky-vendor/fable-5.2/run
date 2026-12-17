@@ -1,0 +1,6 @@
+#!/bin/sh
+# ./run --port <n> [--vendor <url>]
+# Serves Pinwheel on http://127.0.0.1:<n>/ . Without --vendor it starts the Tollgate from vendor/ itself.
+cd "$(dirname "$0")" || exit 1
+if command -v node >/dev/null 2>&1; then exec node server/main.mjs "$@"; fi
+exec bun server/main.mjs "$@"

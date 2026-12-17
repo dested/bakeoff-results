@@ -1,0 +1,3 @@
+#!/bin/sh
+# Same contract as ./run, but starts the naive service: bun test/chaos.ts --run test/run-naive
+exec bun "$(dirname "$0")/naive.ts" "$@"

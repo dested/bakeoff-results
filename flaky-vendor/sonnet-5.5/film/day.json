@@ -1,0 +1,8 @@
+{
+  "seed": 23,
+  "charge": { "silentPaid": 0.05, "silentNot": 0.05, "errorPaid": 0.04, "errorNot": 0.04, "falseDecline": 0.03, "double": 0.07, "slow": 0.05, "busy": 0.04 },
+  "refund": { "silentPaid": 0.12, "errorNot": 0.12 },
+  "look": { "silent": 0.03, "error": 0.04 },
+  "events": { "lost": 0.2, "twice": 0.25, "wrong": 0.06, "lateMs": 5000 },
+  "down": [{ "fromMs": 14000, "toMs": 27000 }]
+}

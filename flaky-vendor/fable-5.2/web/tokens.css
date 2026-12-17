@@ -1,0 +1,56 @@
+/* Pinwheel: shared look. Paper, ink, sky and one kite-red. No remote anything. */
+@font-face { font-family: 'Fraunces'; src: url('/assets/fonts/fraunces.woff2') format('woff2'); font-weight: 100 900; font-style: normal; font-display: block; }
+@font-face { font-family: 'Fraunces'; src: url('/assets/fonts/fraunces-italic.woff2') format('woff2'); font-weight: 100 900; font-style: italic; font-display: block; }
+@font-face { font-family: 'Inter'; src: url('/assets/fonts/inter.woff2') format('woff2'); font-weight: 100 900; font-style: normal; font-display: block; }
+@font-face { font-family: 'JetBrains Mono'; src: url('/assets/fonts/mono.woff2') format('woff2'); font-weight: 100 800; font-style: normal; font-display: block; }
+
+:root {
+  --paper: #f6f1e7;
+  --paper-2: #efe8d9;
+  --card: #fffdf8;
+  --ink: #18263a;
+  --ink-2: #4a5a70;
+  --ink-3: #8a95a5;
+  --line: #e4dccb;
+  --line-2: #d6ccb6;
+
+  --sky: #2f6fde;
+  --sky-bg: #e6eefc;
+  --kite: #e5532d;
+  --kite-bg: #fde9e2;
+  --sun: #f0b429;
+
+  /* The three things a payment can be. */
+  --ok: #1f8a5b;
+  --ok-bg: #e2f3ea;
+  --doubt: #b26a00;
+  --doubt-bg: #fbefd2;
+  --bad: #c2372b;
+  --bad-bg: #fbe4e0;
+
+  --display: 'Fraunces', 'Iowan Old Style', Georgia, serif;
+  --body: 'Inter', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --mono: 'JetBrains Mono', ui-monospace, 'DejaVu Sans Mono', monospace;
+
+  --r-s: 8px;
+  --r-m: 14px;
+  --r-l: 22px;
+  --shadow: 0 1px 0 rgba(24, 38, 58, 0.04), 0 8px 24px -12px rgba(24, 38, 58, 0.18);
+  --shadow-lift: 0 2px 0 rgba(24, 38, 58, 0.05), 0 22px 48px -18px rgba(24, 38, 58, 0.32);
+}
+
+* { box-sizing: border-box; }
+html, body { margin: 0; padding: 0; }
+body {
+  background: var(--paper);
+  color: var(--ink);
+  font-family: var(--body);
+  font-size: 16px;
+  line-height: 1.45;
+  -webkit-font-smoothing: antialiased;
+  font-feature-settings: 'cv11', 'ss01';
+}
+button, input, select { font: inherit; color: inherit; }
+a { color: inherit; }
+.num { font-variant-numeric: tabular-nums; }
+.mono { font-family: var(--mono); font-size: 0.92em; letter-spacing: -0.01em; }

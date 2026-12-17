@@ -79,6 +79,7 @@ Pour millions of drops of water into a maze and let them find the way
 | MiMo V2.6 Pro | 4 of 4 | $0.22 | 38 min | [mimo-v2.6-pro](water-maze/mimo-v2.6-pro) |
 | MiniMax M3.1 Flash | 4 of 4 | $0.39 | 49 min | [minimax-m3.1-flash](water-maze/minimax-m3.1-flash) |
 | Mistral Large 4 | 4 of 4 | $1.60 | 1 h 34 min | [mistral-large-4](water-maze/mistral-large-4) |
+| Muse Spark Open | 4 of 4 | $0.15 | 5 min | [muse-spark-open](water-maze/muse-spark-open) |
 | Opus 5.5, xhigh | 4 of 4 | $21.09 | 2 h 2 min | [opus-5.5](water-maze/opus-5.5) |
 | Qwen4 35B | 4 of 4 | $0.17 | 1 h 14 min | [qwen4-35b](water-maze/qwen4-35b) |
 | Sonnet 5.5, xhigh | 4 of 4 | $7.60 | 1 h 40 min | [sonnet-5.5](water-maze/sonnet-5.5) |
@@ -140,6 +141,7 @@ A pinball table with real weight in the ball
 | Fable 5.2, xhigh | 6 of 6 | $77.31 | 2 h 39 min | [fable-5.2](pinball/fable-5.2) |
 | Gemini 4 Neon, xhigh | 6 of 6 | $5.83 | 35 min | [neon-4](pinball/neon-4) |
 | GPT-6.3 Astra, xhigh | 6 of 6 | $11.40 | 39 min | [astra-6.3](pinball/astra-6.3) |
+| Hy4 | 6 of 6 | $0.37 | 43 min | [hy4](pinball/hy4) |
 | MiniMax M3.1 Flash | 6 of 6 | $0.57 | 1 h 17 min | [minimax-m3.1-flash](pinball/minimax-m3.1-flash) |
 | Opus 5.5, xhigh | 6 of 6 | $42.43 | 2 h 10 min | [opus-5.5](pinball/opus-5.5) |
 | Qwen4 35B | 6 of 6 | $0.14 | 49 min | [qwen4-35b](pinball/qwen4-35b) |
@@ -158,6 +160,7 @@ Take the stars with thousands of little ships and a single order
 | GPT-6.3 Astra, xhigh | 4 of 4 | $7.38 | 31 min | [astra-6.3](star-swarm/astra-6.3) |
 | Opus 5.5, xhigh | 4 of 4 | $31.34 | 1 h 30 min | [opus-5.5](star-swarm/opus-5.5) |
 | Qwen4 35B | 4 of 4 | $0.11 | 49 min | [qwen4-35b](star-swarm/qwen4-35b) |
+| Sonnet 5.5, xhigh | 4 of 4 | $21.00 | 1 h 59 min | [sonnet-5.5](star-swarm/sonnet-5.5) |
 
 ### Tower defense
 

@@ -1,0 +1,477 @@
+{
+  "id": "gravity_well",
+  "name": "GRAVITY WELL",
+  "subtitle": "SINGULARITY / ORBITAL SCORING",
+  "width": 600,
+  "height": 1000,
+  "gravity": 1250,
+  "ballRadius": 9,
+  "drag": 0.16,
+  "maxSpeed": 3200,
+  "balls": 3,
+  "author": "lab",
+  "notes": "Radial force wells bend trajectories into orbits. Added by dropping one JSON file into src/tables and registering it in catalog.ts.",
+  "theme": {
+    "bg": "#0a0416",
+    "bg2": "#1c0a35",
+    "wall": "#5b3a86",
+    "accent": "#b98cff",
+    "accent2": "#ff6ad5",
+    "hot": "#ffc46b",
+    "text": "#f0dcff",
+    "glow": 1.25,
+    "pattern": "rings"
+  },
+  "walls": [
+    {
+      "id": "hull",
+      "radius": 7,
+      "restitution": 0.46,
+      "points": [
+        [
+          18,
+          1000
+        ],
+        [
+          18,
+          260
+        ],
+        [
+          26,
+          205
+        ],
+        [
+          48,
+          150
+        ],
+        [
+          85,
+          105
+        ],
+        [
+          140,
+          68
+        ],
+        [
+          210,
+          46
+        ],
+        [
+          300,
+          38
+        ],
+        [
+          390,
+          46
+        ],
+        [
+          460,
+          68
+        ],
+        [
+          515,
+          110
+        ],
+        [
+          555,
+          170
+        ],
+        [
+          582,
+          240
+        ],
+        [
+          582,
+          1000
+        ]
+      ]
+    },
+    {
+      "id": "shooter_divider",
+      "radius": 5,
+      "points": [
+        [
+          548,
+          1000
+        ],
+        [
+          548,
+          330
+        ],
+        [
+          548,
+          270
+        ],
+        [
+          520,
+          235
+        ],
+        [
+          470,
+          200
+        ],
+        [
+          410,
+          178
+        ],
+        [
+          350,
+          162
+        ],
+        [
+          290,
+          152
+        ]
+      ]
+    },
+    {
+      "id": "left_guide",
+      "radius": 5,
+      "points": [
+        [
+          18,
+          830
+        ],
+        [
+          120,
+          1000
+        ]
+      ]
+    },
+    {
+      "id": "right_guide",
+      "radius": 5,
+      "points": [
+        [
+          548,
+          830
+        ],
+        [
+          446,
+          1000
+        ]
+      ]
+    },
+    {
+      "id": "ring_l",
+      "radius": 4,
+      "color": "#b98cff",
+      "glow": true,
+      "points": [
+        [
+          100,
+          300
+        ],
+        [
+          100,
+          520
+        ],
+        [
+          140,
+          610
+        ]
+      ]
+    },
+    {
+      "id": "ring_r",
+      "radius": 4,
+      "color": "#b98cff",
+      "glow": true,
+      "points": [
+        [
+          500,
+          300
+        ],
+        [
+          500,
+          520
+        ],
+        [
+          460,
+          610
+        ]
+      ]
+    },
+    {
+      "id": "sling_l",
+      "kind": "sling",
+      "radius": 5,
+      "restitution": 0.65,
+      "boost": 720,
+      "score": 30,
+      "color": "#ff6ad5",
+      "glow": true,
+      "points": [
+        [
+          92,
+          742
+        ],
+        [
+          158,
+          842
+        ],
+        [
+          92,
+          842
+        ]
+      ]
+    },
+    {
+      "id": "sling_r",
+      "kind": "sling",
+      "radius": 5,
+      "restitution": 0.65,
+      "boost": 720,
+      "score": 30,
+      "color": "#ff6ad5",
+      "glow": true,
+      "points": [
+        [
+          508,
+          742
+        ],
+        [
+          442,
+          842
+        ],
+        [
+          508,
+          842
+        ]
+      ]
+    },
+    {
+      "id": "deflector_l",
+      "radius": 4,
+      "color": "#ffc46b",
+      "glow": true,
+      "points": [
+        [
+          150,
+          250
+        ],
+        [
+          215,
+          205
+        ]
+      ]
+    },
+    {
+      "id": "deflector_r",
+      "radius": 4,
+      "color": "#ffc46b",
+      "glow": true,
+      "points": [
+        [
+          450,
+          250
+        ],
+        [
+          385,
+          205
+        ]
+      ]
+    }
+  ],
+  "bumpers": [
+    {
+      "id": "orb_1",
+      "x": 300,
+      "y": 210,
+      "r": 26,
+      "boost": 380,
+      "score": 140,
+      "color": "#ff6ad5",
+      "label": "PULSAR"
+    },
+    {
+      "id": "orb_2",
+      "x": 160,
+      "y": 430,
+      "r": 25,
+      "boost": 400,
+      "score": 140,
+      "color": "#b98cff",
+      "label": "ORBIT"
+    },
+    {
+      "id": "orb_3",
+      "x": 440,
+      "y": 430,
+      "r": 25,
+      "boost": 400,
+      "score": 140,
+      "color": "#b98cff",
+      "label": "ORBIT"
+    },
+    {
+      "id": "orb_4",
+      "x": 300,
+      "y": 655,
+      "r": 24,
+      "boost": 420,
+      "score": 140,
+      "color": "#ffc46b",
+      "label": "ESCAPE"
+    },
+    {
+      "id": "post_1",
+      "x": 220,
+      "y": 330,
+      "r": 7,
+      "kind": "post",
+      "color": "#5b3a86"
+    },
+    {
+      "id": "post_2",
+      "x": 380,
+      "y": 330,
+      "r": 7,
+      "kind": "post",
+      "color": "#5b3a86"
+    },
+    {
+      "id": "post_3",
+      "x": 220,
+      "y": 545,
+      "r": 7,
+      "kind": "post",
+      "color": "#5b3a86"
+    },
+    {
+      "id": "post_4",
+      "x": 380,
+      "y": 545,
+      "r": 7,
+      "kind": "post",
+      "color": "#5b3a86"
+    },
+    {
+      "id": "tgt_1",
+      "x": 105,
+      "y": 620,
+      "r": 12,
+      "kind": "target",
+      "score": 300,
+      "color": "#ffc46b",
+      "label": "G1"
+    },
+    {
+      "id": "tgt_2",
+      "x": 495,
+      "y": 620,
+      "r": 12,
+      "kind": "target",
+      "score": 300,
+      "color": "#ffc46b",
+      "label": "G2"
+    }
+  ],
+  "wells": [
+    {
+      "id": "singularity",
+      "x": 300,
+      "y": 430,
+      "radius": 235,
+      "strength": 2600,
+      "core": 26,
+      "color": "#ff6ad5",
+      "score": 200
+    },
+    {
+      "id": "eddy_l",
+      "x": 145,
+      "y": 700,
+      "radius": 95,
+      "strength": 900,
+      "color": "#b98cff"
+    },
+    {
+      "id": "eddy_r",
+      "x": 455,
+      "y": 700,
+      "radius": 95,
+      "strength": 900,
+      "color": "#b98cff"
+    }
+  ],
+  "flippers": [
+    {
+      "id": "fl_l",
+      "side": "left",
+      "x": 185,
+      "y": 890,
+      "length": 100,
+      "radius": 9,
+      "restAngle": 28,
+      "activeAngle": -28,
+      "speed": 1150,
+      "color": "#b98cff"
+    },
+    {
+      "id": "fl_r",
+      "side": "right",
+      "x": 415,
+      "y": 890,
+      "length": 100,
+      "radius": 9,
+      "restAngle": 152,
+      "activeAngle": 208,
+      "speed": 1150,
+      "color": "#b98cff"
+    }
+  ],
+  "zones": [
+    {
+      "id": "rol_1",
+      "kind": "rollover",
+      "x": 200,
+      "y": 190,
+      "r": 20,
+      "score": 180,
+      "color": "#b98cff",
+      "label": "I",
+      "cooldown": 0.9
+    },
+    {
+      "id": "rol_2",
+      "kind": "rollover",
+      "x": 300,
+      "y": 220,
+      "r": 20,
+      "score": 180,
+      "color": "#b98cff",
+      "label": "II",
+      "cooldown": 0.9
+    },
+    {
+      "id": "rol_3",
+      "kind": "rollover",
+      "x": 400,
+      "y": 190,
+      "r": 20,
+      "score": 180,
+      "color": "#b98cff",
+      "label": "III",
+      "cooldown": 0.9
+    },
+    {
+      "id": "spin",
+      "kind": "spinner",
+      "x": 300,
+      "y": 745,
+      "r": 28,
+      "score": 75,
+      "color": "#ffc46b",
+      "label": "ACCRETION",
+      "cooldown": 0.22
+    }
+  ],
+  "launch": {
+    "x": 564,
+    "y": 950,
+    "angle": -90,
+    "minPower": 1700,
+    "maxPower": 1950
+  }
+}

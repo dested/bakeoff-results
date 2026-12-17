@@ -1,0 +1,449 @@
+{
+  "id": "neon_void",
+  "name": "NEON VOID",
+  "subtitle": "THE CLASSIC CIRCUIT / 3 BUMPER ARRAY",
+  "width": 600,
+  "height": 1000,
+  "gravity": 1400,
+  "ballRadius": 9,
+  "drag": 0.12,
+  "maxSpeed": 3200,
+  "balls": 3,
+  "author": "lab",
+  "notes": "Baseline table: shooter lane, three pop bumpers, slingshots, drop targets, top rollover lanes and a spinner. Everything is data.",
+  "theme": {
+    "bg": "#050814",
+    "bg2": "#0b1230",
+    "wall": "#2b4d7a",
+    "accent": "#38f8e0",
+    "accent2": "#ff4fd8",
+    "hot": "#ffd166",
+    "text": "#d8f6ff",
+    "glow": 1,
+    "pattern": "grid"
+  },
+  "walls": [
+    {
+      "id": "hull",
+      "radius": 7,
+      "restitution": 0.42,
+      "points": [
+        [
+          18,
+          1000
+        ],
+        [
+          18,
+          260
+        ],
+        [
+          26,
+          205
+        ],
+        [
+          48,
+          150
+        ],
+        [
+          85,
+          105
+        ],
+        [
+          140,
+          68
+        ],
+        [
+          210,
+          46
+        ],
+        [
+          300,
+          38
+        ],
+        [
+          390,
+          46
+        ],
+        [
+          460,
+          68
+        ],
+        [
+          515,
+          110
+        ],
+        [
+          555,
+          170
+        ],
+        [
+          582,
+          240
+        ],
+        [
+          582,
+          1000
+        ]
+      ]
+    },
+    {
+      "id": "shooter_divider",
+      "radius": 5,
+      "points": [
+        [
+          548,
+          1000
+        ],
+        [
+          548,
+          330
+        ],
+        [
+          548,
+          270
+        ],
+        [
+          520,
+          235
+        ],
+        [
+          470,
+          200
+        ],
+        [
+          410,
+          178
+        ],
+        [
+          350,
+          162
+        ],
+        [
+          290,
+          152
+        ]
+      ]
+    },
+    {
+      "id": "left_guide",
+      "radius": 5,
+      "points": [
+        [
+          18,
+          830
+        ],
+        [
+          120,
+          1000
+        ]
+      ]
+    },
+    {
+      "id": "right_guide",
+      "radius": 5,
+      "points": [
+        [
+          548,
+          830
+        ],
+        [
+          446,
+          1000
+        ]
+      ]
+    },
+    {
+      "id": "sling_l",
+      "kind": "sling",
+      "radius": 5,
+      "restitution": 0.65,
+      "boost": 680,
+      "score": 25,
+      "color": "#ff4fd8",
+      "glow": true,
+      "points": [
+        [
+          92,
+          742
+        ],
+        [
+          158,
+          842
+        ],
+        [
+          92,
+          842
+        ]
+      ]
+    },
+    {
+      "id": "sling_r",
+      "kind": "sling",
+      "radius": 5,
+      "restitution": 0.65,
+      "boost": 680,
+      "score": 25,
+      "color": "#ff4fd8",
+      "glow": true,
+      "points": [
+        [
+          508,
+          742
+        ],
+        [
+          442,
+          842
+        ],
+        [
+          508,
+          842
+        ]
+      ]
+    },
+    {
+      "id": "orbit_l",
+      "radius": 4,
+      "color": "#38f8e0",
+      "glow": true,
+      "points": [
+        [
+          92,
+          300
+        ],
+        [
+          92,
+          420
+        ],
+        [
+          120,
+          490
+        ]
+      ]
+    },
+    {
+      "id": "orbit_r",
+      "radius": 4,
+      "color": "#38f8e0",
+      "glow": true,
+      "points": [
+        [
+          508,
+          300
+        ],
+        [
+          508,
+          420
+        ],
+        [
+          480,
+          490
+        ]
+      ]
+    }
+  ],
+  "bumpers": [
+    {
+      "id": "pop_c",
+      "x": 300,
+      "y": 320,
+      "r": 36,
+      "boost": 480,
+      "score": 120,
+      "color": "#38f8e0",
+      "label": "VOID"
+    },
+    {
+      "id": "pop_l",
+      "x": 215,
+      "y": 405,
+      "r": 31,
+      "boost": 450,
+      "score": 100,
+      "color": "#ff4fd8",
+      "label": "NOVA"
+    },
+    {
+      "id": "pop_r",
+      "x": 385,
+      "y": 405,
+      "r": 31,
+      "boost": 450,
+      "score": 100,
+      "color": "#ffd166",
+      "label": "FLUX"
+    },
+    {
+      "id": "post_1",
+      "x": 145,
+      "y": 330,
+      "r": 8,
+      "kind": "post",
+      "restitution": 0.62,
+      "color": "#2b4d7a"
+    },
+    {
+      "id": "post_2",
+      "x": 455,
+      "y": 330,
+      "r": 8,
+      "kind": "post",
+      "restitution": 0.62,
+      "color": "#2b4d7a"
+    },
+    {
+      "id": "post_3",
+      "x": 300,
+      "y": 505,
+      "r": 9,
+      "kind": "post",
+      "restitution": 0.62,
+      "color": "#2b4d7a"
+    },
+    {
+      "id": "post_4",
+      "x": 170,
+      "y": 600,
+      "r": 8,
+      "kind": "post",
+      "restitution": 0.62,
+      "color": "#2b4d7a"
+    },
+    {
+      "id": "post_5",
+      "x": 430,
+      "y": 600,
+      "r": 8,
+      "kind": "post",
+      "restitution": 0.62,
+      "color": "#2b4d7a"
+    },
+    {
+      "id": "post_6",
+      "x": 300,
+      "y": 655,
+      "r": 7,
+      "kind": "post",
+      "restitution": 0.62,
+      "color": "#2b4d7a"
+    },
+    {
+      "id": "tgt_1",
+      "x": 120,
+      "y": 470,
+      "r": 13,
+      "kind": "target",
+      "score": 250,
+      "color": "#ffd166",
+      "label": "T1"
+    },
+    {
+      "id": "tgt_2",
+      "x": 480,
+      "y": 470,
+      "r": 13,
+      "kind": "target",
+      "score": 250,
+      "color": "#ffd166",
+      "label": "T2"
+    },
+    {
+      "id": "tgt_3",
+      "x": 245,
+      "y": 575,
+      "r": 12,
+      "kind": "target",
+      "score": 250,
+      "color": "#ffd166",
+      "label": "T3"
+    },
+    {
+      "id": "tgt_4",
+      "x": 355,
+      "y": 575,
+      "r": 12,
+      "kind": "target",
+      "score": 250,
+      "color": "#ffd166",
+      "label": "T4"
+    }
+  ],
+  "flippers": [
+    {
+      "id": "fl_l",
+      "side": "left",
+      "x": 185,
+      "y": 890,
+      "length": 100,
+      "radius": 9,
+      "restAngle": 28,
+      "activeAngle": -28,
+      "speed": 1150,
+      "color": "#38f8e0"
+    },
+    {
+      "id": "fl_r",
+      "side": "right",
+      "x": 415,
+      "y": 890,
+      "length": 100,
+      "radius": 9,
+      "restAngle": 152,
+      "activeAngle": 208,
+      "speed": 1150,
+      "color": "#38f8e0"
+    }
+  ],
+  "zones": [
+    {
+      "id": "rol_1",
+      "kind": "rollover",
+      "x": 200,
+      "y": 190,
+      "r": 20,
+      "score": 150,
+      "color": "#38f8e0",
+      "label": "A",
+      "cooldown": 0.9
+    },
+    {
+      "id": "rol_2",
+      "kind": "rollover",
+      "x": 300,
+      "y": 220,
+      "r": 20,
+      "score": 150,
+      "color": "#38f8e0",
+      "label": "B",
+      "cooldown": 0.9
+    },
+    {
+      "id": "rol_3",
+      "kind": "rollover",
+      "x": 400,
+      "y": 190,
+      "r": 20,
+      "score": 150,
+      "color": "#38f8e0",
+      "label": "C",
+      "cooldown": 0.9
+    },
+    {
+      "id": "spin",
+      "kind": "spinner",
+      "x": 300,
+      "y": 720,
+      "r": 30,
+      "score": 60,
+      "color": "#ffd166",
+      "label": "SPIN",
+      "cooldown": 0.22
+    }
+  ],
+  "launch": {
+    "x": 564,
+    "y": 950,
+    "angle": -90,
+    "minPower": 1680,
+    "maxPower": 1920
+  }
+}

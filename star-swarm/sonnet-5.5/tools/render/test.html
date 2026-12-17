@@ -1,0 +1,85 @@
+<!doctype html>
+<html><head><meta charset="utf-8"><title>render test</title>
+<style>html,body{margin:0;background:#000;overflow:hidden}canvas{display:block}</style></head>
+<body><canvas id="c"></canvas>
+<script type="module">
+import { Renderer, PALETTE } from '/public/js/render.js';
+import { createMatch, stepMatch } from '/public/js/match.js';
+import { DT } from '/public/js/sim.js';
+
+const canvas = document.getElementById('c');
+const T = window.T = {
+  r: null, m: null, t: 0, acc: 0, ui: { hover: -1, sources: [], target: -1, player: -1, dim: 0 }, errors: [],
+  init(o) {
+    if (T.r) T.r.dispose();
+    const c = canvas;
+    T.cssW = o.w || 1920; T.cssH = o.h || 1080; T.dpr = o.dpr || 1;
+    c.style.width = T.cssW + 'px'; c.style.height = T.cssH + 'px';
+    T.r = new Renderer(c, { quality: o.quality ?? 2, film: !!o.film, debug: true, profile: !!o.profile, forceLDR: !!o.ldr, preserveDrawingBuffer: !!o.preserve });
+    T.r.resize(T.cssW, T.cssH, T.dpr);
+    T.r.fit(1600, 900, o.margin || { top: 0, bottom: 0, left: 0, right: 0 });
+    T.m = createMatch(o.seed ?? 7, o.sides || ['hard', 'hard', 'hard', 'hard'], { events: true });
+    const sim = T.m.sim;
+    const t0 = performance.now();
+    for (let i = 0; i < (o.ticks || 0); i++) stepMatch(T.m);
+    sim.kn = 0; sim.drainEvents();
+    T.t = 0; T.acc = 0;
+    return { n: sim.n, ns: sim.ns, tick: sim.tick, ms: performance.now() - t0, hdr: T.r.hdr, float: T.r._floatFmt };
+  },
+  // advance sim in real time and draw nFrames frames at 60 fps. returns avg cpu ms of render()
+  run(nFrames, shotAtEnd, opts = {}) {
+    const sim = T.m.sim, r = T.r;
+    let cpu = 0, maxCpu = 0, kills = 0;
+    for (let f = 0; f < nFrames; f++) {
+      T.acc += 1 / 60; T.t += 1 / 60;
+      while (T.acc >= DT) { T.acc -= DT; if (!opts.freeze) stepMatch(T.m); r.fx(sim.drainEvents()); }
+      kills += sim.kn;
+      const t0 = performance.now();
+      r.render(sim, T.acc / DT, T.t, T.ui);
+      const dt = performance.now() - t0; cpu += dt; if (dt > maxCpu) maxCpu = dt;
+    }
+    const out = { cpu: cpu / nFrames, maxCpu, n: sim.n, kills, glErrors: r.glErrors.slice(), tick: sim.tick };
+    if (shotAtEnd) out.png = canvas.toDataURL('image/png');
+    return out;
+  },
+  // render the current state again (alpha) and capture
+  shot(alpha = 0.5) {
+    const sim = T.m.sim;
+    T.r.render(sim, alpha, T.t, T.ui);
+    return canvas.toDataURL('image/png');
+  },
+  resize(w, h, dpr, margin) {
+    T.cssW = w; T.cssH = h; T.dpr = dpr || 1;
+    canvas.style.width = w + 'px'; canvas.style.height = h + 'px';
+    T.r.resize(w, h, dpr || 1); T.r.fit(1600, 900, margin || { top: 0, bottom: 0, left: 0, right: 0 });
+    return { w: canvas.width, h: canvas.height, view: T.r.view };
+  },
+  // fill the map with units to simulate a late-game load: tops every owned star up to `per` units, then sends fleets
+  stress(total, sendFrac = 0.5) {
+    const sim = T.m.sim;
+    const owned = []; for (let s = 0; s < sim.ns; s++) if (sim.sOwner[s] >= 0) owned.push(s);
+    let guard = 0;
+    while (sim.n < total && guard++ < total) {
+      const s = owned[guard % owned.length];
+      sim.spawnOrbit(sim.sOwner[s], s, true);
+    }
+    // each owned star launches at a random nearer star
+    for (let k = 0; k < owned.length; k++) {
+      const s = owned[k];
+      let best = -1, bd = 1e9;
+      for (let q = 0; q < sim.ns; q++) { if (q === s || sim.sOwner[q] === sim.sOwner[s]) continue; const d = Math.hypot(sim.sx[q] - sim.sx[s], sim.sy[q] - sim.sy[s]); if (d < bd + (Math.random() * 120)) { bd = d; best = q; } }
+      if (best >= 0) sim.order(sim.sOwner[s], [s], best, sendFrac);
+    }
+    return sim.n;
+  },
+  crop(dataUrl, x, y, w, h, scale) {
+    return new Promise((res) => {
+      const im = new Image();
+      im.onload = () => { const c = document.createElement('canvas'); c.width = w * scale; c.height = h * scale; const g = c.getContext('2d'); g.imageSmoothingEnabled = false; g.drawImage(im, x, y, w, h, 0, 0, w * scale, h * scale); res(c.toDataURL('image/png')); };
+      im.src = dataUrl;
+    });
+  },
+  info() { const s = T.m.sim; return { n: s.n, ns: s.ns, owner: Array.from(s.sOwner.slice(0, s.ns)), lvl: Array.from(s.sLevel.slice(0, s.ns)), units: Array.from(s.sideUnits), tick: s.tick }; },
+};
+window.__ready = true;
+</script></body></html>

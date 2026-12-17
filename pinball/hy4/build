@@ -1,0 +1,7 @@
+#!/bin/sh
+set -eu
+cd "$(dirname "$0")"
+if [ ! -d node_modules ] || [ ! -x node_modules/.bin/vite ]; then
+  npm install --no-audit --no-fund
+fi
+npm run build

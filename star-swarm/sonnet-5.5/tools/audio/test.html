@@ -1,0 +1,117 @@
+<!doctype html>
+<meta charset="utf-8">
+<link rel="icon" href="data:,">
+<title>SwarmAudio test page</title>
+<style>
+  body { background: #05060c; color: #9ab; font: 14px/1.5 system-ui, sans-serif; margin: 20px; max-width: 760px; }
+  button { background: #112; color: #bcd; border: 1px solid #345; padding: 4px 10px; margin: 2px; border-radius: 4px; cursor: pointer; }
+  button:hover { background: #1a2a44; }
+  label { display: inline-block; min-width: 110px; }
+  input[type=range] { width: 300px; vertical-align: middle; }
+  pre { background: #0a0c16; padding: 8px; border-radius: 4px; max-height: 220px; overflow: auto; }
+  .row { margin: 6px 0; }
+</style>
+<h3>SwarmAudio manual test</h3>
+<div class="row"><button id="start">start()</button> <button id="dispose">dispose()</button>
+  <button id="mute">mute toggle</button> state: <b id="state">-</b></div>
+<div class="row"><label>volume</label><input id="vol" type="range" min="0" max="1" step="0.01" value="0.8"></div>
+<div class="row"><label>killRate</label><input id="kr" type="range" min="0" max="1500" step="1" value="0"> <span id="krv"></span></div>
+<div class="row"><label>tension</label><input id="tn" type="range" min="0" max="1" step="0.01" value="0.1"></div>
+<div class="row"><label>units</label><input id="un" type="range" min="0" max="10000" step="10" value="1000"></div>
+<div class="row"><label>battleX</label><input id="bx" type="range" min="-1" max="1" step="0.01" value="0"></div>
+<div class="row"><label>scene</label>
+  <button data-scene="menu">menu</button><button data-scene="game">game</button><button data-scene="film">film</button></div>
+<div class="row"><label>events</label><span id="evs"></span></div>
+<div class="row"><button id="demo">run 60 s scripted demo (live)</button> <button id="dl">render offline 60 s and download WAV</button></div>
+<pre id="log"></pre>
+<script type="module">
+import { SwarmAudio } from '../../public/js/audio.js';
+import { makeScenario } from './scenario.js';
+
+const $ = (id) => document.getElementById(id);
+const log = (...a) => { $('log').textContent += a.join(' ') + '\n'; };
+let audio = new SwarmAudio({ film: new URLSearchParams(location.search).has('film') });
+window.SwarmAudio = SwarmAudio; window.audio = audio;
+const S = { dt: 1 / 60, units: 1000, killRate: 0, battleX: 0, tension: 0.1, sides: 4, alive: 4, mine: true };
+let manual = true;
+setInterval(() => $('state').textContent = (audio.ctx && audio.ctx.state) + ' running=' + audio.running, 250);
+function frame() {
+  if (manual) audio.update({ ...S, killRate: +$('kr').value, tension: +$('tn').value, units: +$('un').value, battleX: +$('bx').value });
+  $('krv').textContent = $('kr').value;
+  requestAnimationFrame(frame);
+}
+requestAnimationFrame(frame);
+$('start').onclick = () => audio.start().then((r) => log('start() ->', r));
+$('dispose').onclick = () => { audio.dispose(); log('disposed'); };
+$('mute').onclick = (() => { let m = false; return () => audio.setMuted(m = !m); })();
+$('vol').oninput = (e) => audio.setVolume(+e.target.value);
+document.querySelectorAll('[data-scene]').forEach((b) => b.onclick = () => audio.setScene(b.dataset.scene));
+[['start'], ['launch', { owner: 0, n: 50, x: -0.5 }], ['launch', { owner: 1, n: 400, x: 0.5 }], ['capture', { owner: 0, x: -0.4, level: 1, mine: true }],
+ ['capture', { owner: 1, x: 0.4, level: 4 }], ['capture', { owner: 3, x: 0, level: 2 }], ['lost', { owner: 0 }], ['levelup', { owner: 2, level: 2 }],
+ ['eliminated', { owner: 1 }], ['win'], ['lose'], ['ui', { kind: 'select' }], ['ui', { kind: 'send' }], ['ui', { kind: 'error' }], ['ui', { kind: 'fraction', step: 2 }]]
+  .forEach(([n, d]) => { const b = document.createElement('button'); b.textContent = n + (d && d.kind ? ':' + d.kind : d && d.level ? ':L' + d.level : d && d.n ? ':' + d.n : '');
+    b.onclick = () => audio.event(n, d); $('evs').appendChild(b); });
+// drives `a` (a SwarmAudio or a stub) through the scripted match in real time; resolves when done
+window.runScenario = (a, secs = 62) => new Promise((resolve) => {
+  const step = makeScenario({ ending: 'win' }); const t0 = performance.now(); let last = t0;
+  const loop = () => { const now = performance.now(), t = (now - t0) / 1000; step(t, Math.min(0.1, (now - last) / 1000), a); last = now; if (t < secs) requestAnimationFrame(loop); else resolve(); };
+  loop();
+});
+$('demo').onclick = async () => {
+  await audio.start(); manual = false;
+  const step = makeScenario({ ending: 'win' }); const t0 = performance.now(); let last = t0;
+  const loop = () => { const now = performance.now(), t = (now - t0) / 1000; step(t, Math.min(0.1, (now - last) / 1000), audio); last = now; if (t < 62) requestAnimationFrame(loop); else manual = true; };
+  loop();
+};
+
+// ---- offline rendering (used by run-tests.mjs and the download button) ----
+function wavF32(L, R, sr) {
+  const n = L.length, buf = new ArrayBuffer(44 + n * 8), v = new DataView(buf);
+  const w = (o, s) => { for (let i = 0; i < s.length; i++) v.setUint8(o + i, s.charCodeAt(i)); };
+  w(0, 'RIFF'); v.setUint32(4, 36 + n * 8, true); w(8, 'WAVE'); w(12, 'fmt '); v.setUint32(16, 16, true);
+  v.setUint16(20, 3, true); v.setUint16(22, 2, true); v.setUint32(24, sr, true); v.setUint32(28, sr * 8, true);
+  v.setUint16(32, 8, true); v.setUint16(34, 32, true); w(36, 'data'); v.setUint32(40, n * 8, true);
+  const f = new Float32Array(buf, 44, n * 2);
+  for (let i = 0; i < n; i++) { f[2 * i] = L[i]; f[2 * i + 1] = R[i]; }
+  return new Blob([buf], { type: 'audio/wav' });
+}
+// Renders `seconds` of the scripted scenario offline; frames are driven through ctx.suspend() at 60 Hz.
+function stressStep(a) { // worst case: max battle + a continuous barrage of every event type
+  const R = Math.random; let n = 0;
+  return (t, dt, au) => {
+    au.update({ dt, units: 10000, killRate: 1500, battleX: Math.sin(t), tension: 1, sides: 6, alive: 6, mine: true });
+    for (let i = 0; i < 12; i++) au.event('launch', { owner: (R() * 6) | 0, n: 1 + ((R() * 400) | 0), x: R() * 2 - 1 });
+    for (let i = 0; i < 4; i++) { au.event('capture', { owner: (R() * 6) | 0, x: R() * 2 - 1, level: 1 + ((R() * 4) | 0), mine: R() < 0.5 }); au.event('levelup', { owner: (R() * 6) | 0, level: 1 + ((R() * 4) | 0) }); }
+    au.event('lost', { owner: (R() * 6) | 0 }); au.event('ui', { kind: 'select' }); if ((n++ % 30) === 0) au.event('eliminated', { owner: 2 });
+    if (t > 14 && t < 14.1) au.event('win');
+  };
+}
+window.renderOffline = async function ({ seconds = 60, ending = 'win', seed = 7, volume = 0.8, scene = 'game', sr = 48000, scenario = 'match', burst = true, post = null, levels = null, fps = 30, single = null, steady = null } = {}) {
+  const saved = Object.assign({}, SwarmAudio.LEVELS); if (levels) Object.assign(SwarmAudio.LEVELS, levels);
+  const ctx = new OfflineAudioContext(2, Math.floor(seconds * sr), sr);
+  const a = new SwarmAudio({ ctx, seed, volume });
+  a.setScene(scene);
+  await a.start();
+  const t0 = performance.now(), dt = 1 / fps;
+  const step = scenario === 'single' ? (t, d, au) => { if (!single.done && t >= single.at) { single.done = true; au.event(single.ev[0], single.ev[1]); } au.update({ dt: d, units: 0, killRate: 0, tension: 0, sides: 3, alive: 3 }); }
+    : scenario === 'stress' ? stressStep(a)
+    : scenario === 'steady' ? (t, d, au) => au.update({ dt: d, units: 5000, killRate: 300, battleX: 0, tension: 0.5, sides: 4, alive: 4, mine: true, ...steady })
+    : scenario === 'calm' ? (t, d, au) => au.update({ dt: d, units: 800, killRate: 0, battleX: 0, tension: 0.05, sides: 3, alive: 3, mine: true })
+    : makeScenario({ ending, seed, burst, duration: seconds });
+  const q = 128 / sr;
+  for (let k = 1; k * dt < seconds - 0.05; k++) {
+    const tt = Math.max(q, Math.round(k * dt / q) * q);
+    ctx.suspend(tt).then(() => { step(ctx.currentTime, dt, a); ctx.resume(); });
+  }
+  const buf = await ctx.startRendering();
+  const wall = (performance.now() - t0) / 1000;
+  const blob = wavF32(buf.getChannelData(0), buf.getChannelData(1), sr);
+  const voicesLeft = a.voices.length;
+  a.dispose(); Object.assign(SwarmAudio.LEVELS, saved);
+  if (post) { await fetch('/save?name=' + encodeURIComponent(post), { method: 'POST', body: blob }); }
+  return { wall, seconds, voicesLeft };
+};
+$('dl').onclick = async () => {
+  const r = await window.renderOffline({ post: 'manual.wav' }); log('offline render', JSON.stringify(r));
+};
+</script>

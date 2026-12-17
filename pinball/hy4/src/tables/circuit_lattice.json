@@ -1,0 +1,530 @@
+{
+  "id": "circuit_lattice",
+  "name": "CIRCUIT LATTICE",
+  "subtitle": "POST FOREST / TELEPORT LOOPS",
+  "width": 600,
+  "height": 1000,
+  "gravity": 1500,
+  "ballRadius": 9,
+  "drag": 0.1,
+  "maxSpeed": 3400,
+  "balls": 3,
+  "author": "lab",
+  "notes": "Dense post lattice with teleport lanes and a kicker. Demonstrates that the physics and scoring are entirely config-driven.",
+  "theme": {
+    "bg": "#02110e",
+    "bg2": "#062b22",
+    "wall": "#276b5b",
+    "accent": "#5effa8",
+    "accent2": "#ff9f45",
+    "hot": "#ffe66d",
+    "text": "#d6ffe9",
+    "glow": 1.1,
+    "pattern": "hex"
+  },
+  "walls": [
+    {
+      "id": "hull",
+      "radius": 7,
+      "restitution": 0.4,
+      "points": [
+        [
+          18,
+          1000
+        ],
+        [
+          18,
+          260
+        ],
+        [
+          26,
+          205
+        ],
+        [
+          48,
+          150
+        ],
+        [
+          85,
+          105
+        ],
+        [
+          140,
+          68
+        ],
+        [
+          210,
+          46
+        ],
+        [
+          300,
+          38
+        ],
+        [
+          390,
+          46
+        ],
+        [
+          460,
+          68
+        ],
+        [
+          515,
+          110
+        ],
+        [
+          555,
+          170
+        ],
+        [
+          582,
+          240
+        ],
+        [
+          582,
+          1000
+        ]
+      ]
+    },
+    {
+      "id": "shooter_divider",
+      "radius": 5,
+      "points": [
+        [
+          548,
+          1000
+        ],
+        [
+          548,
+          330
+        ],
+        [
+          548,
+          270
+        ],
+        [
+          520,
+          235
+        ],
+        [
+          470,
+          200
+        ],
+        [
+          410,
+          178
+        ],
+        [
+          350,
+          162
+        ],
+        [
+          290,
+          152
+        ]
+      ]
+    },
+    {
+      "id": "left_guide",
+      "radius": 5,
+      "points": [
+        [
+          18,
+          830
+        ],
+        [
+          120,
+          1000
+        ]
+      ]
+    },
+    {
+      "id": "right_guide",
+      "radius": 5,
+      "points": [
+        [
+          548,
+          830
+        ],
+        [
+          446,
+          1000
+        ]
+      ]
+    },
+    {
+      "id": "sling_l",
+      "kind": "sling",
+      "radius": 5,
+      "restitution": 0.65,
+      "boost": 700,
+      "score": 30,
+      "color": "#ff9f45",
+      "glow": true,
+      "points": [
+        [
+          92,
+          742
+        ],
+        [
+          158,
+          842
+        ],
+        [
+          92,
+          842
+        ]
+      ]
+    },
+    {
+      "id": "sling_r",
+      "kind": "sling",
+      "radius": 5,
+      "restitution": 0.65,
+      "boost": 700,
+      "score": 30,
+      "color": "#ff9f45",
+      "glow": true,
+      "points": [
+        [
+          508,
+          742
+        ],
+        [
+          442,
+          842
+        ],
+        [
+          508,
+          842
+        ]
+      ]
+    },
+    {
+      "id": "rail_l",
+      "radius": 4,
+      "color": "#5effa8",
+      "glow": true,
+      "points": [
+        [
+          95,
+          270
+        ],
+        [
+          95,
+          470
+        ],
+        [
+          130,
+          540
+        ]
+      ]
+    },
+    {
+      "id": "rail_r",
+      "radius": 4,
+      "color": "#5effa8",
+      "glow": true,
+      "points": [
+        [
+          505,
+          270
+        ],
+        [
+          505,
+          470
+        ],
+        [
+          470,
+          540
+        ]
+      ]
+    }
+  ],
+  "bumpers": [
+    {
+      "id": "node_1",
+      "x": 300,
+      "y": 260,
+      "r": 24,
+      "boost": 400,
+      "score": 160,
+      "color": "#5effa8",
+      "label": "ROOT"
+    },
+    {
+      "id": "node_2",
+      "x": 190,
+      "y": 350,
+      "r": 20,
+      "boost": 380,
+      "score": 160,
+      "color": "#ffe66d",
+      "label": "BUS"
+    },
+    {
+      "id": "node_3",
+      "x": 410,
+      "y": 350,
+      "r": 20,
+      "boost": 380,
+      "score": 160,
+      "color": "#ffe66d",
+      "label": "BUS"
+    },
+    {
+      "id": "p11",
+      "x": 160,
+      "y": 240,
+      "r": 7,
+      "kind": "post",
+      "color": "#276b5b"
+    },
+    {
+      "id": "p12",
+      "x": 240,
+      "y": 240,
+      "r": 7,
+      "kind": "post",
+      "color": "#276b5b"
+    },
+    {
+      "id": "p13",
+      "x": 360,
+      "y": 240,
+      "r": 7,
+      "kind": "post",
+      "color": "#276b5b"
+    },
+    {
+      "id": "p14",
+      "x": 440,
+      "y": 240,
+      "r": 7,
+      "kind": "post",
+      "color": "#276b5b"
+    },
+    {
+      "id": "p21",
+      "x": 130,
+      "y": 450,
+      "r": 7,
+      "kind": "post",
+      "color": "#276b5b"
+    },
+    {
+      "id": "p22",
+      "x": 240,
+      "y": 450,
+      "r": 7,
+      "kind": "post",
+      "color": "#276b5b"
+    },
+    {
+      "id": "p23",
+      "x": 360,
+      "y": 450,
+      "r": 7,
+      "kind": "post",
+      "color": "#276b5b"
+    },
+    {
+      "id": "p24",
+      "x": 470,
+      "y": 450,
+      "r": 7,
+      "kind": "post",
+      "color": "#276b5b"
+    },
+    {
+      "id": "p31",
+      "x": 185,
+      "y": 555,
+      "r": 7,
+      "kind": "post",
+      "color": "#276b5b"
+    },
+    {
+      "id": "p32",
+      "x": 300,
+      "y": 555,
+      "r": 7,
+      "kind": "post",
+      "color": "#276b5b"
+    },
+    {
+      "id": "p33",
+      "x": 415,
+      "y": 555,
+      "r": 7,
+      "kind": "post",
+      "color": "#276b5b"
+    },
+    {
+      "id": "p41",
+      "x": 240,
+      "y": 650,
+      "r": 7,
+      "kind": "post",
+      "color": "#276b5b"
+    },
+    {
+      "id": "p42",
+      "x": 360,
+      "y": 650,
+      "r": 7,
+      "kind": "post",
+      "color": "#276b5b"
+    },
+    {
+      "id": "tgt_1",
+      "x": 108,
+      "y": 350,
+      "r": 12,
+      "kind": "target",
+      "score": 275,
+      "color": "#ff9f45",
+      "label": "X1"
+    },
+    {
+      "id": "tgt_2",
+      "x": 492,
+      "y": 350,
+      "r": 12,
+      "kind": "target",
+      "score": 275,
+      "color": "#ff9f45",
+      "label": "X2"
+    },
+    {
+      "id": "tgt_3",
+      "x": 300,
+      "y": 690,
+      "r": 12,
+      "kind": "target",
+      "score": 275,
+      "color": "#ff9f45",
+      "label": "X3"
+    }
+  ],
+  "flippers": [
+    {
+      "id": "fl_l",
+      "side": "left",
+      "x": 185,
+      "y": 890,
+      "length": 100,
+      "radius": 9,
+      "restAngle": 28,
+      "activeAngle": -28,
+      "speed": 1150,
+      "color": "#5effa8"
+    },
+    {
+      "id": "fl_r",
+      "side": "right",
+      "x": 415,
+      "y": 890,
+      "length": 100,
+      "radius": 9,
+      "restAngle": 152,
+      "activeAngle": 208,
+      "speed": 1150,
+      "color": "#5effa8"
+    }
+  ],
+  "zones": [
+    {
+      "id": "rol_1",
+      "kind": "rollover",
+      "x": 200,
+      "y": 190,
+      "r": 20,
+      "score": 175,
+      "color": "#5effa8",
+      "label": "1",
+      "cooldown": 0.9
+    },
+    {
+      "id": "rol_2",
+      "kind": "rollover",
+      "x": 300,
+      "y": 220,
+      "r": 20,
+      "score": 175,
+      "color": "#5effa8",
+      "label": "2",
+      "cooldown": 0.9
+    },
+    {
+      "id": "rol_3",
+      "kind": "rollover",
+      "x": 400,
+      "y": 190,
+      "r": 20,
+      "score": 175,
+      "color": "#5effa8",
+      "label": "3",
+      "cooldown": 0.9
+    },
+    {
+      "id": "spin",
+      "kind": "spinner",
+      "x": 300,
+      "y": 500,
+      "r": 26,
+      "score": 80,
+      "color": "#ffe66d",
+      "label": "CLOCK",
+      "cooldown": 0.2
+    },
+    {
+      "id": "warp_l",
+      "kind": "teleport",
+      "x": 62,
+      "y": 600,
+      "r": 20,
+      "score": 500,
+      "color": "#ff9f45",
+      "label": "WARP",
+      "cooldown": 1.5,
+      "to": [
+        300,
+        175
+      ]
+    },
+    {
+      "id": "warp_r",
+      "kind": "teleport",
+      "x": 520,
+      "y": 600,
+      "r": 20,
+      "score": 500,
+      "color": "#ff9f45",
+      "label": "WARP",
+      "cooldown": 1.5,
+      "to": [
+        300,
+        175
+      ]
+    },
+    {
+      "id": "kick",
+      "kind": "kicker",
+      "x": 300,
+      "y": 780,
+      "r": 24,
+      "score": 350,
+      "color": "#5effa8",
+      "label": "KICK",
+      "cooldown": 1.2
+    }
+  ],
+  "launch": {
+    "x": 564,
+    "y": 950,
+    "angle": -90,
+    "minPower": 1750,
+    "maxPower": 2000
+  }
+}

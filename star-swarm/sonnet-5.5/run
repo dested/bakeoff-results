@@ -1,0 +1,4 @@
+#!/usr/bin/env bash
+# Serves the game: ./run --port <n>   ->  http://127.0.0.1:<n>/
+cd "$(dirname "$0")" || exit 1
+exec node server.mjs "$@"

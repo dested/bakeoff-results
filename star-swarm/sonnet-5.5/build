@@ -1,0 +1,10 @@
+#!/usr/bin/env bash
+# Nothing to compile or download: the game is plain ES modules with no dependencies.
+# This verifies the checkout and runs a quick simulation self-test.
+set -e
+cd "$(dirname "$0")"
+for f in public/index.html public/js/api.js public/js/sim.js public/js/ai.js public/js/maps.js public/js/match.js public/js/main.js public/js/render.js public/js/audio.js server.mjs; do
+  [ -f "$f" ] || { echo "missing $f"; exit 1; }
+done
+if ! node tools/selftest.mjs; then echo "warning: self-test reported a problem (see above)"; fi
+echo "build ok"

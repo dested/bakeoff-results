@@ -1,0 +1,6 @@
+#!/usr/bin/env bash
+# Run the simulation server:  ./run [--port N]
+set -euo pipefail
+cd "$(dirname "$0")"
+if [ ! -d dist ]; then ./build; fi
+exec node server.js "$@"

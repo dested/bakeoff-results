@@ -30,6 +30,7 @@ A swarm of ants carries a big T through a maze, and no ant knows the plan
 | GPT-6.3 Astra, xhigh | 4 of 4 | $6.06 | 25 min | [astra-6.3](ant-carry/astra-6.3) |
 | Hy4 | 4 of 4 | $0.35 | 1 h 35 min | [hy4](ant-carry/hy4) |
 | MiniMax M3.1 Flash | 4 of 4 | $0.57 | 1 h 10 min | [minimax-m3.1-flash](ant-carry/minimax-m3.1-flash) |
+| Mistral Large 4 | 4 of 4 | $1.45 | 1 h 34 min | [mistral-large-4](ant-carry/mistral-large-4) |
 | Muse Spark Open | 4 of 4 | $0.15 | 8 min | [muse-spark-open](ant-carry/muse-spark-open) |
 | Nemotron 3.5 Super | 4 of 4 | $1.15 | 1 h 13 min | [nemotron-3.5-super](ant-carry/nemotron-3.5-super) |
 | Opus 5.5, xhigh | 4 of 4 | $13.71 | 1 h 45 min | [opus-5.5](ant-carry/opus-5.5) |

@@ -1,0 +1,12 @@
+#!/usr/bin/env bash
+# Build: syntax-check ES modules, then copy src/ into dist/.
+set -euo pipefail
+cd "$(dirname "$0")"
+rm -rf dist
+mkdir -p dist/src
+for f in src/*.js; do
+  node --input-type=module --check < "$f"
+  cp "$f" "dist/src/$(basename "$f")"
+done
+cp src/index.html dist/src/index.html
+echo "build OK -> dist/ ($(du -sh dist | cut -f1))"

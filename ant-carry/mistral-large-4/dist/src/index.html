@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ants &amp; the T — collective transport through two slits</title>
+<style>
+  html, body { margin: 0; height: 100%; overflow: hidden; background: #0b0e13;
+    font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
+  #view { position: absolute; inset: 0; display: block; cursor: crosshair; }
+  body.film #view { cursor: none; }
+  .panel { position: absolute; top: 12px; left: 12px; z-index: 5; color: #cfd6e4;
+    background: rgba(13, 17, 24, 0.82); border: 1px solid #2a3140; border-radius: 8px;
+    padding: 10px 12px; font-size: 12px; line-height: 1.55; min-width: 240px;
+    backdrop-filter: blur(3px); user-select: none; }
+  .panel h1 { font-size: 13px; margin: 0 0 6px; color: #f0e6d2; letter-spacing: 0.4px; font-weight: 600; }
+  .panel .row { display: flex; align-items: center; gap: 6px; flex-wrap: wrap; margin: 3px 0; }
+  .panel button { background: #1d2430; color: #cfd6e4; border: 1px solid #39415a;
+    border-radius: 5px; padding: 2px 8px; font: inherit; cursor: pointer; }
+  .panel button:hover { background: #28303f; }
+  .panel button.on { background: #31517a; border-color: #5b83b8; color: #eaf2ff; }
+  .panel input[type=number] { width: 56px; background: #10141c; color: #cfd6e4;
+    border: 1px solid #39415a; border-radius: 5px; padding: 2px 6px; font: inherit; }
+  .stat { color: #9fb4d8; }
+  .stat b { color: #f0e6d2; font-weight: 600; }
+  .dot { display: inline-block; width: 9px; height: 9px; border-radius: 50%;
+    background: #3a4356; margin-right: 3px; vertical-align: -1px; }
+  .dot.hit { background: #4ade80; box-shadow: 0 0 6px #4ade80; }
+  .dot.hit2 { background: #38bdf8; box-shadow: 0 0 6px #38bdf8; }
+  #hint { position: absolute; bottom: 10px; left: 50%; transform: translateX(-50%);
+    color: #7c8aa5; font-size: 11px; background: rgba(13,17,24,0.7); padding: 4px 12px;
+    border-radius: 6px; border: 1px solid #232b3a; z-index: 5; white-space: nowrap; }
+  #hover { position: absolute; z-index: 6; pointer-events: none; display: none;
+    background: rgba(10, 13, 19, 0.92); border: 1px solid #39415a; color: #dbe4f5;
+    font-size: 11px; padding: 5px 8px; border-radius: 6px; max-width: 300px; line-height: 1.5; }
+  #filmbar { position: absolute; top: 10px; left: 50%; transform: translateX(-50%);
+    z-index: 5; color: #cfd6e4; background: rgba(13,17,24,0.55); border: 1px solid #2a3140;
+    border-radius: 8px; padding: 4px 14px; font-size: 12px; display: none; }
+  body.film #filmbar { display: block; }
+  body.film .panel, body.film #hint { display: none; }
+  body.hud-off .panel, body.hud-off #hint { display: none; }
+</style>
+</head>
+<body>
+<canvas id="view"></canvas>
+<div class="panel" id="panel">
+  <h1>ANTS &amp; THE T — two-slit transport</h1>
+  <div class="row"><span class="stat">seed <b id="h-seed">–</b></span>
+    <button id="b-seed" title="new random seed (R)">new seed</button>
+    <span class="stat">t <b id="h-time">0.0</b>s</span>
+  </div>
+  <div class="row" id="speeds">speed
+    <button data-s="0">❚❚</button><button data-s="1">1×</button><button data-s="2">2×</button>
+    <button data-s="4">4×</button><button data-s="8">8×</button><button data-s="20">20×</button>
+    <button data-s="max">max</button>
+  </div>
+  <div class="row">ants <input id="in-ants" type="number" min="0" max="400" step="1">
+    <span class="stat">carrying <b id="h-carry">0</b>/<span id="h-total">0</span></span>
+  </div>
+  <div class="row">slits <span class="dot" id="d1"></span><span class="dot" id="d2"></span>
+    <span class="stat" id="h-state">working…</span>
+  </div>
+  <div class="row">
+    <button id="t-scent" class="on">scent</button>
+    <button id="t-intent" class="on">intents</button>
+    <button id="t-force">forces</button>
+    <button id="t-snd" class="on">sound</button>
+  </div>
+</div>
+<div id="filmbar">film · seed <span id="f-seed"></span> · <span id="f-time">0:00</span> · slits <span id="f-dots">○○</span></div>
+<div id="hint">click ant = remove · click floor = add ant · drag ant = move · space = pause · R = new seed</div>
+<div id="hover"></div>
+<script type="module" src="./main.js"></script>
+</body>
+</html>

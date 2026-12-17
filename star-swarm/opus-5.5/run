@@ -1,0 +1,5 @@
+#!/usr/bin/env bash
+# Serves Swarmlight: ./run --port 8080
+cd "$(dirname "$0")"
+[ -d dist ] || ./build
+exec node server.mjs "$@"

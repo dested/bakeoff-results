@@ -1,0 +1,37 @@
+@font-face { font-family: "Jost"; src: url("fonts/jost-latin.woff2") format("woff2"); font-weight: 100 900; font-display: swap; }
+:root { --ink: #04060d; --fg: #e6ecff; --dim: rgba(200, 212, 235, 0.62); --tide: #54dcff; }
+* { box-sizing: border-box; }
+html, body { margin: 0; height: 100%; background: var(--ink); color: var(--fg); overflow: hidden; font-family: "Jost", "Avenir Next", "Segoe UI", system-ui, sans-serif; -webkit-font-smoothing: antialiased; user-select: none; -webkit-user-select: none; touch-action: none; }
+canvas { position: fixed; inset: 0; width: 100%; height: 100%; display: block; }
+#ui { touch-action: none; }
+.hidden { display: none !important; }
+#menu { position: fixed; inset: 0; overflow-y: auto; display: flex; align-items: safe center; justify-content: flex-start; padding-left: 7vw; background: linear-gradient(90deg, rgba(4,6,13,0.86) 0%, rgba(4,6,13,0.55) 38%, rgba(4,6,13,0) 70%); }
+.panel { width: min(470px, 88vw); }
+h1 { font-weight: 200; font-size: 58px; letter-spacing: 0.32em; margin: 0 0 4px; text-transform: uppercase; }
+.tag { margin: 0 0 34px; color: var(--dim); letter-spacing: 0.12em; font-weight: 300; }
+#opts label { display: block; font-size: 11px; letter-spacing: 0.22em; text-transform: uppercase; color: var(--dim); margin: 16px 0 7px; }
+.seg { display: flex; flex-wrap: wrap; gap: 6px; }
+.seg button, #playbtn, #end button { font: inherit; color: var(--fg); background: rgba(255,255,255,0.04); border: 1px solid rgba(255,255,255,0.12); border-radius: 999px; padding: 6px 13px; cursor: pointer; font-size: 14px; font-weight: 300; transition: all .15s; }
+.seg button:hover { border-color: rgba(255,255,255,0.35); }
+.seg button.on { background: rgba(84,220,255,0.16); border-color: var(--tide); color: #fff; }
+.idea { color: var(--dim); font-size: 14px; line-height: 1.45; min-height: 42px; margin: 12px 0 0; font-weight: 300; }
+.idea a { color: var(--tide); margin-left: 6px; }
+#playbtn { margin-top: 24px; padding: 11px 46px; font-size: 18px; letter-spacing: 0.25em; text-transform: uppercase; border-color: var(--tide); background: rgba(84,220,255,0.12); }
+#playbtn:hover, #end button:hover { background: rgba(84,220,255,0.28); }
+.how { margin-top: 30px; font-size: 13.5px; line-height: 1.5; color: var(--dim); font-weight: 300; }
+.how p { margin: 0 0 6px; }
+.how b { color: var(--fg); font-weight: 400; }
+.how .dim { opacity: 0.75; }
+#hudbtns { position: fixed; top: 10px; left: 12px; display: flex; gap: 6px; }
+#hudbtns button { width: 36px; height: 36px; border-radius: 50%; border: 1px solid rgba(255,255,255,0.12); background: rgba(255,255,255,0.03); color: var(--dim); font-size: 14px; cursor: pointer; }
+#hudbtns button:hover { color: #fff; border-color: rgba(255,255,255,0.3); }
+#hudbtns button.off { opacity: 0.35; }
+#end { position: fixed; left: 50%; bottom: 12vh; transform: translateX(-50%); text-align: center; }
+.end-title { font-weight: 200; letter-spacing: 0.3em; text-transform: uppercase; color: var(--dim); margin-bottom: 14px; }
+#end .row { display: flex; gap: 10px; justify-content: center; }
+#end button { padding: 10px 26px; letter-spacing: 0.12em; }
+#nogl { position: fixed; inset: 0; display: none; align-items: center; justify-content: center; color: var(--dim); }
+body.film #ui { pointer-events: none; }
+@media (max-height: 560px) { h1 { font-size: 34px; } .tag { margin-bottom: 14px; } #opts label { margin: 8px 0 5px; } #playbtn { margin-top: 14px; } .how { display: none; } .panel { padding: 12px 0; } }
+@media (max-width: 700px) { #menu { padding: 0 6vw; align-items: flex-end; padding-bottom: 6vh; background: linear-gradient(0deg, rgba(4,6,13,0.9) 0%, rgba(4,6,13,0.6) 60%, rgba(4,6,13,0) 100%); } h1 { font-size: 38px; } .how { display: none; } }
+.lvl { color: var(--dim); font-size: 13px; margin: 8px 0 0; font-weight: 300; min-height: 19px; }

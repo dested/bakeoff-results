@@ -71,9 +71,11 @@ Pour millions of drops of water into a maze and let them find the way
 
 | Model | Checks passed | Cost | Time | Code |
 | --- | --- | --- | --- | --- |
+| DeepSeek V4.1 Flash | 4 of 4 | $0.39 | 1 h 17 min | [deepseek-v4.1-flash](water-maze/deepseek-v4.1-flash) |
 | Fable 5.2, xhigh | 4 of 4 | $32.50 | 1 h 26 min | [fable-5.2](water-maze/fable-5.2) |
 | Gemini 4 Neon, xhigh | 4 of 4 | $8.50 | 41 min | [neon-4-v1-1](water-maze/neon-4-v1-1) |
 | GPT-6.3 Astra, xhigh | 4 of 4 | $11.36 | 39 min | [astra-6.3](water-maze/astra-6.3) |
+| Hy4 | 4 of 4 | $0.65 | 2 h 28 min | [hy4](water-maze/hy4) |
 | MiMo V2.6 Pro | 4 of 4 | $0.22 | 38 min | [mimo-v2.6-pro](water-maze/mimo-v2.6-pro) |
 | MiniMax M3.1 Flash | 4 of 4 | $0.39 | 49 min | [minimax-m3.1-flash](water-maze/minimax-m3.1-flash) |
 | Mistral Large 4 | 4 of 4 | $1.60 | 1 h 34 min | [mistral-large-4](water-maze/mistral-large-4) |
@@ -154,6 +156,7 @@ Take the stars with thousands of little ships and a single order
 | --- | --- | --- | --- | --- |
 | Gemini 4 Neon, xhigh | 4 of 4 | $10.30 | 1 h 8 min | [neon-4](star-swarm/neon-4) |
 | GPT-6.3 Astra, xhigh | 4 of 4 | $7.38 | 31 min | [astra-6.3](star-swarm/astra-6.3) |
+| Opus 5.5, xhigh | 4 of 4 | $31.34 | 1 h 30 min | [opus-5.5](star-swarm/opus-5.5) |
 | Qwen4 35B | 4 of 4 | $0.11 | 49 min | [qwen4-35b](star-swarm/qwen4-35b) |
 
 ### Tower defense

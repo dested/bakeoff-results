@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no">
+<title>Swarmlight</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='16' r='6' fill='%2354dcff'/%3E%3Ccircle cx='16' cy='16' r='12' fill='none' stroke='%2354dcff' stroke-opacity='.4' stroke-dasharray='2 3'/%3E%3C/svg%3E">
+<link rel="preload" href="fonts/jost-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<canvas id="gl"></canvas>
+<canvas id="ui"></canvas>
+<div id="hudbtns" class="hidden">
+  <button id="menubtn" title="Menu (Esc)">≡</button>
+  <button id="pausebtn" title="Pause (Space)">❚❚</button>
+  <button id="soundbtn" title="Sound">♪</button>
+</div>
+<div id="menu">
+  <div class="panel">
+    <h1>Swarmlight</h1>
+    <p class="tag">stars, and the swarms that take them</p>
+    <div id="opts"></div>
+    <button id="playbtn">Play</button>
+    <div class="how">
+      <p><b>Drag</b> from a star of yours to any star to send a swarm. Units that meet cancel one for one.</p>
+      <p><b>Sweep</b> through several of your stars on the way to send from all of them. Or tap a star, then tap where to go.</p>
+      <p><b>Drag a star out and back onto itself</b> (or tap it twice) to pour units into it: it grows a level and makes more.</p>
+      <p><b>How many</b> go is set on the bar at the right — drag it, scroll, or press 1–0.</p>
+      <p class="dim">Empty stars must be cleared, then claimed. Owned stars must be emptied, then broken. Space pauses.</p>
+    </div>
+  </div>
+</div>
+<div id="end" class="hidden">
+  <div class="end-title"></div>
+  <div class="row"><button id="again">Play again</button><button id="tomenu">Menu</button></div>
+</div>
+<div id="nogl"><p>Swarmlight needs WebGL2.</p></div>
+<script type="module" src="js/main.js"></script>
+</body>
+</html>

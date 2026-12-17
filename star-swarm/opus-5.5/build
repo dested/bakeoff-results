@@ -1,0 +1,11 @@
+#!/usr/bin/env bash
+# Builds Swarmlight into dist/. No dependencies beyond Node.
+set -euo pipefail
+cd "$(dirname "$0")"
+command -v node >/dev/null || { echo "node is required"; exit 1; }
+rm -rf dist
+mkdir -p dist
+cp -r web/* dist/
+# quick self-test: one headless match must finish
+node -e "import('./dist/js/game.js').then(m=>{const r=m.play(1,['hard','random']);console.log('self-test match:',JSON.stringify(r));if(r.winner<0)process.exit(1)})"
+echo "built into dist/"

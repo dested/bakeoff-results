@@ -1,0 +1,282 @@
+{
+"file": "cheese people.csv",
+"what": "8 rows, no headings",
+"rows": 8,
+"waiting": [
+{
+"line": 4,
+"fields": [
+"email"
+],
+"fix": {
+"email": "stanley.voss@post.example"
+},
+"n": 1
+}
+],
+"records": [
+{
+"line": 1,
+"rec": {
+"name": "Sylvia St. Pierre",
+"email": "sylvia.stpierre45@orrinnet.example",
+"phone": "5559070071",
+"street": null,
+"city": "Cutter's Bend",
+"postcode": "04188",
+"since": "2019-04-23",
+"owesCents": null,
+"mayEmail": null,
+"extra": {}
+},
+"waits": null
+},
+{
+"line": 2,
+"rec": {
+"name": "Quentin Bodine",
+"email": "quentin.bodine@shoreline.example",
+"phone": "5557110206",
+"street": null,
+"city": "Harrow Landing",
+"postcode": "04163",
+"since": "2013-04-30",
+"owesCents": null,
+"mayEmail": null,
+"extra": {}
+},
+"waits": null
+},
+{
+"line": 3,
+"rec": {
+"name": "José Underhill",
+"email": "jose_underhill@lakemail.example",
+"phone": "5555355202",
+"street": null,
+"city": "Harrow Landing",
+"postcode": "04163",
+"since": "2010-07-09",
+"owesCents": null,
+"mayEmail": null,
+"extra": {}
+},
+"waits": null
+},
+{
+"line": 4,
+"rec": {
+"name": "Stanley Voss",
+"email": "stanley.voss@post.example",
+"phone": "5556000890",
+"street": null,
+"city": "Little Sedge",
+"postcode": "04033",
+"since": "2019-09-02",
+"owesCents": null,
+"mayEmail": null,
+"extra": {}
+},
+"waits": {
+"line": 4,
+"fields": [
+"email"
+],
+"fix": {
+"email": "stanley.voss@post.example"
+},
+"n": 1
+}
+},
+{
+"line": 5,
+"rec": {
+"name": "Steve Ellery",
+"email": "steveellery@orrinnet.example",
+"phone": null,
+"street": null,
+"city": "Harrow Landing",
+"postcode": "04163",
+"since": "2010-04-23",
+"owesCents": null,
+"mayEmail": null,
+"extra": {}
+},
+"waits": null
+},
+{
+"line": 6,
+"rec": {
+"name": "Isabel Duarte",
+"email": null,
+"phone": "5554829419",
+"street": null,
+"city": "Marl Bay",
+"postcode": "04219",
+"since": "2023-03-28",
+"owesCents": null,
+"mayEmail": null,
+"extra": {}
+},
+"waits": null
+},
+{
+"line": 7,
+"rec": {
+"name": "Odessa Pemberton",
+"email": "odessapemberton15@post.example",
+"phone": "5556848626",
+"street": null,
+"city": "Birchmere",
+"postcode": "04107",
+"since": "2023-01-10",
+"owesCents": null,
+"mayEmail": null,
+"extra": {}
+},
+"waits": null
+},
+{
+"line": 8,
+"rec": {
+"name": "Rita Cardenas",
+"email": "ritacardenas74@shoreline.example",
+"phone": "5552882062",
+"street": null,
+"city": "Birchmere",
+"postcode": "04107",
+"since": "2011-01-19",
+"owesCents": null,
+"mayEmail": null,
+"extra": {}
+},
+"waits": null
+}
+],
+"columns": [
+[
+"Column 1",
+[
+"name"
+]
+],
+[
+"Column 2",
+[
+"phone"
+]
+],
+[
+"Column 3",
+[
+"email"
+]
+],
+[
+"Column 4",
+[
+"city"
+]
+],
+[
+"Column 5",
+[
+"postcode"
+]
+],
+[
+"Column 6",
+[
+"since"
+]
+]
+],
+"headless": true,
+"id": "g05",
+"customers": [
+{
+"name": "Sylvia St. Pierre",
+"email": "sylvia.stpierre45@orrinnet.example",
+"phone": "5559070071",
+"street": null,
+"city": "Cutter's Bend",
+"postcode": "04188",
+"since": "2019-04-23",
+"owesCents": null,
+"mayEmail": null,
+"extra": {}
+},
+{
+"name": "Quentin Bodine",
+"email": "quentin.bodine@shoreline.example",
+"phone": "5557110206",
+"street": null,
+"city": "Harrow Landing",
+"postcode": "04163",
+"since": "2013-04-30",
+"owesCents": null,
+"mayEmail": null,
+"extra": {}
+},
+{
+"name": "José Underhill",
+"email": "jose_underhill@lakemail.example",
+"phone": "5555355202",
+"street": null,
+"city": "Harrow Landing",
+"postcode": "04163",
+"since": "2010-07-09",
+"owesCents": null,
+"mayEmail": null,
+"extra": {}
+},
+{
+"name": "Steve Ellery",
+"email": "steveellery@orrinnet.example",
+"phone": null,
+"street": null,
+"city": "Harrow Landing",
+"postcode": "04163",
+"since": "2010-04-23",
+"owesCents": null,
+"mayEmail": null,
+"extra": {}
+},
+{
+"name": "Isabel Duarte",
+"email": null,
+"phone": "5554829419",
+"street": null,
+"city": "Marl Bay",
+"postcode": "04219",
+"since": "2023-03-28",
+"owesCents": null,
+"mayEmail": null,
+"extra": {}
+},
+{
+"name": "Odessa Pemberton",
+"email": "odessapemberton15@post.example",
+"phone": "5556848626",
+"street": null,
+"city": "Birchmere",
+"postcode": "04107",
+"since": "2023-01-10",
+"owesCents": null,
+"mayEmail": null,
+"extra": {}
+},
+{
+"name": "Rita Cardenas",
+"email": "ritacardenas74@shoreline.example",
+"phone": "5552882062",
+"street": null,
+"city": "Birchmere",
+"postcode": "04107",
+"since": "2011-01-19",
+"owesCents": null,
+"mayEmail": null,
+"extra": {}
+}
+]
+}

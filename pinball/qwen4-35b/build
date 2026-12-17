@@ -1,0 +1,10 @@
+#!/usr/bin/env bash
+# Build everything from a clean checkout. Requires internet for npm.
+set -euo pipefail
+cd "$(dirname "$0")"
+
+if [ ! -d node_modules ]; then
+  npm install --no-audit --no-fund
+fi
+npm run build
+echo "build complete: dist/"

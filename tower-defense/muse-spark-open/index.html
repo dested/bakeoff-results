@@ -1,0 +1,736 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>VENT — Abyssal Defense</title>
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+html,body{height:100%;overflow:hidden;background:#06111a;color:#cde8f0;font-family:'Segoe UI',system-ui,sans-serif}
+#wrap{display:flex;flex-direction:column;height:100vh}
+#topbar{height:44px;background:#0a1e2e;display:flex;align-items:center;gap:14px;padding:0 14px;border-bottom:2px solid #12344d;flex-shrink:0}
+#topbar b{color:#7de8ff;letter-spacing:2px;font-size:15px}
+.pill{background:#0f2d44;border:1px solid #1a4a6a;border-radius:20px;padding:4px 12px;font-size:13px;display:flex;gap:6px;align-items:center}
+.pill em{font-style:normal;color:#7de8ff;font-weight:700}
+#main{flex:1;display:flex;min-height:0}
+#left{width:210px;background:#081824;border-right:2px solid #12344d;padding:10px;display:flex;flex-direction:column;gap:8px;overflow-y:auto;flex-shrink:0}
+#left h3{font-size:11px;letter-spacing:2px;color:#4ea8c7;text-transform:uppercase}
+.tcard{background:#0e2638;border:1px solid #1a4a6a;border-radius:10px;padding:8px;cursor:pointer;transition:.15s;display:flex;gap:8px;align-items:center}
+.tcard:hover{border-color:#3ec0ff;transform:translateX(2px)}
+.tcard.sel{border-color:#7de8ff;background:#143a54;box-shadow:0 0 10px #1a7a9a55}
+.tcard b{font-size:13px;display:block}
+.tcard span{font-size:11px;color:#8ab8cc}
+.tcard i{width:34px;height:34px;border-radius:8px;display:grid;place-items:center;font-size:18px;flex-shrink:0}
+.cost{margin-left:auto;background:#0a1e2e;border-radius:20px;padding:2px 7px;font-size:11px;color:#ffd66b;border:1px solid #3a3010}
+.shop-afford{opacity:1}.shop-broke{opacity:.45;pointer-events:none}
+#center{flex:1;display:flex;flex-direction:column;min-width:0;background:radial-gradient(ellipse at 50% 20%, #0d2a42 0%, #06111a 70%)}
+#canvasWrap{flex:1;display:flex;align-items:center;justify-content:center;position:relative;overflow:hidden}
+canvas{border-radius:12px;box-shadow:0 10px 40px #000a;display:block}
+#overlay{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;background:#06111acc;z-index:5;text-align:center}
+#overlay h1{font-size:42px;letter-spacing:6px;color:#7de8ff;text-shadow:0 0 20px #1ab4ff}
+#overlay p{color:#8ab8cc;margin:10px 0 18px;max-width:520px;line-height:1.5}
+.btn{background:linear-gradient(#2ab4ff,#1470a8);color:#fff;border:none;border-radius:8px;padding:10px 22px;font-weight:700;letter-spacing:1px;cursor:pointer;font-size:14px}
+.btn:hover{filter:brightness(1.15)}
+.btn2{background:#0e2638;border:1px solid #1a4a6a;color:#7de8ff;border-radius:8px;padding:8px 14px;cursor:pointer}
+#right{width:240px;background:#081824;border-left:2px solid #12344d;padding:10px;display:flex;flex-direction:column;gap:10px;overflow-y:auto;flex-shrink:0}
+#right h3{font-size:11px;letter-spacing:2px;color:#4ea8c7}
+.statrow{display:flex;justify-content:space-between;font-size:12px;padding:3px 0;border-bottom:1px solid #12344d44}
+.statrow b{color:#7de8ff}
+.detail{background:#0e2638;border:1px solid #1a4a6a;border-radius:10px;padding:10px}
+.detail h4{font-size:13px;color:#ffd66b}
+.detail p{font-size:11px;color:#8ab8cc;margin:4px 0;line-height:1.4}
+.upbtn{width:100%;margin-top:6px;background:#12344d;border:1px solid #1a5a84;color:#7de8ff;border-radius:7px;padding:6px;font-size:12px;cursor:pointer}
+.upbtn:disabled{opacity:.4;cursor:default}
+.upbtn:hover:not(:disabled){background:#164a6e}
+.rangeRing{position:absolute;border:1.5px dashed #7de8ff66;border-radius:50%;pointer-events:none;transform:translate(-50%,-50%)}
+#bottombar{height:36px;background:#0a1e2e;border-top:2px solid #12344d;display:flex;align-items:center;gap:8px;padding:0 10px;flex-shrink:0}
+#waveBar{flex:1;height:10px;background:#0e2a40;border-radius:20px;overflow:hidden;position:relative}
+#waveFill{height:100%;background:linear-gradient(90deg,#1ab4ff,#7de8ff);width:0%;transition:width .2s}
+.kbd{background:#1a3a52;border:1px solid #2a5a7a;border-bottom-width:2px;border-radius:4px;padding:1px 5px;font-size:11px;color:#8ab8cc}
+.log{font-size:10px;color:#5a8ea8;max-height:70px;overflow-y:auto}
+.toast{position:fixed;left:50%;top:60px;transform:translateX(-50%);background:#0e2638;border:1px solid #1a8ab8;color:#7de8ff;padding:8px 16px;border-radius:20px;font-size:12px;z-index:99;opacity:0;transition:.3s;pointer-events:none}
+.toast.show{opacity:1;top:72px}
+</style>
+</head>
+<body>
+<div id="wrap">
+<div id="topbar">
+  <b>VENT</b><span style="color:#4ea8c7;font-size:12px;letter-spacing:1px">ABYSSAL DEFENSE — Protect the thermal vent</span>
+  <div style="flex:1"></div>
+  <div class="pill">◉ Wave <em id="uiWave">1</em> /30</div>
+  <div class="pill">❤ <em id="uiLives">20</em></div>
+  <div class="pill">◈ <em id="uiGold">120</em></div>
+  <div class="pill">Next: <em id="uiNext" style="font-size:11px"></em></div>
+  <button class="btn2" id="btnPause" title="Space">⏸</button>
+  <button class="btn2" id="btnSpeed">1×</button>
+  <button class="btn2" id="btnNext">▶ Next wave (N)</button>
+</div>
+<div id="main">
+  <div id="left">
+    <h3>— Build — pick then place</h3>
+    <div id="shop"></div>
+    <div style="font-size:10px;color:#5a8ea8;line-height:1.4">Hotkeys 1-6 to pick · R rotate · U upgrade · X sell · Z undo · Space pause<br>
+    Spots glow aqua. Towers show range on select. Hover enemy for stats.</div>
+    <div id="spdCtrl" style="display:flex;gap:6px;margin-top:4px">
+      <button class="btn2" id="btnSpd1" style="flex:1">1×</button>
+      <button class="btn2" id="btnSpd2" style="flex:1">2×</button>
+      <button class="btn2" id="btnSpd3" style="flex:1">4×</button>
+    </div>
+    <div class="log" id="log"></div>
+  </div>
+  <div id="center">
+    <div id="canvasWrap">
+      <canvas id="cv" width="960" height="576"></canvas>
+      <div id="overlay">
+        <h1>VENT</h1>
+        <p>Abyssal defense at 3000m. Six bio-towers, eight horrors, 30 waves.<br>Build on the pale reef plates. Don't let them reach the vent (★).</p>
+        <button class="btn" id="btnStart">DIVE — START</button>
+        <div style="margin-top:10px;display:flex;gap:8px">
+          <button class="btn2" id="btnDemo">Watch autoplay demo</button>
+        </div>
+        <p style="font-size:11px;color:#5a8ea8;margin-top:10px">Balance: spamming one tower dies ~wave 15. Good play wins barely. Pause & plan (Space), Undo (Z).</p>
+      </div>
+    </div>
+    <div id="bottombar">
+      <span style="font-size:11px;color:#4ea8c7;white-space:nowrap">WAVE PROGRESS</span>
+      <div id="waveBar"><div id="waveFill"></div></div>
+      <span id="waveInfo" style="font-size:11px;color:#8ab8cc"></span>
+      <span class="kbd">U</span><span style="font-size:11px;color:#5a8ea8">upgrade</span>
+      <span class="kbd">X</span><span style="font-size:11px">sell</span>
+      <span class="kbd">Z</span><span style="font-size:11px">undo</span>
+    </div>
+  </div>
+  <div id="right">
+    <h3>— Selection —</h3>
+    <div id="selPanel" class="detail" style="display:none"></div>
+    <div id="noSel" style="font-size:12px;color:#5a8ea8">Select a tower to upgrade or sell. While paused, Z undoes the last build/upgrade/sell.</div>
+    <h3>— Threat —</h3>
+    <div id="threat" style="font-size:11px;color:#8ab8cc;line-height:1.5">No enemies yet.</div>
+    <h3>— Wave forecast —</h3>
+    <div id="forecast" style="display:flex;flex-direction:column;gap:4px"></div>
+  </div>
+</div>
+</div>
+<div class="toast" id="toast"></div>
+<script>
+// ====== THEME DATA ======
+const TOWER_DEFS=[
+  {id:'anemone', name:'Anemone', cost:35, color:'#ff6b8a', icon:'🌸', desc:'Rapid lashes. Cheap & fast.', dmg:11, range:2.1, rate:0.28, proj:'sting', bonus:'+range on kill'},
+  {id:'mantis',  name:'Mantis',  cost:75, color:'#ffd23e', icon:'🦐', desc:'Sniper. Ignores armor.', dmg:85, range:4.2, rate:1.25, proj:'spear', bonus:'crit vs wounded'},
+  {id:'puffer',  name:'Puffer',  cost:90, color:'#7de8ff', icon:'🐡', desc:'Blast AoE. Shreds swarms.', dmg:38, range:1.9, rate:1.0, aoe:1.5, proj:'blast'},
+  {id:'kelp',    name:'Kelp',    cost:65, color:'#6bffb8', icon:'🌿', desc:'Entangle slow. Sets up kills.', dmg:12, range:2.4, rate:0.75, slow:0.45, dur:1.8, proj:'vine'},
+  {id:'angler',  name:'Angler',  cost:105,color:'#b88cff', icon:'💡', desc:'Chain lightning. Melts groups.', dmg:30, range:2.7, rate:0.85, chain:3, proj:'bolt'},
+  {id:'urchin',  name:'Urchin',  cost:55, color:'#ff8c3a', icon:'🔱', desc:'Poison DoT. Kills tanks.', dmg:8, range:1.9, rate:0.38, dot:3.5, dotDmg:9, proj:'spine'},
+];
+const UPG={
+  anemone:[
+    {name:'Nematocysts',cost:30,desc:'+60% dmg, +poison 2/s×2s',apply(t){t.dmg*=1.6;t.dotDmg=2;t.dotDur=2}},
+    {name:'Colony',cost:45,desc:'Fires 2 stings, +0.6 range',apply(t){t.multishot=2;t.range+=0.6}},
+  ],
+  mantis:[
+    {name:'Rail Spear',cost:50,desc:'+80% dmg, pierces 2 targets',apply(t){t.dmg*=1.8;t.pierce=2}},
+    {name:'Perch',cost:50,desc:'+1.5 range, reveals stealth',apply(t){t.range+=1.5;t.reveal=1;t.rate*=0.85}},
+  ],
+  puffer:[
+    {name:'Pressure Bomb',cost:55,desc:'+70% blast radius & dmg',apply(t){t.dmg*=1.5;t.aoe*=1.7}},
+    {name:'Double Gland',cost:55,desc:'Fires twice, -15% dmg each',apply(t){t.multishot=2;t.dmg*=0.85}},
+  ],
+  kelp:[
+    {name:'Abyss Root',cost:40,desc:'Slow 70% + stun 0.6s',apply(t){t.slow=0.7;t.stun=0.6}},
+    {name:'Spore Cloud',cost:40,desc:'Slowed take +40% dmg (aura)',apply(t){t.vuln=0.4;t.buffAura=1.2}},
+  ],
+  angler:[
+    {name:'Storm',cost:65,desc:'Chains 6, +40% dmg',apply(t){t.chain=6;t.dmg*=1.4}},
+    {name:'Overcharge',cost:65,desc:'Stuns chained 0.4s',apply(t){t.chainStun=0.4}},
+  ],
+  urchin:[
+    {name:'Neurotoxin',cost:35,desc:'DoT ×2.2 and slows 30%',apply(t){t.dotDmg*=2.2;t.dotSlow=0.3}},
+    {name:'Quills',cost:35,desc:'AoE DoT cloud on hit',apply(t){t.dotAoE=0.9}},
+  ],
+};
+const ENEMY_DEFS={
+  minnow:{name:'Minnow', hp:28, speed:1.0, reward:4, color:'#8ad0ff', icon:'🐟', armor:0, desc:'Fast fodder'},
+  crab:{name:'Shellcrab', hp:110, speed:0.55, reward:9, color:'#ff9a3a', icon:'🦀', armor:12, desc:'Armored — resists weak hits'},
+  jelly:{name:'Jelly', hp:45, speed:0.7, reward:6, color:'#b88cff', icon:'🪼', split:2, splitHp:18, desc:'Splits into 2 on death'},
+  eel:{name:'Eel', hp:60, speed:1.35, reward:7, color:'#ffec3a', icon:'~', dodge:0.25, desc:'25% dodge vs slow projectiles'},
+  levi:{name:'Leviathan', hp:420, speed:0.4, reward:22, color:'#ff3a4a', icon:'🐋', armor:9, regen:4, desc:'Boss — regenerates'},
+  swarm:{name:'Swarm', hp:14, speed:0.95, reward:2, color:'#6bffb8', icon:'⋆', count:6, desc:'6 tiny at once'},
+  phantom:{name:'Phantom', hp:70, speed:0.85, reward:10, color:'#7a8ea8', icon:'👁', stealth:1, desc:'Invisible unless near tower'},
+  shield:{name:'Bulwark', hp:180, speed:0.6, reward:12, color:'#c0d8ff', icon:'⬢', shield:60, desc:'Shield blocks first damage'},
+  healer:{name:'Siphon', hp:90, speed:0.65, reward:8, color:'#ff6bcf', icon:'✦', heal:6, healR:1.3, desc:'Heals nearby enemies'},
+};
+
+// PATH & SPOTS
+const COLS=16, ROWS=10, TS=60; // tile size for logic: use COLS*60=960
+const PATH=[
+ {x:0,y:4},{x:3,y:4},{x:3,y:1},{x:6,y:1},{x:6,y:7},{x:10,y:7},{x:10,y:3},{x:13,y:3},{x:13,y:5},{x:16,y:5}
+];
+// build spots = reef plates off path
+function genSpots(){
+  // mark path tiles
+  const pathTiles=new Set();
+  for(let i=0;i<PATH.length-1;i++){
+    let a=PATH[i],b=PATH[i+1];
+    if(a.x===b.x){ // vertical
+      let y1=Math.min(a.y,b.y), y2=Math.max(a.y,b.y);
+      for(let y=y1;y<=y2;y++) pathTiles.add(a.x+','+y);
+      // also one tile thick: mark adjacent x
+      // keep 1 tile wide corridor: tiles with that x
+    } else { // horizontal
+      let x1=Math.min(a.x,b.x), x2=Math.max(a.x,b.x);
+      for(let x=x1;x<=x2;x++) pathTiles.add(x+','+a.y);
+    }
+  }
+  // pathTiles currently along centerline; also block the corridor tiles
+  // Actually define corridor tiles as expanded
+  // corridor = path line tiles; we block those + spots nearby
+  const spots=[];
+  for(let y=0;y<ROWS;y++) for(let x=0;x<COLS;x++){
+    if(pathTiles.has(x+','+y)) continue;
+    // also block adjacent to path to leave clear lane (keep 1 tile thick path vis)
+    let near=false;
+    for(let dx=-1;dx<=1;dx++) for(let dy=-1;dy<=1;dy++){
+      // allow spots next to path — towers shoot across — so don't block
+    }
+    // simple distance to path line >0
+    spots.push({x:x+0.5,y:y+0.5, tx:x,ty:y});
+  }
+  // remove some to make map interesting: keep about 28 spots curated
+  const curated=[
+    [1,2],[2,2],[4,2],[5,2],[7,2],[8,2],[11,2],[12,2],
+    [1,5],[2,5],[4,5],[5,6],[7,6],[8,6],[9,6],[11,4],[12,4],
+    [1,7],[2,7],[4,0],[5,0],[7,0],[8,5],[9,2],[11,6],[12,6],[1,0],[2,0]
+  ];
+  return curated.map(([x,y])=>({x:x+0.5,y:y+0.5,tx:x,ty:y}));
+}
+const SPOTS=genSpots();
+
+// RNG
+function mulberry32(a){return function(){let t=a+=0x6D2B79F5;t=Math.imul(t^t>>>15,t|1);t^=t+Math.imul(t^t>>>7,t|61);return ((t^t>>>14)>>>0)/4294967296}}
+
+// WAVES (30)
+function buildWaves(){
+  const waves=[];
+  for(let w=1;w<=30;w++){
+    let spec={wave:w, groups:[]};
+    if(w<=3) spec.groups.push({type:'minnow', count:8+w*3});
+    else if(w<=6) spec.groups.push({type:'minnow', count:12},{type:'crab', count:2+Math.floor(w/2)});
+    else if(w<=10) spec.groups.push({type:'minnow',count:14},{type:'crab',count:4},{type: w%2?'jelly':'eel', count:4});
+    else if(w<=15) spec.groups.push({type:'swarm',count:4},{type:'crab',count:5},{type:'phantom',count:3},{type:'shield',count:2});
+    else if(w<=20) spec.groups.push({type:'levi',count:1},{type:'swarm',count:5},{type:'phantom',count:5},{type:'healer',count:3},{type:'shield',count:4});
+    else if(w<=25) spec.groups.push({type:'levi',count:2},{type:'crab',count:6},{type:'jelly',count:6},{type:'phantom',count:5},{type:'healer',count:3});
+    else spec.groups.push({type:'levi',count:2},{type:'shield',count:4},{type:'phantom',count:6},{type:'healer',count:3},{type:'eel',count:8});
+    // hp scaling
+    spec.hpMult = 1 + (w-1)*0.075 + Math.pow(Math.max(0,w-15),1.2)*0.01;
+    spec.speedMult= 1 + (w-1)*0.015;
+    waves.push(spec);
+  }
+  return waves;
+}
+const WAVES=buildWaves();
+
+// SIMULATION CLASS (deterministic headless & live)
+class Sim{
+  constructor(seed){
+    this.seed=seed; this.rng=mulberry32(seed);
+    this.waves=WAVES;
+    this.spots=SPOTS;
+    this.towers=[]; // {id,x,y, spotIdx, level, upPath}
+    this.enemies=[]; this.projectiles=[]; this.particles=[];
+    this.gold=120; this.lives=20; this.wave=1; this.waveInProgress=false;
+    this.time=0; this.spawnQueue=[]; this.spawnTimer=0; this.leaked=0; this.kills=0;
+    this.enemiesSpawned=0; this.enemiesTotalInWave=0;
+    this.gameOver=false; this.won=false;
+    this.undoStack=[];
+    this.tickRate=1/60;
+  }
+  snapshotUndo(){ this.undoStack.push({gold:this.gold,towers:JSON.parse(JSON.stringify(this.towers)), lives:this.lives}); if(this.undoStack.length>40) this.undoStack.shift();}
+  undo(){ if(!this.undoStack.length) return false; const s=this.undoStack.pop(); this.gold=s.gold; this.towers=s.towers; this.lives=s.lives; return true; }
+  towerDef(id){return TOWER_DEFS.find(t=>t.id===id)}
+  canBuildAt(x,y){
+    return this.spots.some(s=>Math.abs(s.x-x)<0.01&&Math.abs(s.y-y)<0.01) && !this.towers.some(t=>Math.abs(t.x-x)<0.01&&Math.abs(t.y-y)<0.01);
+  }
+  build(id,x,y){
+    const def=this.towerDef(id); if(!def) return false;
+    if(this.gold<def.cost) return false;
+    if(!this.canBuildAt(x,y)) return false;
+    this.snapshotUndo();
+    this.gold-=def.cost;
+    const t={id,x,y,defId:id,dmg:def.dmg,range:def.range,rate:def.rate,slow:def.slow||0,dur:def.dur||0,aoe:def.aoe||0,chain:def.chain||0,dot:def.dot||0,dotDmg:def.dotDmg||0,proj:def.proj,cooldown:0,lvl:0,up:null,multishot:1,pierce:0,reveal:0,stun:0,vuln:0,buffAura:0,dotSlow:0,dotAoE:0};
+    this.towers.push(t); return true;
+  }
+  upgrade(idx){
+    const t=this.towers[idx]; if(!t) return false;
+    if(t.up) return false;
+    const ups=UPG[t.defId]; if(!ups) return false;
+    // pick affordable first? For headless, orders specify tower id but we choose cheapest upgrade that changes behavior.
+    // Here upgrade() applies the first upgrade (index 0) if caller doesn't specify. Live UI picks via buttons.
+    // Allow optional argument upgradeIdx stored on order extra.
+    let ui = t._pendingUpIdx!=null? t._pendingUpIdx : 0;
+    const u=ups[ui];
+    if(this.gold<u.cost) return false;
+    this.snapshotUndo();
+    this.gold-=u.cost; t.up=u.name; t.lvl=1; u.apply(t);
+    return true;
+  }
+  upgradeAt(x,y,choice){
+    const idx=this.towers.findIndex(t=>Math.abs(t.x-x)<0.01&&Math.abs(t.y-y)<0.01); if(idx<0) return false;
+    if(choice!=null) this.towers[idx]._pendingUpIdx=choice;
+    return this.upgrade(idx);
+  }
+  sellAt(x,y){
+    const idx=this.towers.findIndex(t=>Math.abs(t.x-x)<0.01&&Math.abs(t.y-y)<0.01); if(idx<0) return false;
+    this.snapshotUndo();
+    const t=this.towers[idx];
+    const def=this.towerDef(t.defId);
+    const refund=Math.floor(def.cost*0.6 + (t.up? UPG[t.defId].find(u=>u.name===t.up).cost*0.4:0));
+    this.gold+=refund; this.towers.splice(idx,1); return true;
+  }
+  startWave(){
+    if(this.wave>30){ this.won=true; this.gameOver=true; return;}
+    const w=this.waves[this.wave-1];
+    this.spawnQueue=[];
+    for(const g of w.groups){
+      for(let i=0;i<g.count;i++) this.spawnQueue.push(g.type);
+    }
+    // shuffle a bit deterministically
+    for(let i=this.spawnQueue.length-1;i>0;i--){ let j=Math.floor(this.rng()* (i+1)); [this.spawnQueue[i],this.spawnQueue[j]]=[this.spawnQueue[j],this.spawnQueue[i]]}
+    this.enemiesTotalInWave=this.spawnQueue.length;
+    this.enemiesSpawned=0; this.spawnTimer=0; this.waveInProgress=true;
+  }
+  // path helpers
+  posAlong(dist){
+    let rem=dist;
+    for(let i=0;i<PATH.length-1;i++){
+      const a=PATH[i], b=PATH[i+1];
+      const segLen=Math.abs(a.x-b.x)+Math.abs(a.y-b.y);
+      if(rem<=segLen){
+        const t=rem/segLen;
+        return {x:a.x+(b.x-a.x)*t, y:a.y+(b.y-a.y)*t};
+      }
+      rem-=segLen;
+    }
+    return {x:PATH[PATH.length-1].x, y:PATH[PATH.length-1].y};
+  }
+  pathLen(){ let s=0; for(let i=0;i<PATH.length-1;i++) s+=Math.abs(PATH[i].x-PATH[i].x)+Math.abs(PATH[i].x-PATH[i+1].x)+Math.abs(PATH[i].y-PATH[i+1].y); return s;}
+  totalPathLen(){ let s=0; for(let i=0;i<PATH.length-1;i++) s+=Math.abs(PATH[i].x-PATH[i+1].x)+Math.abs(PATH[i].y-PATH[i+1].y); return s; }
+  spawnEnemy(type){
+    const w=this.waves[this.wave-1];
+    const d=ENEMY_DEFS[type];
+    let hp=Math.round(d.hp * w.hpMult);
+    if(type==='swarm'){ // spawn 6 tiny
+      for(let k=0;k<6;k++) this.enemies.push({type, hp:Math.round(hp/3), maxHp:Math.round(hp/3), speed:d.speed*w.speedMult, armor:0, shield:0, stealth:0, dist: -k*0.3, color:d.color, reward:2, slowUntil:0, stunUntil:0, dotUntil:0, dotDmg:0, vuln:0, id:this.rng()});
+      return;
+    }
+    this.enemies.push({type, hp, maxHp:hp, speed:d.speed*w.speedMult, armor:d.armor||0, shield:d.shield||0, stealth:d.stealth||0, dodge:d.dodge||0, regen:d.regen||0, heal:d.heal||0, healR:d.healR||0, split:d.split||0, splitHp:d.splitHp||0, reward:d.reward, dist:0, color:d.color, slowUntil:0, stunUntil:0, dotUntil:0, dotDmg:0, vuln:0, id:this.rng()});
+  }
+  update(dt){
+    if(this.gameOver) return;
+    this.time+=dt;
+    const w=this.waves[this.wave-1];
+    // spawning
+    if(this.waveInProgress && this.spawnQueue.length){
+      this.spawnTimer-=dt;
+      if(this.spawnTimer<=0){ const t=this.spawnQueue.shift(); this.spawnEnemy(t); this.enemiesSpawned++; this.spawnTimer=0.45; if(this.spawnQueue.length===0) {} }
+    }
+    // regen/heal
+    for(const e of this.enemies){
+      if(e.regen) e.hp=Math.min(e.maxHp, e.hp+e.regen*dt* (w.hpMult));
+      if(e.heal){ for(const o of this.enemies){ if(o===e) continue; const dd=Math.abs(o.dist-e.dist); if(dd< (e.healR||1.3)) o.hp=Math.min(o.maxHp, o.hp+e.heal*dt); } }
+      if(e.dotUntil>this.time){ e.hp-=e.dotDmg*dt; }
+      if(e.stunUntil>this.time) continue;
+      let spd=e.speed;
+      if(e.slowUntil>this.time) spd*= (1 - e.slowFactor);
+      e.dist+= spd*dt;
+      if(e.dist>=this.totalPathLen()){ e.leaked=true; }
+    }
+    // handle leaks
+    let leakedNow=0;
+    this.enemies=this.enemies.filter(e=>{
+      if(e.leaked){ this.lives-=1; leakedNow++; return false; }
+      if(e.hp<=0){
+        // split
+        if(e.split){ for(let i=0;i<e.split;i++) this.enemies.push({type:'minnow', hp:e.splitHp, maxHp:e.splitHp, speed:0.9, armor:0, shield:0, stealth:0, dist:e.dist, color:'#b88cff', reward:1, slowUntil:0,stunUntil:0,dotUntil:0,dotDmg:0,vuln:0, id:this.rng()});}
+        this.gold+=e.reward; this.kills++; return false;
+      }
+      return true;
+    });
+    // towers attack
+    for(const t of this.towers){
+      t.cooldown-=dt;
+      if(t.cooldown>0) continue;
+      // find target: furthest along that is in range and visible
+      let best=null, bestDist=-1;
+      for(const e of this.enemies){
+        const pos=this.posAlong(e.dist);
+        const dx=pos.x - t.x, dy=pos.y - t.y;
+        const d=Math.hypot(dx,dy);
+        if(d>t.range) continue;
+        if(e.stealth && d>1.1 && !t.reveal) continue;
+        if(e.dodge && this.rng()<e.dodge*0.5) continue; // partial
+        if(e.dist>bestDist){ bestDist=e.dist; best=e; }
+      }
+      if(!best) continue;
+      t.cooldown=t.rate;
+      const shots=t.multishot||1;
+      for(let s=0;s<shots;s++){
+        this.applyAttack(t,best);
+        if(t.pierce) { // hit next enemies
+          let pierced=0;
+          for(const o of this.enemies){ if(o===best) continue; const p=this.posAlong(o.dist); if(Math.hypot(p.x-t.x,p.y-t.y)<=t.range && pierced<t.pierce){ this.applyAttack({...t, aoe:0, chain:0}, o); pierced++; } }
+        }
+      }
+    }
+    // wave complete?
+    if(this.waveInProgress && this.spawnQueue.length===0 && this.enemies.length===0){
+      this.waveInProgress=false;
+      this.gold+= 20 + Math.floor(this.wave*1.8); // wave bonus
+      this.wave++;
+      if(this.wave>30){ this.won=true; this.gameOver=true; }
+      else {
+        // auto-start next in headless? But orders are wave-gated. In live, player presses Next or auto after delay.
+        // For headless we handle wave stepping externally.
+      }
+    }
+    if(this.lives<=0){ this.lives=0; this.gameOver=true; this.won=false; }
+  }
+  applyAttack(t,e){
+    // vulnerability from kelp aura
+    let vulnBonus=0;
+    for(const a of this.towers){ if(a.vuln){ const p=this.posAlong(e.dist); if(Math.hypot(p.x-a.x,p.y-a.y)<=a.range) vulnBonus=Math.max(vulnBonus,a.vuln);}}
+    let dmg=t.dmg * (1+vulnBonus);
+    // armor
+    if(e.armor) dmg=Math.max(1, dmg - e.armor);
+    if(e.shield){ if(e.shield>=dmg) {e.shield-=dmg; dmg=0;} else {dmg-=e.shield; e.shield=0;}}
+    if(t.aoe){
+      for(const o of this.enemies){ const p=this.posAlong(o.dist), c=this.posAlong(e.dist); if(Math.hypot(p.x-c.x,p.y-c.y)<=t.aoe){ o.hp-=dmg*(o===e?1:0.85); } }
+    } else if(t.chain){
+      // chain lightning
+      let cur=e; let hitSet=new Set([cur]);
+      cur.hp-=dmg;
+      if(t.chainStun) cur.stunUntil=Math.max(cur.stunUntil, this.time+t.chainStun);
+      for(let i=1;i<t.chain;i++){
+        let nxt=null, nd=1e9;
+        for(const o of this.enemies){ if(hitSet.has(o)) continue; const a=this.posAlong(o.dist), b=this.posAlong(cur.dist); const d=Math.hypot(a.x-b.x,a.y-b.y); if(d<2.2 && d<nd){ nd=d; nxt=o; } }
+        if(!nxt) break;
+        nxt.hp-=dmg* Math.pow(0.82,i);
+        if(t.chainStun) nxt.stunUntil=Math.max(nxt.stunUntil, this.time+t.chainStun);
+        hitSet.add(nxt); cur=nxt;
+      }
+    } else {
+      e.hp-=dmg;
+      if(t.slow) { e.slowUntil=this.time+t.dur; e.slowFactor=t.slow; }
+      if(t.stun) e.stunUntil=this.time+t.stun;
+      if(t.dot) { e.dotUntil=this.time+t.dot; e.dotDmg=t.dotDmg; if(t.dotSlow){ e.slowUntil=this.time+t.dot; e.slowFactor=t.dotSlow; } }
+      if(t.dotAoE){ for(const o of this.enemies){ const a=this.posAlong(o.dist), b=this.posAlong(e.dist); if(Math.hypot(a.x-b.x,a.y-b.y)<=t.dotAoE) { o.dotUntil=this.time+2; o.dotDmg=(t.dotDmg||3); } } }
+    }
+  }
+  runToEnd(maxTicks=60*600){
+    // fast sim, auto-start waves when previous cleared
+    if(!this.waveInProgress) this.startWave();
+    let ticks=0;
+    while(!this.gameOver && ticks<maxTicks){
+      if(!this.waveInProgress && !this.gameOver){ this.startWave(); if(this.gameOver) break; }
+      this.update(1/60);
+      ticks++;
+      if(ticks> 30*60*300) break;
+    }
+    return {wave:this.wave, lives:this.lives, won:this.won};
+  }
+}
+
+// ====== EXPOSE HEADLESS API ======
+window.__td={
+  towers: TOWER_DEFS.map(t=>({id:t.id,cost:t.cost})),
+  spots: SPOTS.map(s=>({x:+s.x.toFixed(2),y:+s.y.toFixed(2)})),
+  waves: WAVES.map(w=>({wave:w.wave, hpMult:w.hpMult})),
+  play(seed, orders){
+    const sim=new Sim(seed>>>0);
+    // orders grouped by wave
+    const byWave=new Map();
+    for(const o of (orders||[])){ if(!byWave.has(o.wave)) byWave.set(o.wave,[]); byWave.get(o.wave).push(o); }
+    // execute wave by wave, allowing sim to auto-progress but injecting orders at start of that wave
+    sim.startWave();
+    let ticks=0, maxTicks=60*600;
+    // apply wave 1 orders before sim
+    function applyOrders(w){
+      const lst=byWave.get(w)||[];
+      for(const ord of lst){
+        if(ord.action==='build') sim.build(ord.tower, ord.x, ord.y);
+        else if(ord.action==='upgrade') sim.upgradeAt(ord.x, ord.y, ord.choice!=null?ord.choice:0);
+        else if(ord.action==='sell') sim.sellAt(ord.x, ord.y);
+      }
+    }
+    applyOrders(1);
+    while(!sim.gameOver && ticks<maxTicks){
+      sim.update(1/60); ticks++;
+      // when wave completed and next wave about to start, apply orders for that wave
+      if(!sim.waveInProgress && !sim.gameOver){
+        if(sim.wave<=30) applyOrders(sim.wave);
+        sim.startWave();
+      }
+    }
+    return {wave:sim.wave, lives:sim.lives, won:sim.won && sim.wave>30};
+  }
+};
+
+// ====== LIVE GAME RENDER ======
+const cv=document.getElementById('cv'), ctx=cv.getContext('2d');
+let sim=new Sim(1);
+let selected=null, hoverSpot=null, picked=null;
+let paused=true, speed=1, autoPlay=false;
+let hoverEnemy=null;
+const toastEl=document.getElementById('toast');
+function toast(m){ toastEl.textContent=m; toastEl.classList.add('show'); setTimeout(()=>toastEl.classList.remove('show'),1400); }
+function log(m){ const el=document.getElementById('log'); el.innerHTML='<div>'+m+'</div>'+el.innerHTML; }
+
+// shop
+function buildShop(){
+  const el=document.getElementById('shop'); el.innerHTML='';
+  TOWER_DEFS.forEach((t,i)=>{
+    const d=document.createElement('div'); d.className='tcard'; d.dataset.id=t.id;
+    d.innerHTML=`<i style="background:${t.color}22;border:1px solid ${t.color}66">${t.icon}</i><div><b>${t.name}</b><span>${t.desc}</span></div><span class="cost">◈${t.cost}</span>`;
+    d.onclick=()=>{ picked=t.id; document.querySelectorAll('.tcard').forEach(c=>c.classList.remove('sel')); d.classList.add('sel'); if(paused) toast('Click a glowing plate to build'); };
+    el.appendChild(d);
+  });
+}
+buildShop();
+// hotkeys shop afford update
+function updateShopAfford(){
+  document.querySelectorAll('.tcard').forEach(c=>{
+    const def=TOWER_DEFS.find(t=>t.id===c.dataset.id);
+    c.classList.toggle('shop-broke', sim.gold < def.cost);
+    c.classList.toggle('shop-afford', sim.gold>=def.cost);
+  });
+}
+
+// spots drawing helpers
+function toPx(x,y){ return {x: x*TS, y: y*TS}; }
+function draw(){
+  ctx.clearRect(0,0,cv.width,cv.height);
+  // bg gradient
+  const g=ctx.createLinearGradient(0,0,0,cv.height); g.addColorStop(0,'#0a2438'); g.addColorStop(1,'#06131f'); ctx.fillStyle=g; ctx.fillRect(0,0,cv.width,cv.height);
+  // grid
+  ctx.strokeStyle='#0f3550'; ctx.lineWidth=1;
+  for(let x=0;x<=COLS;x++){ ctx.beginPath(); ctx.moveTo(x*TS,0); ctx.lineTo(x*TS,cv.height); ctx.stroke(); }
+  for(let y=0;y<=ROWS;y++){ ctx.beginPath(); ctx.moveTo(0,y*TS); ctx.lineTo(cv.width,y*TS); ctx.stroke(); }
+  // path
+  ctx.strokeStyle='#123a55'; ctx.lineWidth=48; ctx.lineCap='round'; ctx.lineJoin='round';
+  ctx.beginPath(); PATH.forEach((p,i)=>{ const px=toPx(p.x,p.y); if(i===0) ctx.moveTo(px.x,px.y); else ctx.lineTo(px.x,px.y); }); ctx.stroke();
+  ctx.strokeStyle='#1c5a84'; ctx.lineWidth=44; ctx.beginPath(); PATH.forEach((p,i)=>{ const px=toPx(p.x,p.y); if(i===0) ctx.moveTo(px.x,px.y); else ctx.lineTo(px.x,px.y); }); ctx.stroke();
+  // path center line
+  ctx.strokeStyle='#3ec0ff55'; ctx.setLineDash([12,10]); ctx.lineWidth=2; ctx.beginPath(); PATH.forEach((p,i)=>{ const px=toPx(p.x,p.y); if(i===0) ctx.moveTo(px.x,px.y); else ctx.lineTo(px.x,px.y); }); ctx.stroke(); ctx.setLineDash([]);
+  // vent (exit)
+  const vent=toPx(PATH[PATH.length-1].x, PATH[PATH.length-1].y);
+  ctx.fillStyle='#ffd23e'; ctx.shadowColor='#ff8c3a'; ctx.shadowBlur=18; ctx.beginPath(); ctx.arc(vent.x, vent.y, 18,0,Math.PI*2); ctx.fill(); ctx.shadowBlur=0;
+  ctx.fillStyle='#fff'; ctx.font='14px sans-serif'; ctx.textAlign='center'; ctx.fillText('★',vent.x,vent.y+5);
+  // spots
+  SPOTS.forEach(s=>{
+    const px=toPx(s.x,s.y);
+    const occupied=sim.towers.some(t=>Math.abs(t.x-s.x)<0.01&&Math.abs(t.y-s.y)<0.01);
+    if(occupied) return;
+    const isHover=hoverSpot && hoverSpot.x===s.x && hoverSpot.y===s.y;
+    ctx.fillStyle=isHover?'#1ad8ff44':'#0e3a55aa'; ctx.strokeStyle=isHover?'#7de8ff':'#1a6a8a';
+    ctx.lineWidth= isHover?2:1.2;
+    ctx.beginPath(); ctx.roundRect(px.x-26,px.y-26,52,52,10); ctx.fill(); ctx.stroke();
+    ctx.fillStyle='#7de8ff88'; ctx.font='10px sans-serif'; ctx.textAlign='center'; ctx.fillText('+',px.x,px.y+4);
+  });
+  // enemies
+  for(const e of sim.enemies){
+    const pos=sim.posAlong(e.dist);
+    const px=toPx(pos.x,pos.y);
+    const def=ENEMY_DEFS[e.type]||{color:'#fff',icon:'?'};
+    const stealthHidden=e.stealth && (()=>{ for(const t of sim.towers){ if(Math.hypot(pos.x-t.x,pos.y-t.y)<=1.15) return false; } return true; })();
+    if(stealthHidden){ ctx.fillStyle='#2a3a4a88'; ctx.beginPath(); ctx.arc(px.x,px.y,10,0,Math.PI*2); ctx.fill(); ctx.fillStyle='#5a7088'; ctx.font='10px sans-serif'; ctx.textAlign='center'; ctx.fillText('?',px.x,px.y+4); }
+    else{
+      // shadow
+      ctx.fillStyle='#0006'; ctx.beginPath(); ctx.ellipse(px.x,px.y+10,12,5,0,0,Math.PI*2); ctx.fill();
+      ctx.fillStyle=e.color; ctx.beginPath(); ctx.arc(px.x,px.y, e.type==='levi'?16: e.type==='swarm'?6:10,0,Math.PI*2); ctx.fill();
+      ctx.fillStyle='#fff'; ctx.font=(e.type==='levi'?'13px':'11px')+' sans-serif'; ctx.textAlign='center'; ctx.fillText(def.icon,px.x,px.y+4);
+      // hp bar
+      const w= e.type==='levi'?34:24, h=4;
+      ctx.fillStyle='#000a'; ctx.fillRect(px.x-w/2, px.y-16, w, h);
+      ctx.fillStyle=e.hp/e.maxHp<0.3?'#ff3a4a':'#3eff8a'; ctx.fillRect(px.x-w/2, px.y-16, w*(e.hp/e.maxHp), h);
+      if(e.shield){ ctx.strokeStyle='#7de8ff'; ctx.lineWidth=2; ctx.beginPath(); ctx.arc(px.x,px.y, (e.type==='levi'?18:12),0,Math.PI*2); ctx.stroke();}
+      if(e.slowUntil>sim.time){ ctx.fillStyle='#6bffb8'; ctx.beginPath(); ctx.arc(px.x+10,px.y-10,4,0,Math.PI*2); ctx.fill();}
+    }
+  }
+  // towers
+  for(const t of sim.towers){
+    const px=toPx(t.x,t.y);
+    const def=TOWER_DEFS.find(d=>d.id===t.defId);
+    const sel = selected && selected.x===t.x && selected.y===t.y;
+    if(sel){ ctx.strokeStyle='#7de8ff66'; ctx.setLineDash([6,6]); ctx.lineWidth=1.2; ctx.beginPath(); ctx.arc(px.x,px.y, t.range*TS,0,Math.PI*2); ctx.stroke(); ctx.setLineDash([]);}
+    ctx.fillStyle='#0008'; ctx.beginPath(); ctx.ellipse(px.x,px.y+14,20,6,0,0,Math.PI*2); ctx.fill();
+    ctx.fillStyle=def.color; ctx.strokeStyle='#fff8'; ctx.lineWidth=1.5; ctx.beginPath(); ctx.arc(px.x,px.y,18,0,Math.PI*2); ctx.fill(); ctx.stroke();
+    ctx.font='16px sans-serif'; ctx.textAlign='center'; ctx.fillText(def.icon,px.x,px.y+6);
+    if(t.up){ ctx.fillStyle='#ffd23e'; ctx.font='8px sans-serif'; ctx.fillText('★',px.x+14,px.y-12); }
+    if(t.cooldown<=0){ ctx.strokeStyle='#fff'; ctx.lineWidth=2; ctx.beginPath(); ctx.arc(px.x,px.y,20,0,Math.PI*2); ctx.stroke();}
+  }
+  // hover enemy tooltip
+  if(hoverEnemy){ const pos=sim.posAlong(hoverEnemy.dist); const px=toPx(pos.x,pos.y); ctx.fillStyle='#0e2638ee'; ctx.fillRect(px.x+14,px.y-30,110,26); ctx.strokeStyle='#1a6a8a'; ctx.strokeRect(px.x+14,px.y-30,110,26); ctx.fillStyle='#cde8f0'; ctx.font='11px sans-serif'; ctx.textAlign='left'; ctx.fillText(hoverEnemy.type+' '+Math.ceil(hoverEnemy.hp)+'/'+hoverEnemy.maxHp, px.x+18, px.y-14); }
+  // paused overlay text
+  if(paused && !document.getElementById('overlay').style.display.includes('none')===false){}
+  if(paused){ ctx.fillStyle='#7de8ff'; ctx.font='11px sans-serif'; ctx.textAlign='left'; ctx.fillText('⏸ PAUSED — build now (Z undo)',8,14); }
+}
+function uiRefresh(){
+  document.getElementById('uiWave').textContent=sim.wave;
+  document.getElementById('uiLives').textContent=sim.lives;
+  document.getElementById('uiGold').textContent=sim.gold;
+  document.getElementById('uiNext').textContent= sim.waveInProgress ? 'spawning' : 'ready';
+  document.getElementById('waveFill').style.width= ((Math.min(sim.enemiesSpawned, sim.enemiesTotalInWave)/Math.max(1,sim.enemiesTotalInWave))*100)+'%';
+  document.getElementById('waveInfo').textContent= sim.waveInProgress ? `${sim.enemiesSpawned}/${sim.enemiesTotalInWave} spawned · ${sim.enemies.length} alive` : `Wave ${sim.wave} ready`;
+  const w=sim.waves[sim.wave-1];
+  const fc=document.getElementById('forecast'); fc.innerHTML='';
+  if(w){ w.groups.forEach(g=>{ const d=ENEMY_DEFS[g.type]; const row=document.createElement('div'); row.style.cssText='display:flex;justify-content:space-between;font-size:11px;background:#0e2638;border:1px solid #1a4a6a;border-radius:7px;padding:4px 8px'; row.innerHTML=`<span>${d.icon} ${d.name} ×${g.count}</span><span style="color:#5a8ea8">${g.type==='levi'?'BOSS':''} ${d.desc.slice(0,26)}</span>`; fc.appendChild(row); });}
+  // threat
+  const th=document.getElementById('threat');
+  if(sim.enemies.length) th.textContent= sim.enemies.slice(0,4).map(e=>`${e.type} ${Math.round(e.hp)}hp @${e.dist.toFixed(1)}`).join('  •  ');
+  else th.textContent= sim.waveInProgress ? 'Clearing...' : 'No enemies.';
+  updateShopAfford();
+  // selection
+  if(selected){
+    const t=sim.towers.find(tt=>tt.x===selected.x&&tt.y===selected.y);
+    const panel=document.getElementById('selPanel'), noSel=document.getElementById('noSel');
+    if(t){ panel.style.display='block'; noSel.style.display='none';
+      const def=TOWER_DEFS.find(d=>d.id===t.defId);
+      const ups=UPG[t.defId];
+      panel.innerHTML=`<h4>${def.icon} ${def.name} ${t.up? '★ '+t.up:''}</h4><p>${def.desc}</p>
+        <div class="statrow"><span>Dmg</span><b>${t.dmg.toFixed(1)}</b></div><div class="statrow"><span>Range</span><b>${t.range.toFixed(1)}</b></div><div class="statrow"><span>Rate</span><b>${t.rate.toFixed(2)}s</b></div>
+        ${t.up?'': `<button class="upbtn" id="up0">${ups[0].name} — ◈${ups[0].cost}<br><span style="font-size:10px;color:#8ab8cc">${ups[0].desc}</span></button>
+                    <button class="upbtn" id="up1">${ups[1].name} — ◈${ups[1].cost}<br><span style="font-size:10px;color:#8ab8cc">${ups[1].desc}</span></button>`}
+        <button class="upbtn" id="sellBtn" style="border-color:#6a2a2a;color:#ff8a8a">Sell (X) refund ~${Math.floor(def.cost*0.6)}</button>`;
+      setTimeout(()=>{
+        const a=document.getElementById('up0'); if(a) a.onclick=()=>{ t._pendingUpIdx=0; if(sim.upgradeAt(t.x,t.y,0)) toast('Upgraded!'); uiRefresh(); };
+        const b=document.getElementById('up1'); if(b) b.onclick=()=>{ t._pendingUpIdx=1; if(sim.upgradeAt(t.x,t.y,1)) toast('Upgraded!'); uiRefresh(); };
+        document.getElementById('sellBtn').onclick=()=>{ sim.sellAt(t.x,t.y); selected=null; uiRefresh(); };
+      },0);
+    }
+  } else { document.getElementById('selPanel').style.display='none'; document.getElementById('noSel').style.display='block'; }
+}
+setInterval(()=>{ uiRefresh(); },200);
+
+// mouse
+cv.addEventListener('mousemove', e=>{
+  const r=cv.getBoundingClientRect(), sx=(e.clientX-r.left)/r.width*960, sy=(e.clientY-r.top)/r.height*576;
+  const gx=sx/TS, gy=sy/TS;
+  hoverSpot=null;
+  for(const s of SPOTS){ if(Math.abs(s.x-gx)<0.5 && Math.abs(s.y-gy)<0.5){ hoverSpot=s; break; } }
+  // hover enemy
+  hoverEnemy=null;
+  for(const en of sim.enemies){ const p=sim.posAlong(en.dist), px=toPx(p.x,p.y); if(Math.hypot(px.x-sx,px.y-sy)<14) hoverEnemy=en; }
+});
+cv.addEventListener('click', e=>{
+  const r=cv.getBoundingClientRect(), sx=(e.clientX-r.left)/r.width*960, sy=(e.clientY-r.top)/r.height*576;
+  const gx=sx/TS, gy=sy/TS;
+  // check tower click
+  for(const t of sim.towers){ const px=toPx(t.x,t.y); if(Math.hypot(px.x-sx,px.y-sy)<20){ selected={x:t.x,y:t.y}; uiRefresh(); return; } }
+  if(picked){
+    for(const s of SPOTS){ if(Math.abs(s.x-gx)<0.5 && Math.abs(s.y-gy)<0.5){ if(sim.build(picked,s.x,s.y)){ log(`Built ${picked} @${s.tx},${s.ty}`); audio('build'); } else toast('Cannot build there / not enough gold'); picked=null; document.querySelectorAll('.tcard').forEach(c=>c.classList.remove('sel')); uiRefresh(); return; } }
+    toast('Click a glowing plate');
+  } else {
+    selected=null; uiRefresh();
+  }
+});
+
+// controls
+document.getElementById('btnPause').onclick=()=>{ paused=!paused; document.getElementById('btnPause').textContent=paused?'▶':'⏸'; };
+document.getElementById('btnSpeed').onclick=()=>{ speed = speed===1?2: speed===2?4:1; document.getElementById('btnSpeed').textContent=speed+'×'; };
+document.getElementById('btnSpd1').onclick=()=>{speed=1; document.getElementById('btnSpeed').textContent='1×'};
+document.getElementById('btnSpd2').onclick=()=>{speed=2; document.getElementById('btnSpeed').textContent='2×'};
+document.getElementById('btnSpd3').onclick=()=>{speed=4; document.getElementById('btnSpeed').textContent='4×'};
+document.getElementById('btnNext').onclick=()=>{ if(!sim.waveInProgress && !sim.gameOver){ sim.startWave(); paused=false; document.getElementById('btnPause').textContent='⏸'; }};
+document.getElementById('btnStart').onclick=()=>{ document.getElementById('overlay').style.display='none'; paused=false; sim.startWave(); startAudio(); };
+document.getElementById('btnDemo').onclick=()=>{ document.getElementById('overlay').style.display='none'; loadOrders(winOrders); paused=false; sim.startWave(); startAudio(); autoPlay=true; };
+window.addEventListener('keydown', e=>{
+  if(e.key===' ') {paused=!paused; e.preventDefault();}
+  if(e.key==='n'||e.key==='N'){ if(!sim.waveInProgress) {sim.startWave(); paused=false;}}
+  if(e.key==='z'||e.key==='Z'){ if(sim.undo()) {toast('Undo'); uiRefresh();}}
+  if(e.key==='x'||e.key==='X'){ if(selected) {sim.sellAt(selected.x,selected.y); selected=null; uiRefresh();}}
+  if(e.key==='u'||e.key==='U'){ if(selected){ sim.upgradeAt(selected.x,selected.y,0); uiRefresh();}}
+  if(e.key>='1' && e.key<='6'){ const idx=parseInt(e.key)-1; picked=TOWER_DEFS[idx].id; document.querySelectorAll('.tcard').forEach((c,i)=>c.classList.toggle('sel',i===idx)); }
+  if(e.key==='r'||e.key==='R'){} // placeholder
+});
+
+// game loop
+let last=performance.now();
+function loop(now){
+  requestAnimationFrame(loop);
+  const dt=Math.min(0.05,(now-last)/1000); last=now;
+  if(!paused && !sim.gameOver){
+    for(let i=0;i<speed;i++) sim.update(1/60);
+    if(sim.gameOver){
+      log(sim.won?'Victory! Vent secured.':'Breach! Vent lost.');
+      audio(sim.won?'win':'lose');
+    }
+    // auto next wave after 1.5s
+    if(!sim.waveInProgress && !sim.gameOver && !paused){
+      setTimeout(()=>{ if(!sim.waveInProgress && !sim.gameOver) sim.startWave(); }, 1200);
+    }
+  }
+  draw(); // always draw
+}
+loop(performance.now());
+
+// audio simple beeps
+let actx=null;
+function startAudio(){ if(!actx) actx=new (window.AudioContext||window.webkitAudioContext)(); if(actx.state==='suspended') actx.resume(); }
+function audio(kind){
+  if(!actx) return;
+  const o=actx.createOscillator(), g=actx.createGain(); o.connect(g); g.connect(actx.destination);
+  if(kind==='build'){ o.frequency.value=620; g.gain.value=0.12; o.start(); g.gain.exponentialRampToValueAtTime(0.0001, actx.currentTime+0.15); o.stop(actx.currentTime+0.16); }
+  else if(kind==='win'){ o.frequency.value=880; g.gain.value=0.2; o.start(); o.stop(actx.currentTime+0.6); }
+  else if(kind==='lose'){ o.frequency.value=180; g.gain.value=0.2; o.start(); o.stop(actx.currentTime+0.5); }
+}
+
+// load orders for film/demo
+function loadOrders(orders){
+  sim=new Sim(1);
+  // group by wave
+  const byWave=new Map();
+  for(const o of orders) { if(!byWave.has(o.wave)) byWave.set(o.wave,[]); byWave.get(o.wave).push(o); }
+  // apply wave 1 immediately, hook wave progression
+  for(const o of (byWave.get(1)||[])){ if(o.action==='build') sim.build(o.tower,o.x,o.y); else if(o.action==='upgrade') sim.upgradeAt(o.x,o.y,o.choice||0); }
+  // store for auto applying on wave change
+  sim._byWave=byWave;
+  const origStart=sim.startWave.bind(sim);
+  // monkey patch update to auto-inject orders
+  const origUpdate=sim.update.bind(sim);
+  let lastWave=sim.wave;
+  sim.update=(dt)=>{
+    origUpdate(dt);
+    if(sim.wave!==lastWave && sim._byWave.has(sim.wave)){
+      for(const o of sim._byWave.get(sim.wave)){ if(o.action==='build') sim.build(o.tower,o.x,o.y); else if(o.action==='upgrade') sim.upgradeAt(o.x,o.y,o.choice||0); else if(o.action==='sell') sim.sellAt(o.x,o.y); }
+      lastWave=sim.wave;
+    }
+  };
+}
+
+// win/lazy injected below
+let winOrders=[], lazyOrders=[];
+</script>
+<script id="winData" type="application/json">[]</script>
+<script>
+try{
+  fetch('win.json').then(r=>r.json()).then(j=>{ winOrders=j; document.getElementById('winData').textContent=JSON.stringify(j); }).catch(()=>{});
+  fetch('lazy.json').then(r=>r.json()).then(j=>{ lazyOrders=j; }).catch(()=>{});
+  // film mode
+  const params=new URLSearchParams(location.search);
+  if(params.get('film')==='1'){
+    setTimeout(()=>{
+      if(winOrders.length===0){
+        // wait a bit more
+        fetch('win.json').then(r=>r.json()).then(j=>{
+          document.getElementById('overlay').style.display='none';
+          loadOrders(j); paused=false; startAudio(); sim.startWave();
+        });
+      } else {
+        document.getElementById('overlay').style.display='none';
+        loadOrders(winOrders); paused=false; startAudio(); sim.startWave();
+      }
+    }, 800);
+  }
+}catch(e){}
+</script>
+</body>
+</html>

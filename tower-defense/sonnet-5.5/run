@@ -1,0 +1,4 @@
+#!/usr/bin/env bash
+# Serve the finished game:  ./run --port <n>
+cd "$(dirname "$0")"
+exec node server.js "$@"

@@ -1,0 +1,3442 @@
+{
+"file": "Hundesalon Kundschaft.csv",
+"what": "German, address on two lines in a cell, 59,77-, people twice",
+"rows": 108,
+"waiting": [
+{
+"line": 80,
+"fields": [
+"email"
+],
+"fix": {
+"email": "jorg.baumler@ahlnetz.example"
+},
+"n": 1
+},
+{
+"line": 114,
+"fields": [
+"since"
+],
+"fix": {
+"since": "16.02.2019"
+},
+"n": 1
+},
+{
+"line": 134,
+"fields": [
+"email",
+"phone"
+],
+"fix": {
+"email": "hannelore.kuhl34@ahlnetz.example",
+"phone": "05551041997"
+},
+"n": 1
+}
+],
+"records": [
+{
+"line": 2,
+"rec": {
+"name": "Hauke Lorenzen",
+"email": "hauke.lorenzen@seepost.example",
+"phone": "05559269143",
+"street": "Seestraße 86",
+"city": "Süderbrück",
+"postcode": "22933",
+"since": "2015-08-20",
+"owesCents": 0,
+"mayEmail": false,
+"extra": {
+"Hund": "Mischling"
+}
+},
+"waits": null
+},
+{
+"line": 4,
+"rec": {
+"name": "Frauke Nissen",
+"email": "frauke_nissen@seepost.example",
+"phone": "05553970000",
+"street": "Deichweg 115b",
+"city": "Süderbrück",
+"postcode": "22933",
+"since": "2010-08-06",
+"owesCents": 225144,
+"mayEmail": true,
+"extra": {
+"Hund": "Pudel, groß"
+}
+},
+"waits": null
+},
+{
+"line": 6,
+"rec": {
+"name": "Heike Feddersen",
+"email": "heikefeddersen@seepost.example",
+"phone": "05554896858",
+"street": "Deichweg 144",
+"city": "Süderbrück",
+"postcode": "22933",
+"since": "2009-03-22",
+"owesCents": 0,
+"mayEmail": true,
+"extra": {
+"Hund": "Pudel, groß"
+}
+},
+"waits": null
+},
+{
+"line": 8,
+"rec": {
+"name": "Torben Brodersen",
+"email": "torben.brodersen69@seepost.example",
+"phone": "05552221269",
+"street": "Fährgasse 107",
+"city": "Kleinmöhr",
+"postcode": "24910",
+"since": "2014-03-27",
+"owesCents": 0,
+"mayEmail": false,
+"extra": {
+"Hund": null
+}
+},
+"waits": null
+},
+{
+"line": 10,
+"rec": {
+"name": "Mareike Voß",
+"email": "mareike_voss@ahlnetz.example",
+"phone": "05551355968",
+"street": "Mühlenstraße 131",
+"city": "Süderbrück",
+"postcode": "22933",
+"since": "2010-05-27",
+"owesCents": 0,
+"mayEmail": null,
+"extra": {
+"Hund": "Pudel, groß"
+}
+},
+"waits": null
+},
+{
+"line": 12,
+"rec": {
+"name": "Sören Petersen",
+"email": "soren.petersen@seepost.example",
+"phone": "05551591112",
+"street": "Fährgasse 16",
+"city": "Kleinmöhr",
+"postcode": "24910",
+"since": null,
+"owesCents": -2160,
+"mayEmail": true,
+"extra": {
+"Hund": "Mischling"
+}
+},
+"waits": null
+},
+{
+"line": 14,
+"rec": {
+"name": "Antje Kühl",
+"email": null,
+"phone": "05552324441",
+"street": "Hafenstraße 12",
+"city": "Nieder-Ahl",
+"postcode": "23706",
+"since": "2011-06-23",
+"owesCents": 0,
+"mayEmail": true,
+"extra": {
+"Hund": "Mischling"
+}
+},
+"waits": null
+},
+{
+"line": 16,
+"rec": {
+"name": "Anne Schröder",
+"email": "anneschroder61@ahlnetz.example",
+"phone": "05559678666",
+"street": "Schulstraße 148",
+"city": "Süderbrück",
+"postcode": "22933",
+"since": null,
+"owesCents": 0,
+"mayEmail": true,
+"extra": {
+"Hund": "Pudel, groß"
+}
+},
+"waits": null
+},
+{
+"line": 18,
+"rec": {
+"name": "Björn Voß",
+"email": "bjorn.voss19@seepost.example",
+"phone": "05559903564",
+"street": "Mühlenstraße 18",
+"city": "Süderbrück",
+"postcode": "22933",
+"since": null,
+"owesCents": 0,
+"mayEmail": false,
+"extra": {
+"Hund": null
+}
+},
+"waits": null
+},
+{
+"line": 20,
+"rec": {
+"name": "Wiebke Feddersen",
+"email": "wiebke.feddersen@ahlnetz.example",
+"phone": "05555337862",
+"street": "Hafenstraße 6",
+"city": "Süderbrück",
+"postcode": "22933",
+"since": "2020-11-10",
+"owesCents": 0,
+"mayEmail": true,
+"extra": {
+"Hund": null
+}
+},
+"waits": null
+},
+{
+"line": 22,
+"rec": {
+"name": "Heike Hansen",
+"email": "heikehansen43@ahlnetz.example",
+"phone": null,
+"street": "Seestraße 14",
+"city": "Süderbrück",
+"postcode": "22933",
+"since": "2012-05-26",
+"owesCents": 0,
+"mayEmail": true,
+"extra": {
+"Hund": "Pudel, groß"
+}
+},
+"waits": null
+},
+{
+"line": 24,
+"rec": {
+"name": "Björn Großmann",
+"email": "bjorn_grossmann@seepost.example",
+"phone": "05559249481",
+"street": "Hafenstraße 11",
+"city": "Ahlsee",
+"postcode": "27786",
+"since": "2014-08-06",
+"owesCents": 189521,
+"mayEmail": false,
+"extra": {
+"Hund": null
+}
+},
+"waits": null
+},
+{
+"line": 26,
+"rec": {
+"name": "Torben Thießen",
+"email": "torben.thiessen75@seepost.example",
+"phone": "05553867126",
+"street": "Deichweg 11",
+"city": "Süderbrück",
+"postcode": "22933",
+"since": "2024-02-19",
+"owesCents": 14462,
+"mayEmail": true,
+"extra": {
+"Hund": "Pudel, groß"
+}
+},
+"waits": null
+},
+{
+"line": 28,
+"rec": {
+"name": "Mareike Höft",
+"email": "mareike_hoft@seepost.example",
+"phone": "05559141890",
+"street": "Hafenstraße 104",
+"city": "Süderbrück",
+"postcode": "22933",
+"since": "2023-07-18",
+"owesCents": 0,
+"mayEmail": true,
+"extra": {
+"Hund": "Dackel"
+}
+},
+"waits": null
+},
+{
+"line": 30,
+"rec": {
+"name": "Günter Rössler",
+"email": "gunter_rossler@seepost.example",
+"phone": "05551682633",
+"street": "Wiesengrund 10",
+"city": "Ahlsee",
+"postcode": "27786",
+"since": "2025-02-17",
+"owesCents": 0,
+"mayEmail": true,
+"extra": {
+"Hund": "Pudel, groß"
+}
+},
+"waits": null
+},
+{
+"line": 32,
+"rec": {
+"name": "Hannelore Wörner",
+"email": "hanneloreworner@seepost.example",
+"phone": null,
+"street": "Hafenstraße 103",
+"city": "Nieder-Ahl",
+"postcode": "23706",
+"since": "2011-05-28",
+"owesCents": 0,
+"mayEmail": false,
+"extra": {
+"Hund": "Mischling"
+}
+},
+"waits": null
+},
+{
+"line": 34,
+"rec": {
+"name": "Birte Thießen",
+"email": "birte_thiessen@ahlnetz.example",
+"phone": null,
+"street": "Seestraße 35",
+"city": "Süderbrück",
+"postcode": "22933",
+"since": "2022-10-03",
+"owesCents": 7756,
+"mayEmail": true,
+"extra": {
+"Hund": "Dackel"
+}
+},
+"waits": null
+},
+{
+"line": 36,
+"rec": {
+"name": "Käthe Möller",
+"email": "kathemoller@seepost.example",
+"phone": "05551301428",
+"street": "Schulstraße 67",
+"city": "Süderbrück",
+"postcode": "22933",
+"since": "2009-03-12",
+"owesCents": 0,
+"mayEmail": true,
+"extra": {
+"Hund": "Dackel"
+}
+},
+"waits": null
+},
+{
+"line": 38,
+"rec": {
+"name": "Heike Lorenzen",
+"email": "heikelorenzen28@seepost.example",
+"phone": "05557119760",
+"street": "Hafenstraße 144",
+"city": "Kleinmöhr",
+"postcode": "24910",
+"since": "2012-04-02",
+"owesCents": 0,
+"mayEmail": true,
+"extra": {
+"Hund": "Pudel, groß"
+}
+},
+"waits": null
+},
+{
+"line": 40,
+"rec": {
+"name": "Sören Großmann",
+"email": "soren_grossmann@ahlnetz.example",
+"phone": "05559428375",
+"street": "Lindenallee 51",
+"city": "Ahlsee",
+"postcode": "27786",
+"since": "2018-07-21",
+"owesCents": 10582,
+"mayEmail": true,
+"extra": {
+"Hund": "Dackel"
+}
+},
+"waits": null
+},
+{
+"line": 42,
+"rec": {
+"name": "Käthe Jessen",
+"email": null,
+"phone": "05556840646",
+"street": "Lindenallee 157",
+"city": "Kleinmöhr",
+"postcode": "24910",
+"since": "2024-12-09",
+"owesCents": 0,
+"mayEmail": false,
+"extra": {
+"Hund": null
+}
+},
+"waits": null
+},
+{
+"line": 44,
+"rec": {
+"name": "Antje Höft",
+"email": "antjehoft57@ahlnetz.example",
+"phone": "05557150178",
+"street": "Mühlenstraße 118",
+"city": "Nieder-Ahl",
+"postcode": "23706",
+"since": "2014-12-12",
+"owesCents": 224259,
+"mayEmail": false,
+"extra": {
+"Hund": "Pudel, groß"
+}
+},
+"waits": null
+},
+{
+"line": 46,
+"rec": {
+"name": "Hannelore Schröder",
+"email": "hannelore_schroder@ahlnetz.example",
+"phone": "05558230640",
+"street": "Hafenstraße 16",
+"city": "Nieder-Ahl",
+"postcode": "23706",
+"since": "2019-03-13",
+"owesCents": 4749,
+"mayEmail": false,
+"extra": {
+"Hund": "Mischling"
+}
+},
+"waits": null
+},
+{
+"line": 48,
+"rec": {
+"name": "Heike Nissen",
+"email": "heikenissen@ahlnetz.example",
+"phone": null,
+"street": "Schulstraße 116",
+"city": "Nieder-Ahl",
+"postcode": "23706",
+"since": "2009-02-05",
+"owesCents": 0,
+"mayEmail": null,
+"extra": {
+"Hund": "Dackel"
+}
+},
+"waits": null
+},
+{
+"line": 50,
+"rec": {
+"name": "Hauke Krüger",
+"email": "hauke_kruger@seepost.example",
+"phone": "05555795183",
+"street": "Deichweg 54",
+"city": "Kleinmöhr",
+"postcode": "24910",
+"since": "2025-04-22",
+"owesCents": 0,
+"mayEmail": true,
+"extra": {
+"Hund": "Pudel, groß"
+}
+},
+"waits": null
+},
+{
+"line": 52,
+"rec": {
+"name": "Elke Thießen",
+"email": "elkethiessen@ahlnetz.example",
+"phone": "05556544518",
+"street": "Deichweg 138",
+"city": "Ahlsee",
+"postcode": "27786",
+"since": "2015-04-25",
+"owesCents": 19000,
+"mayEmail": true,
+"extra": {
+"Hund": "Mischling"
+}
+},
+"waits": null
+},
+{
+"line": 54,
+"rec": {
+"name": "Jürgen Hansen",
+"email": "jurgen_hansen@seepost.example",
+"phone": null,
+"street": "Schulstraße 92",
+"city": "Kleinmöhr",
+"postcode": "24910",
+"since": "2010-02-23",
+"owesCents": 0,
+"mayEmail": true,
+"extra": {
+"Hund": "Mischling"
+}
+},
+"waits": null
+},
+{
+"line": 56,
+"rec": {
+"name": "Wiebke Rössler",
+"email": "wiebke.rossler18@ahlnetz.example",
+"phone": "05553395657",
+"street": "Fährgasse 142",
+"city": "Süderbrück",
+"postcode": "22933",
+"since": "2017-12-04",
+"owesCents": 276963,
+"mayEmail": false,
+"extra": {
+"Hund": "Pudel, groß"
+}
+},
+"waits": null
+},
+{
+"line": 58,
+"rec": {
+"name": "Torben Wörner",
+"email": "torben.worner54@seepost.example",
+"phone": "05552932223",
+"street": "Fährgasse 92",
+"city": "Nieder-Ahl",
+"postcode": "23706",
+"since": "2012-04-16",
+"owesCents": 0,
+"mayEmail": true,
+"extra": {
+"Hund": "Dackel"
+}
+},
+"waits": null
+},
+{
+"line": 60,
+"rec": {
+"name": "Frauke Thießen",
+"email": "frauke.thiessen26@ahlnetz.example",
+"phone": "05555373913",
+"street": "Lindenallee 127",
+"city": "Nieder-Ahl",
+"postcode": "23706",
+"since": "2011-06-19",
+"owesCents": 0,
+"mayEmail": false,
+"extra": {
+"Hund": "Mischling"
+}
+},
+"waits": null
+},
+{
+"line": 62,
+"rec": {
+"name": "Mareike Feddersen",
+"email": "mareike_feddersen@ahlnetz.example",
+"phone": "05554697908",
+"street": "Mühlenstraße 46",
+"city": "Süderbrück",
+"postcode": "22933",
+"since": "2022-10-13",
+"owesCents": 0,
+"mayEmail": null,
+"extra": {
+"Hund": "Dackel"
+}
+},
+"waits": null
+},
+{
+"line": 64,
+"rec": {
+"name": "Günter Feddersen",
+"email": "gunter_feddersen@ahlnetz.example",
+"phone": "05551941552",
+"street": "Deichweg 94",
+"city": "Nieder-Ahl",
+"postcode": "23706",
+"since": null,
+"owesCents": 0,
+"mayEmail": true,
+"extra": {
+"Hund": "Pudel, groß"
+}
+},
+"waits": null
+},
+{
+"line": 66,
+"rec": {
+"name": "Günter Brodersen",
+"email": "gunterbrodersen84@ahlnetz.example",
+"phone": "05559010254",
+"street": "Fährgasse 74",
+"city": "Süderbrück",
+"postcode": "22933",
+"since": "2020-10-21",
+"owesCents": 0,
+"mayEmail": false,
+"extra": {
+"Hund": "Mischling"
+}
+},
+"waits": null
+},
+{
+"line": 68,
+"rec": {
+"name": "Jörg Wörner",
+"email": "jorg.worner@ahlnetz.example",
+"phone": "05558275193",
+"street": "Mühlenstraße 59",
+"city": "Nieder-Ahl",
+"postcode": "23706",
+"since": "2013-03-04",
+"owesCents": 0,
+"mayEmail": true,
+"extra": {
+"Hund": "Dackel"
+}
+},
+"waits": null
+},
+{
+"line": 70,
+"rec": {
+"name": "Käthe Nissen",
+"email": "kathe_nissen11@seepost.example",
+"phone": "05556487283",
+"street": "Lindenallee 25",
+"city": "Kleinmöhr",
+"postcode": "24910",
+"since": "2012-11-08",
+"owesCents": 0,
+"mayEmail": true,
+"extra": {
+"Hund": "Dackel"
+}
+},
+"waits": null
+},
+{
+"line": 72,
+"rec": {
+"name": "Silke Höft",
+"email": "silkehoft@ahlnetz.example",
+"phone": "05556706140",
+"street": "Deichweg 13",
+"city": "Kleinmöhr",
+"postcode": "24910",
+"since": "2022-09-10",
+"owesCents": 0,
+"mayEmail": true,
+"extra": {
+"Hund": "Pudel, groß"
+}
+},
+"waits": null
+},
+{
+"line": 74,
+"rec": {
+"name": "Silke Krüger",
+"email": "silke.kruger@ahlnetz.example",
+"phone": "05554122155",
+"street": "Seestraße 66",
+"city": "Nieder-Ahl",
+"postcode": "23706",
+"since": "2023-09-28",
+"owesCents": 18528,
+"mayEmail": null,
+"extra": {
+"Hund": "Pudel, groß"
+}
+},
+"waits": null
+},
+{
+"line": 76,
+"rec": {
+"name": "BJÖRN Voß",
+"email": "BJORN.VOSS19@SEEPOST.EXAMPLE",
+"phone": null,
+"street": "Mühlenstraße 18",
+"city": "Süderbrück",
+"postcode": "22933",
+"since": null,
+"owesCents": 8444,
+"mayEmail": null,
+"extra": {
+"Hund": null
+}
+},
+"waits": null
+},
+{
+"line": 78,
+"rec": {
+"name": "Lüder Voß",
+"email": "luder_voss5@ahlnetz.example",
+"phone": "05552298429",
+"street": "Wiesengrund 76",
+"city": "Nieder-Ahl",
+"postcode": "23706",
+"since": "2022-10-09",
+"owesCents": 8052,
+"mayEmail": true,
+"extra": {
+"Hund": null
+}
+},
+"waits": null
+},
+{
+"line": 80,
+"rec": {
+"name": "Jörg Bäumler",
+"email": "jorg.baumler@ahlnetz.example",
+"phone": "05551281602",
+"street": "Hafenstraße 21",
+"city": "Ahlsee",
+"postcode": "27786",
+"since": "2009-05-08",
+"owesCents": 10191,
+"mayEmail": null,
+"extra": {
+"Hund": "Dackel"
+}
+},
+"waits": {
+"line": 80,
+"fields": [
+"email"
+],
+"fix": {
+"email": "jorg.baumler@ahlnetz.example"
+},
+"n": 1
+}
+},
+{
+"line": 82,
+"rec": {
+"name": "Mareike Hansen",
+"email": "mareikehansen@seepost.example",
+"phone": null,
+"street": "Schulstraße 75",
+"city": "Süderbrück",
+"postcode": "22933",
+"since": "2024-04-18",
+"owesCents": -5080,
+"mayEmail": true,
+"extra": {
+"Hund": "Dackel"
+}
+},
+"waits": null
+},
+{
+"line": 84,
+"rec": {
+"name": "Björn Müller",
+"email": "bjornmuller@seepost.example",
+"phone": "05559057802",
+"street": "Seestraße 112",
+"city": "Ahlsee",
+"postcode": "27786",
+"since": "2021-06-12",
+"owesCents": 0,
+"mayEmail": null,
+"extra": {
+"Hund": "Pudel, groß"
+}
+},
+"waits": null
+},
+{
+"line": 86,
+"rec": {
+"name": "Grete Krüger",
+"email": "grete.kruger@seepost.example",
+"phone": "05553746958",
+"street": "Mühlenstraße 154",
+"city": "Nieder-Ahl",
+"postcode": "23706",
+"since": "2022-08-06",
+"owesCents": 0,
+"mayEmail": false,
+"extra": {
+"Hund": "Dackel"
+}
+},
+"waits": null
+},
+{
+"line": 88,
+"rec": {
+"name": "Anne Lorenzen",
+"email": "annelorenzen@seepost.example",
+"phone": "05552940197",
+"street": "Schulstraße 148",
+"city": "Ahlsee",
+"postcode": "27786",
+"since": "2014-03-02",
+"owesCents": 0,
+"mayEmail": true,
+"extra": {
+"Hund": null
+}
+},
+"waits": null
+},
+{
+"line": 90,
+"rec": {
+"name": "KÄTHE Möller",
+"email": "KATHEMOLLER@SEEPOST.EXAMPLE",
+"phone": null,
+"street": "Schulstraße 67",
+"city": "Süderbrück",
+"postcode": "22933",
+"since": null,
+"owesCents": null,
+"mayEmail": null,
+"extra": {
+"Hund": "Dackel"
+}
+},
+"waits": null
+},
+{
+"line": 92,
+"rec": {
+"name": "Heike Grunwald",
+"email": "heike.grunwald@ahlnetz.example",
+"phone": "05559627375",
+"street": "Mühlenstraße 18",
+"city": "Kleinmöhr",
+"postcode": "24910",
+"since": "2012-11-18",
+"owesCents": 0,
+"mayEmail": true,
+"extra": {
+"Hund": null
+}
+},
+"waits": null
+},
+{
+"line": 94,
+"rec": {
+"name": "Mareike Kühl",
+"email": "mareike.kuhl51@seepost.example",
+"phone": "05553897956",
+"street": "Lindenallee 102",
+"city": "Kleinmöhr",
+"postcode": "24910",
+"since": "2011-07-17",
+"owesCents": 0,
+"mayEmail": false,
+"extra": {
+"Hund": "Dackel"
+}
+},
+"waits": null
+},
+{
+"line": 96,
+"rec": {
+"name": "Heike Wörner",
+"email": "heike_worner52@ahlnetz.example",
+"phone": null,
+"street": "Schulstraße 25",
+"city": "Nieder-Ahl",
+"postcode": "23706",
+"since": "2018-07-05",
+"owesCents": -3343,
+"mayEmail": false,
+"extra": {
+"Hund": "Dackel"
+}
+},
+"waits": null
+},
+{
+"line": 98,
+"rec": {
+"name": "Jörg Rössler",
+"email": "jorg_rossler82@ahlnetz.example",
+"phone": "05556029982",
+"street": "Deichweg 159",
+"city": "Nieder-Ahl",
+"postcode": "23706",
+"since": "2020-05-22",
+"owesCents": 0,
+"mayEmail": true,
+"extra": {
+"Hund": "Dackel"
+}
+},
+"waits": null
+},
+{
+"line": 100,
+"rec": {
+"name": "Grete Hansen",
+"email": "gretehansen@ahlnetz.example",
+"phone": "05556779970",
+"street": "Seestraße 139",
+"city": "Nieder-Ahl",
+"postcode": "23706",
+"since": "2015-12-25",
+"owesCents": 0,
+"mayEmail": true,
+"extra": {
+"Hund": "Dackel"
+}
+},
+"waits": null
+},
+{
+"line": 102,
+"rec": {
+"name": "Käthe Petersen",
+"email": "kathe_petersen@seepost.example",
+"phone": "05553851358",
+"street": "Wiesengrund 135",
+"city": "Nieder-Ahl",
+"postcode": "23706",
+"since": "2014-10-07",
+"owesCents": 0,
+"mayEmail": false,
+"extra": {
+"Hund": "Mischling"
+}
+},
+"waits": null
+},
+{
+"line": 104,
+"rec": {
+"name": "Sören Höft",
+"email": "soren_hoft@ahlnetz.example",
+"phone": null,
+"street": "Schulstraße 113",
+"city": "Süderbrück",
+"postcode": "22933",
+"since": "2016-05-05",
+"owesCents": 0,
+"mayEmail": false,
+"extra": {
+"Hund": null
+}
+},
+"waits": null
+},
+{
+"line": 106,
+"rec": {
+"name": "Torben Möller",
+"email": "torben_moller@ahlnetz.example",
+"phone": "05553928627",
+"street": "Schulstraße 30",
+"city": "Nieder-Ahl",
+"postcode": "23706",
+"since": "2012-06-23",
+"owesCents": 16088,
+"mayEmail": true,
+"extra": {
+"Hund": null
+}
+},
+"waits": null
+},
+{
+"line": 108,
+"rec": {
+"name": "Uwe Wörner",
+"email": "uwe_worner@seepost.example",
+"phone": "05553028598",
+"street": "Schulstraße 143",
+"city": "Ahlsee",
+"postcode": "27786",
+"since": "2025-09-24",
+"owesCents": 0,
+"mayEmail": false,
+"extra": {
+"Hund": null
+}
+},
+"waits": null
+},
+{
+"line": 110,
+"rec": {
+"name": "Käthe Petersen",
+"email": "petersen.895@post.example",
+"phone": "5559248612",
+"street": "710 Wiesengrund",
+"city": "Nieder-Ahl",
+"postcode": "23706",
+"since": "2014-10-07",
+"owesCents": 0,
+"mayEmail": false,
+"extra": {
+"Hund": "Pudel, groß"
+}
+},
+"waits": null
+},
+{
+"line": 112,
+"rec": {
+"name": "Heike Bäumler",
+"email": "heikebaumler@ahlnetz.example",
+"phone": "05552828795",
+"street": "Seestraße 8",
+"city": "Süderbrück",
+"postcode": "22933",
+"since": "2022-06-06",
+"owesCents": 0,
+"mayEmail": false,
+"extra": {
+"Hund": "Pudel, groß"
+}
+},
+"waits": null
+},
+{
+"line": 114,
+"rec": {
+"name": "Hauke Müller",
+"email": "hauke.muller@ahlnetz.example",
+"phone": "05556789300",
+"street": "Seestraße 47",
+"city": "Süderbrück",
+"postcode": "22933",
+"since": "2019-02-16",
+"owesCents": 0,
+"mayEmail": true,
+"extra": {
+"Hund": "Dackel"
+}
+},
+"waits": {
+"line": 114,
+"fields": [
+"since"
+],
+"fix": {
+"since": "16.02.2019"
+},
+"n": 1
+}
+},
+{
+"line": 116,
+"rec": {
+"name": "HEIKE Lorenzen",
+"email": "HEIKELORENZEN28@SEEPOST.EXAMPLE",
+"phone": null,
+"street": "Hafenstraße 144",
+"city": "Kleinmöhr",
+"postcode": "24910",
+"since": null,
+"owesCents": 1691,
+"mayEmail": null,
+"extra": {
+"Hund": null
+}
+},
+"waits": null
+},
+{
+"line": 118,
+"rec": {
+"name": "Ingo Claußen",
+"email": "ingo_claussen@seepost.example",
+"phone": "05555538126",
+"street": "Schulstraße 11",
+"city": "Ahlsee",
+"postcode": "27786",
+"since": "2021-07-27",
+"owesCents": 0,
+"mayEmail": true,
+"extra": {
+"Hund": "Dackel"
+}
+},
+"waits": null
+},
+{
+"line": 120,
+"rec": {
+"name": "Anne Brodersen",
+"email": "anne_brodersen@ahlnetz.example",
+"phone": "05554437814",
+"street": "Wiesengrund 23a",
+"city": "Kleinmöhr",
+"postcode": "24910",
+"since": "2018-01-21",
+"owesCents": 2934,
+"mayEmail": false,
+"extra": {
+"Hund": "Mischling"
+}
+},
+"waits": null
+},
+{
+"line": 122,
+"rec": {
+"name": "Grete Brodersen",
+"email": "gretebrodersen63@ahlnetz.example",
+"phone": "05557780752",
+"street": "Deichweg 13",
+"city": "Süderbrück",
+"postcode": "22933",
+"since": "2021-07-02",
+"owesCents": 0,
+"mayEmail": false,
+"extra": {
+"Hund": "Mischling"
+}
+},
+"waits": null
+},
+{
+"line": 124,
+"rec": {
+"name": "Uwe Müller",
+"email": "uwemuller@ahlnetz.example",
+"phone": "05556696382",
+"street": "Hafenstraße 125",
+"city": "Kleinmöhr",
+"postcode": "24910",
+"since": "2019-10-11",
+"owesCents": 0,
+"mayEmail": true,
+"extra": {
+"Hund": "Mischling"
+}
+},
+"waits": null
+},
+{
+"line": 126,
+"rec": {
+"name": "Elke Möller",
+"email": "elke.moller@ahlnetz.example",
+"phone": null,
+"street": "Hafenstraße 71",
+"city": "Nieder-Ahl",
+"postcode": "23706",
+"since": "2024-04-11",
+"owesCents": 174984,
+"mayEmail": true,
+"extra": {
+"Hund": null
+}
+},
+"waits": null
+},
+{
+"line": 128,
+"rec": {
+"name": "Uwe Petersen",
+"email": "uwe.petersen@seepost.example",
+"phone": "05555798441",
+"street": "Mühlenstraße 11",
+"city": "Süderbrück",
+"postcode": "22933",
+"since": null,
+"owesCents": -3043,
+"mayEmail": false,
+"extra": {
+"Hund": null
+}
+},
+"waits": null
+},
+{
+"line": 130,
+"rec": {
+"name": "Mareike Großmann",
+"email": "mareikegrossmann64@ahlnetz.example",
+"phone": "05557290708",
+"street": "Schulstraße 155",
+"city": "Ahlsee",
+"postcode": "27786",
+"since": "2014-05-25",
+"owesCents": -2466,
+"mayEmail": false,
+"extra": {
+"Hund": null
+}
+},
+"waits": null
+},
+{
+"line": 132,
+"rec": {
+"name": "Hauke Höft",
+"email": "hauke_hoft@seepost.example",
+"phone": "05556924269",
+"street": "Mühlenstraße 147",
+"city": "Kleinmöhr",
+"postcode": "24910",
+"since": "2009-11-29",
+"owesCents": 0,
+"mayEmail": true,
+"extra": {
+"Hund": null
+}
+},
+"waits": null
+},
+{
+"line": 134,
+"rec": {
+"name": "Hannelore Kühl",
+"email": "hannelore.kuhl34@ahlnetz.example",
+"phone": null,
+"street": "Schulstraße 85",
+"city": "Ahlsee",
+"postcode": "27786",
+"since": "2022-10-17",
+"owesCents": 0,
+"mayEmail": true,
+"extra": {
+"Hund": "Dackel"
+}
+},
+"waits": {
+"line": 134,
+"fields": [
+"email",
+"phone"
+],
+"fix": {
+"email": "hannelore.kuhl34@ahlnetz.example",
+"phone": "05551041997"
+},
+"n": 1
+}
+},
+{
+"line": 136,
+"rec": {
+"name": "Silke Grunwald",
+"email": "silke_grunwald42@ahlnetz.example",
+"phone": "05551944385",
+"street": "Deichweg 17",
+"city": "Süderbrück",
+"postcode": "22933",
+"since": "2023-09-22",
+"owesCents": 4735,
+"mayEmail": true,
+"extra": {
+"Hund": "Pudel, groß"
+}
+},
+"waits": null
+},
+{
+"line": 138,
+"rec": {
+"name": "Hannelore Petersen",
+"email": "hannelore_petersen@seepost.example",
+"phone": "05556277243",
+"street": "Schulstraße 28",
+"city": "Süderbrück",
+"postcode": "22933",
+"since": "2015-10-30",
+"owesCents": -455,
+"mayEmail": true,
+"extra": {
+"Hund": null
+}
+},
+"waits": null
+},
+{
+"line": 140,
+"rec": {
+"name": "Jörg Höft",
+"email": "jorg.hoft@seepost.example",
+"phone": "05559026453",
+"street": "Schulstraße 16",
+"city": "Süderbrück",
+"postcode": "22933",
+"since": "2017-11-07",
+"owesCents": 0,
+"mayEmail": true,
+"extra": {
+"Hund": "Mischling"
+}
+},
+"waits": null
+},
+{
+"line": 142,
+"rec": {
+"name": "Günter Claußen",
+"email": "gunter_claussen@seepost.example",
+"phone": "05554449005",
+"street": "Deichweg 146a",
+"city": "Kleinmöhr",
+"postcode": "24910",
+"since": "2024-09-11",
+"owesCents": 0,
+"mayEmail": null,
+"extra": {
+"Hund": "Dackel"
+}
+},
+"waits": null
+},
+{
+"line": 144,
+"rec": {
+"name": "Käthe Wörner",
+"email": "kathe_worner@seepost.example",
+"phone": "05557237187",
+"street": "Seestraße 60",
+"city": "Nieder-Ahl",
+"postcode": "23706",
+"since": "2019-07-20",
+"owesCents": 0,
+"mayEmail": true,
+"extra": {
+"Hund": "Dackel"
+}
+},
+"waits": null
+},
+{
+"line": 146,
+"rec": {
+"name": "Jörg Schröder",
+"email": null,
+"phone": "05557631773",
+"street": "Lindenallee 113",
+"city": "Süderbrück",
+"postcode": "22933",
+"since": "2025-06-29",
+"owesCents": 149396,
+"mayEmail": false,
+"extra": {
+"Hund": "Dackel"
+}
+},
+"waits": null
+},
+{
+"line": 148,
+"rec": {
+"name": "Uwe Möller",
+"email": "uwemoller63@ahlnetz.example",
+"phone": null,
+"street": "Mühlenstraße 106a",
+"city": "Ahlsee",
+"postcode": "27786",
+"since": "2016-03-31",
+"owesCents": 0,
+"mayEmail": true,
+"extra": {
+"Hund": "Dackel"
+}
+},
+"waits": null
+},
+{
+"line": 150,
+"rec": {
+"name": "Käthe Schröder",
+"email": "kathe_schroder@ahlnetz.example",
+"phone": "05554771833",
+"street": "Hafenstraße 139",
+"city": "Kleinmöhr",
+"postcode": "24910",
+"since": "2011-09-24",
+"owesCents": 0,
+"mayEmail": null,
+"extra": {
+"Hund": "Mischling"
+}
+},
+"waits": null
+},
+{
+"line": 152,
+"rec": {
+"name": "Elke Höft",
+"email": null,
+"phone": "05552396250",
+"street": "Seestraße 41",
+"city": "Ahlsee",
+"postcode": "27786",
+"since": "2016-05-04",
+"owesCents": 0,
+"mayEmail": false,
+"extra": {
+"Hund": "Pudel, groß"
+}
+},
+"waits": null
+},
+{
+"line": 154,
+"rec": {
+"name": "Anne Grunwald",
+"email": "anne.grunwald51@seepost.example",
+"phone": "05551177845",
+"street": "Deichweg 144",
+"city": "Kleinmöhr",
+"postcode": "24910",
+"since": "2023-10-28",
+"owesCents": 3539,
+"mayEmail": false,
+"extra": {
+"Hund": "Pudel, groß"
+}
+},
+"waits": null
+},
+{
+"line": 156,
+"rec": {
+"name": "Heike Grunwald",
+"email": "heike.grunwald@ahlnetz.example",
+"phone": "05559627375",
+"street": "Mühlenstraße 18",
+"city": "Kleinmöhr",
+"postcode": "24910",
+"since": "2012-11-18",
+"owesCents": 0,
+"mayEmail": true,
+"extra": {
+"Hund": null
+}
+},
+"waits": null
+},
+{
+"line": 158,
+"rec": {
+"name": "Anne Thießen",
+"email": "anne_thiessen@seepost.example",
+"phone": "05554930205",
+"street": "Seestraße 57",
+"city": "Ahlsee",
+"postcode": "27786",
+"since": "2019-11-10",
+"owesCents": 2597,
+"mayEmail": true,
+"extra": {
+"Hund": "Pudel, groß"
+}
+},
+"waits": null
+},
+{
+"line": 160,
+"rec": {
+"name": "Silke Jessen",
+"email": "silke_jessen7@seepost.example",
+"phone": "05553938947",
+"street": "Fährgasse 75",
+"city": "Ahlsee",
+"postcode": "27786",
+"since": "2016-11-14",
+"owesCents": 0,
+"mayEmail": false,
+"extra": {
+"Hund": "Mischling"
+}
+},
+"waits": null
+},
+{
+"line": 162,
+"rec": {
+"name": "Günter Grunwald",
+"email": "gunter_grunwald24@ahlnetz.example",
+"phone": "05555910188",
+"street": "Deichweg 63",
+"city": "Nieder-Ahl",
+"postcode": "23706",
+"since": "2016-03-05",
+"owesCents": 2888,
+"mayEmail": true,
+"extra": {
+"Hund": "Pudel, groß"
+}
+},
+"waits": null
+},
+{
+"line": 164,
+"rec": {
+"name": "Jörg RÖSSLER",
+"email": "JORG_ROSSLER82@AHLNETZ.EXAMPLE",
+"phone": null,
+"street": "Deichweg 159",
+"city": "Nieder-Ahl",
+"postcode": "23706",
+"since": null,
+"owesCents": 7632,
+"mayEmail": null,
+"extra": {
+"Hund": "Dackel"
+}
+},
+"waits": null
+},
+{
+"line": 166,
+"rec": {
+"name": "Birte Hansen",
+"email": "birte.hansen@ahlnetz.example",
+"phone": "05556241809",
+"street": "Mühlenstraße 126",
+"city": "Ahlsee",
+"postcode": "27786",
+"since": "2022-04-14",
+"owesCents": 115726,
+"mayEmail": true,
+"extra": {
+"Hund": "Mischling"
+}
+},
+"waits": null
+},
+{
+"line": 168,
+"rec": {
+"name": "Birte Nissen",
+"email": "birtenissen@seepost.example",
+"phone": "05555560399",
+"street": "Mühlenstraße 4",
+"city": "Ahlsee",
+"postcode": "27786",
+"since": "2019-12-19",
+"owesCents": 278707,
+"mayEmail": false,
+"extra": {
+"Hund": "Dackel"
+}
+},
+"waits": null
+},
+{
+"line": 170,
+"rec": {
+"name": "Jürgen Brodersen",
+"email": "jurgen.brodersen@seepost.example",
+"phone": null,
+"street": "Deichweg 59",
+"city": "Süderbrück",
+"postcode": "22933",
+"since": "2019-05-13",
+"owesCents": 0,
+"mayEmail": false,
+"extra": {
+"Hund": "Pudel, groß"
+}
+},
+"waits": null
+},
+{
+"line": 172,
+"rec": {
+"name": "Lüder Krüger",
+"email": "luder_kruger@ahlnetz.example",
+"phone": "05552335347",
+"street": "Seestraße 26",
+"city": "Ahlsee",
+"postcode": "27786",
+"since": "2014-05-30",
+"owesCents": 0,
+"mayEmail": false,
+"extra": {
+"Hund": "Dackel"
+}
+},
+"waits": null
+},
+{
+"line": 174,
+"rec": {
+"name": "Jörg Krüger",
+"email": "jorg_kruger@ahlnetz.example",
+"phone": "05556533841",
+"street": "Fährgasse 24",
+"city": "Kleinmöhr",
+"postcode": "24910",
+"since": null,
+"owesCents": 0,
+"mayEmail": false,
+"extra": {
+"Hund": "Pudel, groß"
+}
+},
+"waits": null
+},
+{
+"line": 176,
+"rec": {
+"name": "Silke Nissen",
+"email": "silkenissen@seepost.example",
+"phone": "05557959897",
+"street": "Deichweg 58",
+"city": "Kleinmöhr",
+"postcode": "24910",
+"since": "2022-11-07",
+"owesCents": 15521,
+"mayEmail": false,
+"extra": {
+"Hund": "Pudel, groß"
+}
+},
+"waits": null
+},
+{
+"line": 178,
+"rec": {
+"name": "Lüder Kühl",
+"email": "luder.kuhl68@ahlnetz.example",
+"phone": null,
+"street": "Wiesengrund 118",
+"city": "Kleinmöhr",
+"postcode": "24910",
+"since": "2012-05-16",
+"owesCents": 0,
+"mayEmail": false,
+"extra": {
+"Hund": "Mischling"
+}
+},
+"waits": null
+},
+{
+"line": 180,
+"rec": {
+"name": "UWE Wörner",
+"email": "UWE_WORNER@SEEPOST.EXAMPLE",
+"phone": null,
+"street": "Schulstraße 143",
+"city": "Ahlsee",
+"postcode": "27786",
+"since": null,
+"owesCents": 4375,
+"mayEmail": null,
+"extra": {
+"Hund": null
+}
+},
+"waits": null
+},
+{
+"line": 182,
+"rec": {
+"name": "Hannelore Lorenzen",
+"email": null,
+"phone": "05551652318",
+"street": "Fährgasse 104",
+"city": "Süderbrück",
+"postcode": "22933",
+"since": "2009-05-26",
+"owesCents": 285455,
+"mayEmail": true,
+"extra": {
+"Hund": null
+}
+},
+"waits": null
+},
+{
+"line": 184,
+"rec": {
+"name": "Mareike Schröder",
+"email": "mareike.schroder@seepost.example",
+"phone": "05559790059",
+"street": "Wiesengrund 115",
+"city": "Ahlsee",
+"postcode": "27786",
+"since": "2014-10-05",
+"owesCents": 0,
+"mayEmail": true,
+"extra": {
+"Hund": "Dackel"
+}
+},
+"waits": null
+},
+{
+"line": 186,
+"rec": {
+"name": "Torben Höft",
+"email": "torben_hoft@ahlnetz.example",
+"phone": "05559863311",
+"street": "Deichweg 31",
+"city": "Kleinmöhr",
+"postcode": "24910",
+"since": "2021-07-19",
+"owesCents": 0,
+"mayEmail": false,
+"extra": {
+"Hund": "Pudel, groß"
+}
+},
+"waits": null
+},
+{
+"line": 188,
+"rec": {
+"name": "Björn Feddersen",
+"email": "bjorn.feddersen@seepost.example",
+"phone": "05555386635",
+"street": "Hafenstraße 57",
+"city": "Kleinmöhr",
+"postcode": "24910",
+"since": "2013-03-02",
+"owesCents": 315171,
+"mayEmail": null,
+"extra": {
+"Hund": "Pudel, groß"
+}
+},
+"waits": null
+},
+{
+"line": 190,
+"rec": {
+"name": "Mareike FEDDERSEN",
+"email": "mareike_feddersen@ahlnetz.example",
+"phone": null,
+"street": "Mühlenstraße 46",
+"city": "Süderbrück",
+"postcode": "22933",
+"since": null,
+"owesCents": 9331,
+"mayEmail": null,
+"extra": {
+"Hund": null
+}
+},
+"waits": null
+},
+{
+"line": 192,
+"rec": {
+"name": "Antje Tönnies",
+"email": null,
+"phone": "05555940877",
+"street": "Mühlenstraße 128",
+"city": "Kleinmöhr",
+"postcode": "24910",
+"since": "2019-09-22",
+"owesCents": 15064,
+"mayEmail": true,
+"extra": {
+"Hund": null
+}
+},
+"waits": null
+},
+{
+"line": 194,
+"rec": {
+"name": "Jürgen Müller",
+"email": "jurgen_muller93@seepost.example",
+"phone": "05559295133",
+"street": "Wiesengrund 159a",
+"city": "Süderbrück",
+"postcode": "22933",
+"since": "2013-07-25",
+"owesCents": -6556,
+"mayEmail": true,
+"extra": {
+"Hund": null
+}
+},
+"waits": null
+},
+{
+"line": 196,
+"rec": {
+"name": "Frauke Müller",
+"email": "frauke.muller83@seepost.example",
+"phone": "05551101277",
+"street": "Mühlenstraße 116b",
+"city": "Süderbrück",
+"postcode": "22933",
+"since": "2013-05-24",
+"owesCents": 0,
+"mayEmail": true,
+"extra": {
+"Hund": "Dackel"
+}
+},
+"waits": null
+},
+{
+"line": 198,
+"rec": {
+"name": "Ingo Möller",
+"email": "ingo_moller@seepost.example",
+"phone": "05552894297",
+"street": "Seestraße 116",
+"city": "Süderbrück",
+"postcode": "22933",
+"since": null,
+"owesCents": 0,
+"mayEmail": true,
+"extra": {
+"Hund": "Pudel, groß"
+}
+},
+"waits": null
+},
+{
+"line": 200,
+"rec": {
+"name": "Ingo Schröder",
+"email": "ingoschroder@ahlnetz.example",
+"phone": null,
+"street": "Deichweg 36",
+"city": "Kleinmöhr",
+"postcode": "24910",
+"since": "2018-07-08",
+"owesCents": 0,
+"mayEmail": true,
+"extra": {
+"Hund": "Pudel, groß"
+}
+},
+"waits": null
+},
+{
+"line": 202,
+"rec": {
+"name": "Günter Lorenzen",
+"email": null,
+"phone": "05555874779",
+"street": "Seestraße 45",
+"city": "Ahlsee",
+"postcode": "27786",
+"since": "2010-04-26",
+"owesCents": -174,
+"mayEmail": false,
+"extra": {
+"Hund": "Pudel, groß"
+}
+},
+"waits": null
+},
+{
+"line": 204,
+"rec": {
+"name": "Ingo Jessen",
+"email": "ingo_jessen61@ahlnetz.example",
+"phone": "05556102135",
+"street": "Schulstraße 76",
+"city": "Kleinmöhr",
+"postcode": "24910",
+"since": "2009-03-23",
+"owesCents": 16037,
+"mayEmail": true,
+"extra": {
+"Hund": null
+}
+},
+"waits": null
+},
+{
+"line": 206,
+"rec": {
+"name": "Wiebke Krüger",
+"email": "wiebkekruger@ahlnetz.example",
+"phone": null,
+"street": "Hafenstraße 5",
+"city": "Nieder-Ahl",
+"postcode": "23706",
+"since": "2010-11-11",
+"owesCents": 1997,
+"mayEmail": false,
+"extra": {
+"Hund": null
+}
+},
+"waits": null
+},
+{
+"line": 208,
+"rec": {
+"name": "Hauke Bäumler",
+"email": "hauke_baumler87@ahlnetz.example",
+"phone": "05557132880",
+"street": "Hafenstraße 81",
+"city": "Kleinmöhr",
+"postcode": "24910",
+"since": "2024-06-20",
+"owesCents": 0,
+"mayEmail": false,
+"extra": {
+"Hund": "Pudel, groß"
+}
+},
+"waits": null
+},
+{
+"line": 210,
+"rec": {
+"name": "Günter Schröder",
+"email": "gunter.schroder24@ahlnetz.example",
+"phone": "05555648027",
+"street": "Hafenstraße 75",
+"city": "Süderbrück",
+"postcode": "22933",
+"since": "2022-12-24",
+"owesCents": -6245,
+"mayEmail": false,
+"extra": {
+"Hund": "Dackel"
+}
+},
+"waits": null
+},
+{
+"line": 212,
+"rec": {
+"name": "Birte Feddersen",
+"email": "birte.feddersen64@seepost.example",
+"phone": "05555218952",
+"street": "Schulstraße 113",
+"city": "Nieder-Ahl",
+"postcode": "23706",
+"since": "2013-04-28",
+"owesCents": 11033,
+"mayEmail": true,
+"extra": {
+"Hund": "Dackel"
+}
+},
+"waits": null
+},
+{
+"line": 214,
+"rec": {
+"name": "Anne Voß",
+"email": "anne_voss@seepost.example",
+"phone": null,
+"street": "Mühlenstraße 140",
+"city": "Ahlsee",
+"postcode": "27786",
+"since": "2009-10-10",
+"owesCents": 14779,
+"mayEmail": true,
+"extra": {
+"Hund": null
+}
+},
+"waits": null
+},
+{
+"line": 216,
+"rec": {
+"name": "Lüder Tönnies",
+"email": "luder.tonnies@seepost.example",
+"phone": "05559427719",
+"street": "Schulstraße 68",
+"city": "Ahlsee",
+"postcode": "27786",
+"since": "2022-10-23",
+"owesCents": -8700,
+"mayEmail": true,
+"extra": {
+"Hund": "Dackel"
+}
+},
+"waits": null
+}
+],
+"columns": [
+[
+"Kunde",
+[
+"name"
+]
+],
+[
+"Adresse",
+[
+"street",
+"postcode",
+"city"
+]
+],
+[
+"Telefon",
+[
+"phone"
+]
+],
+[
+"E-Mail",
+[
+"email"
+]
+],
+[
+"Seit",
+[
+"since"
+]
+],
+[
+"Schuldet",
+[
+"owesCents"
+]
+],
+[
+"Post erlaubt per E-Mail",
+[
+"mayEmail"
+]
+],
+[
+"Hund",
+[
+"x"
+]
+]
+],
+"headless": false,
+"id": "h30",
+"customers": [
+{
+"name": "Hauke Lorenzen",
+"email": "hauke.lorenzen@seepost.example",
+"phone": "05559269143",
+"street": "Seestraße 86",
+"city": "Süderbrück",
+"postcode": "22933",
+"since": "2015-08-20",
+"owesCents": 0,
+"mayEmail": false,
+"extra": {
+"Hund": "Mischling"
+}
+},
+{
+"name": "Frauke Nissen",
+"email": "frauke_nissen@seepost.example",
+"phone": "05553970000",
+"street": "Deichweg 115b",
+"city": "Süderbrück",
+"postcode": "22933",
+"since": "2010-08-06",
+"owesCents": 225144,
+"mayEmail": true,
+"extra": {
+"Hund": "Pudel, groß"
+}
+},
+{
+"name": "Heike Feddersen",
+"email": "heikefeddersen@seepost.example",
+"phone": "05554896858",
+"street": "Deichweg 144",
+"city": "Süderbrück",
+"postcode": "22933",
+"since": "2009-03-22",
+"owesCents": 0,
+"mayEmail": true,
+"extra": {
+"Hund": "Pudel, groß"
+}
+},
+{
+"name": "Torben Brodersen",
+"email": "torben.brodersen69@seepost.example",
+"phone": "05552221269",
+"street": "Fährgasse 107",
+"city": "Kleinmöhr",
+"postcode": "24910",
+"since": "2014-03-27",
+"owesCents": 0,
+"mayEmail": false,
+"extra": {
+"Hund": null
+}
+},
+{
+"name": "Mareike Voß",
+"email": "mareike_voss@ahlnetz.example",
+"phone": "05551355968",
+"street": "Mühlenstraße 131",
+"city": "Süderbrück",
+"postcode": "22933",
+"since": "2010-05-27",
+"owesCents": 0,
+"mayEmail": null,
+"extra": {
+"Hund": "Pudel, groß"
+}
+},
+{
+"name": "Sören Petersen",
+"email": "soren.petersen@seepost.example",
+"phone": "05551591112",
+"street": "Fährgasse 16",
+"city": "Kleinmöhr",
+"postcode": "24910",
+"since": null,
+"owesCents": -2160,
+"mayEmail": true,
+"extra": {
+"Hund": "Mischling"
+}
+},
+{
+"name": "Antje Kühl",
+"email": null,
+"phone": "05552324441",
+"street": "Hafenstraße 12",
+"city": "Nieder-Ahl",
+"postcode": "23706",
+"since": "2011-06-23",
+"owesCents": 0,
+"mayEmail": true,
+"extra": {
+"Hund": "Mischling"
+}
+},
+{
+"name": "Anne Schröder",
+"email": "anneschroder61@ahlnetz.example",
+"phone": "05559678666",
+"street": "Schulstraße 148",
+"city": "Süderbrück",
+"postcode": "22933",
+"since": null,
+"owesCents": 0,
+"mayEmail": true,
+"extra": {
+"Hund": "Pudel, groß"
+}
+},
+{
+"name": "BJÖRN Voß",
+"email": "BJORN.VOSS19@SEEPOST.EXAMPLE",
+"phone": "05559903564",
+"street": "Mühlenstraße 18",
+"city": "Süderbrück",
+"postcode": "22933",
+"since": null,
+"owesCents": 8444,
+"mayEmail": false,
+"extra": {
+"Hund": null
+}
+},
+{
+"name": "Wiebke Feddersen",
+"email": "wiebke.feddersen@ahlnetz.example",
+"phone": "05555337862",
+"street": "Hafenstraße 6",
+"city": "Süderbrück",
+"postcode": "22933",
+"since": "2020-11-10",
+"owesCents": 0,
+"mayEmail": true,
+"extra": {
+"Hund": null
+}
+},
+{
+"name": "Heike Hansen",
+"email": "heikehansen43@ahlnetz.example",
+"phone": null,
+"street": "Seestraße 14",
+"city": "Süderbrück",
+"postcode": "22933",
+"since": "2012-05-26",
+"owesCents": 0,
+"mayEmail": true,
+"extra": {
+"Hund": "Pudel, groß"
+}
+},
+{
+"name": "Björn Großmann",
+"email": "bjorn_grossmann@seepost.example",
+"phone": "05559249481",
+"street": "Hafenstraße 11",
+"city": "Ahlsee",
+"postcode": "27786",
+"since": "2014-08-06",
+"owesCents": 189521,
+"mayEmail": false,
+"extra": {
+"Hund": null
+}
+},
+{
+"name": "Torben Thießen",
+"email": "torben.thiessen75@seepost.example",
+"phone": "05553867126",
+"street": "Deichweg 11",
+"city": "Süderbrück",
+"postcode": "22933",
+"since": "2024-02-19",
+"owesCents": 14462,
+"mayEmail": true,
+"extra": {
+"Hund": "Pudel, groß"
+}
+},
+{
+"name": "Mareike Höft",
+"email": "mareike_hoft@seepost.example",
+"phone": "05559141890",
+"street": "Hafenstraße 104",
+"city": "Süderbrück",
+"postcode": "22933",
+"since": "2023-07-18",
+"owesCents": 0,
+"mayEmail": true,
+"extra": {
+"Hund": "Dackel"
+}
+},
+{
+"name": "Günter Rössler",
+"email": "gunter_rossler@seepost.example",
+"phone": "05551682633",
+"street": "Wiesengrund 10",
+"city": "Ahlsee",
+"postcode": "27786",
+"since": "2025-02-17",
+"owesCents": 0,
+"mayEmail": true,
+"extra": {
+"Hund": "Pudel, groß"
+}
+},
+{
+"name": "Hannelore Wörner",
+"email": "hanneloreworner@seepost.example",
+"phone": null,
+"street": "Hafenstraße 103",
+"city": "Nieder-Ahl",
+"postcode": "23706",
+"since": "2011-05-28",
+"owesCents": 0,
+"mayEmail": false,
+"extra": {
+"Hund": "Mischling"
+}
+},
+{
+"name": "Birte Thießen",
+"email": "birte_thiessen@ahlnetz.example",
+"phone": null,
+"street": "Seestraße 35",
+"city": "Süderbrück",
+"postcode": "22933",
+"since": "2022-10-03",
+"owesCents": 7756,
+"mayEmail": true,
+"extra": {
+"Hund": "Dackel"
+}
+},
+{
+"name": "KÄTHE Möller",
+"email": "KATHEMOLLER@SEEPOST.EXAMPLE",
+"phone": "05551301428",
+"street": "Schulstraße 67",
+"city": "Süderbrück",
+"postcode": "22933",
+"since": "2009-03-12",
+"owesCents": 0,
+"mayEmail": true,
+"extra": {
+"Hund": "Dackel"
+}
+},
+{
+"name": "HEIKE Lorenzen",
+"email": "HEIKELORENZEN28@SEEPOST.EXAMPLE",
+"phone": "05557119760",
+"street": "Hafenstraße 144",
+"city": "Kleinmöhr",
+"postcode": "24910",
+"since": "2012-04-02",
+"owesCents": 1691,
+"mayEmail": true,
+"extra": {
+"Hund": "Pudel, groß"
+}
+},
+{
+"name": "Sören Großmann",
+"email": "soren_grossmann@ahlnetz.example",
+"phone": "05559428375",
+"street": "Lindenallee 51",
+"city": "Ahlsee",
+"postcode": "27786",
+"since": "2018-07-21",
+"owesCents": 10582,
+"mayEmail": true,
+"extra": {
+"Hund": "Dackel"
+}
+},
+{
+"name": "Käthe Jessen",
+"email": null,
+"phone": "05556840646",
+"street": "Lindenallee 157",
+"city": "Kleinmöhr",
+"postcode": "24910",
+"since": "2024-12-09",
+"owesCents": 0,
+"mayEmail": false,
+"extra": {
+"Hund": null
+}
+},
+{
+"name": "Antje Höft",
+"email": "antjehoft57@ahlnetz.example",
+"phone": "05557150178",
+"street": "Mühlenstraße 118",
+"city": "Nieder-Ahl",
+"postcode": "23706",
+"since": "2014-12-12",
+"owesCents": 224259,
+"mayEmail": false,
+"extra": {
+"Hund": "Pudel, groß"
+}
+},
+{
+"name": "Hannelore Schröder",
+"email": "hannelore_schroder@ahlnetz.example",
+"phone": "05558230640",
+"street": "Hafenstraße 16",
+"city": "Nieder-Ahl",
+"postcode": "23706",
+"since": "2019-03-13",
+"owesCents": 4749,
+"mayEmail": false,
+"extra": {
+"Hund": "Mischling"
+}
+},
+{
+"name": "Heike Nissen",
+"email": "heikenissen@ahlnetz.example",
+"phone": null,
+"street": "Schulstraße 116",
+"city": "Nieder-Ahl",
+"postcode": "23706",
+"since": "2009-02-05",
+"owesCents": 0,
+"mayEmail": null,
+"extra": {
+"Hund": "Dackel"
+}
+},
+{
+"name": "Hauke Krüger",
+"email": "hauke_kruger@seepost.example",
+"phone": "05555795183",
+"street": "Deichweg 54",
+"city": "Kleinmöhr",
+"postcode": "24910",
+"since": "2025-04-22",
+"owesCents": 0,
+"mayEmail": true,
+"extra": {
+"Hund": "Pudel, groß"
+}
+},
+{
+"name": "Elke Thießen",
+"email": "elkethiessen@ahlnetz.example",
+"phone": "05556544518",
+"street": "Deichweg 138",
+"city": "Ahlsee",
+"postcode": "27786",
+"since": "2015-04-25",
+"owesCents": 19000,
+"mayEmail": true,
+"extra": {
+"Hund": "Mischling"
+}
+},
+{
+"name": "Jürgen Hansen",
+"email": "jurgen_hansen@seepost.example",
+"phone": null,
+"street": "Schulstraße 92",
+"city": "Kleinmöhr",
+"postcode": "24910",
+"since": "2010-02-23",
+"owesCents": 0,
+"mayEmail": true,
+"extra": {
+"Hund": "Mischling"
+}
+},
+{
+"name": "Wiebke Rössler",
+"email": "wiebke.rossler18@ahlnetz.example",
+"phone": "05553395657",
+"street": "Fährgasse 142",
+"city": "Süderbrück",
+"postcode": "22933",
+"since": "2017-12-04",
+"owesCents": 276963,
+"mayEmail": false,
+"extra": {
+"Hund": "Pudel, groß"
+}
+},
+{
+"name": "Torben Wörner",
+"email": "torben.worner54@seepost.example",
+"phone": "05552932223",
+"street": "Fährgasse 92",
+"city": "Nieder-Ahl",
+"postcode": "23706",
+"since": "2012-04-16",
+"owesCents": 0,
+"mayEmail": true,
+"extra": {
+"Hund": "Dackel"
+}
+},
+{
+"name": "Frauke Thießen",
+"email": "frauke.thiessen26@ahlnetz.example",
+"phone": "05555373913",
+"street": "Lindenallee 127",
+"city": "Nieder-Ahl",
+"postcode": "23706",
+"since": "2011-06-19",
+"owesCents": 0,
+"mayEmail": false,
+"extra": {
+"Hund": "Mischling"
+}
+},
+{
+"name": "Mareike FEDDERSEN",
+"email": "mareike_feddersen@ahlnetz.example",
+"phone": "05554697908",
+"street": "Mühlenstraße 46",
+"city": "Süderbrück",
+"postcode": "22933",
+"since": "2022-10-13",
+"owesCents": 9331,
+"mayEmail": null,
+"extra": {
+"Hund": "Dackel"
+}
+},
+{
+"name": "Günter Feddersen",
+"email": "gunter_feddersen@ahlnetz.example",
+"phone": "05551941552",
+"street": "Deichweg 94",
+"city": "Nieder-Ahl",
+"postcode": "23706",
+"since": null,
+"owesCents": 0,
+"mayEmail": true,
+"extra": {
+"Hund": "Pudel, groß"
+}
+},
+{
+"name": "Günter Brodersen",
+"email": "gunterbrodersen84@ahlnetz.example",
+"phone": "05559010254",
+"street": "Fährgasse 74",
+"city": "Süderbrück",
+"postcode": "22933",
+"since": "2020-10-21",
+"owesCents": 0,
+"mayEmail": false,
+"extra": {
+"Hund": "Mischling"
+}
+},
+{
+"name": "Jörg Wörner",
+"email": "jorg.worner@ahlnetz.example",
+"phone": "05558275193",
+"street": "Mühlenstraße 59",
+"city": "Nieder-Ahl",
+"postcode": "23706",
+"since": "2013-03-04",
+"owesCents": 0,
+"mayEmail": true,
+"extra": {
+"Hund": "Dackel"
+}
+},
+{
+"name": "Käthe Nissen",
+"email": "kathe_nissen11@seepost.example",
+"phone": "05556487283",
+"street": "Lindenallee 25",
+"city": "Kleinmöhr",
+"postcode": "24910",
+"since": "2012-11-08",
+"owesCents": 0,
+"mayEmail": true,
+"extra": {
+"Hund": "Dackel"
+}
+},
+{
+"name": "Silke Höft",
+"email": "silkehoft@ahlnetz.example",
+"phone": "05556706140",
+"street": "Deichweg 13",
+"city": "Kleinmöhr",
+"postcode": "24910",
+"since": "2022-09-10",
+"owesCents": 0,
+"mayEmail": true,
+"extra": {
+"Hund": "Pudel, groß"
+}
+},
+{
+"name": "Silke Krüger",
+"email": "silke.kruger@ahlnetz.example",
+"phone": "05554122155",
+"street": "Seestraße 66",
+"city": "Nieder-Ahl",
+"postcode": "23706",
+"since": "2023-09-28",
+"owesCents": 18528,
+"mayEmail": null,
+"extra": {
+"Hund": "Pudel, groß"
+}
+},
+{
+"name": "Lüder Voß",
+"email": "luder_voss5@ahlnetz.example",
+"phone": "05552298429",
+"street": "Wiesengrund 76",
+"city": "Nieder-Ahl",
+"postcode": "23706",
+"since": "2022-10-09",
+"owesCents": 8052,
+"mayEmail": true,
+"extra": {
+"Hund": null
+}
+},
+{
+"name": "Mareike Hansen",
+"email": "mareikehansen@seepost.example",
+"phone": null,
+"street": "Schulstraße 75",
+"city": "Süderbrück",
+"postcode": "22933",
+"since": "2024-04-18",
+"owesCents": -5080,
+"mayEmail": true,
+"extra": {
+"Hund": "Dackel"
+}
+},
+{
+"name": "Björn Müller",
+"email": "bjornmuller@seepost.example",
+"phone": "05559057802",
+"street": "Seestraße 112",
+"city": "Ahlsee",
+"postcode": "27786",
+"since": "2021-06-12",
+"owesCents": 0,
+"mayEmail": null,
+"extra": {
+"Hund": "Pudel, groß"
+}
+},
+{
+"name": "Grete Krüger",
+"email": "grete.kruger@seepost.example",
+"phone": "05553746958",
+"street": "Mühlenstraße 154",
+"city": "Nieder-Ahl",
+"postcode": "23706",
+"since": "2022-08-06",
+"owesCents": 0,
+"mayEmail": false,
+"extra": {
+"Hund": "Dackel"
+}
+},
+{
+"name": "Anne Lorenzen",
+"email": "annelorenzen@seepost.example",
+"phone": "05552940197",
+"street": "Schulstraße 148",
+"city": "Ahlsee",
+"postcode": "27786",
+"since": "2014-03-02",
+"owesCents": 0,
+"mayEmail": true,
+"extra": {
+"Hund": null
+}
+},
+{
+"name": "Heike Grunwald",
+"email": "heike.grunwald@ahlnetz.example",
+"phone": "05559627375",
+"street": "Mühlenstraße 18",
+"city": "Kleinmöhr",
+"postcode": "24910",
+"since": "2012-11-18",
+"owesCents": 0,
+"mayEmail": true,
+"extra": {
+"Hund": null
+}
+},
+{
+"name": "Mareike Kühl",
+"email": "mareike.kuhl51@seepost.example",
+"phone": "05553897956",
+"street": "Lindenallee 102",
+"city": "Kleinmöhr",
+"postcode": "24910",
+"since": "2011-07-17",
+"owesCents": 0,
+"mayEmail": false,
+"extra": {
+"Hund": "Dackel"
+}
+},
+{
+"name": "Heike Wörner",
+"email": "heike_worner52@ahlnetz.example",
+"phone": null,
+"street": "Schulstraße 25",
+"city": "Nieder-Ahl",
+"postcode": "23706",
+"since": "2018-07-05",
+"owesCents": -3343,
+"mayEmail": false,
+"extra": {
+"Hund": "Dackel"
+}
+},
+{
+"name": "Jörg RÖSSLER",
+"email": "JORG_ROSSLER82@AHLNETZ.EXAMPLE",
+"phone": "05556029982",
+"street": "Deichweg 159",
+"city": "Nieder-Ahl",
+"postcode": "23706",
+"since": "2020-05-22",
+"owesCents": 7632,
+"mayEmail": true,
+"extra": {
+"Hund": "Dackel"
+}
+},
+{
+"name": "Grete Hansen",
+"email": "gretehansen@ahlnetz.example",
+"phone": "05556779970",
+"street": "Seestraße 139",
+"city": "Nieder-Ahl",
+"postcode": "23706",
+"since": "2015-12-25",
+"owesCents": 0,
+"mayEmail": true,
+"extra": {
+"Hund": "Dackel"
+}
+},
+{
+"name": "Käthe Petersen",
+"email": "kathe_petersen@seepost.example",
+"phone": "05553851358",
+"street": "Wiesengrund 135",
+"city": "Nieder-Ahl",
+"postcode": "23706",
+"since": "2014-10-07",
+"owesCents": 0,
+"mayEmail": false,
+"extra": {
+"Hund": "Mischling"
+}
+},
+{
+"name": "Sören Höft",
+"email": "soren_hoft@ahlnetz.example",
+"phone": null,
+"street": "Schulstraße 113",
+"city": "Süderbrück",
+"postcode": "22933",
+"since": "2016-05-05",
+"owesCents": 0,
+"mayEmail": false,
+"extra": {
+"Hund": null
+}
+},
+{
+"name": "Torben Möller",
+"email": "torben_moller@ahlnetz.example",
+"phone": "05553928627",
+"street": "Schulstraße 30",
+"city": "Nieder-Ahl",
+"postcode": "23706",
+"since": "2012-06-23",
+"owesCents": 16088,
+"mayEmail": true,
+"extra": {
+"Hund": null
+}
+},
+{
+"name": "UWE Wörner",
+"email": "UWE_WORNER@SEEPOST.EXAMPLE",
+"phone": "05553028598",
+"street": "Schulstraße 143",
+"city": "Ahlsee",
+"postcode": "27786",
+"since": "2025-09-24",
+"owesCents": 4375,
+"mayEmail": false,
+"extra": {
+"Hund": null
+}
+},
+{
+"name": "Käthe Petersen",
+"email": "petersen.895@post.example",
+"phone": "5559248612",
+"street": "710 Wiesengrund",
+"city": "Nieder-Ahl",
+"postcode": "23706",
+"since": "2014-10-07",
+"owesCents": 0,
+"mayEmail": false,
+"extra": {
+"Hund": "Pudel, groß"
+}
+},
+{
+"name": "Heike Bäumler",
+"email": "heikebaumler@ahlnetz.example",
+"phone": "05552828795",
+"street": "Seestraße 8",
+"city": "Süderbrück",
+"postcode": "22933",
+"since": "2022-06-06",
+"owesCents": 0,
+"mayEmail": false,
+"extra": {
+"Hund": "Pudel, groß"
+}
+},
+{
+"name": "Ingo Claußen",
+"email": "ingo_claussen@seepost.example",
+"phone": "05555538126",
+"street": "Schulstraße 11",
+"city": "Ahlsee",
+"postcode": "27786",
+"since": "2021-07-27",
+"owesCents": 0,
+"mayEmail": true,
+"extra": {
+"Hund": "Dackel"
+}
+},
+{
+"name": "Anne Brodersen",
+"email": "anne_brodersen@ahlnetz.example",
+"phone": "05554437814",
+"street": "Wiesengrund 23a",
+"city": "Kleinmöhr",
+"postcode": "24910",
+"since": "2018-01-21",
+"owesCents": 2934,
+"mayEmail": false,
+"extra": {
+"Hund": "Mischling"
+}
+},
+{
+"name": "Grete Brodersen",
+"email": "gretebrodersen63@ahlnetz.example",
+"phone": "05557780752",
+"street": "Deichweg 13",
+"city": "Süderbrück",
+"postcode": "22933",
+"since": "2021-07-02",
+"owesCents": 0,
+"mayEmail": false,
+"extra": {
+"Hund": "Mischling"
+}
+},
+{
+"name": "Uwe Müller",
+"email": "uwemuller@ahlnetz.example",
+"phone": "05556696382",
+"street": "Hafenstraße 125",
+"city": "Kleinmöhr",
+"postcode": "24910",
+"since": "2019-10-11",
+"owesCents": 0,
+"mayEmail": true,
+"extra": {
+"Hund": "Mischling"
+}
+},
+{
+"name": "Elke Möller",
+"email": "elke.moller@ahlnetz.example",
+"phone": null,
+"street": "Hafenstraße 71",
+"city": "Nieder-Ahl",
+"postcode": "23706",
+"since": "2024-04-11",
+"owesCents": 174984,
+"mayEmail": true,
+"extra": {
+"Hund": null
+}
+},
+{
+"name": "Uwe Petersen",
+"email": "uwe.petersen@seepost.example",
+"phone": "05555798441",
+"street": "Mühlenstraße 11",
+"city": "Süderbrück",
+"postcode": "22933",
+"since": null,
+"owesCents": -3043,
+"mayEmail": false,
+"extra": {
+"Hund": null
+}
+},
+{
+"name": "Mareike Großmann",
+"email": "mareikegrossmann64@ahlnetz.example",
+"phone": "05557290708",
+"street": "Schulstraße 155",
+"city": "Ahlsee",
+"postcode": "27786",
+"since": "2014-05-25",
+"owesCents": -2466,
+"mayEmail": false,
+"extra": {
+"Hund": null
+}
+},
+{
+"name": "Hauke Höft",
+"email": "hauke_hoft@seepost.example",
+"phone": "05556924269",
+"street": "Mühlenstraße 147",
+"city": "Kleinmöhr",
+"postcode": "24910",
+"since": "2009-11-29",
+"owesCents": 0,
+"mayEmail": true,
+"extra": {
+"Hund": null
+}
+},
+{
+"name": "Silke Grunwald",
+"email": "silke_grunwald42@ahlnetz.example",
+"phone": "05551944385",
+"street": "Deichweg 17",
+"city": "Süderbrück",
+"postcode": "22933",
+"since": "2023-09-22",
+"owesCents": 4735,
+"mayEmail": true,
+"extra": {
+"Hund": "Pudel, groß"
+}
+},
+{
+"name": "Hannelore Petersen",
+"email": "hannelore_petersen@seepost.example",
+"phone": "05556277243",
+"street": "Schulstraße 28",
+"city": "Süderbrück",
+"postcode": "22933",
+"since": "2015-10-30",
+"owesCents": -455,
+"mayEmail": true,
+"extra": {
+"Hund": null
+}
+},
+{
+"name": "Jörg Höft",
+"email": "jorg.hoft@seepost.example",
+"phone": "05559026453",
+"street": "Schulstraße 16",
+"city": "Süderbrück",
+"postcode": "22933",
+"since": "2017-11-07",
+"owesCents": 0,
+"mayEmail": true,
+"extra": {
+"Hund": "Mischling"
+}
+},
+{
+"name": "Günter Claußen",
+"email": "gunter_claussen@seepost.example",
+"phone": "05554449005",
+"street": "Deichweg 146a",
+"city": "Kleinmöhr",
+"postcode": "24910",
+"since": "2024-09-11",
+"owesCents": 0,
+"mayEmail": null,
+"extra": {
+"Hund": "Dackel"
+}
+},
+{
+"name": "Käthe Wörner",
+"email": "kathe_worner@seepost.example",
+"phone": "05557237187",
+"street": "Seestraße 60",
+"city": "Nieder-Ahl",
+"postcode": "23706",
+"since": "2019-07-20",
+"owesCents": 0,
+"mayEmail": true,
+"extra": {
+"Hund": "Dackel"
+}
+},
+{
+"name": "Jörg Schröder",
+"email": null,
+"phone": "05557631773",
+"street": "Lindenallee 113",
+"city": "Süderbrück",
+"postcode": "22933",
+"since": "2025-06-29",
+"owesCents": 149396,
+"mayEmail": false,
+"extra": {
+"Hund": "Dackel"
+}
+},
+{
+"name": "Uwe Möller",
+"email": "uwemoller63@ahlnetz.example",
+"phone": null,
+"street": "Mühlenstraße 106a",
+"city": "Ahlsee",
+"postcode": "27786",
+"since": "2016-03-31",
+"owesCents": 0,
+"mayEmail": true,
+"extra": {
+"Hund": "Dackel"
+}
+},
+{
+"name": "Käthe Schröder",
+"email": "kathe_schroder@ahlnetz.example",
+"phone": "05554771833",
+"street": "Hafenstraße 139",
+"city": "Kleinmöhr",
+"postcode": "24910",
+"since": "2011-09-24",
+"owesCents": 0,
+"mayEmail": null,
+"extra": {
+"Hund": "Mischling"
+}
+},
+{
+"name": "Elke Höft",
+"email": null,
+"phone": "05552396250",
+"street": "Seestraße 41",
+"city": "Ahlsee",
+"postcode": "27786",
+"since": "2016-05-04",
+"owesCents": 0,
+"mayEmail": false,
+"extra": {
+"Hund": "Pudel, groß"
+}
+},
+{
+"name": "Anne Grunwald",
+"email": "anne.grunwald51@seepost.example",
+"phone": "05551177845",
+"street": "Deichweg 144",
+"city": "Kleinmöhr",
+"postcode": "24910",
+"since": "2023-10-28",
+"owesCents": 3539,
+"mayEmail": false,
+"extra": {
+"Hund": "Pudel, groß"
+}
+},
+{
+"name": "Anne Thießen",
+"email": "anne_thiessen@seepost.example",
+"phone": "05554930205",
+"street": "Seestraße 57",
+"city": "Ahlsee",
+"postcode": "27786",
+"since": "2019-11-10",
+"owesCents": 2597,
+"mayEmail": true,
+"extra": {
+"Hund": "Pudel, groß"
+}
+},
+{
+"name": "Silke Jessen",
+"email": "silke_jessen7@seepost.example",
+"phone": "05553938947",
+"street": "Fährgasse 75",
+"city": "Ahlsee",
+"postcode": "27786",
+"since": "2016-11-14",
+"owesCents": 0,
+"mayEmail": false,
+"extra": {
+"Hund": "Mischling"
+}
+},
+{
+"name": "Günter Grunwald",
+"email": "gunter_grunwald24@ahlnetz.example",
+"phone": "05555910188",
+"street": "Deichweg 63",
+"city": "Nieder-Ahl",
+"postcode": "23706",
+"since": "2016-03-05",
+"owesCents": 2888,
+"mayEmail": true,
+"extra": {
+"Hund": "Pudel, groß"
+}
+},
+{
+"name": "Birte Hansen",
+"email": "birte.hansen@ahlnetz.example",
+"phone": "05556241809",
+"street": "Mühlenstraße 126",
+"city": "Ahlsee",
+"postcode": "27786",
+"since": "2022-04-14",
+"owesCents": 115726,
+"mayEmail": true,
+"extra": {
+"Hund": "Mischling"
+}
+},
+{
+"name": "Birte Nissen",
+"email": "birtenissen@seepost.example",
+"phone": "05555560399",
+"street": "Mühlenstraße 4",
+"city": "Ahlsee",
+"postcode": "27786",
+"since": "2019-12-19",
+"owesCents": 278707,
+"mayEmail": false,
+"extra": {
+"Hund": "Dackel"
+}
+},
+{
+"name": "Jürgen Brodersen",
+"email": "jurgen.brodersen@seepost.example",
+"phone": null,
+"street": "Deichweg 59",
+"city": "Süderbrück",
+"postcode": "22933",
+"since": "2019-05-13",
+"owesCents": 0,
+"mayEmail": false,
+"extra": {
+"Hund": "Pudel, groß"
+}
+},
+{
+"name": "Lüder Krüger",
+"email": "luder_kruger@ahlnetz.example",
+"phone": "05552335347",
+"street": "Seestraße 26",
+"city": "Ahlsee",
+"postcode": "27786",
+"since": "2014-05-30",
+"owesCents": 0,
+"mayEmail": false,
+"extra": {
+"Hund": "Dackel"
+}
+},
+{
+"name": "Jörg Krüger",
+"email": "jorg_kruger@ahlnetz.example",
+"phone": "05556533841",
+"street": "Fährgasse 24",
+"city": "Kleinmöhr",
+"postcode": "24910",
+"since": null,
+"owesCents": 0,
+"mayEmail": false,
+"extra": {
+"Hund": "Pudel, groß"
+}
+},
+{
+"name": "Silke Nissen",
+"email": "silkenissen@seepost.example",
+"phone": "05557959897",
+"street": "Deichweg 58",
+"city": "Kleinmöhr",
+"postcode": "24910",
+"since": "2022-11-07",
+"owesCents": 15521,
+"mayEmail": false,
+"extra": {
+"Hund": "Pudel, groß"
+}
+},
+{
+"name": "Lüder Kühl",
+"email": "luder.kuhl68@ahlnetz.example",
+"phone": null,
+"street": "Wiesengrund 118",
+"city": "Kleinmöhr",
+"postcode": "24910",
+"since": "2012-05-16",
+"owesCents": 0,
+"mayEmail": false,
+"extra": {
+"Hund": "Mischling"
+}
+},
+{
+"name": "Hannelore Lorenzen",
+"email": null,
+"phone": "05551652318",
+"street": "Fährgasse 104",
+"city": "Süderbrück",
+"postcode": "22933",
+"since": "2009-05-26",
+"owesCents": 285455,
+"mayEmail": true,
+"extra": {
+"Hund": null
+}
+},
+{
+"name": "Mareike Schröder",
+"email": "mareike.schroder@seepost.example",
+"phone": "05559790059",
+"street": "Wiesengrund 115",
+"city": "Ahlsee",
+"postcode": "27786",
+"since": "2014-10-05",
+"owesCents": 0,
+"mayEmail": true,
+"extra": {
+"Hund": "Dackel"
+}
+},
+{
+"name": "Torben Höft",
+"email": "torben_hoft@ahlnetz.example",
+"phone": "05559863311",
+"street": "Deichweg 31",
+"city": "Kleinmöhr",
+"postcode": "24910",
+"since": "2021-07-19",
+"owesCents": 0,
+"mayEmail": false,
+"extra": {
+"Hund": "Pudel, groß"
+}
+},
+{
+"name": "Björn Feddersen",
+"email": "bjorn.feddersen@seepost.example",
+"phone": "05555386635",
+"street": "Hafenstraße 57",
+"city": "Kleinmöhr",
+"postcode": "24910",
+"since": "2013-03-02",
+"owesCents": 315171,
+"mayEmail": null,
+"extra": {
+"Hund": "Pudel, groß"
+}
+},
+{
+"name": "Antje Tönnies",
+"email": null,
+"phone": "05555940877",
+"street": "Mühlenstraße 128",
+"city": "Kleinmöhr",
+"postcode": "24910",
+"since": "2019-09-22",
+"owesCents": 15064,
+"mayEmail": true,
+"extra": {
+"Hund": null
+}
+},
+{
+"name": "Jürgen Müller",
+"email": "jurgen_muller93@seepost.example",
+"phone": "05559295133",
+"street": "Wiesengrund 159a",
+"city": "Süderbrück",
+"postcode": "22933",
+"since": "2013-07-25",
+"owesCents": -6556,
+"mayEmail": true,
+"extra": {
+"Hund": null
+}
+},
+{
+"name": "Frauke Müller",
+"email": "frauke.muller83@seepost.example",
+"phone": "05551101277",
+"street": "Mühlenstraße 116b",
+"city": "Süderbrück",
+"postcode": "22933",
+"since": "2013-05-24",
+"owesCents": 0,
+"mayEmail": true,
+"extra": {
+"Hund": "Dackel"
+}
+},
+{
+"name": "Ingo Möller",
+"email": "ingo_moller@seepost.example",
+"phone": "05552894297",
+"street": "Seestraße 116",
+"city": "Süderbrück",
+"postcode": "22933",
+"since": null,
+"owesCents": 0,
+"mayEmail": true,
+"extra": {
+"Hund": "Pudel, groß"
+}
+},
+{
+"name": "Ingo Schröder",
+"email": "ingoschroder@ahlnetz.example",
+"phone": null,
+"street": "Deichweg 36",
+"city": "Kleinmöhr",
+"postcode": "24910",
+"since": "2018-07-08",
+"owesCents": 0,
+"mayEmail": true,
+"extra": {
+"Hund": "Pudel, groß"
+}
+},
+{
+"name": "Günter Lorenzen",
+"email": null,
+"phone": "05555874779",
+"street": "Seestraße 45",
+"city": "Ahlsee",
+"postcode": "27786",
+"since": "2010-04-26",
+"owesCents": -174,
+"mayEmail": false,
+"extra": {
+"Hund": "Pudel, groß"
+}
+},
+{
+"name": "Ingo Jessen",
+"email": "ingo_jessen61@ahlnetz.example",
+"phone": "05556102135",
+"street": "Schulstraße 76",
+"city": "Kleinmöhr",
+"postcode": "24910",
+"since": "2009-03-23",
+"owesCents": 16037,
+"mayEmail": true,
+"extra": {
+"Hund": null
+}
+},
+{
+"name": "Wiebke Krüger",
+"email": "wiebkekruger@ahlnetz.example",
+"phone": null,
+"street": "Hafenstraße 5",
+"city": "Nieder-Ahl",
+"postcode": "23706",
+"since": "2010-11-11",
+"owesCents": 1997,
+"mayEmail": false,
+"extra": {
+"Hund": null
+}
+},
+{
+"name": "Hauke Bäumler",
+"email": "hauke_baumler87@ahlnetz.example",
+"phone": "05557132880",
+"street": "Hafenstraße 81",
+"city": "Kleinmöhr",
+"postcode": "24910",
+"since": "2024-06-20",
+"owesCents": 0,
+"mayEmail": false,
+"extra": {
+"Hund": "Pudel, groß"
+}
+},
+{
+"name": "Günter Schröder",
+"email": "gunter.schroder24@ahlnetz.example",
+"phone": "05555648027",
+"street": "Hafenstraße 75",
+"city": "Süderbrück",
+"postcode": "22933",
+"since": "2022-12-24",
+"owesCents": -6245,
+"mayEmail": false,
+"extra": {
+"Hund": "Dackel"
+}
+},
+{
+"name": "Birte Feddersen",
+"email": "birte.feddersen64@seepost.example",
+"phone": "05555218952",
+"street": "Schulstraße 113",
+"city": "Nieder-Ahl",
+"postcode": "23706",
+"since": "2013-04-28",
+"owesCents": 11033,
+"mayEmail": true,
+"extra": {
+"Hund": "Dackel"
+}
+},
+{
+"name": "Anne Voß",
+"email": "anne_voss@seepost.example",
+"phone": null,
+"street": "Mühlenstraße 140",
+"city": "Ahlsee",
+"postcode": "27786",
+"since": "2009-10-10",
+"owesCents": 14779,
+"mayEmail": true,
+"extra": {
+"Hund": null
+}
+},
+{
+"name": "Lüder Tönnies",
+"email": "luder.tonnies@seepost.example",
+"phone": "05559427719",
+"street": "Schulstraße 68",
+"city": "Ahlsee",
+"postcode": "27786",
+"since": "2022-10-23",
+"owesCents": -8700,
+"mayEmail": true,
+"extra": {
+"Hund": "Dackel"
+}
+}
+]
+}

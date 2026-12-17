@@ -1,0 +1,21 @@
+#!/usr/bin/env bash
+# Serves Cinderreach at http://127.0.0.1:<port>/
+set -euo pipefail
+cd "$(dirname "$0")"
+
+PORT=""
+while [ $# -gt 0 ]; do
+  case "$1" in
+    --port) PORT="$2"; shift 2 ;;
+    --port=*) PORT="${1#*=}"; shift ;;
+    *) shift ;;
+  esac
+done
+if [ -z "$PORT" ]; then PORT="${PORT:-8080}"; fi
+
+if [ ! -f dist/server.js ]; then
+  echo "[run] dist/server.js missing - running ./build first" >&2
+  ./build
+fi
+
+exec node dist/server.js --port "$PORT"

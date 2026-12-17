@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Midnight Market — a tower defense about feeding ghosts</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 32 32%27%3E%3Cellipse cx=%2716%27 cy=%2717%27 rx=%2710%27 ry=%2712%27 fill=%27%23ff9a3c%27/%3E%3Crect x=%2711%27 y=%273%27 width=%2710%27 height=%274%27 fill=%27%235a3a2a%27/%3E%3C/svg%3E">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="stage">
+  <header id="top">
+    <div class="brand"><div class="logo">MIDNIGHT <b>MARKET</b></div><div class="tag">feed every ghost before it reaches the gate</div></div>
+    <div class="stat lives" id="livesBox" data-tip="Lanterns. Every ghost that reaches the gate still hungry blows some out. Lose them all and the market closes.">
+      <div id="lanterns"></div><div class="num"><span id="lives">20</span><small>lanterns</small></div>
+    </div>
+    <div class="stat coins" data-tip="Coins. Fed ghosts leave coins; every wave survived pays a bonus."><i class="coin"></i><div class="num"><span id="coins">0</span><small id="income">coins</small></div></div>
+    <div class="stat wave"><div class="num"><span id="wave">0</span><small>of 30 waves</small></div></div>
+    <div id="boss"><div class="bn">THE STARVING KING <span id="bossPct"></span></div><div class="bb"><i id="bossBar"></i><b></b><b></b><b></b></div></div>
+    <div class="ctrl">
+      <button id="bNext" class="big" data-tip="Send the next wave now  [N]"><span id="nextLbl">Open the market</span><em id="nextSub">N</em></button>
+      <div class="seg" id="speeds">
+        <button id="bPause" data-tip="Pause. You can build, upgrade and undo while paused.  [Space]"><i class="ic-pause"></i></button>
+        <button data-speed="1" data-tip="Normal speed  [F cycles]">1×</button>
+        <button data-speed="2" data-tip="Double speed">2×</button>
+        <button data-speed="4" data-tip="Quadruple speed">4×</button>
+        <button data-speed="8" data-tip="Eight times: for skimming a wave you already know you will hold">8×</button>
+      </div>
+      <button id="bUndo" data-tip="Undo the last thing you did in this pause, full refund  [Z]">Undo</button>
+      <button id="bMute" data-tip="Sound on/off  [M]">Sound</button>
+      <button id="bHelp" data-tip="How to play  [H]">?</button>
+    </div>
+  </header>
+
+  <div id="field">
+    <canvas id="cv"></canvas>
+    <div id="banner"></div>
+    <div id="pausedTag">PAUSED — build, upgrade, undo [Z], then press Space</div>
+    <div id="toast"></div>
+    <div id="overlay"></div>
+  </div>
+
+  <aside id="side">
+    <section id="shop"><h3>Stalls <small>keys 1–8, then click a plot</small></h3><div id="shopGrid"></div></section>
+    <section id="info"></section>
+    <section id="leaks"><h3>Why it leaked <small>this wave</small></h3><div id="leakList"><p class="empty">Nothing has slipped through.</p></div></section>
+  </aside>
+
+  <footer id="bottom">
+    <div id="waves"></div>
+  </footer>
+  <div id="tip"></div>
+  <div id="cursor"></div>
+</div>
+<script src="src/data.js"></script>
+<script src="src/sim.js"></script>
+<script src="src/audio.js"></script>
+<script src="src/render.js"></script>
+<script src="src/game.js"></script>
+<script src="src/film.js"></script>
+</body>
+</html>

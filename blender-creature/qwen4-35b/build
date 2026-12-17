@@ -1,0 +1,5 @@
+#!/bin/sh
+# build all deliverables from this directory
+set -e
+DIR="$(cd "$(dirname "$0")" && pwd)"
+exec blender --background --python "$DIR/make.py" "$@"

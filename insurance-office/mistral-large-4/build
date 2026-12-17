@@ -1,0 +1,11 @@
+#!/bin/sh
+# Builds everything from a clean checkout. No dependencies to install:
+# the portal runs on Node's built-in modules only (node:http + node:sqlite).
+set -e
+cd "$(dirname "$0")"
+node --check server.js
+node --check public/app.js
+node --check public/film.js
+node -e "require('node:sqlite'); console.log('node:sqlite ok')"
+rm -f harborpine.db
+echo "Build OK — run with: ./run --port 8080"

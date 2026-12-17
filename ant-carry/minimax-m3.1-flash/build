@@ -1,0 +1,20 @@
+#!/usr/bin/env bash
+# Build the app into ./dist
+#   dist/index.html  - the app, served as ES modules
+#   dist/ants.html  - the same app as one self-contained file
+set -euo pipefail
+cd "$(dirname "$0")"
+
+rm -rf dist
+mkdir -p dist
+
+# module build: the web entry point plus the sources it imports
+mkdir -p dist/src
+cp -r src/sim dist/src/sim
+cp -r src/web dist/src/web
+sed 's|src="\./app.js"|src="./src/web/app.js"|' src/web/index.html > dist/index.html
+
+# single file build
+node tools/bundle.mjs
+
+echo "build: ok"

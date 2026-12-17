@@ -1,0 +1,2639 @@
+{
+"file": "ceramics café.csv",
+"what": "date and money first, emergency contact + phone before the real phone",
+"rows": 75,
+"waiting": [
+{
+"line": 15,
+"fields": [
+"email"
+],
+"fix": {
+"email": "naomiamundsen73@shoreline.example"
+},
+"n": 1
+},
+{
+"line": 49,
+"fields": [
+"since"
+],
+"fix": {
+"since": "10-Feb-10"
+},
+"n": 1
+}
+],
+"records": [
+{
+"line": 2,
+"rec": {
+"name": "Björn Lefèvre",
+"email": "bjorn_lefevre@post.example",
+"phone": "5555003272",
+"street": "1750 Church St",
+"city": "Orrin Falls",
+"postcode": "04021",
+"since": "2020-02-22",
+"owesCents": 0,
+"mayEmail": null,
+"extra": {
+"Emergency contact": "Troy Khoury",
+"Emergency phone": "555-368-3046"
+}
+},
+"waits": null
+},
+{
+"line": 3,
+"rec": {
+"name": "Earl Núñez",
+"email": "earlnunez@lakemail.example",
+"phone": "5556582762",
+"street": "1489 County Road 14",
+"city": "Birchmere",
+"postcode": "04107",
+"since": "2012-09-19",
+"owesCents": 0,
+"mayEmail": false,
+"extra": {
+"Emergency contact": "Andre Langford",
+"Emergency phone": "555-457-1327"
+}
+},
+"waits": null
+},
+{
+"line": 4,
+"rec": {
+"name": "Ben St. Pierre",
+"email": "ben_stpierre@orrinnet.example",
+"phone": "5557178531",
+"street": "1798 Mill St",
+"city": "Cutter's Bend",
+"postcode": "04188",
+"since": "2021-09-11",
+"owesCents": 0,
+"mayEmail": true,
+"extra": {
+"Emergency contact": "Javier Neumann",
+"Emergency phone": "555-478-6656"
+}
+},
+"waits": null
+},
+{
+"line": 5,
+"rec": {
+"name": "Odessa Underhill",
+"email": "odessa_underhill98@lakemail.example",
+"phone": "5557889755",
+"street": "1918 Osprey Ct",
+"city": "Cutter's Bend",
+"postcode": "04188",
+"since": "2011-04-11",
+"owesCents": 290736,
+"mayEmail": true,
+"extra": {
+"Emergency contact": "Mabel Ellery",
+"Emergency phone": "555-834-9900"
+}
+},
+"waits": null
+},
+{
+"line": 6,
+"rec": {
+"name": "Isaac O'Rourke",
+"email": "isaac.orourke@orrinnet.example",
+"phone": "5559994371",
+"street": "1591 Sedge Rd",
+"city": "Orrin Falls",
+"postcode": "04021",
+"since": "2015-04-07",
+"owesCents": 13613,
+"mayEmail": false,
+"extra": {
+"Emergency contact": "Isaac Cunningham",
+"Emergency phone": "555-552-1105"
+}
+},
+"waits": null
+},
+{
+"line": 7,
+"rec": {
+"name": "Noreen St. Pierre",
+"email": "noreen_stpierre93@lakemail.example",
+"phone": "5558308013",
+"street": "1272 Dam Rd",
+"city": "Harrow Landing",
+"postcode": "04163",
+"since": "2014-09-10",
+"owesCents": 0,
+"mayEmail": true,
+"extra": {
+"Emergency contact": "Javier Duarte",
+"Emergency phone": "555-659-3854"
+}
+},
+"waits": null
+},
+{
+"line": 8,
+"rec": {
+"name": "Steve Núñez",
+"email": "stevenunez@orrinnet.example",
+"phone": "5552553793",
+"street": "68 Alder Ct",
+"city": "Little Sedge",
+"postcode": "04033",
+"since": "2010-04-14",
+"owesCents": 695,
+"mayEmail": false,
+"extra": {
+"Emergency contact": "Ida Osei",
+"Emergency phone": "555-418-0691"
+}
+},
+"waits": null
+},
+{
+"line": 9,
+"rec": {
+"name": "Stella Aguilar",
+"email": "stella.aguilar@lakemail.example",
+"phone": "5553955359",
+"street": "1067 Creamery Rd",
+"city": "Birchmere",
+"postcode": "04107",
+"since": "2024-02-19",
+"owesCents": 0,
+"mayEmail": false,
+"extra": {
+"Emergency contact": "Fatima Sandoval",
+"Emergency phone": "555-281-5232"
+}
+},
+"waits": null
+},
+{
+"line": 10,
+"rec": {
+"name": "Isabel Eastman",
+"email": "isabel.eastman@post.example",
+"phone": "5554838385",
+"street": "1421 Tamarack Dr",
+"city": "Marl Bay",
+"postcode": "04219",
+"since": "2015-05-21",
+"owesCents": 0,
+"mayEmail": true,
+"extra": {
+"Emergency contact": "Otis Pemberton",
+"Emergency phone": "555-363-3538"
+}
+},
+"waits": null
+},
+{
+"line": 11,
+"rec": {
+"name": "Wendell Van Dyke",
+"email": "wendellvandyke69@post.example",
+"phone": "5557217421",
+"street": "1086 Heron Way",
+"city": "Little Sedge",
+"postcode": "04033",
+"since": "2020-04-08",
+"owesCents": 23162,
+"mayEmail": null,
+"extra": {
+"Emergency contact": "Doris Eastman",
+"Emergency phone": "555-749-3020"
+}
+},
+"waits": null
+},
+{
+"line": 12,
+"rec": {
+"name": "Søren Ortega",
+"email": "sorenortega@lakemail.example",
+"phone": "5554718656",
+"street": "994 Chapel Hill Rd",
+"city": "Marl Bay",
+"postcode": "04219",
+"since": "2012-08-18",
+"owesCents": 0,
+"mayEmail": true,
+"extra": {
+"Emergency contact": "Melissa Underhill",
+"Emergency phone": "555-458-3918"
+}
+},
+"waits": null
+},
+{
+"line": 13,
+"rec": {
+"name": "Naomi Bodine",
+"email": "naomi_bodine@orrinnet.example",
+"phone": "5556370325",
+"street": "1457 Ridge Rd",
+"city": "Little Sedge",
+"postcode": "04033",
+"since": "2016-07-20",
+"owesCents": -2605,
+"mayEmail": true,
+"extra": {
+"Emergency contact": "Walter Hightower",
+"Emergency phone": "555-288-2836"
+}
+},
+"waits": null
+},
+{
+"line": 14,
+"rec": {
+"name": "Mary Ann Alvarado",
+"email": "maryann_alvarado@post.example",
+"phone": "5557476525",
+"street": "1184 Chapel Hill Rd",
+"city": "Little Sedge",
+"postcode": "04033",
+"since": "2020-10-13",
+"owesCents": 0,
+"mayEmail": false,
+"extra": {
+"Emergency contact": "Eric Duarte",
+"Emergency phone": "555-761-8692"
+}
+},
+"waits": null
+},
+{
+"line": 15,
+"rec": {
+"name": "Naomi Amundsen",
+"email": "naomiamundsen73@shoreline.example",
+"phone": "5558146894",
+"street": "848 Perch Cove Rd",
+"city": "Harrow Landing",
+"postcode": "04163",
+"since": "2020-01-05",
+"owesCents": -1080,
+"mayEmail": null,
+"extra": {
+"Emergency contact": "Rosemary Dunlap",
+"Emergency phone": "555-823-6935"
+}
+},
+"waits": {
+"line": 15,
+"fields": [
+"email"
+],
+"fix": {
+"email": "naomiamundsen73@shoreline.example"
+},
+"n": 1
+}
+},
+{
+"line": 16,
+"rec": {
+"name": "Isabel McElroy",
+"email": "isabel_mcelroy75@orrinnet.example",
+"phone": "5556460818",
+"street": "146 County Road 14",
+"city": "Birchmere",
+"postcode": "04107",
+"since": "2016-01-17",
+"owesCents": 12833,
+"mayEmail": true,
+"extra": {
+"Emergency contact": "Carl Alvarado",
+"Emergency phone": "555-517-8541"
+}
+},
+"waits": null
+},
+{
+"line": 17,
+"rec": {
+"name": "Earl Osei",
+"email": "earl_osei@orrinnet.example",
+"phone": "5559779552",
+"street": "997 Sedge Rd",
+"city": "Little Sedge",
+"postcode": "04033",
+"since": "2020-09-07",
+"owesCents": 10575,
+"mayEmail": true,
+"extra": {
+"Emergency contact": "Bernice Salazar",
+"Emergency phone": "555-862-8705"
+}
+},
+"waits": null
+},
+{
+"line": 18,
+"rec": {
+"name": "Greg Achterberg",
+"email": "greg_achterberg@shoreline.example",
+"phone": "5556182971",
+"street": "385 Boathouse Ln",
+"city": "Birchmere",
+"postcode": "04107",
+"since": "2016-10-09",
+"owesCents": 0,
+"mayEmail": false,
+"extra": {
+"Emergency contact": "Angela Voss",
+"Emergency phone": "555-778-3640"
+}
+},
+"waits": null
+},
+{
+"line": 19,
+"rec": {
+"name": "Ben Merriweather",
+"email": "benmerriweather@shoreline.example",
+"phone": "5559200322",
+"street": "53 Loon Ln",
+"city": "Birchmere",
+"postcode": "04107",
+"since": "2015-12-16",
+"owesCents": -7446,
+"mayEmail": true,
+"extra": {
+"Emergency contact": "Carol Rutledge",
+"Emergency phone": "555-324-7192"
+}
+},
+"waits": null
+},
+{
+"line": 20,
+"rec": {
+"name": "Albert Kimball",
+"email": "albert.kimball51@orrinnet.example",
+"phone": "5554655077",
+"street": "1513 Old Ferry Rd",
+"city": "Harrow Landing",
+"postcode": "04163",
+"since": "2019-06-14",
+"owesCents": 0,
+"mayEmail": true,
+"extra": {
+"Emergency contact": "Greg Larkin",
+"Emergency phone": "555-200-4770"
+}
+},
+"waits": null
+},
+{
+"line": 21,
+"rec": {
+"name": "Bernice Gundersen",
+"email": "bernice.gundersen87@lakemail.example",
+"phone": null,
+"street": "559 Chapel Hill Rd",
+"city": "Cutter's Bend",
+"postcode": "04188",
+"since": "2020-08-15",
+"owesCents": 0,
+"mayEmail": true,
+"extra": {
+"Emergency contact": "Wanda Pruitt",
+"Emergency phone": "555-353-1236"
+}
+},
+"waits": null
+},
+{
+"line": 22,
+"rec": {
+"name": "Frances Amundsen",
+"email": "frances_amundsen@shoreline.example",
+"phone": "5555198932",
+"street": "1855 Pike Hollow Rd",
+"city": "Cutter's Bend",
+"postcode": "04188",
+"since": "2014-12-28",
+"owesCents": 10621,
+"mayEmail": true,
+"extra": {
+"Emergency contact": "Fatima Rutledge",
+"Emergency phone": "555-898-7174"
+}
+},
+"waits": null
+},
+{
+"line": 23,
+"rec": {
+"name": "Carol Finnegan",
+"email": "carolfinnegan58@shoreline.example",
+"phone": "5556652901",
+"street": "1502 Ridge Rd",
+"city": "Orrin Falls",
+"postcode": "04021",
+"since": "2018-02-03",
+"owesCents": 0,
+"mayEmail": false,
+"extra": {
+"Emergency contact": "Frances Nakamura",
+"Emergency phone": "555-299-4870"
+}
+},
+"waits": null
+},
+{
+"line": 24,
+"rec": {
+"name": "Samira Bodine",
+"email": "samira_bodine48@shoreline.example",
+"phone": "5554912124",
+"street": "1293 Ridge Rd",
+"city": "Orrin Falls",
+"postcode": "04021",
+"since": "2014-02-03",
+"owesCents": 0,
+"mayEmail": true,
+"extra": {
+"Emergency contact": "Sean Cardenas",
+"Emergency phone": "555-387-6658"
+}
+},
+"waits": null
+},
+{
+"line": 25,
+"rec": {
+"name": "Dana Radcliffe",
+"email": null,
+"phone": "5559265784",
+"street": "1453 Church St",
+"city": "Cutter's Bend",
+"postcode": "04188",
+"since": "2009-10-17",
+"owesCents": 0,
+"mayEmail": true,
+"extra": {
+"Emergency contact": "Frances Birdsall",
+"Emergency phone": "555-607-1025"
+}
+},
+"waits": null
+},
+{
+"line": 26,
+"rec": {
+"name": "Björn Müller",
+"email": "bjorn_muller@orrinnet.example",
+"phone": "5559490693",
+"street": "375 Perch Cove Rd",
+"city": "Little Sedge",
+"postcode": "04033",
+"since": "2021-08-22",
+"owesCents": 228300,
+"mayEmail": true,
+"extra": {
+"Emergency contact": "Rachel Birdsall",
+"Emergency phone": "555-207-7099"
+}
+},
+"waits": null
+},
+{
+"line": 27,
+"rec": {
+"name": "Lorna Wexler",
+"email": "lornawexler@orrinnet.example",
+"phone": "5554107917",
+"street": "1643 County Road 14",
+"city": "Marl Bay",
+"postcode": "04219",
+"since": "2020-07-03",
+"owesCents": -4901,
+"mayEmail": false,
+"extra": {
+"Emergency contact": "Karen Voss",
+"Emergency phone": "555-667-2144"
+}
+},
+"waits": null
+},
+{
+"line": 28,
+"rec": {
+"name": "Zoë Dunlap",
+"email": "zoe_dunlap@orrinnet.example",
+"phone": "5559912364",
+"street": "965 Boathouse Ln",
+"city": "Harrow Landing",
+"postcode": "04163",
+"since": "2013-03-14",
+"owesCents": 0,
+"mayEmail": true,
+"extra": {
+"Emergency contact": "Marvin Tran",
+"Emergency phone": "555-277-2210"
+}
+},
+"waits": null
+},
+{
+"line": 29,
+"rec": {
+"name": "Vernon Mulligan",
+"email": "vernonmulligan@orrinnet.example",
+"phone": "5553679478",
+"street": "534 Dam Rd",
+"city": "Orrin Falls",
+"postcode": "04021",
+"since": "2024-08-22",
+"owesCents": 7705,
+"mayEmail": true,
+"extra": {
+"Emergency contact": "Quentin Ellery",
+"Emergency phone": "555-490-5360"
+}
+},
+"waits": null
+},
+{
+"line": 30,
+"rec": {
+"name": "Ben Khoury",
+"email": "ben.khoury@lakemail.example",
+"phone": "5554280661",
+"street": "756 Alder Ct",
+"city": "Orrin Falls",
+"postcode": "04021",
+"since": "2009-07-23",
+"owesCents": 0,
+"mayEmail": false,
+"extra": {
+"Emergency contact": "Judith Birdsall",
+"Emergency phone": "555-454-5571"
+}
+},
+"waits": null
+},
+{
+"line": 31,
+"rec": {
+"name": "Carol St. Pierre",
+"email": "carol_stpierre7@post.example",
+"phone": "5553881384",
+"street": "1830 Osprey Ct",
+"city": "Birchmere",
+"postcode": "04107",
+"since": "2013-02-23",
+"owesCents": 0,
+"mayEmail": true,
+"extra": {
+"Emergency contact": "Dana Eastman",
+"Emergency phone": "555-369-5423"
+}
+},
+"waits": null
+},
+{
+"line": 32,
+"rec": {
+"name": "Troy De la Cruz",
+"email": "troydelacruz@lakemail.example",
+"phone": "5555923342",
+"street": "1865 Mill St",
+"city": "Harrow Landing",
+"postcode": "04163",
+"since": "2017-07-26",
+"owesCents": 0,
+"mayEmail": true,
+"extra": {
+"Emergency contact": "Heidi Amundsen",
+"Emergency phone": "555-876-2307"
+}
+},
+"waits": null
+},
+{
+"line": 33,
+"rec": {
+"name": "Rachel McElroy",
+"email": "rachel.mcelroy@post.example",
+"phone": "5559696726",
+"street": "1255 Fiddler's Green",
+"city": "Marl Bay",
+"postcode": "04219",
+"since": "2014-06-15",
+"owesCents": 20714,
+"mayEmail": true,
+"extra": {
+"Emergency contact": "Heidi Lindqvist",
+"Emergency phone": "555-559-2161"
+}
+},
+"waits": null
+},
+{
+"line": 34,
+"rec": {
+"name": "Stella Engstrom",
+"email": "stella_engstrom62@shoreline.example",
+"phone": null,
+"street": "1003 Beaver Dam Rd",
+"city": "Cutter's Bend",
+"postcode": "04188",
+"since": "2012-12-08",
+"owesCents": 0,
+"mayEmail": false,
+"extra": {
+"Emergency contact": "Hannah Whitaker",
+"Emergency phone": "555-615-4116"
+}
+},
+"waits": null
+},
+{
+"line": 35,
+"rec": {
+"name": "Stella Pacheco",
+"email": "stella_pacheco84@post.example",
+"phone": null,
+"street": "1583 Loon Ln",
+"city": "Orrin Falls",
+"postcode": "04021",
+"since": "2016-08-14",
+"owesCents": 0,
+"mayEmail": true,
+"extra": {
+"Emergency contact": "Odessa Eastman",
+"Emergency phone": "555-810-9930"
+}
+},
+"waits": null
+},
+{
+"line": 36,
+"rec": {
+"name": "Eileen Kasprzak",
+"email": "eileen.kasprzak84@lakemail.example",
+"phone": "5553154769",
+"street": "1830 Church St",
+"city": "Cutter's Bend",
+"postcode": "04188",
+"since": "2025-08-28",
+"owesCents": 14960,
+"mayEmail": false,
+"extra": {
+"Emergency contact": "Walter Sandoval",
+"Emergency phone": "555-694-6507"
+}
+},
+"waits": null
+},
+{
+"line": 37,
+"rec": {
+"name": "Stella Neumann",
+"email": "stella_neumann@lakemail.example",
+"phone": "5555546580",
+"street": "1617 Old Ferry Rd",
+"city": "Little Sedge",
+"postcode": "04033",
+"since": "2022-09-13",
+"owesCents": 0,
+"mayEmail": false,
+"extra": {
+"Emergency contact": "Cecil Sandoval",
+"Emergency phone": "555-849-5120"
+}
+},
+"waits": null
+},
+{
+"line": 38,
+"rec": {
+"name": "Aaron O'Rourke",
+"email": "aaron_orourke2@orrinnet.example",
+"phone": "5558729082",
+"street": "277 Tamarack Dr",
+"city": "Marl Bay",
+"postcode": "04219",
+"since": "2017-05-20",
+"owesCents": 214139,
+"mayEmail": null,
+"extra": {
+"Emergency contact": "Phyllis Birdsall",
+"Emergency phone": "555-212-0459"
+}
+},
+"waits": null
+},
+{
+"line": 39,
+"rec": {
+"name": "Steve O'Rourke",
+"email": "steve.orourke@post.example",
+"phone": "5556875494",
+"street": "593 Heron Way",
+"city": "Cutter's Bend",
+"postcode": "04188",
+"since": "2023-04-13",
+"owesCents": 0,
+"mayEmail": true,
+"extra": {
+"Emergency contact": "Edward Nakamura",
+"Emergency phone": "555-411-0983"
+}
+},
+"waits": null
+},
+{
+"line": 40,
+"rec": {
+"name": "Mohammed Neumann",
+"email": "mohammed.neumann@post.example",
+"phone": "5556712507",
+"street": "89 Fiddler's Green",
+"city": "Marl Bay",
+"postcode": "04219",
+"since": "2021-10-27",
+"owesCents": 106104,
+"mayEmail": true,
+"extra": {
+"Emergency contact": "Dana Eastman",
+"Emergency phone": "555-369-5423"
+}
+},
+"waits": null
+},
+{
+"line": 41,
+"rec": {
+"name": "Rachel Parkhurst",
+"email": "rachel.parkhurst54@post.example",
+"phone": "5558355616",
+"street": "355 Whistler Ln",
+"city": "Harrow Landing",
+"postcode": "04163",
+"since": "2013-02-09",
+"owesCents": 0,
+"mayEmail": true,
+"extra": {
+"Emergency contact": "Irene Dahlberg",
+"Emergency phone": "555-311-6510"
+}
+},
+"waits": null
+},
+{
+"line": 42,
+"rec": {
+"name": "Ted De la Cruz",
+"email": "teddelacruz@shoreline.example",
+"phone": "5553268315",
+"street": "169 Whistler Ln",
+"city": "Cutter's Bend",
+"postcode": "04188",
+"since": "2009-09-17",
+"owesCents": -4977,
+"mayEmail": true,
+"extra": {
+"Emergency contact": "Carol Dombrowski",
+"Emergency phone": "555-746-5318"
+}
+},
+"waits": null
+},
+{
+"line": 43,
+"rec": {
+"name": "Earl O'Brien",
+"email": "earlobrien4@post.example",
+"phone": "5554929814",
+"street": "1470 Landing Rd",
+"city": "Little Sedge",
+"postcode": "04033",
+"since": "2016-10-08",
+"owesCents": 0,
+"mayEmail": true,
+"extra": {
+"Emergency contact": "Agnes Ouellette",
+"Emergency phone": "555-876-5833"
+}
+},
+"waits": null
+},
+{
+"line": 44,
+"rec": {
+"name": "Doris Arbogast",
+"email": "dorisarbogast@shoreline.example",
+"phone": "5554330759",
+"street": "1287 Lantern Hill Rd",
+"city": "Harrow Landing",
+"postcode": "04163",
+"since": null,
+"owesCents": 23058,
+"mayEmail": true,
+"extra": {
+"Emergency contact": "Wendell Eastman",
+"Emergency phone": "555-673-0642"
+}
+},
+"waits": null
+},
+{
+"line": 45,
+"rec": {
+"name": "Mohammed Sandoval",
+"email": "mohammedsandoval@lakemail.example",
+"phone": null,
+"street": "439 Boathouse Ln",
+"city": "Birchmere",
+"postcode": "04107",
+"since": "2011-09-16",
+"owesCents": 0,
+"mayEmail": true,
+"extra": {
+"Emergency contact": "Rachel Dombrowski",
+"Emergency phone": "555-445-5174"
+}
+},
+"waits": null
+},
+{
+"line": 46,
+"rec": {
+"name": "Jürgen Langford",
+"email": "jurgen.langford16@shoreline.example",
+"phone": "5555354341",
+"street": "99 Heron Way",
+"city": "Little Sedge",
+"postcode": "04033",
+"since": "2018-07-03",
+"owesCents": 6258,
+"mayEmail": true,
+"extra": {
+"Emergency contact": "Quentin Alvarado",
+"Emergency phone": "555-738-6548"
+}
+},
+"waits": null
+},
+{
+"line": 47,
+"rec": {
+"name": "Duane Gundersen",
+"email": "duane.gundersen@post.example",
+"phone": "5557655524",
+"street": "1652 Chapel Hill Rd",
+"city": "Little Sedge",
+"postcode": "04033",
+"since": "2023-04-25",
+"owesCents": 0,
+"mayEmail": false,
+"extra": {
+"Emergency contact": "Ramona Cardenas",
+"Emergency phone": "555-671-9351"
+}
+},
+"waits": null
+},
+{
+"line": 48,
+"rec": {
+"name": "Angela Sandoval",
+"email": "angela_sandoval@shoreline.example",
+"phone": "5559329260",
+"street": "1670 Ridge Rd",
+"city": "Orrin Falls",
+"postcode": "04021",
+"since": "2017-08-14",
+"owesCents": 0,
+"mayEmail": false,
+"extra": {
+"Emergency contact": "Joyce Lindqvist",
+"Emergency phone": "555-889-7802"
+}
+},
+"waits": null
+},
+{
+"line": 49,
+"rec": {
+"name": "Darnell Müller",
+"email": "darnell.muller18@lakemail.example",
+"phone": "5553632756",
+"street": "125 Kettle Pond Rd",
+"city": "Marl Bay",
+"postcode": "04219",
+"since": "2010-02-10",
+"owesCents": 199903,
+"mayEmail": false,
+"extra": {
+"Emergency contact": "Dana Sweeney",
+"Emergency phone": "555-596-9331"
+}
+},
+"waits": {
+"line": 49,
+"fields": [
+"since"
+],
+"fix": {
+"since": "10-Feb-10"
+},
+"n": 1
+}
+},
+{
+"line": 50,
+"rec": {
+"name": "Pete Peña",
+"email": "pete_pena@shoreline.example",
+"phone": "5552548535",
+"street": "339 Old Ferry Rd",
+"city": "Marl Bay",
+"postcode": "04219",
+"since": "2025-03-21",
+"owesCents": 161441,
+"mayEmail": null,
+"extra": {
+"Emergency contact": "Rachel Gundersen",
+"Emergency phone": "555-228-3388"
+}
+},
+"waits": null
+},
+{
+"line": 51,
+"rec": {
+"name": "Ben Rasmussen",
+"email": "ben_rasmussen@post.example",
+"phone": "5555547208",
+"street": "768 Church St",
+"city": "Harrow Landing",
+"postcode": "04163",
+"since": "2022-06-13",
+"owesCents": 0,
+"mayEmail": false,
+"extra": {
+"Emergency contact": "Judith Eastman",
+"Emergency phone": "555-436-5291"
+}
+},
+"waits": null
+},
+{
+"line": 52,
+"rec": {
+"name": "Pablo Wexler",
+"email": "pablo_wexler71@post.example",
+"phone": "5555308362",
+"street": "1750 Heron Way",
+"city": "Birchmere",
+"postcode": "04107",
+"since": "2017-05-11",
+"owesCents": 0,
+"mayEmail": true,
+"extra": {
+"Emergency contact": "Viola Castellano",
+"Emergency phone": "555-884-9350"
+}
+},
+"waits": null
+},
+{
+"line": 53,
+"rec": {
+"name": "Audrey Voss",
+"email": "audrey_voss@lakemail.example",
+"phone": "5559766088",
+"street": "1465 Creamery Rd",
+"city": "Harrow Landing",
+"postcode": "04163",
+"since": "2010-02-14",
+"owesCents": -6782,
+"mayEmail": false,
+"extra": {
+"Emergency contact": "Bernice Sweeney",
+"Emergency phone": "555-375-0009"
+}
+},
+"waits": null
+},
+{
+"line": 54,
+"rec": {
+"name": "Jürgen Drummond",
+"email": "jurgen.drummond@lakemail.example",
+"phone": "5557795841",
+"street": "209 Landing Rd",
+"city": "Birchmere",
+"postcode": "04107",
+"since": "2025-12-09",
+"owesCents": 17115,
+"mayEmail": true,
+"extra": {
+"Emergency contact": "Luther Dombrowski",
+"Emergency phone": "555-648-3655"
+}
+},
+"waits": null
+},
+{
+"line": 55,
+"rec": {
+"name": "Darnell Aguilar",
+"email": null,
+"phone": "5555102955",
+"street": "1053 Chapel Hill Rd",
+"city": "Cutter's Bend",
+"postcode": "04188",
+"since": "2015-12-23",
+"owesCents": 191436,
+"mayEmail": true,
+"extra": {
+"Emergency contact": "Darnell Salazar",
+"Emergency phone": "555-476-0021"
+}
+},
+"waits": null
+},
+{
+"line": 56,
+"rec": {
+"name": "Gloria Byrne",
+"email": "gloria.byrne@orrinnet.example",
+"phone": "5555760836",
+"street": "410 Sedge Rd",
+"city": "Marl Bay",
+"postcode": "04219",
+"since": "2012-01-17",
+"owesCents": 0,
+"mayEmail": true,
+"extra": {
+"Emergency contact": "Alan Thackeray",
+"Emergency phone": "555-541-7827"
+}
+},
+"waits": null
+},
+{
+"line": 57,
+"rec": {
+"name": "Javier Bassett",
+"email": "javier_bassett@orrinnet.example",
+"phone": "5556758437",
+"street": "1561 Whistler Ln",
+"city": "Marl Bay",
+"postcode": "04219",
+"since": "2011-06-23",
+"owesCents": 0,
+"mayEmail": true,
+"extra": {
+"Emergency contact": "Frances Slattery",
+"Emergency phone": "555-895-3986"
+}
+},
+"waits": null
+},
+{
+"line": 58,
+"rec": {
+"name": "Mabel Byrne",
+"email": "mabel_byrne96@lakemail.example",
+"phone": "5556674216",
+"street": "544 Cedar St",
+"city": "Marl Bay",
+"postcode": "04219",
+"since": "2018-03-13",
+"owesCents": 0,
+"mayEmail": true,
+"extra": {
+"Emergency contact": "Hannah Whitaker",
+"Emergency phone": "555-437-4675"
+}
+},
+"waits": null
+},
+{
+"line": 59,
+"rec": {
+"name": "Lillian Amundsen",
+"email": "lillian_amundsen@post.example",
+"phone": "5556440177",
+"street": "1869 Creamery Rd",
+"city": "Harrow Landing",
+"postcode": "04163",
+"since": "2009-07-23",
+"owesCents": 0,
+"mayEmail": false,
+"extra": {
+"Emergency contact": "Pete Gundersen",
+"Emergency phone": "555-426-1515"
+}
+},
+"waits": null
+},
+{
+"line": 60,
+"rec": {
+"name": "Steve Khoury",
+"email": "steve_khoury45@shoreline.example",
+"phone": "5552144807",
+"street": "951 Boathouse Ln",
+"city": "Harrow Landing",
+"postcode": "04163",
+"since": "2024-11-30",
+"owesCents": 16059,
+"mayEmail": true,
+"extra": {
+"Emergency contact": "Nina Khoury",
+"Emergency phone": "555-771-3951"
+}
+},
+"waits": null
+},
+{
+"line": 61,
+"rec": {
+"name": "Harold Drummond",
+"email": "harolddrummond47@orrinnet.example",
+"phone": null,
+"street": "1365 Landing Rd",
+"city": "Harrow Landing",
+"postcode": "04163",
+"since": "2024-10-19",
+"owesCents": 0,
+"mayEmail": null,
+"extra": {
+"Emergency contact": "Stanley Cardenas",
+"Emergency phone": "555-529-6451"
+}
+},
+"waits": null
+},
+{
+"line": 62,
+"rec": {
+"name": "Joyce Langford",
+"email": "joyce_langford87@shoreline.example",
+"phone": "5553314805",
+"street": "239 Osprey Ct",
+"city": "Cutter's Bend",
+"postcode": "04188",
+"since": "2024-12-19",
+"owesCents": 0,
+"mayEmail": false,
+"extra": {
+"Emergency contact": "Harold Nakamura",
+"Emergency phone": "555-730-1310"
+}
+},
+"waits": null
+},
+{
+"line": 63,
+"rec": {
+"name": "Eileen Arbogast",
+"email": "eileen_arbogast38@shoreline.example",
+"phone": "5559988088",
+"street": "456 Creamery Rd",
+"city": "Little Sedge",
+"postcode": "04033",
+"since": "2020-02-17",
+"owesCents": 0,
+"mayEmail": false,
+"extra": {
+"Emergency contact": "Carl Alvarado",
+"Emergency phone": "555-472-3710"
+}
+},
+"waits": null
+},
+{
+"line": 64,
+"rec": {
+"name": "Hannah Sandoval",
+"email": "hannahsandoval23@lakemail.example",
+"phone": "5555173439",
+"street": "871 Loon Ln",
+"city": "Cutter's Bend",
+"postcode": "04188",
+"since": "2018-04-25",
+"owesCents": -1653,
+"mayEmail": false,
+"extra": {
+"Emergency contact": "Ted Atwater",
+"Emergency phone": "555-879-0968"
+}
+},
+"waits": null
+},
+{
+"line": 65,
+"rec": {
+"name": "Viola Leung",
+"email": "violaleung@post.example",
+"phone": null,
+"street": "1438 Lantern Hill Rd",
+"city": "Little Sedge",
+"postcode": "04033",
+"since": "2023-09-15",
+"owesCents": 0,
+"mayEmail": false,
+"extra": {
+"Emergency contact": "Carl Cardenas",
+"Emergency phone": "555-261-8431"
+}
+},
+"waits": null
+},
+{
+"line": 66,
+"rec": {
+"name": "Wanda Eastman",
+"email": "wandaeastman@post.example",
+"phone": "5553097666",
+"street": "1483 Heron Way",
+"city": "Orrin Falls",
+"postcode": "04021",
+"since": "2019-08-22",
+"owesCents": 16845,
+"mayEmail": true,
+"extra": {
+"Emergency contact": "Viola Lockhart",
+"Emergency phone": "555-704-8142"
+}
+},
+"waits": null
+},
+{
+"line": 67,
+"rec": {
+"name": "Lillian Lefèvre",
+"email": "lillian.lefevre@shoreline.example",
+"phone": "5557800458",
+"street": "1716 Stone Bridge Rd",
+"city": "Cutter's Bend",
+"postcode": "04188",
+"since": "2011-09-30",
+"owesCents": 0,
+"mayEmail": true,
+"extra": {
+"Emergency contact": "Darnell Byrne",
+"Emergency phone": "555-338-9342"
+}
+},
+"waits": null
+},
+{
+"line": 68,
+"rec": {
+"name": "Dana Wexler",
+"email": "dana_wexler25@lakemail.example",
+"phone": "5557524913",
+"street": "361 Fiddler's Green",
+"city": "Little Sedge",
+"postcode": "04033",
+"since": "2013-09-28",
+"owesCents": 0,
+"mayEmail": null,
+"extra": {
+"Emergency contact": "Amy Blanchard",
+"Emergency phone": "555-681-7252"
+}
+},
+"waits": null
+},
+{
+"line": 69,
+"rec": {
+"name": "Nina Birdsall",
+"email": "nina_birdsall29@post.example",
+"phone": "5552241328",
+"street": "1399 Boathouse Ln",
+"city": "Harrow Landing",
+"postcode": "04163",
+"since": "2022-12-10",
+"owesCents": 13342,
+"mayEmail": true,
+"extra": {
+"Emergency contact": "Edward Arbogast",
+"Emergency phone": "555-809-7574"
+}
+},
+"waits": null
+},
+{
+"line": 70,
+"rec": {
+"name": "Judith Byrne",
+"email": "judith_byrne@shoreline.example",
+"phone": "5553831253",
+"street": "396 Dam Rd",
+"city": "Little Sedge",
+"postcode": "04033",
+"since": "2019-08-23",
+"owesCents": 0,
+"mayEmail": false,
+"extra": {
+"Emergency contact": "Sylvia Castleton",
+"Emergency phone": "555-251-8797"
+}
+},
+"waits": null
+},
+{
+"line": 71,
+"rec": {
+"name": "Agnes Engstrom",
+"email": "agnes.engstrom8@lakemail.example",
+"phone": "5553331325",
+"street": "1589 County Road 14",
+"city": "Orrin Falls",
+"postcode": "04021",
+"since": "2022-10-03",
+"owesCents": 10781,
+"mayEmail": false,
+"extra": {
+"Emergency contact": "Yvonne Voss",
+"Emergency phone": "555-360-4495"
+}
+},
+"waits": null
+},
+{
+"line": 72,
+"rec": {
+"name": "Pablo McElroy",
+"email": "pablomcelroy12@post.example",
+"phone": "5559674051",
+"street": "1368 Alder Ct",
+"city": "Harrow Landing",
+"postcode": "04163",
+"since": "2017-11-27",
+"owesCents": 0,
+"mayEmail": true,
+"extra": {
+"Emergency contact": "Lillian Halvorsen",
+"Emergency phone": "555-222-9363"
+}
+},
+"waits": null
+},
+{
+"line": 73,
+"rec": {
+"name": "Harold Nakamura",
+"email": "harold.nakamura98@lakemail.example",
+"phone": "5558633241",
+"street": "85 Old Ferry Rd",
+"city": "Marl Bay",
+"postcode": "04219",
+"since": "2020-01-18",
+"owesCents": 16555,
+"mayEmail": true,
+"extra": {
+"Emergency contact": "Troy Kirkpatrick",
+"Emergency phone": "555-576-8859"
+}
+},
+"waits": null
+},
+{
+"line": 74,
+"rec": {
+"name": "Stella Arbogast",
+"email": "stella.arbogast@shoreline.example",
+"phone": "5552364566",
+"street": "1564 Tamarack Dr",
+"city": "Birchmere",
+"postcode": "04107",
+"since": "2017-07-27",
+"owesCents": 10784,
+"mayEmail": false,
+"extra": {
+"Emergency contact": "Audrey Vogel",
+"Emergency phone": "555-623-6051"
+}
+},
+"waits": null
+},
+{
+"line": 75,
+"rec": {
+"name": "Amy Brubaker",
+"email": "amy_brubaker@post.example",
+"phone": "5556778249",
+"street": "170 Quarry Rd",
+"city": "Orrin Falls",
+"postcode": "04021",
+"since": "2024-12-21",
+"owesCents": 12533,
+"mayEmail": false,
+"extra": {
+"Emergency contact": "Dana Ouellette",
+"Emergency phone": "555-250-7356"
+}
+},
+"waits": null
+},
+{
+"line": 76,
+"rec": {
+"name": "Tomas Sweeney",
+"email": "tomas_sweeney@lakemail.example",
+"phone": "5553000720",
+"street": "1714 Fiddler's Green",
+"city": "Little Sedge",
+"postcode": "04033",
+"since": null,
+"owesCents": 2241,
+"mayEmail": true,
+"extra": {
+"Emergency contact": "Rita Grabowski",
+"Emergency phone": "555-819-5461"
+}
+},
+"waits": null
+}
+],
+"columns": [
+[
+"Came first",
+[
+"since"
+]
+],
+[
+"Slate",
+[
+"owesCents"
+]
+],
+[
+"Person",
+[
+"name"
+]
+],
+[
+"Emergency contact",
+[
+"x"
+]
+],
+[
+"Emergency phone",
+[
+"x"
+]
+],
+[
+"Phone",
+[
+"phone"
+]
+],
+[
+"Email",
+[
+"email"
+]
+],
+[
+"Street",
+[
+"street"
+]
+],
+[
+"Town",
+[
+"city"
+]
+],
+[
+"Zip",
+[
+"postcode"
+]
+],
+[
+"Happy to get emails",
+[
+"mayEmail"
+]
+]
+],
+"headless": false,
+"id": "g27",
+"customers": [
+{
+"name": "Björn Lefèvre",
+"email": "bjorn_lefevre@post.example",
+"phone": "5555003272",
+"street": "1750 Church St",
+"city": "Orrin Falls",
+"postcode": "04021",
+"since": "2020-02-22",
+"owesCents": 0,
+"mayEmail": null,
+"extra": {
+"Emergency contact": "Troy Khoury",
+"Emergency phone": "555-368-3046"
+}
+},
+{
+"name": "Earl Núñez",
+"email": "earlnunez@lakemail.example",
+"phone": "5556582762",
+"street": "1489 County Road 14",
+"city": "Birchmere",
+"postcode": "04107",
+"since": "2012-09-19",
+"owesCents": 0,
+"mayEmail": false,
+"extra": {
+"Emergency contact": "Andre Langford",
+"Emergency phone": "555-457-1327"
+}
+},
+{
+"name": "Ben St. Pierre",
+"email": "ben_stpierre@orrinnet.example",
+"phone": "5557178531",
+"street": "1798 Mill St",
+"city": "Cutter's Bend",
+"postcode": "04188",
+"since": "2021-09-11",
+"owesCents": 0,
+"mayEmail": true,
+"extra": {
+"Emergency contact": "Javier Neumann",
+"Emergency phone": "555-478-6656"
+}
+},
+{
+"name": "Odessa Underhill",
+"email": "odessa_underhill98@lakemail.example",
+"phone": "5557889755",
+"street": "1918 Osprey Ct",
+"city": "Cutter's Bend",
+"postcode": "04188",
+"since": "2011-04-11",
+"owesCents": 290736,
+"mayEmail": true,
+"extra": {
+"Emergency contact": "Mabel Ellery",
+"Emergency phone": "555-834-9900"
+}
+},
+{
+"name": "Isaac O'Rourke",
+"email": "isaac.orourke@orrinnet.example",
+"phone": "5559994371",
+"street": "1591 Sedge Rd",
+"city": "Orrin Falls",
+"postcode": "04021",
+"since": "2015-04-07",
+"owesCents": 13613,
+"mayEmail": false,
+"extra": {
+"Emergency contact": "Isaac Cunningham",
+"Emergency phone": "555-552-1105"
+}
+},
+{
+"name": "Noreen St. Pierre",
+"email": "noreen_stpierre93@lakemail.example",
+"phone": "5558308013",
+"street": "1272 Dam Rd",
+"city": "Harrow Landing",
+"postcode": "04163",
+"since": "2014-09-10",
+"owesCents": 0,
+"mayEmail": true,
+"extra": {
+"Emergency contact": "Javier Duarte",
+"Emergency phone": "555-659-3854"
+}
+},
+{
+"name": "Steve Núñez",
+"email": "stevenunez@orrinnet.example",
+"phone": "5552553793",
+"street": "68 Alder Ct",
+"city": "Little Sedge",
+"postcode": "04033",
+"since": "2010-04-14",
+"owesCents": 695,
+"mayEmail": false,
+"extra": {
+"Emergency contact": "Ida Osei",
+"Emergency phone": "555-418-0691"
+}
+},
+{
+"name": "Stella Aguilar",
+"email": "stella.aguilar@lakemail.example",
+"phone": "5553955359",
+"street": "1067 Creamery Rd",
+"city": "Birchmere",
+"postcode": "04107",
+"since": "2024-02-19",
+"owesCents": 0,
+"mayEmail": false,
+"extra": {
+"Emergency contact": "Fatima Sandoval",
+"Emergency phone": "555-281-5232"
+}
+},
+{
+"name": "Isabel Eastman",
+"email": "isabel.eastman@post.example",
+"phone": "5554838385",
+"street": "1421 Tamarack Dr",
+"city": "Marl Bay",
+"postcode": "04219",
+"since": "2015-05-21",
+"owesCents": 0,
+"mayEmail": true,
+"extra": {
+"Emergency contact": "Otis Pemberton",
+"Emergency phone": "555-363-3538"
+}
+},
+{
+"name": "Wendell Van Dyke",
+"email": "wendellvandyke69@post.example",
+"phone": "5557217421",
+"street": "1086 Heron Way",
+"city": "Little Sedge",
+"postcode": "04033",
+"since": "2020-04-08",
+"owesCents": 23162,
+"mayEmail": null,
+"extra": {
+"Emergency contact": "Doris Eastman",
+"Emergency phone": "555-749-3020"
+}
+},
+{
+"name": "Søren Ortega",
+"email": "sorenortega@lakemail.example",
+"phone": "5554718656",
+"street": "994 Chapel Hill Rd",
+"city": "Marl Bay",
+"postcode": "04219",
+"since": "2012-08-18",
+"owesCents": 0,
+"mayEmail": true,
+"extra": {
+"Emergency contact": "Melissa Underhill",
+"Emergency phone": "555-458-3918"
+}
+},
+{
+"name": "Naomi Bodine",
+"email": "naomi_bodine@orrinnet.example",
+"phone": "5556370325",
+"street": "1457 Ridge Rd",
+"city": "Little Sedge",
+"postcode": "04033",
+"since": "2016-07-20",
+"owesCents": -2605,
+"mayEmail": true,
+"extra": {
+"Emergency contact": "Walter Hightower",
+"Emergency phone": "555-288-2836"
+}
+},
+{
+"name": "Mary Ann Alvarado",
+"email": "maryann_alvarado@post.example",
+"phone": "5557476525",
+"street": "1184 Chapel Hill Rd",
+"city": "Little Sedge",
+"postcode": "04033",
+"since": "2020-10-13",
+"owesCents": 0,
+"mayEmail": false,
+"extra": {
+"Emergency contact": "Eric Duarte",
+"Emergency phone": "555-761-8692"
+}
+},
+{
+"name": "Isabel McElroy",
+"email": "isabel_mcelroy75@orrinnet.example",
+"phone": "5556460818",
+"street": "146 County Road 14",
+"city": "Birchmere",
+"postcode": "04107",
+"since": "2016-01-17",
+"owesCents": 12833,
+"mayEmail": true,
+"extra": {
+"Emergency contact": "Carl Alvarado",
+"Emergency phone": "555-517-8541"
+}
+},
+{
+"name": "Earl Osei",
+"email": "earl_osei@orrinnet.example",
+"phone": "5559779552",
+"street": "997 Sedge Rd",
+"city": "Little Sedge",
+"postcode": "04033",
+"since": "2020-09-07",
+"owesCents": 10575,
+"mayEmail": true,
+"extra": {
+"Emergency contact": "Bernice Salazar",
+"Emergency phone": "555-862-8705"
+}
+},
+{
+"name": "Greg Achterberg",
+"email": "greg_achterberg@shoreline.example",
+"phone": "5556182971",
+"street": "385 Boathouse Ln",
+"city": "Birchmere",
+"postcode": "04107",
+"since": "2016-10-09",
+"owesCents": 0,
+"mayEmail": false,
+"extra": {
+"Emergency contact": "Angela Voss",
+"Emergency phone": "555-778-3640"
+}
+},
+{
+"name": "Ben Merriweather",
+"email": "benmerriweather@shoreline.example",
+"phone": "5559200322",
+"street": "53 Loon Ln",
+"city": "Birchmere",
+"postcode": "04107",
+"since": "2015-12-16",
+"owesCents": -7446,
+"mayEmail": true,
+"extra": {
+"Emergency contact": "Carol Rutledge",
+"Emergency phone": "555-324-7192"
+}
+},
+{
+"name": "Albert Kimball",
+"email": "albert.kimball51@orrinnet.example",
+"phone": "5554655077",
+"street": "1513 Old Ferry Rd",
+"city": "Harrow Landing",
+"postcode": "04163",
+"since": "2019-06-14",
+"owesCents": 0,
+"mayEmail": true,
+"extra": {
+"Emergency contact": "Greg Larkin",
+"Emergency phone": "555-200-4770"
+}
+},
+{
+"name": "Bernice Gundersen",
+"email": "bernice.gundersen87@lakemail.example",
+"phone": null,
+"street": "559 Chapel Hill Rd",
+"city": "Cutter's Bend",
+"postcode": "04188",
+"since": "2020-08-15",
+"owesCents": 0,
+"mayEmail": true,
+"extra": {
+"Emergency contact": "Wanda Pruitt",
+"Emergency phone": "555-353-1236"
+}
+},
+{
+"name": "Frances Amundsen",
+"email": "frances_amundsen@shoreline.example",
+"phone": "5555198932",
+"street": "1855 Pike Hollow Rd",
+"city": "Cutter's Bend",
+"postcode": "04188",
+"since": "2014-12-28",
+"owesCents": 10621,
+"mayEmail": true,
+"extra": {
+"Emergency contact": "Fatima Rutledge",
+"Emergency phone": "555-898-7174"
+}
+},
+{
+"name": "Carol Finnegan",
+"email": "carolfinnegan58@shoreline.example",
+"phone": "5556652901",
+"street": "1502 Ridge Rd",
+"city": "Orrin Falls",
+"postcode": "04021",
+"since": "2018-02-03",
+"owesCents": 0,
+"mayEmail": false,
+"extra": {
+"Emergency contact": "Frances Nakamura",
+"Emergency phone": "555-299-4870"
+}
+},
+{
+"name": "Samira Bodine",
+"email": "samira_bodine48@shoreline.example",
+"phone": "5554912124",
+"street": "1293 Ridge Rd",
+"city": "Orrin Falls",
+"postcode": "04021",
+"since": "2014-02-03",
+"owesCents": 0,
+"mayEmail": true,
+"extra": {
+"Emergency contact": "Sean Cardenas",
+"Emergency phone": "555-387-6658"
+}
+},
+{
+"name": "Dana Radcliffe",
+"email": null,
+"phone": "5559265784",
+"street": "1453 Church St",
+"city": "Cutter's Bend",
+"postcode": "04188",
+"since": "2009-10-17",
+"owesCents": 0,
+"mayEmail": true,
+"extra": {
+"Emergency contact": "Frances Birdsall",
+"Emergency phone": "555-607-1025"
+}
+},
+{
+"name": "Björn Müller",
+"email": "bjorn_muller@orrinnet.example",
+"phone": "5559490693",
+"street": "375 Perch Cove Rd",
+"city": "Little Sedge",
+"postcode": "04033",
+"since": "2021-08-22",
+"owesCents": 228300,
+"mayEmail": true,
+"extra": {
+"Emergency contact": "Rachel Birdsall",
+"Emergency phone": "555-207-7099"
+}
+},
+{
+"name": "Lorna Wexler",
+"email": "lornawexler@orrinnet.example",
+"phone": "5554107917",
+"street": "1643 County Road 14",
+"city": "Marl Bay",
+"postcode": "04219",
+"since": "2020-07-03",
+"owesCents": -4901,
+"mayEmail": false,
+"extra": {
+"Emergency contact": "Karen Voss",
+"Emergency phone": "555-667-2144"
+}
+},
+{
+"name": "Zoë Dunlap",
+"email": "zoe_dunlap@orrinnet.example",
+"phone": "5559912364",
+"street": "965 Boathouse Ln",
+"city": "Harrow Landing",
+"postcode": "04163",
+"since": "2013-03-14",
+"owesCents": 0,
+"mayEmail": true,
+"extra": {
+"Emergency contact": "Marvin Tran",
+"Emergency phone": "555-277-2210"
+}
+},
+{
+"name": "Vernon Mulligan",
+"email": "vernonmulligan@orrinnet.example",
+"phone": "5553679478",
+"street": "534 Dam Rd",
+"city": "Orrin Falls",
+"postcode": "04021",
+"since": "2024-08-22",
+"owesCents": 7705,
+"mayEmail": true,
+"extra": {
+"Emergency contact": "Quentin Ellery",
+"Emergency phone": "555-490-5360"
+}
+},
+{
+"name": "Ben Khoury",
+"email": "ben.khoury@lakemail.example",
+"phone": "5554280661",
+"street": "756 Alder Ct",
+"city": "Orrin Falls",
+"postcode": "04021",
+"since": "2009-07-23",
+"owesCents": 0,
+"mayEmail": false,
+"extra": {
+"Emergency contact": "Judith Birdsall",
+"Emergency phone": "555-454-5571"
+}
+},
+{
+"name": "Carol St. Pierre",
+"email": "carol_stpierre7@post.example",
+"phone": "5553881384",
+"street": "1830 Osprey Ct",
+"city": "Birchmere",
+"postcode": "04107",
+"since": "2013-02-23",
+"owesCents": 0,
+"mayEmail": true,
+"extra": {
+"Emergency contact": "Dana Eastman",
+"Emergency phone": "555-369-5423"
+}
+},
+{
+"name": "Troy De la Cruz",
+"email": "troydelacruz@lakemail.example",
+"phone": "5555923342",
+"street": "1865 Mill St",
+"city": "Harrow Landing",
+"postcode": "04163",
+"since": "2017-07-26",
+"owesCents": 0,
+"mayEmail": true,
+"extra": {
+"Emergency contact": "Heidi Amundsen",
+"Emergency phone": "555-876-2307"
+}
+},
+{
+"name": "Rachel McElroy",
+"email": "rachel.mcelroy@post.example",
+"phone": "5559696726",
+"street": "1255 Fiddler's Green",
+"city": "Marl Bay",
+"postcode": "04219",
+"since": "2014-06-15",
+"owesCents": 20714,
+"mayEmail": true,
+"extra": {
+"Emergency contact": "Heidi Lindqvist",
+"Emergency phone": "555-559-2161"
+}
+},
+{
+"name": "Stella Engstrom",
+"email": "stella_engstrom62@shoreline.example",
+"phone": null,
+"street": "1003 Beaver Dam Rd",
+"city": "Cutter's Bend",
+"postcode": "04188",
+"since": "2012-12-08",
+"owesCents": 0,
+"mayEmail": false,
+"extra": {
+"Emergency contact": "Hannah Whitaker",
+"Emergency phone": "555-615-4116"
+}
+},
+{
+"name": "Stella Pacheco",
+"email": "stella_pacheco84@post.example",
+"phone": null,
+"street": "1583 Loon Ln",
+"city": "Orrin Falls",
+"postcode": "04021",
+"since": "2016-08-14",
+"owesCents": 0,
+"mayEmail": true,
+"extra": {
+"Emergency contact": "Odessa Eastman",
+"Emergency phone": "555-810-9930"
+}
+},
+{
+"name": "Eileen Kasprzak",
+"email": "eileen.kasprzak84@lakemail.example",
+"phone": "5553154769",
+"street": "1830 Church St",
+"city": "Cutter's Bend",
+"postcode": "04188",
+"since": "2025-08-28",
+"owesCents": 14960,
+"mayEmail": false,
+"extra": {
+"Emergency contact": "Walter Sandoval",
+"Emergency phone": "555-694-6507"
+}
+},
+{
+"name": "Stella Neumann",
+"email": "stella_neumann@lakemail.example",
+"phone": "5555546580",
+"street": "1617 Old Ferry Rd",
+"city": "Little Sedge",
+"postcode": "04033",
+"since": "2022-09-13",
+"owesCents": 0,
+"mayEmail": false,
+"extra": {
+"Emergency contact": "Cecil Sandoval",
+"Emergency phone": "555-849-5120"
+}
+},
+{
+"name": "Aaron O'Rourke",
+"email": "aaron_orourke2@orrinnet.example",
+"phone": "5558729082",
+"street": "277 Tamarack Dr",
+"city": "Marl Bay",
+"postcode": "04219",
+"since": "2017-05-20",
+"owesCents": 214139,
+"mayEmail": null,
+"extra": {
+"Emergency contact": "Phyllis Birdsall",
+"Emergency phone": "555-212-0459"
+}
+},
+{
+"name": "Steve O'Rourke",
+"email": "steve.orourke@post.example",
+"phone": "5556875494",
+"street": "593 Heron Way",
+"city": "Cutter's Bend",
+"postcode": "04188",
+"since": "2023-04-13",
+"owesCents": 0,
+"mayEmail": true,
+"extra": {
+"Emergency contact": "Edward Nakamura",
+"Emergency phone": "555-411-0983"
+}
+},
+{
+"name": "Mohammed Neumann",
+"email": "mohammed.neumann@post.example",
+"phone": "5556712507",
+"street": "89 Fiddler's Green",
+"city": "Marl Bay",
+"postcode": "04219",
+"since": "2021-10-27",
+"owesCents": 106104,
+"mayEmail": true,
+"extra": {
+"Emergency contact": "Dana Eastman",
+"Emergency phone": "555-369-5423"
+}
+},
+{
+"name": "Rachel Parkhurst",
+"email": "rachel.parkhurst54@post.example",
+"phone": "5558355616",
+"street": "355 Whistler Ln",
+"city": "Harrow Landing",
+"postcode": "04163",
+"since": "2013-02-09",
+"owesCents": 0,
+"mayEmail": true,
+"extra": {
+"Emergency contact": "Irene Dahlberg",
+"Emergency phone": "555-311-6510"
+}
+},
+{
+"name": "Ted De la Cruz",
+"email": "teddelacruz@shoreline.example",
+"phone": "5553268315",
+"street": "169 Whistler Ln",
+"city": "Cutter's Bend",
+"postcode": "04188",
+"since": "2009-09-17",
+"owesCents": -4977,
+"mayEmail": true,
+"extra": {
+"Emergency contact": "Carol Dombrowski",
+"Emergency phone": "555-746-5318"
+}
+},
+{
+"name": "Earl O'Brien",
+"email": "earlobrien4@post.example",
+"phone": "5554929814",
+"street": "1470 Landing Rd",
+"city": "Little Sedge",
+"postcode": "04033",
+"since": "2016-10-08",
+"owesCents": 0,
+"mayEmail": true,
+"extra": {
+"Emergency contact": "Agnes Ouellette",
+"Emergency phone": "555-876-5833"
+}
+},
+{
+"name": "Doris Arbogast",
+"email": "dorisarbogast@shoreline.example",
+"phone": "5554330759",
+"street": "1287 Lantern Hill Rd",
+"city": "Harrow Landing",
+"postcode": "04163",
+"since": null,
+"owesCents": 23058,
+"mayEmail": true,
+"extra": {
+"Emergency contact": "Wendell Eastman",
+"Emergency phone": "555-673-0642"
+}
+},
+{
+"name": "Mohammed Sandoval",
+"email": "mohammedsandoval@lakemail.example",
+"phone": null,
+"street": "439 Boathouse Ln",
+"city": "Birchmere",
+"postcode": "04107",
+"since": "2011-09-16",
+"owesCents": 0,
+"mayEmail": true,
+"extra": {
+"Emergency contact": "Rachel Dombrowski",
+"Emergency phone": "555-445-5174"
+}
+},
+{
+"name": "Jürgen Langford",
+"email": "jurgen.langford16@shoreline.example",
+"phone": "5555354341",
+"street": "99 Heron Way",
+"city": "Little Sedge",
+"postcode": "04033",
+"since": "2018-07-03",
+"owesCents": 6258,
+"mayEmail": true,
+"extra": {
+"Emergency contact": "Quentin Alvarado",
+"Emergency phone": "555-738-6548"
+}
+},
+{
+"name": "Duane Gundersen",
+"email": "duane.gundersen@post.example",
+"phone": "5557655524",
+"street": "1652 Chapel Hill Rd",
+"city": "Little Sedge",
+"postcode": "04033",
+"since": "2023-04-25",
+"owesCents": 0,
+"mayEmail": false,
+"extra": {
+"Emergency contact": "Ramona Cardenas",
+"Emergency phone": "555-671-9351"
+}
+},
+{
+"name": "Angela Sandoval",
+"email": "angela_sandoval@shoreline.example",
+"phone": "5559329260",
+"street": "1670 Ridge Rd",
+"city": "Orrin Falls",
+"postcode": "04021",
+"since": "2017-08-14",
+"owesCents": 0,
+"mayEmail": false,
+"extra": {
+"Emergency contact": "Joyce Lindqvist",
+"Emergency phone": "555-889-7802"
+}
+},
+{
+"name": "Pete Peña",
+"email": "pete_pena@shoreline.example",
+"phone": "5552548535",
+"street": "339 Old Ferry Rd",
+"city": "Marl Bay",
+"postcode": "04219",
+"since": "2025-03-21",
+"owesCents": 161441,
+"mayEmail": null,
+"extra": {
+"Emergency contact": "Rachel Gundersen",
+"Emergency phone": "555-228-3388"
+}
+},
+{
+"name": "Ben Rasmussen",
+"email": "ben_rasmussen@post.example",
+"phone": "5555547208",
+"street": "768 Church St",
+"city": "Harrow Landing",
+"postcode": "04163",
+"since": "2022-06-13",
+"owesCents": 0,
+"mayEmail": false,
+"extra": {
+"Emergency contact": "Judith Eastman",
+"Emergency phone": "555-436-5291"
+}
+},
+{
+"name": "Pablo Wexler",
+"email": "pablo_wexler71@post.example",
+"phone": "5555308362",
+"street": "1750 Heron Way",
+"city": "Birchmere",
+"postcode": "04107",
+"since": "2017-05-11",
+"owesCents": 0,
+"mayEmail": true,
+"extra": {
+"Emergency contact": "Viola Castellano",
+"Emergency phone": "555-884-9350"
+}
+},
+{
+"name": "Audrey Voss",
+"email": "audrey_voss@lakemail.example",
+"phone": "5559766088",
+"street": "1465 Creamery Rd",
+"city": "Harrow Landing",
+"postcode": "04163",
+"since": "2010-02-14",
+"owesCents": -6782,
+"mayEmail": false,
+"extra": {
+"Emergency contact": "Bernice Sweeney",
+"Emergency phone": "555-375-0009"
+}
+},
+{
+"name": "Jürgen Drummond",
+"email": "jurgen.drummond@lakemail.example",
+"phone": "5557795841",
+"street": "209 Landing Rd",
+"city": "Birchmere",
+"postcode": "04107",
+"since": "2025-12-09",
+"owesCents": 17115,
+"mayEmail": true,
+"extra": {
+"Emergency contact": "Luther Dombrowski",
+"Emergency phone": "555-648-3655"
+}
+},
+{
+"name": "Darnell Aguilar",
+"email": null,
+"phone": "5555102955",
+"street": "1053 Chapel Hill Rd",
+"city": "Cutter's Bend",
+"postcode": "04188",
+"since": "2015-12-23",
+"owesCents": 191436,
+"mayEmail": true,
+"extra": {
+"Emergency contact": "Darnell Salazar",
+"Emergency phone": "555-476-0021"
+}
+},
+{
+"name": "Gloria Byrne",
+"email": "gloria.byrne@orrinnet.example",
+"phone": "5555760836",
+"street": "410 Sedge Rd",
+"city": "Marl Bay",
+"postcode": "04219",
+"since": "2012-01-17",
+"owesCents": 0,
+"mayEmail": true,
+"extra": {
+"Emergency contact": "Alan Thackeray",
+"Emergency phone": "555-541-7827"
+}
+},
+{
+"name": "Javier Bassett",
+"email": "javier_bassett@orrinnet.example",
+"phone": "5556758437",
+"street": "1561 Whistler Ln",
+"city": "Marl Bay",
+"postcode": "04219",
+"since": "2011-06-23",
+"owesCents": 0,
+"mayEmail": true,
+"extra": {
+"Emergency contact": "Frances Slattery",
+"Emergency phone": "555-895-3986"
+}
+},
+{
+"name": "Mabel Byrne",
+"email": "mabel_byrne96@lakemail.example",
+"phone": "5556674216",
+"street": "544 Cedar St",
+"city": "Marl Bay",
+"postcode": "04219",
+"since": "2018-03-13",
+"owesCents": 0,
+"mayEmail": true,
+"extra": {
+"Emergency contact": "Hannah Whitaker",
+"Emergency phone": "555-437-4675"
+}
+},
+{
+"name": "Lillian Amundsen",
+"email": "lillian_amundsen@post.example",
+"phone": "5556440177",
+"street": "1869 Creamery Rd",
+"city": "Harrow Landing",
+"postcode": "04163",
+"since": "2009-07-23",
+"owesCents": 0,
+"mayEmail": false,
+"extra": {
+"Emergency contact": "Pete Gundersen",
+"Emergency phone": "555-426-1515"
+}
+},
+{
+"name": "Steve Khoury",
+"email": "steve_khoury45@shoreline.example",
+"phone": "5552144807",
+"street": "951 Boathouse Ln",
+"city": "Harrow Landing",
+"postcode": "04163",
+"since": "2024-11-30",
+"owesCents": 16059,
+"mayEmail": true,
+"extra": {
+"Emergency contact": "Nina Khoury",
+"Emergency phone": "555-771-3951"
+}
+},
+{
+"name": "Harold Drummond",
+"email": "harolddrummond47@orrinnet.example",
+"phone": null,
+"street": "1365 Landing Rd",
+"city": "Harrow Landing",
+"postcode": "04163",
+"since": "2024-10-19",
+"owesCents": 0,
+"mayEmail": null,
+"extra": {
+"Emergency contact": "Stanley Cardenas",
+"Emergency phone": "555-529-6451"
+}
+},
+{
+"name": "Joyce Langford",
+"email": "joyce_langford87@shoreline.example",
+"phone": "5553314805",
+"street": "239 Osprey Ct",
+"city": "Cutter's Bend",
+"postcode": "04188",
+"since": "2024-12-19",
+"owesCents": 0,
+"mayEmail": false,
+"extra": {
+"Emergency contact": "Harold Nakamura",
+"Emergency phone": "555-730-1310"
+}
+},
+{
+"name": "Eileen Arbogast",
+"email": "eileen_arbogast38@shoreline.example",
+"phone": "5559988088",
+"street": "456 Creamery Rd",
+"city": "Little Sedge",
+"postcode": "04033",
+"since": "2020-02-17",
+"owesCents": 0,
+"mayEmail": false,
+"extra": {
+"Emergency contact": "Carl Alvarado",
+"Emergency phone": "555-472-3710"
+}
+},
+{
+"name": "Hannah Sandoval",
+"email": "hannahsandoval23@lakemail.example",
+"phone": "5555173439",
+"street": "871 Loon Ln",
+"city": "Cutter's Bend",
+"postcode": "04188",
+"since": "2018-04-25",
+"owesCents": -1653,
+"mayEmail": false,
+"extra": {
+"Emergency contact": "Ted Atwater",
+"Emergency phone": "555-879-0968"
+}
+},
+{
+"name": "Viola Leung",
+"email": "violaleung@post.example",
+"phone": null,
+"street": "1438 Lantern Hill Rd",
+"city": "Little Sedge",
+"postcode": "04033",
+"since": "2023-09-15",
+"owesCents": 0,
+"mayEmail": false,
+"extra": {
+"Emergency contact": "Carl Cardenas",
+"Emergency phone": "555-261-8431"
+}
+},
+{
+"name": "Wanda Eastman",
+"email": "wandaeastman@post.example",
+"phone": "5553097666",
+"street": "1483 Heron Way",
+"city": "Orrin Falls",
+"postcode": "04021",
+"since": "2019-08-22",
+"owesCents": 16845,
+"mayEmail": true,
+"extra": {
+"Emergency contact": "Viola Lockhart",
+"Emergency phone": "555-704-8142"
+}
+},
+{
+"name": "Lillian Lefèvre",
+"email": "lillian.lefevre@shoreline.example",
+"phone": "5557800458",
+"street": "1716 Stone Bridge Rd",
+"city": "Cutter's Bend",
+"postcode": "04188",
+"since": "2011-09-30",
+"owesCents": 0,
+"mayEmail": true,
+"extra": {
+"Emergency contact": "Darnell Byrne",
+"Emergency phone": "555-338-9342"
+}
+},
+{
+"name": "Dana Wexler",
+"email": "dana_wexler25@lakemail.example",
+"phone": "5557524913",
+"street": "361 Fiddler's Green",
+"city": "Little Sedge",
+"postcode": "04033",
+"since": "2013-09-28",
+"owesCents": 0,
+"mayEmail": null,
+"extra": {
+"Emergency contact": "Amy Blanchard",
+"Emergency phone": "555-681-7252"
+}
+},
+{
+"name": "Nina Birdsall",
+"email": "nina_birdsall29@post.example",
+"phone": "5552241328",
+"street": "1399 Boathouse Ln",
+"city": "Harrow Landing",
+"postcode": "04163",
+"since": "2022-12-10",
+"owesCents": 13342,
+"mayEmail": true,
+"extra": {
+"Emergency contact": "Edward Arbogast",
+"Emergency phone": "555-809-7574"
+}
+},
+{
+"name": "Judith Byrne",
+"email": "judith_byrne@shoreline.example",
+"phone": "5553831253",
+"street": "396 Dam Rd",
+"city": "Little Sedge",
+"postcode": "04033",
+"since": "2019-08-23",
+"owesCents": 0,
+"mayEmail": false,
+"extra": {
+"Emergency contact": "Sylvia Castleton",
+"Emergency phone": "555-251-8797"
+}
+},
+{
+"name": "Agnes Engstrom",
+"email": "agnes.engstrom8@lakemail.example",
+"phone": "5553331325",
+"street": "1589 County Road 14",
+"city": "Orrin Falls",
+"postcode": "04021",
+"since": "2022-10-03",
+"owesCents": 10781,
+"mayEmail": false,
+"extra": {
+"Emergency contact": "Yvonne Voss",
+"Emergency phone": "555-360-4495"
+}
+},
+{
+"name": "Pablo McElroy",
+"email": "pablomcelroy12@post.example",
+"phone": "5559674051",
+"street": "1368 Alder Ct",
+"city": "Harrow Landing",
+"postcode": "04163",
+"since": "2017-11-27",
+"owesCents": 0,
+"mayEmail": true,
+"extra": {
+"Emergency contact": "Lillian Halvorsen",
+"Emergency phone": "555-222-9363"
+}
+},
+{
+"name": "Harold Nakamura",
+"email": "harold.nakamura98@lakemail.example",
+"phone": "5558633241",
+"street": "85 Old Ferry Rd",
+"city": "Marl Bay",
+"postcode": "04219",
+"since": "2020-01-18",
+"owesCents": 16555,
+"mayEmail": true,
+"extra": {
+"Emergency contact": "Troy Kirkpatrick",
+"Emergency phone": "555-576-8859"
+}
+},
+{
+"name": "Stella Arbogast",
+"email": "stella.arbogast@shoreline.example",
+"phone": "5552364566",
+"street": "1564 Tamarack Dr",
+"city": "Birchmere",
+"postcode": "04107",
+"since": "2017-07-27",
+"owesCents": 10784,
+"mayEmail": false,
+"extra": {
+"Emergency contact": "Audrey Vogel",
+"Emergency phone": "555-623-6051"
+}
+},
+{
+"name": "Amy Brubaker",
+"email": "amy_brubaker@post.example",
+"phone": "5556778249",
+"street": "170 Quarry Rd",
+"city": "Orrin Falls",
+"postcode": "04021",
+"since": "2024-12-21",
+"owesCents": 12533,
+"mayEmail": false,
+"extra": {
+"Emergency contact": "Dana Ouellette",
+"Emergency phone": "555-250-7356"
+}
+},
+{
+"name": "Tomas Sweeney",
+"email": "tomas_sweeney@lakemail.example",
+"phone": "5553000720",
+"street": "1714 Fiddler's Green",
+"city": "Little Sedge",
+"postcode": "04033",
+"since": null,
+"owesCents": 2241,
+"mayEmail": true,
+"extra": {
+"Emergency contact": "Rita Grabowski",
+"Emergency phone": "555-819-5461"
+}
+}
+]
+}

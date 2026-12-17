@@ -1,0 +1,11 @@
+{
+  "name": "physarum-living-slime",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "A GPU physarum slime mold simulation with three interacting species, playable by mouse and touch.",
+  "scripts": {
+    "build": "bash ./build",
+    "start": "bash ./run"
+  }
+}

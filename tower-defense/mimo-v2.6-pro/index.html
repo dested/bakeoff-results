@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<link rel="icon" href="./favicon.ico" />
+<title>TRENCH — deep-sea tower defense</title>
+<style>
+  :root {
+    color-scheme: dark;
+    --bg: #020a12;
+    --ink: #d8eef8;
+    --dim: #7aa0b8;
+    --accent: #5ce1ff;
+  }
+  * { box-sizing: border-box; }
+  html, body {
+    margin: 0;
+    height: 100%;
+    background: var(--bg);
+    color: var(--ink);
+    font-family: "Segoe UI", system-ui, -apple-system, sans-serif;
+    overflow: hidden;
+    user-select: none;
+    -webkit-user-select: none;
+  }
+  body {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+  #stage {
+    position: relative;
+    width: 100vw;
+    height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+  canvas#game {
+    display: block;
+    background: #020a12;
+    border-radius: 6px;
+    box-shadow: 0 0 80px rgba(40, 140, 190, 0.18), 0 0 0 1px rgba(80, 160, 200, 0.12);
+    cursor: crosshair;
+    image-rendering: auto;
+  }
+  body.film canvas#game {
+    border-radius: 0;
+    box-shadow: none;
+    cursor: none;
+  }
+  #help {
+    display: none;
+    position: absolute;
+    left: 18px;
+    top: 100px;
+    max-width: 250px;
+    padding: 12px 14px;
+    border-radius: 12px;
+    background: rgba(6, 20, 34, 0.72);
+    border: 1px solid rgba(110, 180, 210, 0.22);
+    color: #9fc4d8;
+    font-size: 12px;
+    line-height: 1.55;
+    pointer-events: none;
+  }
+  #help b { color: #b8e6ff; }
+  #help kbd {
+    display: inline-block;
+    padding: 1px 5px;
+    border-radius: 4px;
+    background: rgba(90, 160, 200, 0.18);
+    border: 1px solid rgba(120, 190, 220, 0.28);
+    color: #cfeaf8;
+    font-size: 11px;
+    font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+  }
+  .hidden { display: none !important; }
+</style>
+</head>
+<body>
+  <div id="stage">
+    <canvas id="game" width="1920" height="1080"></canvas>
+    <div id="help">
+      <b>TRENCH</b> — defend the research trench from the dark.<br /><br />
+      Click a tower in the bar (or press <kbd>1</kbd>–<kbd>7</kbd>), then click a glowing pad.<br />
+      Select a tower to upgrade or sell.<br /><br />
+      <kbd>Space</kbd> pause & build · <kbd>[</kbd> <kbd>]</kbd> speed ·
+      <kbd>U</kbd> upgrade · <kbd>S</kbd> sell · <kbd>Z</kbd> undo ·
+      <kbd>M</kbd> mute · <kbd>R</kbd> restart
+    </div>
+  </div>
+  <script type="module" src="./src/main.js"></script>
+</body>
+</html>

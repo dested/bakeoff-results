@@ -1,0 +1,152 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover" />
+  <title>MYCELIA — Living Physarum Ecosystem</title>
+  <script>
+    if (new URLSearchParams(location.search).get('film') === '1') {
+      document.documentElement.classList.add('film-mode');
+    }
+  </script>
+  <link rel="stylesheet" href="/style.css" />
+</head>
+<body>
+  <canvas id="slime-canvas"></canvas>
+
+  <!-- Minimal floating bottom dock (auto-fades when idle, hidden in ?film=1) -->
+  <div id="hud-root" aria-label="Controls">
+    <!-- Subtle top-left readout (only visible on hover / non-idle, super understated) -->
+    <div id="hud-meta">
+      <span class="meta-brand">MYCELIA</span>
+      <span class="meta-dot">·</span>
+      <span id="meta-agents">1.50M</span>
+      <span class="meta-dot">·</span>
+      <span id="meta-fps">60 fps</span>
+    </div>
+
+    <!-- Collapsible ecology drawer above dock -->
+    <div id="ecology-drawer" class="hidden" aria-label="Species and Presets">
+      <div class="drawer-section">
+        <div class="drawer-title">Species</div>
+        <div id="species-cards"></div>
+      </div>
+      <div class="drawer-section">
+        <div class="drawer-title">Ecosystem Mood</div>
+        <div id="preset-row">
+          <button class="preset-btn active" data-preset="equilibrium">Symbiosis</button>
+          <button class="preset-btn" data-preset="predation">Hunt</button>
+          <button class="preset-btn" data-preset="vortex">Maelstrom</button>
+          <button class="preset-btn" data-preset="cathedral">Cathedral</button>
+        </div>
+      </div>
+      <div class="drawer-hint">
+        Drag to interact · Right-drag to cut · Scroll for brush size · Keys 1–5 · Space pause · H hide UI
+      </div>
+    </div>
+
+    <!-- Seed species sub-bar (appears cleanly above dock when Seed is active) -->
+    <div id="seed-bar" class="hidden">
+      <button class="seed-chip active" data-seed="4" title="Mixed Bloom (all 4 species)">
+        <span class="chip-swatch swatch-mix"></span>Mix
+      </button>
+      <button class="seed-chip" data-seed="0" title="Aurelia — Vascular Weavers (Gold)">
+        <span class="chip-swatch" style="--c:#ffaa2b"></span>Aurelia
+      </button>
+      <button class="seed-chip" data-seed="1" title="Cyanos — Dendritic Scouts (Cyan)">
+        <span class="chip-swatch" style="--c:#00d4ff"></span>Cyanos
+      </button>
+      <button class="seed-chip" data-seed="2" title="Carminia — Pulsing Predators (Magenta)">
+        <span class="chip-swatch" style="--c:#ff1f6e"></span>Carminia
+      </button>
+      <button class="seed-chip" data-seed="3" title="Viridis — Chiral Vortices (Emerald)">
+        <span class="chip-swatch" style="--c:#24ff86"></span>Viridis
+      </button>
+    </div>
+
+    <!-- Main compact floating glass pill -->
+    <div id="dock">
+      <div class="dock-group" role="radiogroup" aria-label="Tools">
+        <button class="tool-btn active" data-tool="feed" title="Feed nectar (1) — attracts & energizes veins">
+          <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M10 3.2C10 3.2 5.2 9.1 5.2 12.6a4.8 4.8 0 0 0 9.6 0C14.8 9.1 10 3.2 10 3.2Z"/>
+            <circle cx="8.6" cy="12.2" r="1" fill="currentColor" stroke="none"/>
+          </svg>
+          <span>Feed</span>
+        </button>
+        <button class="tool-btn" data-tool="cut" title="Cut & cauterize (2 or right-drag) — severs veins">
+          <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round">
+            <path d="M4 16L16 4"/>
+            <path d="M7 5.5C9.5 6.5 13.5 10.5 14.5 13" stroke-dasharray="2 2.4"/>
+          </svg>
+          <span>Cut</span>
+        </button>
+        <button class="tool-btn" data-tool="seed" title="Seed new colony (3) — inoculate living agents">
+          <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6">
+            <circle cx="10" cy="10" r="2.2" fill="currentColor" stroke="none"/>
+            <circle cx="10" cy="10" r="5.6" stroke-dasharray="2.5 2.5"/>
+            <circle cx="5.2" cy="6.2" r="1.1" fill="currentColor" stroke="none"/>
+            <circle cx="15.2" cy="13.5" r="1.1" fill="currentColor" stroke="none"/>
+          </svg>
+          <span>Seed</span>
+        </button>
+        <button class="tool-btn" data-tool="swirl" title="Swirl current (4) — stir living fluid">
+          <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round">
+            <path d="M10 10a1.8 1.8 0 1 1 1.8 1.8c-2 0-3.6-1.6-3.6-3.6 0-2.9 2.4-5.2 5.3-5.2 3.2 0 4.5 2.8 4.5 5.2"/>
+            <path d="M10 10a1.8 1.8 0 1 1-1.8-1.8c2 0 3.6 1.6 3.6 3.6 0 2.9-2.4 5.2-5.3 5.2-3.2 0-4.5-2.8-4.5-5.2"/>
+          </svg>
+          <span>Swirl</span>
+        </button>
+        <button class="tool-btn" data-tool="pulse" title="Shockwave pulse (5) — radial blast & burst">
+          <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6">
+            <circle cx="10" cy="10" r="2.2"/>
+            <circle cx="10" cy="10" r="5.4" opacity="0.7"/>
+            <circle cx="10" cy="10" r="8.2" opacity="0.35"/>
+          </svg>
+          <span>Pulse</span>
+        </button>
+      </div>
+
+      <div class="dock-sep"></div>
+
+      <div class="dock-actions">
+        <button id="btn-ecology" class="icon-btn" title="Species & Ecology (E)">
+          <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round">
+            <circle cx="6.5" cy="7" r="2.3" fill="#ffaa2b" stroke="none"/>
+            <circle cx="13.5" cy="7" r="2.3" fill="#00d4ff" stroke="none"/>
+            <circle cx="6.5" cy="13.5" r="2.3" fill="#ff1f6e" stroke="none"/>
+            <circle cx="13.5" cy="13.5" r="2.3" fill="#24ff86" stroke="none"/>
+          </svg>
+        </button>
+        <button id="btn-sound" class="icon-btn" title="Toggle ambient audio (M)">
+          <svg id="icon-sound-on" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M3.5 8.2h2.8L10 5v10l-3.7-3.2H3.5z"/>
+            <path d="M13 7.5a3.5 3.5 0 0 1 0 5"/>
+            <path d="M15.4 5.4a6.4 6.4 0 0 1 0 9.2"/>
+          </svg>
+          <svg id="icon-sound-off" class="hidden" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M3.5 8.2h2.8L10 5v10l-3.7-3.2H3.5z"/>
+            <path d="M13.5 8l4 4M17.5 8l-4 4"/>
+          </svg>
+        </button>
+        <button id="btn-reseed" class="icon-btn" title="Fresh petri dish (R)">
+          <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M15.8 10a5.8 5.8 0 1 1-1.5-3.9"/>
+            <path d="M15.8 4.4v3.2h-3.2"/>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Minimal error fallback if neither WebGPU nor WebGL2 exists -->
+  <div id="fatal-overlay" class="hidden">
+    <div class="fatal-box">
+      <h2>GPU Acceleration Required</h2>
+      <p id="fatal-msg">This simulation requires WebGPU or WebGL 2.</p>
+    </div>
+  </div>
+
+  <script type="module" src="/app.js"></script>
+</body>
+</html>

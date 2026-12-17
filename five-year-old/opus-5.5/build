@@ -1,0 +1,15 @@
+#!/bin/sh
+# Builds everything into dist/ from a clean checkout: sculpts the models, renders the sounds, bundles the game.
+set -e
+cd "$(dirname "$0")"
+npm ci --no-audit --no-fund
+rm -rf dist && mkdir -p dist
+node sculpt/bake.mjs --out dist/models.bin &
+A=$!
+node audio/bake.mjs dist/sounds.bin &
+B=$!
+wait $A
+wait $B
+node tools/bundle.mjs
+cp public/* dist/
+echo "built"

@@ -1,0 +1,20 @@
+#!/usr/bin/env bash
+set -euo pipefail
+
+cd "$(dirname "$0")"
+
+echo "[build] Installing dependencies..."
+bun install --frozen-lockfile || bun install
+
+echo "[build] Building Vespermark server, client, and bots..."
+rm -rf dist
+mkdir -p dist/public
+
+bun build src/server/index.ts --outdir dist --entry-naming server.js --target bun
+bun build src/bots/index.ts --outdir dist --entry-naming bots.js --target bun
+bun build src/client/main.ts --outdir dist/public --entry-naming app.js --target browser --minify
+
+cp src/client/index.html dist/public/index.html
+cp src/client/styles.css dist/public/styles.css
+
+echo "[build] Done! Artifacts in dist/"

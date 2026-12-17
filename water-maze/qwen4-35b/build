@@ -1,0 +1,22 @@
+#!/usr/bin/env bash
+# Build FLUIDIC from a clean checkout. Needs internet for the package registry.
+set -euo pipefail
+cd "$(dirname "$0")"
+
+export npm_config_fund=false
+export npm_config_audit=false
+
+if [ ! -d node_modules ] || [ ! -f node_modules/.package-lock.json ]; then
+  echo ":: installing dependencies"
+  npm ci --no-audit --no-fund || npm install --no-audit --no-fund
+fi
+
+echo ":: bundling"
+npm run build
+
+if [ ! -f dist/index.html ]; then
+  echo "build failed: dist/index.html missing" >&2
+  exit 1
+fi
+
+echo ":: build ok -> $(du -sh dist | cut -f1)"

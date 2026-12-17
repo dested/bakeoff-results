@@ -1,0 +1,140 @@
+{
+"file": "three.csv",
+"what": "3 rows, no headings, first and last name apart",
+"rows": 3,
+"waiting": [],
+"records": [
+{
+"line": 1,
+"rec": {
+"name": "Audrey Bahr",
+"email": "audreybahr66@lakemail.example",
+"phone": "5554849565",
+"street": "452 Alder Ct",
+"city": "Orrin Falls",
+"postcode": "04021",
+"since": null,
+"owesCents": null,
+"mayEmail": null,
+"extra": {}
+},
+"waits": null
+},
+{
+"line": 2,
+"rec": {
+"name": "Patrick Sheridan",
+"email": "patricksheridan@shoreline.example",
+"phone": "5556027907",
+"street": "1868 Old Ferry Rd",
+"city": "Cutter's Bend",
+"postcode": "04188",
+"since": null,
+"owesCents": null,
+"mayEmail": null,
+"extra": {}
+},
+"waits": null
+},
+{
+"line": 3,
+"rec": {
+"name": "Susan Satterfield",
+"email": "susansatterfield54@post.example",
+"phone": "5553757927",
+"street": "549 Chapel Hill Rd",
+"city": "Little Sedge",
+"postcode": "04033",
+"since": null,
+"owesCents": null,
+"mayEmail": null,
+"extra": {}
+},
+"waits": null
+}
+],
+"columns": [
+[
+"Column 1",
+[
+"first"
+]
+],
+[
+"Column 2",
+[
+"last"
+]
+],
+[
+"Column 3",
+[
+"email"
+]
+],
+[
+"Column 4",
+[
+"phone"
+]
+],
+[
+"Column 5",
+[
+"street"
+]
+],
+[
+"Column 6",
+[
+"city"
+]
+],
+[
+"Column 7",
+[
+"postcode"
+]
+]
+],
+"headless": true,
+"id": "t14",
+"customers": [
+{
+"name": "Audrey Bahr",
+"email": "audreybahr66@lakemail.example",
+"phone": "5554849565",
+"street": "452 Alder Ct",
+"city": "Orrin Falls",
+"postcode": "04021",
+"since": null,
+"owesCents": null,
+"mayEmail": null,
+"extra": {}
+},
+{
+"name": "Patrick Sheridan",
+"email": "patricksheridan@shoreline.example",
+"phone": "5556027907",
+"street": "1868 Old Ferry Rd",
+"city": "Cutter's Bend",
+"postcode": "04188",
+"since": null,
+"owesCents": null,
+"mayEmail": null,
+"extra": {}
+},
+{
+"name": "Susan Satterfield",
+"email": "susansatterfield54@post.example",
+"phone": "5553757927",
+"street": "549 Chapel Hill Rd",
+"city": "Little Sedge",
+"postcode": "04033",
+"since": null,
+"owesCents": null,
+"mayEmail": null,
+"extra": {}
+}
+]
+}

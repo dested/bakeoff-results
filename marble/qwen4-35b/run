@@ -1,0 +1,5 @@
+#!/bin/sh
+# Serves the finished game.   ./run --port <n>
+set -eu
+cd "$(dirname "$0")"
+exec node server.mjs "$@"

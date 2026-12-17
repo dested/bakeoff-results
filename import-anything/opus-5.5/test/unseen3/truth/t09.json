@@ -1,0 +1,278 @@
+{
+"file": "Sunday class - Sheet1.csv",
+"what": "7 rows, day counts, E+09, zips without 0",
+"rows": 7,
+"waiting": [
+{
+"line": 6,
+"fields": [
+"phone"
+],
+"fix": {
+"phone": "5559256736"
+},
+"n": 1
+}
+],
+"records": [
+{
+"line": 2,
+"rec": {
+"name": "Gordon Zapata",
+"email": "gordonzapata@orrinnet.example",
+"phone": "5556540454",
+"street": "309 Old Ferry Rd",
+"city": "Orrin Falls",
+"postcode": "04021",
+"since": "2022-08-04",
+"owesCents": 225206,
+"mayEmail": true,
+"extra": {}
+},
+"waits": null
+},
+{
+"line": 3,
+"rec": {
+"name": "Arthur Zeller",
+"email": "arthurzeller22@post.example",
+"phone": "5559189501",
+"street": "18 Osprey Ct",
+"city": "Harrow Landing",
+"postcode": "04163",
+"since": "2014-06-27",
+"owesCents": 17352,
+"mayEmail": true,
+"extra": {}
+},
+"waits": null
+},
+{
+"line": 4,
+"rec": {
+"name": "Alice Burkhart",
+"email": "alice_burkhart47@orrinnet.example",
+"phone": "5552500682",
+"street": "1107 Church St",
+"city": "Little Sedge",
+"postcode": "04033",
+"since": "2019-04-16",
+"owesCents": 0,
+"mayEmail": true,
+"extra": {}
+},
+"waits": null
+},
+{
+"line": 5,
+"rec": {
+"name": "Kwame McElroy",
+"email": "kwamemcelroy65@post.example",
+"phone": "5558890779",
+"street": "1707 Perch Cove Rd",
+"city": "Little Sedge",
+"postcode": "04033",
+"since": "2022-07-22",
+"owesCents": 0,
+"mayEmail": false,
+"extra": {}
+},
+"waits": null
+},
+{
+"line": 6,
+"rec": {
+"name": "Reggie Engstrom",
+"email": "reggie_engstrom@lakemail.example",
+"phone": "5559256736",
+"street": "1848 Perch Cove Rd",
+"city": "Harrow Landing",
+"postcode": "04163",
+"since": "2024-05-02",
+"owesCents": 0,
+"mayEmail": true,
+"extra": {}
+},
+"waits": {
+"line": 6,
+"fields": [
+"phone"
+],
+"fix": {
+"phone": "5559256736"
+},
+"n": 1
+}
+},
+{
+"line": 7,
+"rec": {
+"name": "Maria Arsenault",
+"email": "maria.arsenault37@orrinnet.example",
+"phone": "5555268141",
+"street": "897 Whistler Ln",
+"city": "Marl Bay",
+"postcode": "04219",
+"since": "2019-06-12",
+"owesCents": 21868,
+"mayEmail": true,
+"extra": {}
+},
+"waits": null
+},
+{
+"line": 8,
+"rec": {
+"name": "Rita Ellsworth",
+"email": "ritaellsworth@lakemail.example",
+"phone": "5554169749",
+"street": "1430 Quarry Rd",
+"city": "Cutter's Bend",
+"postcode": "04188",
+"since": "2012-06-17",
+"owesCents": 0,
+"mayEmail": true,
+"extra": {}
+},
+"waits": null
+}
+],
+"columns": [
+[
+"First name",
+[
+"first"
+]
+],
+[
+"Last name",
+[
+"last"
+]
+],
+[
+"Mobile",
+[
+"phone"
+]
+],
+[
+"Email",
+[
+"email"
+]
+],
+[
+"Street",
+[
+"street"
+]
+],
+[
+"City",
+[
+"city"
+]
+],
+[
+"Zip",
+[
+"postcode"
+]
+],
+[
+"Joined",
+[
+"since"
+]
+],
+[
+"Balance due",
+[
+"owesCents"
+]
+],
+[
+"Subscribed",
+[
+"mayEmail"
+]
+]
+],
+"headless": false,
+"id": "t09",
+"customers": [
+{
+"name": "Gordon Zapata",
+"email": "gordonzapata@orrinnet.example",
+"phone": "5556540454",
+"street": "309 Old Ferry Rd",
+"city": "Orrin Falls",
+"postcode": "04021",
+"since": "2022-08-04",
+"owesCents": 225206,
+"mayEmail": true,
+"extra": {}
+},
+{
+"name": "Arthur Zeller",
+"email": "arthurzeller22@post.example",
+"phone": "5559189501",
+"street": "18 Osprey Ct",
+"city": "Harrow Landing",
+"postcode": "04163",
+"since": "2014-06-27",
+"owesCents": 17352,
+"mayEmail": true,
+"extra": {}
+},
+{
+"name": "Alice Burkhart",
+"email": "alice_burkhart47@orrinnet.example",
+"phone": "5552500682",
+"street": "1107 Church St",
+"city": "Little Sedge",
+"postcode": "04033",
+"since": "2019-04-16",
+"owesCents": 0,
+"mayEmail": true,
+"extra": {}
+},
+{
+"name": "Kwame McElroy",
+"email": "kwamemcelroy65@post.example",
+"phone": "5558890779",
+"street": "1707 Perch Cove Rd",
+"city": "Little Sedge",
+"postcode": "04033",
+"since": "2022-07-22",
+"owesCents": 0,
+"mayEmail": false,
+"extra": {}
+},
+{
+"name": "Maria Arsenault",
+"email": "maria.arsenault37@orrinnet.example",
+"phone": "5555268141",
+"street": "897 Whistler Ln",
+"city": "Marl Bay",
+"postcode": "04219",
+"since": "2019-06-12",
+"owesCents": 21868,
+"mayEmail": true,
+"extra": {}
+},
+{
+"name": "Rita Ellsworth",
+"email": "ritaellsworth@lakemail.example",
+"phone": "5554169749",
+"street": "1430 Quarry Rd",
+"city": "Cutter's Bend",
+"postcode": "04188",
+"since": "2012-06-17",
+"owesCents": 0,
+"mayEmail": true,
+"extra": {}
+}
+]
+}

@@ -1,0 +1,8 @@
+#!/bin/sh
+set -eu
+cd "$(dirname "$0")"
+# Static ES modules and locally bundled fonts. No bundler or network required.
+test -s index.html
+for font in fonts/*.woff2; do test -s "$font"; done
+for module in ./*.mjs; do node --check "$module"; done
+node check.mjs

@@ -1,0 +1,84 @@
+{
+"file": "one.csv",
+"what": "1 row",
+"rows": 1,
+"waiting": [],
+"records": [
+{
+"line": 2,
+"rec": {
+"name": "Rita Delacroix",
+"email": "rita_delacroix86@orrinnet.example",
+"phone": "5559334819",
+"street": "1835 Sedge Rd",
+"city": "Orrin Falls",
+"postcode": "04021",
+"since": null,
+"owesCents": 0,
+"mayEmail": null,
+"extra": {}
+},
+"waits": null
+}
+],
+"columns": [
+[
+"Name",
+[
+"name"
+]
+],
+[
+"Email",
+[
+"email"
+]
+],
+[
+"Phone",
+[
+"phone"
+]
+],
+[
+"Street",
+[
+"street"
+]
+],
+[
+"Town",
+[
+"city"
+]
+],
+[
+"Zip",
+[
+"postcode"
+]
+],
+[
+"Owes",
+[
+"owesCents"
+]
+]
+],
+"headless": false,
+"id": "t12",
+"customers": [
+{
+"name": "Rita Delacroix",
+"email": "rita_delacroix86@orrinnet.example",
+"phone": "5559334819",
+"street": "1835 Sedge Rd",
+"city": "Orrin Falls",
+"postcode": "04021",
+"since": null,
+"owesCents": 0,
+"mayEmail": null,
+"extra": {}
+}
+]
+}

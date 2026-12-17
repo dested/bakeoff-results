@@ -1,0 +1,21 @@
+#!/usr/bin/env bash
+set -euo pipefail
+cd "$(dirname "$0")"
+
+echo "==> checking javascript syntax"
+for f in server.js js/*.js; do
+  node --check "$f"
+done
+
+echo "==> checking required files"
+for f in index.html style.css server.js package.json README.md run \
+         js/main.js js/sim.js js/shaders.js js/audio.js js/autopilot.js js/util.js; do
+  if [ ! -f "$f" ]; then
+    echo "missing: $f" >&2
+    exit 1
+  fi
+done
+
+chmod +x run build 2>/dev/null || true
+
+echo "build ok"

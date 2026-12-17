@@ -1,0 +1,14 @@
+#!/usr/bin/env bash
+set -euo pipefail
+cd "$(dirname "$0")"
+
+# Install build dependencies if they are not present (clean checkout).
+if [ ! -d node_modules/esbuild ] || [ ! -d node_modules/planck ]; then
+  npm install --no-audit --no-fund
+fi
+
+mkdir -p dist
+./node_modules/.bin/esbuild src/main.js --bundle --format=esm --outfile=dist/app.js --minify
+cp src/index.html dist/index.html
+cp src/style.css dist/style.css
+echo "build ok -> dist/ (app.js, index.html, style.css)"

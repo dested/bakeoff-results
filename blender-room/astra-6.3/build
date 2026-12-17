@@ -1,0 +1,6 @@
+#!/bin/sh
+set -eu
+cd "$(dirname "$0")"
+unset DRAFT
+export OMP_NUM_THREADS=8 OPENBLAS_NUM_THREADS=1
+exec blender --background --factory-startup -t 8 --python-exit-code 1 --python make.py

@@ -1,0 +1,5979 @@
+{
+"file": "spoke_and_chain_2026-11-02.csv",
+"what": "bike shop: 7-digit ids, 10-digit frame numbers, credit limit",
+"rows": 140,
+"waiting": [
+{
+"line": 17,
+"fields": [
+"email"
+],
+"fix": {
+"email": "elaine_castleton29@post.example"
+},
+"n": 1
+},
+{
+"line": 70,
+"fields": [
+"email"
+],
+"fix": {
+"email": "angelalarkin@post.example"
+},
+"n": 1
+},
+{
+"line": 99,
+"fields": [
+"since"
+],
+"fix": {
+"since": "2021-09-12"
+},
+"n": 1
+}
+],
+"records": [
+{
+"line": 2,
+"rec": {
+"name": "Lorna Thackeray",
+"email": "lorna_thackeray@post.example",
+"phone": "5555762424",
+"street": "1836 Dam Rd",
+"city": "Cutter's Bend",
+"postcode": "04188",
+"since": "2009-05-27",
+"owesCents": 16896,
+"mayEmail": null,
+"extra": {
+"Customer #": "5553874",
+"Bike": null,
+"Frame no": "5829060105",
+"Last service": "2026-01-24",
+"Credit limit": "200.00",
+"Points": "28"
+}
+},
+"waits": null
+},
+{
+"line": 3,
+"rec": {
+"name": "Mary Ann Strickland",
+"email": "maryann_strickland@shoreline.example",
+"phone": "5558817331",
+"street": "1034 Mill St",
+"city": "Little Sedge",
+"postcode": "04033",
+"since": "2020-06-27",
+"owesCents": 152385,
+"mayEmail": null,
+"extra": {
+"Customer #": "5558228",
+"Bike": "Trek 520",
+"Frame no": "5687528581",
+"Last service": "2026-03-10",
+"Credit limit": "0.00",
+"Points": "393"
+}
+},
+"waits": null
+},
+{
+"line": 4,
+"rec": {
+"name": "Edward Atwater",
+"email": "edwardatwater@orrinnet.example",
+"phone": "5554233328",
+"street": "1207 Stone Bridge Rd",
+"city": "Harrow Landing",
+"postcode": "04163",
+"since": "2017-11-06",
+"owesCents": -4497,
+"mayEmail": null,
+"extra": {
+"Customer #": "5557772",
+"Bike": "Surly Straggler",
+"Frame no": "5302658119",
+"Last service": "2025-03-14",
+"Credit limit": "500.00",
+"Points": "774"
+}
+},
+"waits": null
+},
+{
+"line": 5,
+"rec": {
+"name": "Lois Bodine",
+"email": "lois.bodine2@post.example",
+"phone": "5558273631",
+"street": "1776 Cedar St",
+"city": "Marl Bay",
+"postcode": "04219",
+"since": "2019-04-06",
+"owesCents": 154467,
+"mayEmail": null,
+"extra": {
+"Customer #": "5557353",
+"Bike": "Brompton M6L",
+"Frame no": "5816395955",
+"Last service": "2025-01-22",
+"Credit limit": "500.00",
+"Points": "804"
+}
+},
+"waits": null
+},
+{
+"line": 6,
+"rec": {
+"name": "José Vogel",
+"email": "jose.vogel97@post.example",
+"phone": "5553226785",
+"street": "631 Old Ferry Rd",
+"city": "Harrow Landing",
+"postcode": "04163",
+"since": "2009-09-20",
+"owesCents": 13655,
+"mayEmail": null,
+"extra": {
+"Customer #": "5557208",
+"Bike": null,
+"Frame no": "5203728336",
+"Last service": "2026-03-11",
+"Credit limit": "200.00",
+"Points": "698"
+}
+},
+"waits": null
+},
+{
+"line": 7,
+"rec": {
+"name": "Josephine Pacheco",
+"email": "josephinepacheco79@orrinnet.example",
+"phone": "5559752245",
+"street": "618 Perch Cove Rd",
+"city": "Marl Bay",
+"postcode": "04219",
+"since": "2010-01-03",
+"owesCents": 0,
+"mayEmail": null,
+"extra": {
+"Customer #": "5552224",
+"Bike": "Trek 520",
+"Frame no": "5944669156",
+"Last service": "2026-06-29",
+"Credit limit": "500.00",
+"Points": "880"
+}
+},
+"waits": null
+},
+{
+"line": 8,
+"rec": {
+"name": "Phyllis Cunningham",
+"email": "phyllis_cunningham@lakemail.example",
+"phone": "5556541742",
+"street": "1581 Sawmill Rd",
+"city": "Marl Bay",
+"postcode": "04219",
+"since": "2016-12-14",
+"owesCents": 0,
+"mayEmail": null,
+"extra": {
+"Customer #": "5550574",
+"Bike": "Trek 520",
+"Frame no": "5446203069",
+"Last service": "2026-06-29",
+"Credit limit": "200.00",
+"Points": "107"
+}
+},
+"waits": null
+},
+{
+"line": 9,
+"rec": {
+"name": "Agnes Kimball",
+"email": "agneskimball@shoreline.example",
+"phone": "5554324271",
+"street": "35 Shore Rd",
+"city": "Little Sedge",
+"postcode": "04033",
+"since": "2015-06-29",
+"owesCents": 0,
+"mayEmail": null,
+"extra": {
+"Customer #": "5555622",
+"Bike": "Trek 520",
+"Frame no": "5118773494",
+"Last service": "2025-06-30",
+"Credit limit": "500.00",
+"Points": "885"
+}
+},
+"waits": null
+},
+{
+"line": 10,
+"rec": {
+"name": "Søren St. Pierre",
+"email": "soren.stpierre19@orrinnet.example",
+"phone": "5553829866",
+"street": "356 Quarry Rd",
+"city": "Orrin Falls",
+"postcode": "04021",
+"since": "2020-04-01",
+"owesCents": 3970,
+"mayEmail": null,
+"extra": {
+"Customer #": "5554495",
+"Bike": "Trek 520",
+"Frame no": "5077688888",
+"Last service": "2025-04-05",
+"Credit limit": "200.00",
+"Points": "49"
+}
+},
+"waits": null
+},
+{
+"line": 11,
+"rec": {
+"name": "Angela Sweeney",
+"email": "angelasweeney17@shoreline.example",
+"phone": "5554959088",
+"street": "1114 Stone Bridge Rd",
+"city": "Harrow Landing",
+"postcode": "04163",
+"since": "2013-05-06",
+"owesCents": 0,
+"mayEmail": null,
+"extra": {
+"Customer #": "5554438",
+"Bike": "Surly Straggler",
+"Frame no": "5147122385",
+"Last service": "2026-04-14",
+"Credit limit": "200.00",
+"Points": "461"
+}
+},
+"waits": null
+},
+{
+"line": 12,
+"rec": {
+"name": "Rosemary Eastman",
+"email": "rosemary_eastman8@post.example",
+"phone": "5553900426",
+"street": "1814 Old Ferry Rd",
+"city": "Birchmere",
+"postcode": "04107",
+"since": "2025-08-04",
+"owesCents": -3511,
+"mayEmail": null,
+"extra": {
+"Customer #": "5555803",
+"Bike": null,
+"Frame no": "5349690005",
+"Last service": "2025-03-23",
+"Credit limit": "500.00",
+"Points": "161"
+}
+},
+"waits": null
+},
+{
+"line": 13,
+"rec": {
+"name": "Lillian Finnegan",
+"email": null,
+"phone": "5552534078",
+"street": "1366 Sawmill Rd",
+"city": "Orrin Falls",
+"postcode": "04021",
+"since": "2025-03-19",
+"owesCents": 0,
+"mayEmail": null,
+"extra": {
+"Customer #": "5557010",
+"Bike": "Trek 520",
+"Frame no": "5294315997",
+"Last service": "2025-03-16",
+"Credit limit": "200.00",
+"Points": "263"
+}
+},
+"waits": null
+},
+{
+"line": 14,
+"rec": {
+"name": "Ida Brubaker",
+"email": "ida_brubaker@orrinnet.example",
+"phone": "5556592068",
+"street": "1328 Depot St",
+"city": "Orrin Falls",
+"postcode": "04021",
+"since": "2020-08-18",
+"owesCents": 0,
+"mayEmail": null,
+"extra": {
+"Customer #": "5550217",
+"Bike": "Surly Straggler",
+"Frame no": "5075923287",
+"Last service": "2025-01-13",
+"Credit limit": "200.00",
+"Points": "432"
+}
+},
+"waits": null
+},
+{
+"line": 15,
+"rec": {
+"name": "Isaac Strickland",
+"email": "isaacstrickland1@orrinnet.example",
+"phone": "5554110645",
+"street": "1488 Tamarack Dr",
+"city": "Cutter's Bend",
+"postcode": "04188",
+"since": "2020-09-13",
+"owesCents": 668,
+"mayEmail": null,
+"extra": {
+"Customer #": "5557112",
+"Bike": "Trek 520",
+"Frame no": "5113277999",
+"Last service": "2025-08-15",
+"Credit limit": "200.00",
+"Points": "636"
+}
+},
+"waits": null
+},
+{
+"line": 16,
+"rec": {
+"name": "Judith Khoury",
+"email": "judith.khoury@shoreline.example",
+"phone": "5554231381",
+"street": "483 Osprey Ct",
+"city": "Orrin Falls",
+"postcode": "04021",
+"since": "2014-08-26",
+"owesCents": 0,
+"mayEmail": null,
+"extra": {
+"Customer #": "5558561",
+"Bike": null,
+"Frame no": "5009461888",
+"Last service": "2026-06-05",
+"Credit limit": "200.00",
+"Points": "836"
+}
+},
+"waits": null
+},
+{
+"line": 17,
+"rec": {
+"name": "Elaine Castleton",
+"email": "elaine_castleton29@post.example",
+"phone": "5558792327",
+"street": "1035 Loon Ln",
+"city": "Birchmere",
+"postcode": "04107",
+"since": "2017-11-19",
+"owesCents": 0,
+"mayEmail": null,
+"extra": {
+"Customer #": "5556812",
+"Bike": null,
+"Frame no": "5517283521",
+"Last service": "2025-06-29",
+"Credit limit": "0.00",
+"Points": "519"
+}
+},
+"waits": {
+"line": 17,
+"fields": [
+"email"
+],
+"fix": {
+"email": "elaine_castleton29@post.example"
+},
+"n": 1
+}
+},
+{
+"line": 18,
+"rec": {
+"name": "Walter Ortega",
+"email": "walterortega@lakemail.example",
+"phone": "5552163116",
+"street": "687 Beaver Dam Rd",
+"city": "Little Sedge",
+"postcode": "04033",
+"since": "2014-02-19",
+"owesCents": 18538,
+"mayEmail": null,
+"extra": {
+"Customer #": "5553972",
+"Bike": "Trek 520",
+"Frame no": "5123848546",
+"Last service": "2026-01-06",
+"Credit limit": "200.00",
+"Points": "773"
+}
+},
+"waits": null
+},
+{
+"line": 19,
+"rec": {
+"name": "Tomas Bassett",
+"email": "tomas_bassett@shoreline.example",
+"phone": "5558414744",
+"street": "1952 Landing Rd",
+"city": "Little Sedge",
+"postcode": "04033",
+"since": "2025-03-19",
+"owesCents": 0,
+"mayEmail": null,
+"extra": {
+"Customer #": "5554211",
+"Bike": "Trek 520",
+"Frame no": "5881468102",
+"Last service": "2025-05-04",
+"Credit limit": "0.00",
+"Points": "765"
+}
+},
+"waits": null
+},
+{
+"line": 20,
+"rec": {
+"name": "Sean Kimball",
+"email": "sean_kimball@lakemail.example",
+"phone": "5558070564",
+"street": "1307 Shore Rd",
+"city": "Marl Bay",
+"postcode": "04219",
+"since": "2022-03-03",
+"owesCents": 23002,
+"mayEmail": null,
+"extra": {
+"Customer #": "5559139",
+"Bike": "Brompton M6L",
+"Frame no": "5375340975",
+"Last service": "2025-11-21",
+"Credit limit": "0.00",
+"Points": "76"
+}
+},
+"waits": null
+},
+{
+"line": 21,
+"rec": {
+"name": "Doris Jarvis",
+"email": null,
+"phone": "5559888706",
+"street": "758 Alder Ct",
+"city": "Harrow Landing",
+"postcode": "04163",
+"since": "2009-02-13",
+"owesCents": 3644,
+"mayEmail": null,
+"extra": {
+"Customer #": "5551225",
+"Bike": "Trek 520",
+"Frame no": "5948203848",
+"Last service": "2026-07-04",
+"Credit limit": "500.00",
+"Points": "724"
+}
+},
+"waits": null
+},
+{
+"line": 22,
+"rec": {
+"name": "Rita Drummond",
+"email": "rita.drummond@shoreline.example",
+"phone": "5556235274",
+"street": "95 Sedge Rd",
+"city": "Orrin Falls",
+"postcode": "04021",
+"since": "2018-12-24",
+"owesCents": 0,
+"mayEmail": null,
+"extra": {
+"Customer #": "5554733",
+"Bike": "Trek 520",
+"Frame no": "5411282436",
+"Last service": "2025-10-13",
+"Credit limit": "200.00",
+"Points": "459"
+}
+},
+"waits": null
+},
+{
+"line": 23,
+"rec": {
+"name": "Quentin Dombrowski",
+"email": "quentin_dombrowski@orrinnet.example",
+"phone": "5559425847",
+"street": "718 Quarry Rd",
+"city": "Harrow Landing",
+"postcode": "04163",
+"since": "2015-11-28",
+"owesCents": 6919,
+"mayEmail": null,
+"extra": {
+"Customer #": "5550231",
+"Bike": "Trek 520",
+"Frame no": "5263224017",
+"Last service": "2025-10-06",
+"Credit limit": "500.00",
+"Points": "247"
+}
+},
+"waits": null
+},
+{
+"line": 24,
+"rec": {
+"name": "Frances Gundersen",
+"email": null,
+"phone": "5552531020",
+"street": "581 Tamarack Dr",
+"city": "Harrow Landing",
+"postcode": "04163",
+"since": "2014-12-18",
+"owesCents": 16706,
+"mayEmail": null,
+"extra": {
+"Customer #": "5557341",
+"Bike": "Trek 520",
+"Frame no": "5675836128",
+"Last service": "2026-01-28",
+"Credit limit": "0.00",
+"Points": "419"
+}
+},
+"waits": null
+},
+{
+"line": 25,
+"rec": {
+"name": "Naomi Arbogast",
+"email": "naomi.arbogast92@shoreline.example",
+"phone": null,
+"street": "1677 Cedar St",
+"city": "Cutter's Bend",
+"postcode": "04188",
+"since": "2022-10-20",
+"owesCents": 0,
+"mayEmail": null,
+"extra": {
+"Customer #": "5553045",
+"Bike": "Trek 520",
+"Frame no": "5089083055",
+"Last service": "2025-11-15",
+"Credit limit": "200.00",
+"Points": "577"
+}
+},
+"waits": null
+},
+{
+"line": 26,
+"rec": {
+"name": "Curtis Hightower",
+"email": "curtis.hightower@orrinnet.example",
+"phone": "5556024721",
+"street": "1311 Pike Hollow Rd",
+"city": "Little Sedge",
+"postcode": "04033",
+"since": "2013-08-28",
+"owesCents": 0,
+"mayEmail": null,
+"extra": {
+"Customer #": "5559839",
+"Bike": "Brompton M6L",
+"Frame no": "5383609418",
+"Last service": "2025-10-01",
+"Credit limit": "0.00",
+"Points": "382"
+}
+},
+"waits": null
+},
+{
+"line": 27,
+"rec": {
+"name": "Odessa Alvarado",
+"email": "odessa_alvarado37@lakemail.example",
+"phone": "5557359306",
+"street": "295 Heron Way",
+"city": "Birchmere",
+"postcode": "04107",
+"since": "2012-06-12",
+"owesCents": 0,
+"mayEmail": null,
+"extra": {
+"Customer #": "5559310",
+"Bike": "Surly Straggler",
+"Frame no": "5048624436",
+"Last service": "2025-03-24",
+"Credit limit": "500.00",
+"Points": "65"
+}
+},
+"waits": null
+},
+{
+"line": 28,
+"rec": {
+"name": "Sylvia Sweeney",
+"email": "sylvia.sweeney@post.example",
+"phone": "5552213622",
+"street": "738 Mill St",
+"city": "Cutter's Bend",
+"postcode": "04188",
+"since": "2009-09-18",
+"owesCents": 0,
+"mayEmail": null,
+"extra": {
+"Customer #": "5555796",
+"Bike": "Surly Straggler",
+"Frame no": "5731422566",
+"Last service": "2026-03-26",
+"Credit limit": "200.00",
+"Points": "209"
+}
+},
+"waits": null
+},
+{
+"line": 29,
+"rec": {
+"name": "Ted Salazar",
+"email": "ted_salazar45@post.example",
+"phone": "5557315555",
+"street": "1661 Fiddler's Green",
+"city": "Birchmere",
+"postcode": "04107",
+"since": "2014-10-30",
+"owesCents": 8130,
+"mayEmail": null,
+"extra": {
+"Customer #": "5557758",
+"Bike": "Trek 520",
+"Frame no": "5539825561",
+"Last service": "2025-01-29",
+"Credit limit": "200.00",
+"Points": "588"
+}
+},
+"waits": null
+},
+{
+"line": 30,
+"rec": {
+"name": "Melissa Brubaker",
+"email": "melissa.brubaker13@lakemail.example",
+"phone": "5558314441",
+"street": "1394 Fiddler's Green",
+"city": "Orrin Falls",
+"postcode": "04021",
+"since": "2019-11-22",
+"owesCents": 17349,
+"mayEmail": null,
+"extra": {
+"Customer #": "5555927",
+"Bike": "Trek 520",
+"Frame no": "5716896480",
+"Last service": "2025-10-23",
+"Credit limit": "500.00",
+"Points": "772"
+}
+},
+"waits": null
+},
+{
+"line": 31,
+"rec": {
+"name": "Eric St. Pierre",
+"email": "ericstpierre@shoreline.example",
+"phone": "5557511710",
+"street": "763 Kettle Pond Rd",
+"city": "Cutter's Bend",
+"postcode": "04188",
+"since": "2015-04-24",
+"owesCents": 8290,
+"mayEmail": null,
+"extra": {
+"Customer #": "5558649",
+"Bike": "Trek 520",
+"Frame no": "5980643440",
+"Last service": "2026-06-30",
+"Credit limit": "200.00",
+"Points": "719"
+}
+},
+"waits": null
+},
+{
+"line": 32,
+"rec": {
+"name": "Isaac Radcliffe",
+"email": "isaacradcliffe@orrinnet.example",
+"phone": "5553187910",
+"street": "1545 Pike Hollow Rd",
+"city": "Orrin Falls",
+"postcode": "04021",
+"since": "2022-09-16",
+"owesCents": 22408,
+"mayEmail": null,
+"extra": {
+"Customer #": "5558930",
+"Bike": "Surly Straggler",
+"Frame no": "5836771182",
+"Last service": "2025-08-05",
+"Credit limit": "500.00",
+"Points": "648"
+}
+},
+"waits": null
+},
+{
+"line": 33,
+"rec": {
+"name": "Jean-Luc Mulligan",
+"email": "jeanluc_mulligan13@orrinnet.example",
+"phone": "5554861393",
+"street": "1712 Quarry Rd",
+"city": "Marl Bay",
+"postcode": "04219",
+"since": "2022-06-08",
+"owesCents": 11463,
+"mayEmail": null,
+"extra": {
+"Customer #": "5554835",
+"Bike": "Brompton M6L",
+"Frame no": "5489529434",
+"Last service": "2025-12-17",
+"Credit limit": "0.00",
+"Points": "427"
+}
+},
+"waits": null
+},
+{
+"line": 34,
+"rec": {
+"name": "Duane Pacheco",
+"email": "duane_pacheco@orrinnet.example",
+"phone": "5554971159",
+"street": "1273 Depot St",
+"city": "Harrow Landing",
+"postcode": "04163",
+"since": "2024-04-21",
+"owesCents": 16263,
+"mayEmail": null,
+"extra": {
+"Customer #": "5558948",
+"Bike": "Trek 520",
+"Frame no": "5962177946",
+"Last service": "2025-10-08",
+"Credit limit": "200.00",
+"Points": "233"
+}
+},
+"waits": null
+},
+{
+"line": 35,
+"rec": {
+"name": "Walter Kirkpatrick",
+"email": "walter_kirkpatrick33@shoreline.example",
+"phone": "5556880512",
+"street": "440 Pike Hollow Rd",
+"city": "Harrow Landing",
+"postcode": "04163",
+"since": "2016-05-05",
+"owesCents": 11060,
+"mayEmail": null,
+"extra": {
+"Customer #": "5550651",
+"Bike": "Brompton M6L",
+"Frame no": "5138979022",
+"Last service": "2026-06-24",
+"Credit limit": "0.00",
+"Points": "178"
+}
+},
+"waits": null
+},
+{
+"line": 36,
+"rec": {
+"name": "Charlotte Arbogast",
+"email": "charlotte.arbogast99@lakemail.example",
+"phone": "5557004341",
+"street": "1531 Church St",
+"city": "Birchmere",
+"postcode": "04107",
+"since": "2014-02-08",
+"owesCents": -2547,
+"mayEmail": null,
+"extra": {
+"Customer #": "5554222",
+"Bike": "Surly Straggler",
+"Frame no": "5584593715",
+"Last service": "2026-07-16",
+"Credit limit": "500.00",
+"Points": "186"
+}
+},
+"waits": null
+},
+{
+"line": 37,
+"rec": {
+"name": "Audrey Merriweather",
+"email": "audreymerriweather88@shoreline.example",
+"phone": "5559299548",
+"street": "1115 Beaver Dam Rd",
+"city": "Cutter's Bend",
+"postcode": "04188",
+"since": "2017-10-27",
+"owesCents": 0,
+"mayEmail": null,
+"extra": {
+"Customer #": "5552722",
+"Bike": "Trek 520",
+"Frame no": "5160279690",
+"Last service": "2025-03-12",
+"Credit limit": "0.00",
+"Points": "758"
+}
+},
+"waits": null
+},
+{
+"line": 38,
+"rec": {
+"name": "Judith Ellery",
+"email": "judith_ellery17@shoreline.example",
+"phone": null,
+"street": "448 Fiddler's Green",
+"city": "Marl Bay",
+"postcode": "04219",
+"since": "2024-10-30",
+"owesCents": 14305,
+"mayEmail": null,
+"extra": {
+"Customer #": "5553866",
+"Bike": "Surly Straggler",
+"Frame no": "5324193221",
+"Last service": "2025-02-06",
+"Credit limit": "200.00",
+"Points": "237"
+}
+},
+"waits": null
+},
+{
+"line": 39,
+"rec": {
+"name": "Amy Marchetti",
+"email": "amy.marchetti75@orrinnet.example",
+"phone": null,
+"street": "1833 Beaver Dam Rd",
+"city": "Harrow Landing",
+"postcode": "04163",
+"since": "2019-11-26",
+"owesCents": 0,
+"mayEmail": null,
+"extra": {
+"Customer #": "5555381",
+"Bike": "Surly Straggler",
+"Frame no": "5006627021",
+"Last service": "2026-07-11",
+"Credit limit": "200.00",
+"Points": "769"
+}
+},
+"waits": null
+},
+{
+"line": 40,
+"rec": {
+"name": "Javier Radcliffe",
+"email": "javier_radcliffe@post.example",
+"phone": "5559299800",
+"street": "215 Cedar St",
+"city": "Birchmere",
+"postcode": "04107",
+"since": "2023-07-01",
+"owesCents": -6476,
+"mayEmail": null,
+"extra": {
+"Customer #": "5550390",
+"Bike": "Brompton M6L",
+"Frame no": "5472861407",
+"Last service": "2025-09-24",
+"Credit limit": "500.00",
+"Points": "74"
+}
+},
+"waits": null
+},
+{
+"line": 41,
+"rec": {
+"name": "Elaine Osei",
+"email": "elaine.osei@lakemail.example",
+"phone": "5559417501",
+"street": "956 Church St",
+"city": "Orrin Falls",
+"postcode": "04021",
+"since": "2017-08-05",
+"owesCents": 0,
+"mayEmail": null,
+"extra": {
+"Customer #": "5553773",
+"Bike": "Trek 520",
+"Frame no": "5793576020",
+"Last service": "2026-06-30",
+"Credit limit": "0.00",
+"Points": "41"
+}
+},
+"waits": null
+},
+{
+"line": 42,
+"rec": {
+"name": "Agnes Osei",
+"email": "agnes_osei50@post.example",
+"phone": "5554870859",
+"street": "1884 Whistler Ln",
+"city": "Harrow Landing",
+"postcode": "04163",
+"since": "2018-10-17",
+"owesCents": 0,
+"mayEmail": null,
+"extra": {
+"Customer #": "5552887",
+"Bike": "Trek 520",
+"Frame no": "5447444262",
+"Last service": "2025-07-07",
+"Credit limit": "0.00",
+"Points": "67"
+}
+},
+"waits": null
+},
+{
+"line": 43,
+"rec": {
+"name": "Pete Dunlap",
+"email": "pete_dunlap@shoreline.example",
+"phone": "5558458712",
+"street": "362 Creamery Rd",
+"city": "Marl Bay",
+"postcode": "04219",
+"since": null,
+"owesCents": 0,
+"mayEmail": null,
+"extra": {
+"Customer #": "5553265",
+"Bike": "Brompton M6L",
+"Frame no": "5783433258",
+"Last service": "2025-03-26",
+"Credit limit": "0.00",
+"Points": "199"
+}
+},
+"waits": null
+},
+{
+"line": 44,
+"rec": {
+"name": "Dale Larkin",
+"email": "dale_larkin25@post.example",
+"phone": "5552898197",
+"street": "1532 Cattail Ln",
+"city": "Orrin Falls",
+"postcode": "04021",
+"since": "2010-08-10",
+"owesCents": 18371,
+"mayEmail": null,
+"extra": {
+"Customer #": "5553213",
+"Bike": "Surly Straggler",
+"Frame no": "5639150547",
+"Last service": "2026-06-26",
+"Credit limit": "500.00",
+"Points": "132"
+}
+},
+"waits": null
+},
+{
+"line": 45,
+"rec": {
+"name": "Isabel Lockhart",
+"email": "isabellockhart@orrinnet.example",
+"phone": "5556252985",
+"street": "1299 Osprey Ct",
+"city": "Cutter's Bend",
+"postcode": "04188",
+"since": "2023-09-27",
+"owesCents": -1216,
+"mayEmail": null,
+"extra": {
+"Customer #": "5554891",
+"Bike": "Trek 520",
+"Frame no": "5038569467",
+"Last service": "2026-05-30",
+"Credit limit": "200.00",
+"Points": "483"
+}
+},
+"waits": null
+},
+{
+"line": 46,
+"rec": {
+"name": "Núria Strickland",
+"email": "nuria.strickland43@orrinnet.example",
+"phone": "5557748285",
+"street": "262 Sawmill Rd",
+"city": "Orrin Falls",
+"postcode": "04021",
+"since": "2011-04-30",
+"owesCents": 279726,
+"mayEmail": null,
+"extra": {
+"Customer #": "5550988",
+"Bike": "Surly Straggler",
+"Frame no": "5041030576",
+"Last service": "2026-01-10",
+"Credit limit": "500.00",
+"Points": "275"
+}
+},
+"waits": null
+},
+{
+"line": 47,
+"rec": {
+"name": "Heidi Radcliffe",
+"email": "heidi_radcliffe@post.example",
+"phone": "5558933164",
+"street": "838 Osprey Ct",
+"city": "Little Sedge",
+"postcode": "04033",
+"since": "2020-05-18",
+"owesCents": 18019,
+"mayEmail": null,
+"extra": {
+"Customer #": "5559247",
+"Bike": null,
+"Frame no": "5139535043",
+"Last service": "2025-09-15",
+"Credit limit": "200.00",
+"Points": "499"
+}
+},
+"waits": null
+},
+{
+"line": 48,
+"rec": {
+"name": "Sylvia Pruitt",
+"email": "sylvia.pruitt@post.example",
+"phone": "5557138458",
+"street": "330 Church St",
+"city": "Birchmere",
+"postcode": "04107",
+"since": "2019-07-05",
+"owesCents": 0,
+"mayEmail": null,
+"extra": {
+"Customer #": "5552596",
+"Bike": "Trek 520",
+"Frame no": "5282191129",
+"Last service": "2025-12-04",
+"Credit limit": "0.00",
+"Points": "293"
+}
+},
+"waits": null
+},
+{
+"line": 49,
+"rec": {
+"name": "Renée Mulligan",
+"email": "renee_mulligan@post.example",
+"phone": "5554030737",
+"street": "84 Sedge Rd",
+"city": "Little Sedge",
+"postcode": "04033",
+"since": "2013-06-03",
+"owesCents": 187665,
+"mayEmail": null,
+"extra": {
+"Customer #": "5557950",
+"Bike": null,
+"Frame no": "5452077355",
+"Last service": "2025-02-09",
+"Credit limit": "200.00",
+"Points": "866"
+}
+},
+"waits": null
+},
+{
+"line": 50,
+"rec": {
+"name": "Marvin Marchetti",
+"email": null,
+"phone": "5552053679",
+"street": "339 Church St",
+"city": "Cutter's Bend",
+"postcode": "04188",
+"since": "2017-09-28",
+"owesCents": 0,
+"mayEmail": null,
+"extra": {
+"Customer #": "5553770",
+"Bike": "Surly Straggler",
+"Frame no": "5707799035",
+"Last service": "2026-02-08",
+"Credit limit": "500.00",
+"Points": "726"
+}
+},
+"waits": null
+},
+{
+"line": 51,
+"rec": {
+"name": "Pablo Lefèvre",
+"email": null,
+"phone": "5559526409",
+"street": "846 Quarry Rd",
+"city": "Marl Bay",
+"postcode": "04219",
+"since": "2024-01-28",
+"owesCents": 0,
+"mayEmail": null,
+"extra": {
+"Customer #": "5555456",
+"Bike": null,
+"Frame no": "5537402252",
+"Last service": "2025-03-04",
+"Credit limit": "500.00",
+"Points": "199"
+}
+},
+"waits": null
+},
+{
+"line": 52,
+"rec": {
+"name": "Joseph Alvarado",
+"email": "joseph_alvarado76@orrinnet.example",
+"phone": "5557521703",
+"street": "1637 Sedge Rd",
+"city": "Cutter's Bend",
+"postcode": "04188",
+"since": "2021-09-15",
+"owesCents": 7829,
+"mayEmail": null,
+"extra": {
+"Customer #": "5557714",
+"Bike": "Brompton M6L",
+"Frame no": "5487484311",
+"Last service": "2025-10-25",
+"Credit limit": "0.00",
+"Points": "67"
+}
+},
+"waits": null
+},
+{
+"line": 53,
+"rec": {
+"name": "Troy Radcliffe",
+"email": "troyradcliffe@orrinnet.example",
+"phone": "5552994147",
+"street": "1358 Loon Ln",
+"city": "Little Sedge",
+"postcode": "04033",
+"since": "2009-06-12",
+"owesCents": 0,
+"mayEmail": null,
+"extra": {
+"Customer #": "5555098",
+"Bike": "Trek 520",
+"Frame no": "5172017504",
+"Last service": "2025-03-26",
+"Credit limit": "0.00",
+"Points": "283"
+}
+},
+"waits": null
+},
+{
+"line": 54,
+"rec": {
+"name": "Tomas Blanchard",
+"email": "tomas_blanchard@post.example",
+"phone": "5556332849",
+"street": "1778 Perch Cove Rd",
+"city": "Cutter's Bend",
+"postcode": "04188",
+"since": "2023-02-16",
+"owesCents": 16285,
+"mayEmail": null,
+"extra": {
+"Customer #": "5559957",
+"Bike": "Surly Straggler",
+"Frame no": "5748872876",
+"Last service": "2025-06-03",
+"Credit limit": "0.00",
+"Points": "212"
+}
+},
+"waits": null
+},
+{
+"line": 55,
+"rec": {
+"name": "Yvonne Marchetti",
+"email": "yvonnemarchetti@lakemail.example",
+"phone": "5558102137",
+"street": "1627 Osprey Ct",
+"city": "Harrow Landing",
+"postcode": "04163",
+"since": "2015-09-11",
+"owesCents": 0,
+"mayEmail": null,
+"extra": {
+"Customer #": "5552958",
+"Bike": "Trek 520",
+"Frame no": "5631952423",
+"Last service": "2025-09-29",
+"Credit limit": "0.00",
+"Points": "51"
+}
+},
+"waits": null
+},
+{
+"line": 56,
+"rec": {
+"name": "Walter Achterberg",
+"email": "walter_achterberg@lakemail.example",
+"phone": "5552824014",
+"street": "1733 Sedge Rd",
+"city": "Marl Bay",
+"postcode": "04219",
+"since": "2013-04-17",
+"owesCents": 0,
+"mayEmail": null,
+"extra": {
+"Customer #": "5558665",
+"Bike": "Trek 520",
+"Frame no": "5472628217",
+"Last service": "2025-05-11",
+"Credit limit": "500.00",
+"Points": "278"
+}
+},
+"waits": null
+},
+{
+"line": 57,
+"rec": {
+"name": "Karen Bassett",
+"email": "karenbassett52@lakemail.example",
+"phone": "5558241044",
+"street": "120 Osprey Ct",
+"city": "Cutter's Bend",
+"postcode": "04188",
+"since": "2020-09-17",
+"owesCents": 0,
+"mayEmail": null,
+"extra": {
+"Customer #": "5559504",
+"Bike": "Trek 520",
+"Frame no": "5303551782",
+"Last service": "2025-05-28",
+"Credit limit": "500.00",
+"Points": "264"
+}
+},
+"waits": null
+},
+{
+"line": 58,
+"rec": {
+"name": "Ramona Grønning",
+"email": "ramona.gronning29@shoreline.example",
+"phone": "5553843251",
+"street": "460 Loon Ln",
+"city": "Marl Bay",
+"postcode": "04219",
+"since": "2009-06-07",
+"owesCents": 9392,
+"mayEmail": null,
+"extra": {
+"Customer #": "5553143",
+"Bike": "Trek 520",
+"Frame no": "5124937438",
+"Last service": "2025-08-12",
+"Credit limit": "200.00",
+"Points": "508"
+}
+},
+"waits": null
+},
+{
+"line": 59,
+"rec": {
+"name": "Bernice Müller",
+"email": "bernice.muller45@post.example",
+"phone": "5557559211",
+"street": "744 Boathouse Ln",
+"city": "Cutter's Bend",
+"postcode": "04188",
+"since": "2022-06-07",
+"owesCents": -8586,
+"mayEmail": null,
+"extra": {
+"Customer #": "5557191",
+"Bike": null,
+"Frame no": "5494646643",
+"Last service": "2026-08-17",
+"Credit limit": "500.00",
+"Points": "819"
+}
+},
+"waits": null
+},
+{
+"line": 60,
+"rec": {
+"name": "Stella Lefèvre",
+"email": "stellalefevre33@lakemail.example",
+"phone": "5558359327",
+"street": "1834 Sawmill Rd",
+"city": "Marl Bay",
+"postcode": "04219",
+"since": "2019-06-28",
+"owesCents": 0,
+"mayEmail": null,
+"extra": {
+"Customer #": "5552776",
+"Bike": "Trek 520",
+"Frame no": "5208490405",
+"Last service": "2025-09-09",
+"Credit limit": "0.00",
+"Points": "713"
+}
+},
+"waits": null
+},
+{
+"line": 61,
+"rec": {
+"name": "Carol Nakamura",
+"email": "carolnakamura@shoreline.example",
+"phone": "5558550709",
+"street": "1353 Depot St",
+"city": "Orrin Falls",
+"postcode": "04021",
+"since": "2013-05-17",
+"owesCents": 4349,
+"mayEmail": null,
+"extra": {
+"Customer #": "5552168",
+"Bike": "Surly Straggler",
+"Frame no": "5747127613",
+"Last service": "2026-08-18",
+"Credit limit": "200.00",
+"Points": "349"
+}
+},
+"waits": null
+},
+{
+"line": 62,
+"rec": {
+"name": "Zach Kimball",
+"email": "zach_kimball95@post.example",
+"phone": "5558567023",
+"street": "182 Beaver Dam Rd",
+"city": "Cutter's Bend",
+"postcode": "04188",
+"since": "2018-09-20",
+"owesCents": -4235,
+"mayEmail": null,
+"extra": {
+"Customer #": "5550816",
+"Bike": "Trek 520",
+"Frame no": "5229484276",
+"Last service": "2025-02-26",
+"Credit limit": "500.00",
+"Points": "817"
+}
+},
+"waits": null
+},
+{
+"line": 63,
+"rec": {
+"name": "Priya Ellery",
+"email": "priyaellery@shoreline.example",
+"phone": "5552512081",
+"street": "1212 County Road 14",
+"city": "Little Sedge",
+"postcode": "04033",
+"since": "2009-09-28",
+"owesCents": 0,
+"mayEmail": null,
+"extra": {
+"Customer #": "5550448",
+"Bike": "Trek 520",
+"Frame no": "5017461611",
+"Last service": "2025-04-23",
+"Credit limit": "200.00",
+"Points": "488"
+}
+},
+"waits": null
+},
+{
+"line": 64,
+"rec": {
+"name": "Ben Larkin",
+"email": "benlarkin@shoreline.example",
+"phone": "5554523244",
+"street": "556 Sedge Rd",
+"city": "Cutter's Bend",
+"postcode": "04188",
+"since": "2015-06-19",
+"owesCents": 0,
+"mayEmail": null,
+"extra": {
+"Customer #": "5559786",
+"Bike": null,
+"Frame no": "5275110493",
+"Last service": "2025-07-20",
+"Credit limit": "0.00",
+"Points": "730"
+}
+},
+"waits": null
+},
+{
+"line": 65,
+"rec": {
+"name": "Keisha Smith-Jones",
+"email": null,
+"phone": "5554253144",
+"street": "515 Pike Hollow Rd",
+"city": "Little Sedge",
+"postcode": "04033",
+"since": null,
+"owesCents": 0,
+"mayEmail": null,
+"extra": {
+"Customer #": "5555106",
+"Bike": "Surly Straggler",
+"Frame no": "5217803496",
+"Last service": "2025-12-13",
+"Credit limit": "200.00",
+"Points": "805"
+}
+},
+"waits": null
+},
+{
+"line": 66,
+"rec": {
+"name": "Fatima O'Rourke",
+"email": "fatima_orourke@post.example",
+"phone": "5558195467",
+"street": "1117 Dam Rd",
+"city": "Birchmere",
+"postcode": "04107",
+"since": "2015-07-24",
+"owesCents": 18051,
+"mayEmail": null,
+"extra": {
+"Customer #": "5551191",
+"Bike": "Brompton M6L",
+"Frame no": "5742287339",
+"Last service": "2025-11-12",
+"Credit limit": "500.00",
+"Points": "783"
+}
+},
+"waits": null
+},
+{
+"line": 67,
+"rec": {
+"name": "Carl Vogel",
+"email": "carl_vogel@orrinnet.example",
+"phone": null,
+"street": "152 Sedge Rd",
+"city": "Harrow Landing",
+"postcode": "04163",
+"since": "2024-09-25",
+"owesCents": 16748,
+"mayEmail": null,
+"extra": {
+"Customer #": "5556109",
+"Bike": "Trek 520",
+"Frame no": "5610013139",
+"Last service": "2026-05-06",
+"Credit limit": "500.00",
+"Points": "634"
+}
+},
+"waits": null
+},
+{
+"line": 68,
+"rec": {
+"name": "Quentin Pacheco",
+"email": "quentin.pacheco@shoreline.example",
+"phone": "5559728511",
+"street": "281 Shore Rd",
+"city": "Birchmere",
+"postcode": "04107",
+"since": "2022-02-12",
+"owesCents": 1236,
+"mayEmail": null,
+"extra": {
+"Customer #": "5557446",
+"Bike": "Brompton M6L",
+"Frame no": "5214162827",
+"Last service": "2025-01-04",
+"Credit limit": "500.00",
+"Points": "71"
+}
+},
+"waits": null
+},
+{
+"line": 69,
+"rec": {
+"name": "Ida Salazar",
+"email": "ida.salazar@orrinnet.example",
+"phone": "5554487066",
+"street": "1860 Tamarack Dr",
+"city": "Harrow Landing",
+"postcode": "04163",
+"since": "2015-08-29",
+"owesCents": 20632,
+"mayEmail": null,
+"extra": {
+"Customer #": "5550838",
+"Bike": "Brompton M6L",
+"Frame no": "5025472710",
+"Last service": "2025-01-17",
+"Credit limit": "200.00",
+"Points": "825"
+}
+},
+"waits": null
+},
+{
+"line": 70,
+"rec": {
+"name": "Angela Larkin",
+"email": "angelalarkin@post.example",
+"phone": null,
+"street": "1269 Tamarack Dr",
+"city": "Little Sedge",
+"postcode": "04033",
+"since": "2018-01-29",
+"owesCents": 4583,
+"mayEmail": null,
+"extra": {
+"Customer #": "5555665",
+"Bike": "Surly Straggler",
+"Frame no": "5491099544",
+"Last service": "2025-02-12",
+"Credit limit": "500.00",
+"Points": "552"
+}
+},
+"waits": {
+"line": 70,
+"fields": [
+"email"
+],
+"fix": {
+"email": "angelalarkin@post.example"
+},
+"n": 1
+}
+},
+{
+"line": 71,
+"rec": {
+"name": "Jean-Luc Smith-Jones",
+"email": "jeanluc.smithjones82@orrinnet.example",
+"phone": "5558645155",
+"street": "80 Whistler Ln",
+"city": "Cutter's Bend",
+"postcode": "04188",
+"since": "2021-09-15",
+"owesCents": 0,
+"mayEmail": null,
+"extra": {
+"Customer #": "5554536",
+"Bike": "Brompton M6L",
+"Frame no": "5822458513",
+"Last service": "2026-05-23",
+"Credit limit": "500.00",
+"Points": "5"
+}
+},
+"waits": null
+},
+{
+"line": 72,
+"rec": {
+"name": "Rachel O'Rourke",
+"email": "rachel.orourke94@post.example",
+"phone": "5559015692",
+"street": "757 County Road 14",
+"city": "Marl Bay",
+"postcode": "04219",
+"since": "2013-07-10",
+"owesCents": 0,
+"mayEmail": null,
+"extra": {
+"Customer #": "5551561",
+"Bike": "Trek 520",
+"Frame no": "5496053186",
+"Last service": "2025-03-18",
+"Credit limit": "200.00",
+"Points": "360"
+}
+},
+"waits": null
+},
+{
+"line": 73,
+"rec": {
+"name": "Walter Dunlap",
+"email": "walterdunlap43@post.example",
+"phone": "5554872121",
+"street": "726 Shore Rd",
+"city": "Marl Bay",
+"postcode": "04219",
+"since": "2013-03-28",
+"owesCents": 0,
+"mayEmail": null,
+"extra": {
+"Customer #": "5554587",
+"Bike": "Trek 520",
+"Frame no": "5606068855",
+"Last service": "2025-12-02",
+"Credit limit": "500.00",
+"Points": "308"
+}
+},
+"waits": null
+},
+{
+"line": 74,
+"rec": {
+"name": "Wendell Cheung",
+"email": null,
+"phone": "5557259101",
+"street": "1004 Landing Rd",
+"city": "Orrin Falls",
+"postcode": "04021",
+"since": "2016-04-04",
+"owesCents": 20847,
+"mayEmail": null,
+"extra": {
+"Customer #": "5552508",
+"Bike": "Trek 520",
+"Frame no": "5296132256",
+"Last service": "2026-06-11",
+"Credit limit": "0.00",
+"Points": "491"
+}
+},
+"waits": null
+},
+{
+"line": 75,
+"rec": {
+"name": "Elaine Cheung",
+"email": "elaine_cheung@shoreline.example",
+"phone": "5556974797",
+"street": "1095 Heron Way",
+"city": "Harrow Landing",
+"postcode": "04163",
+"since": "2025-11-06",
+"owesCents": 142415,
+"mayEmail": null,
+"extra": {
+"Customer #": "5559803",
+"Bike": null,
+"Frame no": "5145569157",
+"Last service": "2026-07-08",
+"Credit limit": "0.00",
+"Points": "307"
+}
+},
+"waits": null
+},
+{
+"line": 76,
+"rec": {
+"name": "Núria Ellery",
+"email": "nuria.ellery4@lakemail.example",
+"phone": "5558231384",
+"street": "1465 Shore Rd",
+"city": "Marl Bay",
+"postcode": "04219",
+"since": "2020-04-13",
+"owesCents": 0,
+"mayEmail": null,
+"extra": {
+"Customer #": "5556707",
+"Bike": "Brompton M6L",
+"Frame no": "5766279588",
+"Last service": "2025-07-12",
+"Credit limit": "0.00",
+"Points": "170"
+}
+},
+"waits": null
+},
+{
+"line": 77,
+"rec": {
+"name": "Tomas Leung",
+"email": "tomas.leung73@orrinnet.example",
+"phone": "5554776756",
+"street": "91 Landing Rd",
+"city": "Birchmere",
+"postcode": "04107",
+"since": "2017-10-19",
+"owesCents": 0,
+"mayEmail": null,
+"extra": {
+"Customer #": "5551284",
+"Bike": "Surly Straggler",
+"Frame no": "5658672966",
+"Last service": "2025-03-01",
+"Credit limit": "200.00",
+"Points": "476"
+}
+},
+"waits": null
+},
+{
+"line": 78,
+"rec": {
+"name": "Stanley Dahlberg",
+"email": "stanleydahlberg81@lakemail.example",
+"phone": "5558741728",
+"street": "300 Lantern Hill Rd",
+"city": "Orrin Falls",
+"postcode": "04021",
+"since": "2016-02-09",
+"owesCents": 11879,
+"mayEmail": null,
+"extra": {
+"Customer #": "5555981",
+"Bike": "Surly Straggler",
+"Frame no": "5127965618",
+"Last service": "2026-01-09",
+"Credit limit": "200.00",
+"Points": "665"
+}
+},
+"waits": null
+},
+{
+"line": 79,
+"rec": {
+"name": "Pablo Byrne",
+"email": "pablobyrne@lakemail.example",
+"phone": "5554361027",
+"street": "1747 Sawmill Rd",
+"city": "Marl Bay",
+"postcode": "04219",
+"since": "2021-04-25",
+"owesCents": 3234,
+"mayEmail": null,
+"extra": {
+"Customer #": "5552619",
+"Bike": null,
+"Frame no": "5292903613",
+"Last service": "2025-05-08",
+"Credit limit": "0.00",
+"Points": "522"
+}
+},
+"waits": null
+},
+{
+"line": 80,
+"rec": {
+"name": "Irene Bodine",
+"email": "irene_bodine32@shoreline.example",
+"phone": "5557300425",
+"street": "601 Stone Bridge Rd",
+"city": "Birchmere",
+"postcode": "04107",
+"since": "2012-04-19",
+"owesCents": 0,
+"mayEmail": null,
+"extra": {
+"Customer #": "5559654",
+"Bike": null,
+"Frame no": "5817999627",
+"Last service": "2026-03-13",
+"Credit limit": "500.00",
+"Points": "868"
+}
+},
+"waits": null
+},
+{
+"line": 81,
+"rec": {
+"name": "Marvin Amundsen",
+"email": "marvinamundsen19@lakemail.example",
+"phone": "5557235729",
+"street": "1696 Lantern Hill Rd",
+"city": "Little Sedge",
+"postcode": "04033",
+"since": "2012-09-13",
+"owesCents": 18871,
+"mayEmail": null,
+"extra": {
+"Customer #": "5559878",
+"Bike": "Brompton M6L",
+"Frame no": "5574232176",
+"Last service": "2026-05-23",
+"Credit limit": "200.00",
+"Points": "79"
+}
+},
+"waits": null
+},
+{
+"line": 82,
+"rec": {
+"name": "Curtis Drummond",
+"email": "curtis.drummond@post.example",
+"phone": "5554243257",
+"street": "997 Osprey Ct",
+"city": "Birchmere",
+"postcode": "04107",
+"since": "2013-12-25",
+"owesCents": 0,
+"mayEmail": null,
+"extra": {
+"Customer #": "5558974",
+"Bike": null,
+"Frame no": "5402042275",
+"Last service": "2025-11-19",
+"Credit limit": "500.00",
+"Points": "316"
+}
+},
+"waits": null
+},
+{
+"line": 83,
+"rec": {
+"name": "Sean Quintero",
+"email": "seanquintero@shoreline.example",
+"phone": "5557833166",
+"street": "821 Landing Rd",
+"city": "Little Sedge",
+"postcode": "04033",
+"since": "2023-07-22",
+"owesCents": 2045,
+"mayEmail": null,
+"extra": {
+"Customer #": "5550310",
+"Bike": "Brompton M6L",
+"Frame no": "5387534942",
+"Last service": "2025-11-23",
+"Credit limit": "0.00",
+"Points": "193"
+}
+},
+"waits": null
+},
+{
+"line": 84,
+"rec": {
+"name": "Priya Wexler",
+"email": "priyawexler@lakemail.example",
+"phone": null,
+"street": "1477 Old Ferry Rd",
+"city": "Orrin Falls",
+"postcode": "04021",
+"since": "2025-05-20",
+"owesCents": 21975,
+"mayEmail": null,
+"extra": {
+"Customer #": "5555948",
+"Bike": "Surly Straggler",
+"Frame no": "5819409001",
+"Last service": "2025-07-13",
+"Credit limit": "0.00",
+"Points": "483"
+}
+},
+"waits": null
+},
+{
+"line": 85,
+"rec": {
+"name": "Steve Bodine",
+"email": "steve_bodine@orrinnet.example",
+"phone": "5559891650",
+"street": "973 Boathouse Ln",
+"city": "Harrow Landing",
+"postcode": "04163",
+"since": "2013-07-05",
+"owesCents": 1633,
+"mayEmail": null,
+"extra": {
+"Customer #": "5554411",
+"Bike": "Trek 520",
+"Frame no": "5297311393",
+"Last service": "2025-05-11",
+"Credit limit": "0.00",
+"Points": "684"
+}
+},
+"waits": null
+},
+{
+"line": 86,
+"rec": {
+"name": "Joyce O'Rourke",
+"email": "joyce_orourke69@post.example",
+"phone": "5552081572",
+"street": "844 Kettle Pond Rd",
+"city": "Orrin Falls",
+"postcode": "04021",
+"since": "2015-08-12",
+"owesCents": 15156,
+"mayEmail": null,
+"extra": {
+"Customer #": "5558928",
+"Bike": "Surly Straggler",
+"Frame no": "5580656850",
+"Last service": "2026-01-01",
+"Credit limit": "200.00",
+"Points": "248"
+}
+},
+"waits": null
+},
+{
+"line": 87,
+"rec": {
+"name": "Joyce Osei",
+"email": "joyceosei@orrinnet.example",
+"phone": "5558068832",
+"street": "239 Whistler Ln",
+"city": "Harrow Landing",
+"postcode": "04163",
+"since": "2022-08-29",
+"owesCents": 2289,
+"mayEmail": null,
+"extra": {
+"Customer #": "5554125",
+"Bike": "Brompton M6L",
+"Frame no": "5668904224",
+"Last service": "2025-12-04",
+"Credit limit": "0.00",
+"Points": "571"
+}
+},
+"waits": null
+},
+{
+"line": 88,
+"rec": {
+"name": "Irene Cardenas",
+"email": "irene_cardenas@shoreline.example",
+"phone": "5554902443",
+"street": "1062 Beaver Dam Rd",
+"city": "Orrin Falls",
+"postcode": "04021",
+"since": null,
+"owesCents": 0,
+"mayEmail": null,
+"extra": {
+"Customer #": "5555129",
+"Bike": "Brompton M6L",
+"Frame no": "5326166228",
+"Last service": "2026-01-23",
+"Credit limit": "200.00",
+"Points": "19"
+}
+},
+"waits": null
+},
+{
+"line": 89,
+"rec": {
+"name": "Duane Radcliffe",
+"email": "duane.radcliffe@post.example",
+"phone": "5552457018",
+"street": "466 Cattail Ln",
+"city": "Marl Bay",
+"postcode": "04219",
+"since": null,
+"owesCents": 0,
+"mayEmail": null,
+"extra": {
+"Customer #": "5558131",
+"Bike": null,
+"Frame no": "5774672874",
+"Last service": "2026-06-07",
+"Credit limit": "500.00",
+"Points": "194"
+}
+},
+"waits": null
+},
+{
+"line": 90,
+"rec": {
+"name": "Joseph Wexler",
+"email": "josephwexler@orrinnet.example",
+"phone": "5555784706",
+"street": "220 Sedge Rd",
+"city": "Little Sedge",
+"postcode": "04033",
+"since": "2023-08-04",
+"owesCents": -811,
+"mayEmail": null,
+"extra": {
+"Customer #": "5556634",
+"Bike": "Surly Straggler",
+"Frame no": "5266782621",
+"Last service": "2025-12-18",
+"Credit limit": "500.00",
+"Points": "273"
+}
+},
+"waits": null
+},
+{
+"line": 91,
+"rec": {
+"name": "Odessa De la Cruz",
+"email": "odessadelacruz99@shoreline.example",
+"phone": "5556062601",
+"street": "915 Cedar St",
+"city": "Birchmere",
+"postcode": "04107",
+"since": "2013-06-19",
+"owesCents": 0,
+"mayEmail": null,
+"extra": {
+"Customer #": "5556128",
+"Bike": "Trek 520",
+"Frame no": "5969429885",
+"Last service": "2025-12-07",
+"Credit limit": "0.00",
+"Points": "361"
+}
+},
+"waits": null
+},
+{
+"line": 92,
+"rec": {
+"name": "Greg Neumann",
+"email": "greg_neumann97@shoreline.example",
+"phone": "5553076001",
+"street": "455 Beaver Dam Rd",
+"city": "Little Sedge",
+"postcode": "04033",
+"since": "2019-03-08",
+"owesCents": 7479,
+"mayEmail": null,
+"extra": {
+"Customer #": "5555812",
+"Bike": "Brompton M6L",
+"Frame no": "5903130014",
+"Last service": "2026-07-10",
+"Credit limit": "0.00",
+"Points": "807"
+}
+},
+"waits": null
+},
+{
+"line": 93,
+"rec": {
+"name": "Darnell Quintero",
+"email": "darnell_quintero86@shoreline.example",
+"phone": "5554054280",
+"street": "965 Perch Cove Rd",
+"city": "Marl Bay",
+"postcode": "04219",
+"since": "2009-09-24",
+"owesCents": 0,
+"mayEmail": null,
+"extra": {
+"Customer #": "5554027",
+"Bike": null,
+"Frame no": "5641185382",
+"Last service": "2025-11-07",
+"Credit limit": "200.00",
+"Points": "669"
+}
+},
+"waits": null
+},
+{
+"line": 94,
+"rec": {
+"name": "Joyce Wexler",
+"email": "joycewexler@post.example",
+"phone": null,
+"street": "1200 Whistler Ln",
+"city": "Little Sedge",
+"postcode": "04033",
+"since": "2011-07-22",
+"owesCents": 0,
+"mayEmail": null,
+"extra": {
+"Customer #": "5550557",
+"Bike": "Surly Straggler",
+"Frame no": "5778526294",
+"Last service": "2026-03-31",
+"Credit limit": "500.00",
+"Points": "228"
+}
+},
+"waits": null
+},
+{
+"line": 95,
+"rec": {
+"name": "Hannah Radcliffe",
+"email": null,
+"phone": "5555826312",
+"street": "953 Quarry Rd",
+"city": "Cutter's Bend",
+"postcode": "04188",
+"since": "2012-12-26",
+"owesCents": 0,
+"mayEmail": null,
+"extra": {
+"Customer #": "5555803",
+"Bike": "Brompton M6L",
+"Frame no": "5277950854",
+"Last service": "2025-05-08",
+"Credit limit": "500.00",
+"Points": "760"
+}
+},
+"waits": null
+},
+{
+"line": 96,
+"rec": {
+"name": "Viola Achterberg",
+"email": "viola_achterberg67@lakemail.example",
+"phone": "5556722573",
+"street": "1126 Depot St",
+"city": "Marl Bay",
+"postcode": "04219",
+"since": "2022-09-13",
+"owesCents": 0,
+"mayEmail": null,
+"extra": {
+"Customer #": "5554004",
+"Bike": "Trek 520",
+"Frame no": "5950994322",
+"Last service": "2025-09-13",
+"Credit limit": "500.00",
+"Points": "265"
+}
+},
+"waits": null
+},
+{
+"line": 97,
+"rec": {
+"name": "Björn Kimball",
+"email": "bjornkimball@post.example",
+"phone": null,
+"street": "1440 Fiddler's Green",
+"city": "Birchmere",
+"postcode": "04107",
+"since": "2013-07-29",
+"owesCents": 166937,
+"mayEmail": null,
+"extra": {
+"Customer #": "5555564",
+"Bike": "Trek 520",
+"Frame no": "5841174261",
+"Last service": "2025-09-08",
+"Credit limit": "0.00",
+"Points": "92"
+}
+},
+"waits": null
+},
+{
+"line": 98,
+"rec": {
+"name": "Yvonne Ouellette",
+"email": null,
+"phone": "5554908027",
+"street": "1885 Fiddler's Green",
+"city": "Birchmere",
+"postcode": "04107",
+"since": "2023-03-15",
+"owesCents": 22756,
+"mayEmail": null,
+"extra": {
+"Customer #": "5558954",
+"Bike": null,
+"Frame no": "5393511243",
+"Last service": "2025-07-16",
+"Credit limit": "0.00",
+"Points": "370"
+}
+},
+"waits": null
+},
+{
+"line": 99,
+"rec": {
+"name": "Marvin Sweeney",
+"email": "marvinsweeney64@post.example",
+"phone": "5557361288",
+"street": "422 Dam Rd",
+"city": "Cutter's Bend",
+"postcode": "04188",
+"since": "2021-09-12",
+"owesCents": 0,
+"mayEmail": null,
+"extra": {
+"Customer #": "5554620",
+"Bike": "Brompton M6L",
+"Frame no": "5393984960",
+"Last service": "2026-08-17",
+"Credit limit": "200.00",
+"Points": "838"
+}
+},
+"waits": {
+"line": 99,
+"fields": [
+"since"
+],
+"fix": {
+"since": "2021-09-12"
+},
+"n": 1
+}
+},
+{
+"line": 100,
+"rec": {
+"name": "Hannah Merriweather",
+"email": "hannah.merriweather95@orrinnet.example",
+"phone": "5557602560",
+"street": "1629 Landing Rd",
+"city": "Marl Bay",
+"postcode": "04219",
+"since": "2017-10-04",
+"owesCents": 10444,
+"mayEmail": null,
+"extra": {
+"Customer #": "5559311",
+"Bike": "Trek 520",
+"Frame no": "5775700675",
+"Last service": "2025-01-05",
+"Credit limit": "0.00",
+"Points": "44"
+}
+},
+"waits": null
+},
+{
+"line": 101,
+"rec": {
+"name": "Vernon Birdsall",
+"email": "vernonbirdsall@orrinnet.example",
+"phone": "5558506345",
+"street": "142 Sedge Rd",
+"city": "Orrin Falls",
+"postcode": "04021",
+"since": "2019-01-13",
+"owesCents": 21492,
+"mayEmail": null,
+"extra": {
+"Customer #": "5550235",
+"Bike": "Trek 520",
+"Frame no": "5854934644",
+"Last service": "2025-01-24",
+"Credit limit": "0.00",
+"Points": "197"
+}
+},
+"waits": null
+},
+{
+"line": 102,
+"rec": {
+"name": "Cecil Sandoval",
+"email": "cecil.sandoval@orrinnet.example",
+"phone": "5557075744",
+"street": "1143 Old Ferry Rd",
+"city": "Birchmere",
+"postcode": "04107",
+"since": "2018-09-13",
+"owesCents": 0,
+"mayEmail": null,
+"extra": {
+"Customer #": "5554018",
+"Bike": "Trek 520",
+"Frame no": "5151379601",
+"Last service": "2026-03-31",
+"Credit limit": "200.00",
+"Points": "872"
+}
+},
+"waits": null
+},
+{
+"line": 103,
+"rec": {
+"name": "Angela Voss",
+"email": "angelavoss@post.example",
+"phone": "5552309884",
+"street": "1561 Depot St",
+"city": "Birchmere",
+"postcode": "04107",
+"since": "2017-05-08",
+"owesCents": 0,
+"mayEmail": null,
+"extra": {
+"Customer #": "5554172",
+"Bike": "Surly Straggler",
+"Frame no": "5468063593",
+"Last service": "2026-05-16",
+"Credit limit": "200.00",
+"Points": "344"
+}
+},
+"waits": null
+},
+{
+"line": 104,
+"rec": {
+"name": "Eileen Hightower",
+"email": "eileen.hightower19@post.example",
+"phone": "5557783829",
+"street": "1313 Perch Cove Rd",
+"city": "Little Sedge",
+"postcode": "04033",
+"since": "2020-08-24",
+"owesCents": 0,
+"mayEmail": null,
+"extra": {
+"Customer #": "5556018",
+"Bike": null,
+"Frame no": "5323681903",
+"Last service": "2025-03-26",
+"Credit limit": "0.00",
+"Points": "158"
+}
+},
+"waits": null
+},
+{
+"line": 105,
+"rec": {
+"name": "Eric Bodine",
+"email": "eric.bodine@shoreline.example",
+"phone": "5552097543",
+"street": "923 Osprey Ct",
+"city": "Harrow Landing",
+"postcode": "04163",
+"since": "2017-06-05",
+"owesCents": 17790,
+"mayEmail": null,
+"extra": {
+"Customer #": "5559861",
+"Bike": "Surly Straggler",
+"Frame no": "5697208977",
+"Last service": "2025-11-25",
+"Credit limit": "200.00",
+"Points": "530"
+}
+},
+"waits": null
+},
+{
+"line": 106,
+"rec": {
+"name": "Steve Parkhurst",
+"email": "steve_parkhurst@lakemail.example",
+"phone": null,
+"street": "409 Ridge Rd",
+"city": "Little Sedge",
+"postcode": "04033",
+"since": null,
+"owesCents": 1412,
+"mayEmail": null,
+"extra": {
+"Customer #": "5554461",
+"Bike": "Surly Straggler",
+"Frame no": "5166997695",
+"Last service": "2025-01-22",
+"Credit limit": "0.00",
+"Points": "478"
+}
+},
+"waits": null
+},
+{
+"line": 107,
+"rec": {
+"name": "Andre O'Rourke",
+"email": "andre.orourke@orrinnet.example",
+"phone": null,
+"street": "1371 Shore Rd",
+"city": "Cutter's Bend",
+"postcode": "04188",
+"since": "2014-07-21",
+"owesCents": -6263,
+"mayEmail": null,
+"extra": {
+"Customer #": "5553707",
+"Bike": "Trek 520",
+"Frame no": "5552479787",
+"Last service": "2026-07-16",
+"Credit limit": "0.00",
+"Points": "515"
+}
+},
+"waits": null
+},
+{
+"line": 108,
+"rec": {
+"name": "Joseph Lefèvre",
+"email": "joseph_lefevre@shoreline.example",
+"phone": "5558776605",
+"street": "209 Fiddler's Green",
+"city": "Marl Bay",
+"postcode": "04219",
+"since": "2018-12-08",
+"owesCents": 0,
+"mayEmail": null,
+"extra": {
+"Customer #": "5558566",
+"Bike": "Brompton M6L",
+"Frame no": "5621418044",
+"Last service": "2025-03-09",
+"Credit limit": "200.00",
+"Points": "534"
+}
+},
+"waits": null
+},
+{
+"line": 109,
+"rec": {
+"name": "Pete Quintero",
+"email": "pete_quintero@post.example",
+"phone": "5559970083",
+"street": "1898 Osprey Ct",
+"city": "Marl Bay",
+"postcode": "04219",
+"since": "2016-10-04",
+"owesCents": 0,
+"mayEmail": null,
+"extra": {
+"Customer #": "5552164",
+"Bike": "Trek 520",
+"Frame no": "5730537019",
+"Last service": "2025-08-03",
+"Credit limit": "200.00",
+"Points": "131"
+}
+},
+"waits": null
+},
+{
+"line": 110,
+"rec": {
+"name": "Nina Ouellette",
+"email": "nina_ouellette71@orrinnet.example",
+"phone": "5553365368",
+"street": "929 Heron Way",
+"city": "Little Sedge",
+"postcode": "04033",
+"since": "2023-04-29",
+"owesCents": 20702,
+"mayEmail": null,
+"extra": {
+"Customer #": "5558863",
+"Bike": "Trek 520",
+"Frame no": "5582746839",
+"Last service": "2025-10-01",
+"Credit limit": "500.00",
+"Points": "355"
+}
+},
+"waits": null
+},
+{
+"line": 111,
+"rec": {
+"name": "Mabel Amundsen",
+"email": "mabelamundsen@shoreline.example",
+"phone": "5553178010",
+"street": "754 Chapel Hill Rd",
+"city": "Orrin Falls",
+"postcode": "04021",
+"since": "2016-12-19",
+"owesCents": 3636,
+"mayEmail": null,
+"extra": {
+"Customer #": "5557336",
+"Bike": "Trek 520",
+"Frame no": "5765166860",
+"Last service": "2025-03-27",
+"Credit limit": "0.00",
+"Points": "594"
+}
+},
+"waits": null
+},
+{
+"line": 112,
+"rec": {
+"name": "Ben Kimball",
+"email": "benkimball55@lakemail.example",
+"phone": null,
+"street": "1066 County Road 14",
+"city": "Cutter's Bend",
+"postcode": "04188",
+"since": null,
+"owesCents": 0,
+"mayEmail": null,
+"extra": {
+"Customer #": "5555938",
+"Bike": "Brompton M6L",
+"Frame no": "5880140129",
+"Last service": "2026-05-30",
+"Credit limit": "200.00",
+"Points": "834"
+}
+},
+"waits": null
+},
+{
+"line": 113,
+"rec": {
+"name": "José Quintero",
+"email": null,
+"phone": "5558112541",
+"street": "446 Landing Rd",
+"city": "Little Sedge",
+"postcode": "04033",
+"since": "2010-10-19",
+"owesCents": 0,
+"mayEmail": null,
+"extra": {
+"Customer #": "5552903",
+"Bike": "Trek 520",
+"Frame no": "5031023121",
+"Last service": "2025-08-03",
+"Credit limit": "200.00",
+"Points": "51"
+}
+},
+"waits": null
+},
+{
+"line": 114,
+"rec": {
+"name": "Lois Salazar",
+"email": "loissalazar@lakemail.example",
+"phone": "5556933384",
+"street": "927 Tamarack Dr",
+"city": "Birchmere",
+"postcode": "04107",
+"since": "2011-08-20",
+"owesCents": 18058,
+"mayEmail": null,
+"extra": {
+"Customer #": "5553140",
+"Bike": null,
+"Frame no": "5860739980",
+"Last service": "2025-01-21",
+"Credit limit": "200.00",
+"Points": "559"
+}
+},
+"waits": null
+},
+{
+"line": 115,
+"rec": {
+"name": "Greg Parkhurst",
+"email": "greg_parkhurst16@orrinnet.example",
+"phone": "5555414247",
+"street": "1166 Cattail Ln",
+"city": "Orrin Falls",
+"postcode": "04021",
+"since": "2025-08-17",
+"owesCents": 0,
+"mayEmail": null,
+"extra": {
+"Customer #": "5558852",
+"Bike": "Brompton M6L",
+"Frame no": "5175341504",
+"Last service": "2025-11-30",
+"Credit limit": "200.00",
+"Points": "307"
+}
+},
+"waits": null
+},
+{
+"line": 116,
+"rec": {
+"name": "Fatima Khoury",
+"email": "fatimakhoury@lakemail.example",
+"phone": "5558822670",
+"street": "1514 Church St",
+"city": "Cutter's Bend",
+"postcode": "04188",
+"since": "2019-08-16",
+"owesCents": -1947,
+"mayEmail": null,
+"extra": {
+"Customer #": "5559657",
+"Bike": null,
+"Frame no": "5754525771",
+"Last service": "2025-08-20",
+"Credit limit": "200.00",
+"Points": "220"
+}
+},
+"waits": null
+},
+{
+"line": 117,
+"rec": {
+"name": "Ida Engstrom",
+"email": "idaengstrom@orrinnet.example",
+"phone": "5553766137",
+"street": "1001 Creamery Rd",
+"city": "Marl Bay",
+"postcode": "04219",
+"since": "2023-12-25",
+"owesCents": 0,
+"mayEmail": null,
+"extra": {
+"Customer #": "5556266",
+"Bike": "Trek 520",
+"Frame no": "5523315535",
+"Last service": "2026-03-25",
+"Credit limit": "200.00",
+"Points": "165"
+}
+},
+"waits": null
+},
+{
+"line": 118,
+"rec": {
+"name": "Hannah MacAllister",
+"email": "hannah.macallister@shoreline.example",
+"phone": "5558283647",
+"street": "1548 Perch Cove Rd",
+"city": "Cutter's Bend",
+"postcode": "04188",
+"since": "2015-03-19",
+"owesCents": -8825,
+"mayEmail": null,
+"extra": {
+"Customer #": "5553728",
+"Bike": "Brompton M6L",
+"Frame no": "5039484682",
+"Last service": "2025-06-22",
+"Credit limit": "500.00",
+"Points": "356"
+}
+},
+"waits": null
+},
+{
+"line": 119,
+"rec": {
+"name": "Hannah Gundersen",
+"email": "hannah.gundersen@shoreline.example",
+"phone": "5552279429",
+"street": "259 Kettle Pond Rd",
+"city": "Birchmere",
+"postcode": "04107",
+"since": "2024-12-24",
+"owesCents": 0,
+"mayEmail": null,
+"extra": {
+"Customer #": "5559839",
+"Bike": null,
+"Frame no": "5045310105",
+"Last service": "2025-10-20",
+"Credit limit": "500.00",
+"Points": "131"
+}
+},
+"waits": null
+},
+{
+"line": 120,
+"rec": {
+"name": "Carol Rasmussen",
+"email": null,
+"phone": "5559827146",
+"street": "605 Shore Rd",
+"city": "Harrow Landing",
+"postcode": "04163",
+"since": "2022-05-25",
+"owesCents": 23008,
+"mayEmail": null,
+"extra": {
+"Customer #": "5559322",
+"Bike": null,
+"Frame no": "5192100212",
+"Last service": "2026-04-06",
+"Credit limit": "200.00",
+"Points": "780"
+}
+},
+"waits": null
+},
+{
+"line": 121,
+"rec": {
+"name": "Isabel Pacheco",
+"email": "isabel_pacheco@lakemail.example",
+"phone": "5557327535",
+"street": "1782 County Road 14",
+"city": "Harrow Landing",
+"postcode": "04163",
+"since": "2023-08-12",
+"owesCents": 169410,
+"mayEmail": null,
+"extra": {
+"Customer #": "5559075",
+"Bike": "Surly Straggler",
+"Frame no": "5001996424",
+"Last service": "2026-07-03",
+"Credit limit": "0.00",
+"Points": "614"
+}
+},
+"waits": null
+},
+{
+"line": 122,
+"rec": {
+"name": "Lorna Cardenas",
+"email": "lorna_cardenas54@shoreline.example",
+"phone": "5559710970",
+"street": "1640 Shore Rd",
+"city": "Harrow Landing",
+"postcode": "04163",
+"since": "2010-10-09",
+"owesCents": 0,
+"mayEmail": null,
+"extra": {
+"Customer #": "5556946",
+"Bike": null,
+"Frame no": "5642304759",
+"Last service": "2026-01-12",
+"Credit limit": "200.00",
+"Points": "482"
+}
+},
+"waits": null
+},
+{
+"line": 123,
+"rec": {
+"name": "Alan Duarte",
+"email": null,
+"phone": "5557379448",
+"street": "165 Beaver Dam Rd",
+"city": "Orrin Falls",
+"postcode": "04021",
+"since": null,
+"owesCents": 0,
+"mayEmail": null,
+"extra": {
+"Customer #": "5557896",
+"Bike": "Surly Straggler",
+"Frame no": "5741243077",
+"Last service": "2025-05-20",
+"Credit limit": "200.00",
+"Points": "137"
+}
+},
+"waits": null
+},
+{
+"line": 124,
+"rec": {
+"name": "Luther Grabowski",
+"email": "luther.grabowski@lakemail.example",
+"phone": "5555023950",
+"street": "905 Mill St",
+"city": "Cutter's Bend",
+"postcode": "04188",
+"since": "2024-08-22",
+"owesCents": -6353,
+"mayEmail": null,
+"extra": {
+"Customer #": "5558407",
+"Bike": "Surly Straggler",
+"Frame no": "5733324347",
+"Last service": "2026-01-08",
+"Credit limit": "500.00",
+"Points": "149"
+}
+},
+"waits": null
+},
+{
+"line": 125,
+"rec": {
+"name": "Stella Halvorsen",
+"email": "stellahalvorsen35@post.example",
+"phone": null,
+"street": "1773 Osprey Ct",
+"city": "Birchmere",
+"postcode": "04107",
+"since": "2009-01-21",
+"owesCents": -9170,
+"mayEmail": null,
+"extra": {
+"Customer #": "5552419",
+"Bike": "Brompton M6L",
+"Frame no": "5448122336",
+"Last service": "2025-03-10",
+"Credit limit": "0.00",
+"Points": "416"
+}
+},
+"waits": null
+},
+{
+"line": 126,
+"rec": {
+"name": "Earl Kimball",
+"email": "earl.kimball@post.example",
+"phone": "5555685291",
+"street": "1456 Stone Bridge Rd",
+"city": "Harrow Landing",
+"postcode": "04163",
+"since": "2009-06-13",
+"owesCents": 19290,
+"mayEmail": null,
+"extra": {
+"Customer #": "5553136",
+"Bike": null,
+"Frame no": "5013487566",
+"Last service": "2026-08-22",
+"Credit limit": "500.00",
+"Points": "149"
+}
+},
+"waits": null
+},
+{
+"line": 127,
+"rec": {
+"name": "Lillian Kasprzak",
+"email": "lillian.kasprzak@post.example",
+"phone": "5553600315",
+"street": "772 Boathouse Ln",
+"city": "Harrow Landing",
+"postcode": "04163",
+"since": "2025-09-18",
+"owesCents": 0,
+"mayEmail": null,
+"extra": {
+"Customer #": "5552978",
+"Bike": "Surly Straggler",
+"Frame no": "5511085487",
+"Last service": "2025-06-16",
+"Credit limit": "200.00",
+"Points": "847"
+}
+},
+"waits": null
+},
+{
+"line": 128,
+"rec": {
+"name": "Duane Fairbanks",
+"email": "duane_fairbanks@orrinnet.example",
+"phone": "5555828564",
+"street": "569 Heron Way",
+"city": "Harrow Landing",
+"postcode": "04163",
+"since": "2014-09-12",
+"owesCents": 0,
+"mayEmail": null,
+"extra": {
+"Customer #": "5559080",
+"Bike": "Brompton M6L",
+"Frame no": "5420409048",
+"Last service": "2026-02-09",
+"Credit limit": "200.00",
+"Points": "679"
+}
+},
+"waits": null
+},
+{
+"line": 129,
+"rec": {
+"name": "Judith Langford",
+"email": "judith_langford@orrinnet.example",
+"phone": "5552450257",
+"street": "1601 Alder Ct",
+"city": "Birchmere",
+"postcode": "04107",
+"since": "2019-05-27",
+"owesCents": 0,
+"mayEmail": null,
+"extra": {
+"Customer #": "5553825",
+"Bike": "Trek 520",
+"Frame no": "5313086506",
+"Last service": "2026-03-18",
+"Credit limit": "500.00",
+"Points": "125"
+}
+},
+"waits": null
+},
+{
+"line": 130,
+"rec": {
+"name": "Irene Zapata",
+"email": "irene_zapata40@orrinnet.example",
+"phone": "5559657113",
+"street": "80 Beaver Dam Rd",
+"city": "Cutter's Bend",
+"postcode": "04188",
+"since": "2010-10-22",
+"owesCents": 0,
+"mayEmail": null,
+"extra": {
+"Customer #": "5556908",
+"Bike": "Surly Straggler",
+"Frame no": "5854521507",
+"Last service": "2025-12-21",
+"Credit limit": "500.00",
+"Points": "133"
+}
+},
+"waits": null
+},
+{
+"line": 131,
+"rec": {
+"name": "Yvonne Fairbanks",
+"email": "yvonnefairbanks@post.example",
+"phone": "5557186497",
+"street": "257 County Road 14",
+"city": "Marl Bay",
+"postcode": "04219",
+"since": "2024-06-12",
+"owesCents": 0,
+"mayEmail": null,
+"extra": {
+"Customer #": "5553699",
+"Bike": "Brompton M6L",
+"Frame no": "5521918227",
+"Last service": "2026-06-02",
+"Credit limit": "500.00",
+"Points": "52"
+}
+},
+"waits": null
+},
+{
+"line": 132,
+"rec": {
+"name": "Troy Slattery",
+"email": "troyslattery80@shoreline.example",
+"phone": "5554067931",
+"street": "208 Whistler Ln",
+"city": "Harrow Landing",
+"postcode": "04163",
+"since": "2012-11-28",
+"owesCents": 0,
+"mayEmail": null,
+"extra": {
+"Customer #": "5552914",
+"Bike": "Trek 520",
+"Frame no": "5568658364",
+"Last service": "2025-12-01",
+"Credit limit": "0.00",
+"Points": "680"
+}
+},
+"waits": null
+},
+{
+"line": 133,
+"rec": {
+"name": "Andre Zapata",
+"email": "andre.zapata@shoreline.example",
+"phone": "5558761047",
+"street": "832 Loon Ln",
+"city": "Harrow Landing",
+"postcode": "04163",
+"since": "2018-02-27",
+"owesCents": 0,
+"mayEmail": null,
+"extra": {
+"Customer #": "5557838",
+"Bike": "Surly Straggler",
+"Frame no": "5390576633",
+"Last service": "2025-04-21",
+"Credit limit": "500.00",
+"Points": "12"
+}
+},
+"waits": null
+},
+{
+"line": 134,
+"rec": {
+"name": "Frances Kasprzak",
+"email": "frances.kasprzak@orrinnet.example",
+"phone": "5553530272",
+"street": "637 Stone Bridge Rd",
+"city": "Harrow Landing",
+"postcode": "04163",
+"since": "2012-07-19",
+"owesCents": -7101,
+"mayEmail": null,
+"extra": {
+"Customer #": "5554080",
+"Bike": "Trek 520",
+"Frame no": "5958281431",
+"Last service": "2026-05-16",
+"Credit limit": "500.00",
+"Points": "551"
+}
+},
+"waits": null
+},
+{
+"line": 135,
+"rec": {
+"name": "Curtis Amundsen",
+"email": "curtis_amundsen@lakemail.example",
+"phone": "5554077516",
+"street": "689 Sedge Rd",
+"city": "Birchmere",
+"postcode": "04107",
+"since": "2025-03-06",
+"owesCents": 0,
+"mayEmail": null,
+"extra": {
+"Customer #": "5558959",
+"Bike": "Surly Straggler",
+"Frame no": "5210510268",
+"Last service": "2026-02-08",
+"Credit limit": "500.00",
+"Points": "555"
+}
+},
+"waits": null
+},
+{
+"line": 136,
+"rec": {
+"name": "Elaine Dahlberg",
+"email": "elaine_dahlberg79@shoreline.example",
+"phone": "5558031507",
+"street": "1118 Whistler Ln",
+"city": "Little Sedge",
+"postcode": "04033",
+"since": "2009-10-29",
+"owesCents": 0,
+"mayEmail": null,
+"extra": {
+"Customer #": "5558045",
+"Bike": "Surly Straggler",
+"Frame no": "5872057035",
+"Last service": "2025-04-07",
+"Credit limit": "200.00",
+"Points": "137"
+}
+},
+"waits": null
+},
+{
+"line": 137,
+"rec": {
+"name": "Otis Langford",
+"email": "otis_langford90@orrinnet.example",
+"phone": "5552293417",
+"street": "315 Chapel Hill Rd",
+"city": "Harrow Landing",
+"postcode": "04163",
+"since": "2017-05-06",
+"owesCents": 0,
+"mayEmail": null,
+"extra": {
+"Customer #": "5553166",
+"Bike": "Trek 520",
+"Frame no": "5836637724",
+"Last service": "2025-08-29",
+"Credit limit": "200.00",
+"Points": "509"
+}
+},
+"waits": null
+},
+{
+"line": 138,
+"rec": {
+"name": "Joseph Finnegan",
+"email": "joseph_finnegan98@orrinnet.example",
+"phone": "5552547381",
+"street": "1951 Quarry Rd",
+"city": "Little Sedge",
+"postcode": "04033",
+"since": "2017-04-11",
+"owesCents": 0,
+"mayEmail": null,
+"extra": {
+"Customer #": "5556356",
+"Bike": "Brompton M6L",
+"Frame no": "5114222551",
+"Last service": "2025-05-05",
+"Credit limit": "200.00",
+"Points": "877"
+}
+},
+"waits": null
+},
+{
+"line": 139,
+"rec": {
+"name": "Zoë Slattery",
+"email": "zoe.slattery@orrinnet.example",
+"phone": "5558643936",
+"street": "607 Dam Rd",
+"city": "Harrow Landing",
+"postcode": "04163",
+"since": "2021-05-03",
+"owesCents": 181052,
+"mayEmail": null,
+"extra": {
+"Customer #": "5558826",
+"Bike": "Surly Straggler",
+"Frame no": "5835828254",
+"Last service": "2026-08-03",
+"Credit limit": "0.00",
+"Points": "306"
+}
+},
+"waits": null
+},
+{
+"line": 140,
+"rec": {
+"name": "Duane Slattery",
+"email": "duaneslattery@post.example",
+"phone": "5558096703",
+"street": "1595 Chapel Hill Rd",
+"city": "Orrin Falls",
+"postcode": "04021",
+"since": "2014-12-16",
+"owesCents": 285344,
+"mayEmail": null,
+"extra": {
+"Customer #": "5551832",
+"Bike": null,
+"Frame no": "5696722298",
+"Last service": "2026-01-08",
+"Credit limit": "200.00",
+"Points": "806"
+}
+},
+"waits": null
+},
+{
+"line": 141,
+"rec": {
+"name": "Greg Alvarado",
+"email": "greg.alvarado15@orrinnet.example",
+"phone": "5554494387",
+"street": "770 Creamery Rd",
+"city": "Orrin Falls",
+"postcode": "04021",
+"since": "2018-01-14",
+"owesCents": 21979,
+"mayEmail": null,
+"extra": {
+"Customer #": "5555196",
+"Bike": "Trek 520",
+"Frame no": "5476875703",
+"Last service": "2026-02-28",
+"Credit limit": "200.00",
+"Points": "581"
+}
+},
+"waits": null
+}
+],
+"columns": [
+[
+"Customer #",
+[
+"x"
+]
+],
+[
+"Rider",
+[
+"name"
+]
+],
+[
+"Bike",
+[
+"x"
+]
+],
+[
+"Frame no",
+[
+"x"
+]
+],
+[
+"Mobile",
+[
+"phone"
+]
+],
+[
+"E-mail",
+[
+"email"
+]
+],
+[
+"Addr",
+[
+"street"
+]
+],
+[
+"City",
+[
+"city"
+]
+],
+[
+"ZIP",
+[
+"postcode"
+]
+],
+[
+"Since",
+[
+"since"
+]
+],
+[
+"Last service",
+[
+"x"
+]
+],
+[
+"Credit limit",
+[
+"x"
+]
+],
+[
+"Owing",
+[
+"owesCents"
+]
+],
+[
+"Points",
+[
+"x"
+]
+]
+],
+"headless": false,
+"id": "g03",
+"customers": [
+{
+"name": "Lorna Thackeray",
+"email": "lorna_thackeray@post.example",
+"phone": "5555762424",
+"street": "1836 Dam Rd",
+"city": "Cutter's Bend",
+"postcode": "04188",
+"since": "2009-05-27",
+"owesCents": 16896,
+"mayEmail": null,
+"extra": {
+"Customer #": "5553874",
+"Bike": null,
+"Frame no": "5829060105",
+"Last service": "2026-01-24",
+"Credit limit": "200.00",
+"Points": "28"
+}
+},
+{
+"name": "Mary Ann Strickland",
+"email": "maryann_strickland@shoreline.example",
+"phone": "5558817331",
+"street": "1034 Mill St",
+"city": "Little Sedge",
+"postcode": "04033",
+"since": "2020-06-27",
+"owesCents": 152385,
+"mayEmail": null,
+"extra": {
+"Customer #": "5558228",
+"Bike": "Trek 520",
+"Frame no": "5687528581",
+"Last service": "2026-03-10",
+"Credit limit": "0.00",
+"Points": "393"
+}
+},
+{
+"name": "Edward Atwater",
+"email": "edwardatwater@orrinnet.example",
+"phone": "5554233328",
+"street": "1207 Stone Bridge Rd",
+"city": "Harrow Landing",
+"postcode": "04163",
+"since": "2017-11-06",
+"owesCents": -4497,
+"mayEmail": null,
+"extra": {
+"Customer #": "5557772",
+"Bike": "Surly Straggler",
+"Frame no": "5302658119",
+"Last service": "2025-03-14",
+"Credit limit": "500.00",
+"Points": "774"
+}
+},
+{
+"name": "Lois Bodine",
+"email": "lois.bodine2@post.example",
+"phone": "5558273631",
+"street": "1776 Cedar St",
+"city": "Marl Bay",
+"postcode": "04219",
+"since": "2019-04-06",
+"owesCents": 154467,
+"mayEmail": null,
+"extra": {
+"Customer #": "5557353",
+"Bike": "Brompton M6L",
+"Frame no": "5816395955",
+"Last service": "2025-01-22",
+"Credit limit": "500.00",
+"Points": "804"
+}
+},
+{
+"name": "José Vogel",
+"email": "jose.vogel97@post.example",
+"phone": "5553226785",
+"street": "631 Old Ferry Rd",
+"city": "Harrow Landing",
+"postcode": "04163",
+"since": "2009-09-20",
+"owesCents": 13655,
+"mayEmail": null,
+"extra": {
+"Customer #": "5557208",
+"Bike": null,
+"Frame no": "5203728336",
+"Last service": "2026-03-11",
+"Credit limit": "200.00",
+"Points": "698"
+}
+},
+{
+"name": "Josephine Pacheco",
+"email": "josephinepacheco79@orrinnet.example",
+"phone": "5559752245",
+"street": "618 Perch Cove Rd",
+"city": "Marl Bay",
+"postcode": "04219",
+"since": "2010-01-03",
+"owesCents": 0,
+"mayEmail": null,
+"extra": {
+"Customer #": "5552224",
+"Bike": "Trek 520",
+"Frame no": "5944669156",
+"Last service": "2026-06-29",
+"Credit limit": "500.00",
+"Points": "880"
+}
+},
+{
+"name": "Phyllis Cunningham",
+"email": "phyllis_cunningham@lakemail.example",
+"phone": "5556541742",
+"street": "1581 Sawmill Rd",
+"city": "Marl Bay",
+"postcode": "04219",
+"since": "2016-12-14",
+"owesCents": 0,
+"mayEmail": null,
+"extra": {
+"Customer #": "5550574",
+"Bike": "Trek 520",
+"Frame no": "5446203069",
+"Last service": "2026-06-29",
+"Credit limit": "200.00",
+"Points": "107"
+}
+},
+{
+"name": "Agnes Kimball",
+"email": "agneskimball@shoreline.example",
+"phone": "5554324271",
+"street": "35 Shore Rd",
+"city": "Little Sedge",
+"postcode": "04033",
+"since": "2015-06-29",
+"owesCents": 0,
+"mayEmail": null,
+"extra": {
+"Customer #": "5555622",
+"Bike": "Trek 520",
+"Frame no": "5118773494",
+"Last service": "2025-06-30",
+"Credit limit": "500.00",
+"Points": "885"
+}
+},
+{
+"name": "Søren St. Pierre",
+"email": "soren.stpierre19@orrinnet.example",
+"phone": "5553829866",
+"street": "356 Quarry Rd",
+"city": "Orrin Falls",
+"postcode": "04021",
+"since": "2020-04-01",
+"owesCents": 3970,
+"mayEmail": null,
+"extra": {
+"Customer #": "5554495",
+"Bike": "Trek 520",
+"Frame no": "5077688888",
+"Last service": "2025-04-05",
+"Credit limit": "200.00",
+"Points": "49"
+}
+},
+{
+"name": "Angela Sweeney",
+"email": "angelasweeney17@shoreline.example",
+"phone": "5554959088",
+"street": "1114 Stone Bridge Rd",
+"city": "Harrow Landing",
+"postcode": "04163",
+"since": "2013-05-06",
+"owesCents": 0,
+"mayEmail": null,
+"extra": {
+"Customer #": "5554438",
+"Bike": "Surly Straggler",
+"Frame no": "5147122385",
+"Last service": "2026-04-14",
+"Credit limit": "200.00",
+"Points": "461"
+}
+},
+{
+"name": "Rosemary Eastman",
+"email": "rosemary_eastman8@post.example",
+"phone": "5553900426",
+"street": "1814 Old Ferry Rd",
+"city": "Birchmere",
+"postcode": "04107",
+"since": "2025-08-04",
+"owesCents": -3511,
+"mayEmail": null,
+"extra": {
+"Customer #": "5555803",
+"Bike": null,
+"Frame no": "5349690005",
+"Last service": "2025-03-23",
+"Credit limit": "500.00",
+"Points": "161"
+}
+},
+{
+"name": "Lillian Finnegan",
+"email": null,
+"phone": "5552534078",
+"street": "1366 Sawmill Rd",
+"city": "Orrin Falls",
+"postcode": "04021",
+"since": "2025-03-19",
+"owesCents": 0,
+"mayEmail": null,
+"extra": {
+"Customer #": "5557010",
+"Bike": "Trek 520",
+"Frame no": "5294315997",
+"Last service": "2025-03-16",
+"Credit limit": "200.00",
+"Points": "263"
+}
+},
+{
+"name": "Ida Brubaker",
+"email": "ida_brubaker@orrinnet.example",
+"phone": "5556592068",
+"street": "1328 Depot St",
+"city": "Orrin Falls",
+"postcode": "04021",
+"since": "2020-08-18",
+"owesCents": 0,
+"mayEmail": null,
+"extra": {
+"Customer #": "5550217",
+"Bike": "Surly Straggler",
+"Frame no": "5075923287",
+"Last service": "2025-01-13",
+"Credit limit": "200.00",
+"Points": "432"
+}
+},
+{
+"name": "Isaac Strickland",
+"email": "isaacstrickland1@orrinnet.example",
+"phone": "5554110645",
+"street": "1488 Tamarack Dr",
+"city": "Cutter's Bend",
+"postcode": "04188",
+"since": "2020-09-13",
+"owesCents": 668,
+"mayEmail": null,
+"extra": {
+"Customer #": "5557112",
+"Bike": "Trek 520",
+"Frame no": "5113277999",
+"Last service": "2025-08-15",
+"Credit limit": "200.00",
+"Points": "636"
+}
+},
+{
+"name": "Judith Khoury",
+"email": "judith.khoury@shoreline.example",
+"phone": "5554231381",
+"street": "483 Osprey Ct",
+"city": "Orrin Falls",
+"postcode": "04021",
+"since": "2014-08-26",
+"owesCents": 0,
+"mayEmail": null,
+"extra": {
+"Customer #": "5558561",
+"Bike": null,
+"Frame no": "5009461888",
+"Last service": "2026-06-05",
+"Credit limit": "200.00",
+"Points": "836"
+}
+},
+{
+"name": "Walter Ortega",
+"email": "walterortega@lakemail.example",
+"phone": "5552163116",
+"street": "687 Beaver Dam Rd",
+"city": "Little Sedge",
+"postcode": "04033",
+"since": "2014-02-19",
+"owesCents": 18538,
+"mayEmail": null,
+"extra": {
+"Customer #": "5553972",
+"Bike": "Trek 520",
+"Frame no": "5123848546",
+"Last service": "2026-01-06",
+"Credit limit": "200.00",
+"Points": "773"
+}
+},
+{
+"name": "Tomas Bassett",
+"email": "tomas_bassett@shoreline.example",
+"phone": "5558414744",
+"street": "1952 Landing Rd",
+"city": "Little Sedge",
+"postcode": "04033",
+"since": "2025-03-19",
+"owesCents": 0,
+"mayEmail": null,
+"extra": {
+"Customer #": "5554211",
+"Bike": "Trek 520",
+"Frame no": "5881468102",
+"Last service": "2025-05-04",
+"Credit limit": "0.00",
+"Points": "765"
+}
+},
+{
+"name": "Sean Kimball",
+"email": "sean_kimball@lakemail.example",
+"phone": "5558070564",
+"street": "1307 Shore Rd",
+"city": "Marl Bay",
+"postcode": "04219",
+"since": "2022-03-03",
+"owesCents": 23002,
+"mayEmail": null,
+"extra": {
+"Customer #": "5559139",
+"Bike": "Brompton M6L",
+"Frame no": "5375340975",
+"Last service": "2025-11-21",
+"Credit limit": "0.00",
+"Points": "76"
+}
+},
+{
+"name": "Doris Jarvis",
+"email": null,
+"phone": "5559888706",
+"street": "758 Alder Ct",
+"city": "Harrow Landing",
+"postcode": "04163",
+"since": "2009-02-13",
+"owesCents": 3644,
+"mayEmail": null,
+"extra": {
+"Customer #": "5551225",
+"Bike": "Trek 520",
+"Frame no": "5948203848",
+"Last service": "2026-07-04",
+"Credit limit": "500.00",
+"Points": "724"
+}
+},
+{
+"name": "Rita Drummond",
+"email": "rita.drummond@shoreline.example",
+"phone": "5556235274",
+"street": "95 Sedge Rd",
+"city": "Orrin Falls",
+"postcode": "04021",
+"since": "2018-12-24",
+"owesCents": 0,
+"mayEmail": null,
+"extra": {
+"Customer #": "5554733",
+"Bike": "Trek 520",
+"Frame no": "5411282436",
+"Last service": "2025-10-13",
+"Credit limit": "200.00",
+"Points": "459"
+}
+},
+{
+"name": "Quentin Dombrowski",
+"email": "quentin_dombrowski@orrinnet.example",
+"phone": "5559425847",
+"street": "718 Quarry Rd",
+"city": "Harrow Landing",
+"postcode": "04163",
+"since": "2015-11-28",
+"owesCents": 6919,
+"mayEmail": null,
+"extra": {
+"Customer #": "5550231",
+"Bike": "Trek 520",
+"Frame no": "5263224017",
+"Last service": "2025-10-06",
+"Credit limit": "500.00",
+"Points": "247"
+}
+},
+{
+"name": "Frances Gundersen",
+"email": null,
+"phone": "5552531020",
+"street": "581 Tamarack Dr",
+"city": "Harrow Landing",
+"postcode": "04163",
+"since": "2014-12-18",
+"owesCents": 16706,
+"mayEmail": null,
+"extra": {
+"Customer #": "5557341",
+"Bike": "Trek 520",
+"Frame no": "5675836128",
+"Last service": "2026-01-28",
+"Credit limit": "0.00",
+"Points": "419"
+}
+},
+{
+"name": "Naomi Arbogast",
+"email": "naomi.arbogast92@shoreline.example",
+"phone": null,
+"street": "1677 Cedar St",
+"city": "Cutter's Bend",
+"postcode": "04188",
+"since": "2022-10-20",
+"owesCents": 0,
+"mayEmail": null,
+"extra": {
+"Customer #": "5553045",
+"Bike": "Trek 520",
+"Frame no": "5089083055",
+"Last service": "2025-11-15",
+"Credit limit": "200.00",
+"Points": "577"
+}
+},
+{
+"name": "Curtis Hightower",
+"email": "curtis.hightower@orrinnet.example",
+"phone": "5556024721",
+"street": "1311 Pike Hollow Rd",
+"city": "Little Sedge",
+"postcode": "04033",
+"since": "2013-08-28",
+"owesCents": 0,
+"mayEmail": null,
+"extra": {
+"Customer #": "5559839",
+"Bike": "Brompton M6L",
+"Frame no": "5383609418",
+"Last service": "2025-10-01",
+"Credit limit": "0.00",
+"Points": "382"
+}
+},
+{
+"name": "Odessa Alvarado",
+"email": "odessa_alvarado37@lakemail.example",
+"phone": "5557359306",
+"street": "295 Heron Way",
+"city": "Birchmere",
+"postcode": "04107",
+"since": "2012-06-12",
+"owesCents": 0,
+"mayEmail": null,
+"extra": {
+"Customer #": "5559310",
+"Bike": "Surly Straggler",
+"Frame no": "5048624436",
+"Last service": "2025-03-24",
+"Credit limit": "500.00",
+"Points": "65"
+}
+},
+{
+"name": "Sylvia Sweeney",
+"email": "sylvia.sweeney@post.example",
+"phone": "5552213622",
+"street": "738 Mill St",
+"city": "Cutter's Bend",
+"postcode": "04188",
+"since": "2009-09-18",
+"owesCents": 0,
+"mayEmail": null,
+"extra": {
+"Customer #": "5555796",
+"Bike": "Surly Straggler",
+"Frame no": "5731422566",
+"Last service": "2026-03-26",
+"Credit limit": "200.00",
+"Points": "209"
+}
+},
+{
+"name": "Ted Salazar",
+"email": "ted_salazar45@post.example",
+"phone": "5557315555",
+"street": "1661 Fiddler's Green",
+"city": "Birchmere",
+"postcode": "04107",
+"since": "2014-10-30",
+"owesCents": 8130,
+"mayEmail": null,
+"extra": {
+"Customer #": "5557758",
+"Bike": "Trek 520",
+"Frame no": "5539825561",
+"Last service": "2025-01-29",
+"Credit limit": "200.00",
+"Points": "588"
+}
+},
+{
+"name": "Melissa Brubaker",
+"email": "melissa.brubaker13@lakemail.example",
+"phone": "5558314441",
+"street": "1394 Fiddler's Green",
+"city": "Orrin Falls",
+"postcode": "04021",
+"since": "2019-11-22",
+"owesCents": 17349,
+"mayEmail": null,
+"extra": {
+"Customer #": "5555927",
+"Bike": "Trek 520",
+"Frame no": "5716896480",
+"Last service": "2025-10-23",
+"Credit limit": "500.00",
+"Points": "772"
+}
+},
+{
+"name": "Eric St. Pierre",
+"email": "ericstpierre@shoreline.example",
+"phone": "5557511710",
+"street": "763 Kettle Pond Rd",
+"city": "Cutter's Bend",
+"postcode": "04188",
+"since": "2015-04-24",
+"owesCents": 8290,
+"mayEmail": null,
+"extra": {
+"Customer #": "5558649",
+"Bike": "Trek 520",
+"Frame no": "5980643440",
+"Last service": "2026-06-30",
+"Credit limit": "200.00",
+"Points": "719"
+}
+},
+{
+"name": "Isaac Radcliffe",
+"email": "isaacradcliffe@orrinnet.example",
+"phone": "5553187910",
+"street": "1545 Pike Hollow Rd",
+"city": "Orrin Falls",
+"postcode": "04021",
+"since": "2022-09-16",
+"owesCents": 22408,
+"mayEmail": null,
+"extra": {
+"Customer #": "5558930",
+"Bike": "Surly Straggler",
+"Frame no": "5836771182",
+"Last service": "2025-08-05",
+"Credit limit": "500.00",
+"Points": "648"
+}
+},
+{
+"name": "Jean-Luc Mulligan",
+"email": "jeanluc_mulligan13@orrinnet.example",
+"phone": "5554861393",
+"street": "1712 Quarry Rd",
+"city": "Marl Bay",
+"postcode": "04219",
+"since": "2022-06-08",
+"owesCents": 11463,
+"mayEmail": null,
+"extra": {
+"Customer #": "5554835",
+"Bike": "Brompton M6L",
+"Frame no": "5489529434",
+"Last service": "2025-12-17",
+"Credit limit": "0.00",
+"Points": "427"
+}
+},
+{
+"name": "Duane Pacheco",
+"email": "duane_pacheco@orrinnet.example",
+"phone": "5554971159",
+"street": "1273 Depot St",
+"city": "Harrow Landing",
+"postcode": "04163",
+"since": "2024-04-21",
+"owesCents": 16263,
+"mayEmail": null,
+"extra": {
+"Customer #": "5558948",
+"Bike": "Trek 520",
+"Frame no": "5962177946",
+"Last service": "2025-10-08",
+"Credit limit": "200.00",
+"Points": "233"
+}
+},
+{
+"name": "Walter Kirkpatrick",
+"email": "walter_kirkpatrick33@shoreline.example",
+"phone": "5556880512",
+"street": "440 Pike Hollow Rd",
+"city": "Harrow Landing",
+"postcode": "04163",
+"since": "2016-05-05",
+"owesCents": 11060,
+"mayEmail": null,
+"extra": {
+"Customer #": "5550651",
+"Bike": "Brompton M6L",
+"Frame no": "5138979022",
+"Last service": "2026-06-24",
+"Credit limit": "0.00",
+"Points": "178"
+}
+},
+{
+"name": "Charlotte Arbogast",
+"email": "charlotte.arbogast99@lakemail.example",
+"phone": "5557004341",
+"street": "1531 Church St",
+"city": "Birchmere",
+"postcode": "04107",
+"since": "2014-02-08",
+"owesCents": -2547,
+"mayEmail": null,
+"extra": {
+"Customer #": "5554222",
+"Bike": "Surly Straggler",
+"Frame no": "5584593715",
+"Last service": "2026-07-16",
+"Credit limit": "500.00",
+"Points": "186"
+}
+},
+{
+"name": "Audrey Merriweather",
+"email": "audreymerriweather88@shoreline.example",
+"phone": "5559299548",
+"street": "1115 Beaver Dam Rd",
+"city": "Cutter's Bend",
+"postcode": "04188",
+"since": "2017-10-27",
+"owesCents": 0,
+"mayEmail": null,
+"extra": {
+"Customer #": "5552722",
+"Bike": "Trek 520",
+"Frame no": "5160279690",
+"Last service": "2025-03-12",
+"Credit limit": "0.00",
+"Points": "758"
+}
+},
+{
+"name": "Judith Ellery",
+"email": "judith_ellery17@shoreline.example",
+"phone": null,
+"street": "448 Fiddler's Green",
+"city": "Marl Bay",
+"postcode": "04219",
+"since": "2024-10-30",
+"owesCents": 14305,
+"mayEmail": null,
+"extra": {
+"Customer #": "5553866",
+"Bike": "Surly Straggler",
+"Frame no": "5324193221",
+"Last service": "2025-02-06",
+"Credit limit": "200.00",
+"Points": "237"
+}
+},
+{
+"name": "Amy Marchetti",
+"email": "amy.marchetti75@orrinnet.example",
+"phone": null,
+"street": "1833 Beaver Dam Rd",
+"city": "Harrow Landing",
+"postcode": "04163",
+"since": "2019-11-26",
+"owesCents": 0,
+"mayEmail": null,
+"extra": {
+"Customer #": "5555381",
+"Bike": "Surly Straggler",
+"Frame no": "5006627021",
+"Last service": "2026-07-11",
+"Credit limit": "200.00",
+"Points": "769"
+}
+},
+{
+"name": "Javier Radcliffe",
+"email": "javier_radcliffe@post.example",
+"phone": "5559299800",
+"street": "215 Cedar St",
+"city": "Birchmere",
+"postcode": "04107",
+"since": "2023-07-01",
+"owesCents": -6476,
+"mayEmail": null,
+"extra": {
+"Customer #": "5550390",
+"Bike": "Brompton M6L",
+"Frame no": "5472861407",
+"Last service": "2025-09-24",
+"Credit limit": "500.00",
+"Points": "74"
+}
+},
+{
+"name": "Elaine Osei",
+"email": "elaine.osei@lakemail.example",
+"phone": "5559417501",
+"street": "956 Church St",
+"city": "Orrin Falls",
+"postcode": "04021",
+"since": "2017-08-05",
+"owesCents": 0,
+"mayEmail": null,
+"extra": {
+"Customer #": "5553773",
+"Bike": "Trek 520",
+"Frame no": "5793576020",
+"Last service": "2026-06-30",
+"Credit limit": "0.00",
+"Points": "41"
+}
+},
+{
+"name": "Agnes Osei",
+"email": "agnes_osei50@post.example",
+"phone": "5554870859",
+"street": "1884 Whistler Ln",
+"city": "Harrow Landing",
+"postcode": "04163",
+"since": "2018-10-17",
+"owesCents": 0,
+"mayEmail": null,
+"extra": {
+"Customer #": "5552887",
+"Bike": "Trek 520",
+"Frame no": "5447444262",
+"Last service": "2025-07-07",
+"Credit limit": "0.00",
+"Points": "67"
+}
+},
+{
+"name": "Pete Dunlap",
+"email": "pete_dunlap@shoreline.example",
+"phone": "5558458712",
+"street": "362 Creamery Rd",
+"city": "Marl Bay",
+"postcode": "04219",
+"since": null,
+"owesCents": 0,
+"mayEmail": null,
+"extra": {
+"Customer #": "5553265",
+"Bike": "Brompton M6L",
+"Frame no": "5783433258",
+"Last service": "2025-03-26",
+"Credit limit": "0.00",
+"Points": "199"
+}
+},
+{
+"name": "Dale Larkin",
+"email": "dale_larkin25@post.example",
+"phone": "5552898197",
+"street": "1532 Cattail Ln",
+"city": "Orrin Falls",
+"postcode": "04021",
+"since": "2010-08-10",
+"owesCents": 18371,
+"mayEmail": null,
+"extra": {
+"Customer #": "5553213",
+"Bike": "Surly Straggler",
+"Frame no": "5639150547",
+"Last service": "2026-06-26",
+"Credit limit": "500.00",
+"Points": "132"
+}
+},
+{
+"name": "Isabel Lockhart",
+"email": "isabellockhart@orrinnet.example",
+"phone": "5556252985",
+"street": "1299 Osprey Ct",
+"city": "Cutter's Bend",
+"postcode": "04188",
+"since": "2023-09-27",
+"owesCents": -1216,
+"mayEmail": null,
+"extra": {
+"Customer #": "5554891",
+"Bike": "Trek 520",
+"Frame no": "5038569467",
+"Last service": "2026-05-30",
+"Credit limit": "200.00",
+"Points": "483"
+}
+},
+{
+"name": "Núria Strickland",
+"email": "nuria.strickland43@orrinnet.example",
+"phone": "5557748285",
+"street": "262 Sawmill Rd",
+"city": "Orrin Falls",
+"postcode": "04021",
+"since": "2011-04-30",
+"owesCents": 279726,
+"mayEmail": null,
+"extra": {
+"Customer #": "5550988",
+"Bike": "Surly Straggler",
+"Frame no": "5041030576",
+"Last service": "2026-01-10",
+"Credit limit": "500.00",
+"Points": "275"
+}
+},
+{
+"name": "Heidi Radcliffe",
+"email": "heidi_radcliffe@post.example",
+"phone": "5558933164",
+"street": "838 Osprey Ct",
+"city": "Little Sedge",
+"postcode": "04033",
+"since": "2020-05-18",
+"owesCents": 18019,
+"mayEmail": null,
+"extra": {
+"Customer #": "5559247",
+"Bike": null,
+"Frame no": "5139535043",
+"Last service": "2025-09-15",
+"Credit limit": "200.00",
+"Points": "499"
+}
+},
+{
+"name": "Sylvia Pruitt",
+"email": "sylvia.pruitt@post.example",
+"phone": "5557138458",
+"street": "330 Church St",
+"city": "Birchmere",
+"postcode": "04107",
+"since": "2019-07-05",
+"owesCents": 0,
+"mayEmail": null,
+"extra": {
+"Customer #": "5552596",
+"Bike": "Trek 520",
+"Frame no": "5282191129",
+"Last service": "2025-12-04",
+"Credit limit": "0.00",
+"Points": "293"
+}
+},
+{
+"name": "Renée Mulligan",
+"email": "renee_mulligan@post.example",
+"phone": "5554030737",
+"street": "84 Sedge Rd",
+"city": "Little Sedge",
+"postcode": "04033",
+"since": "2013-06-03",
+"owesCents": 187665,
+"mayEmail": null,
+"extra": {
+"Customer #": "5557950",
+"Bike": null,
+"Frame no": "5452077355",
+"Last service": "2025-02-09",
+"Credit limit": "200.00",
+"Points": "866"
+}
+},
+{
+"name": "Marvin Marchetti",
+"email": null,
+"phone": "5552053679",
+"street": "339 Church St",
+"city": "Cutter's Bend",
+"postcode": "04188",
+"since": "2017-09-28",
+"owesCents": 0,
+"mayEmail": null,
+"extra": {
+"Customer #": "5553770",
+"Bike": "Surly Straggler",
+"Frame no": "5707799035",
+"Last service": "2026-02-08",
+"Credit limit": "500.00",
+"Points": "726"
+}
+},
+{
+"name": "Pablo Lefèvre",
+"email": null,
+"phone": "5559526409",
+"street": "846 Quarry Rd",
+"city": "Marl Bay",
+"postcode": "04219",
+"since": "2024-01-28",
+"owesCents": 0,
+"mayEmail": null,
+"extra": {
+"Customer #": "5555456",
+"Bike": null,
+"Frame no": "5537402252",
+"Last service": "2025-03-04",
+"Credit limit": "500.00",
+"Points": "199"
+}
+},
+{
+"name": "Joseph Alvarado",
+"email": "joseph_alvarado76@orrinnet.example",
+"phone": "5557521703",
+"street": "1637 Sedge Rd",
+"city": "Cutter's Bend",
+"postcode": "04188",
+"since": "2021-09-15",
+"owesCents": 7829,
+"mayEmail": null,
+"extra": {
+"Customer #": "5557714",
+"Bike": "Brompton M6L",
+"Frame no": "5487484311",
+"Last service": "2025-10-25",
+"Credit limit": "0.00",
+"Points": "67"
+}
+},
+{
+"name": "Troy Radcliffe",
+"email": "troyradcliffe@orrinnet.example",
+"phone": "5552994147",
+"street": "1358 Loon Ln",
+"city": "Little Sedge",
+"postcode": "04033",
+"since": "2009-06-12",
+"owesCents": 0,
+"mayEmail": null,
+"extra": {
+"Customer #": "5555098",
+"Bike": "Trek 520",
+"Frame no": "5172017504",
+"Last service": "2025-03-26",
+"Credit limit": "0.00",
+"Points": "283"
+}
+},
+{
+"name": "Tomas Blanchard",
+"email": "tomas_blanchard@post.example",
+"phone": "5556332849",
+"street": "1778 Perch Cove Rd",
+"city": "Cutter's Bend",
+"postcode": "04188",
+"since": "2023-02-16",
+"owesCents": 16285,
+"mayEmail": null,
+"extra": {
+"Customer #": "5559957",
+"Bike": "Surly Straggler",
+"Frame no": "5748872876",
+"Last service": "2025-06-03",
+"Credit limit": "0.00",
+"Points": "212"
+}
+},
+{
+"name": "Yvonne Marchetti",
+"email": "yvonnemarchetti@lakemail.example",
+"phone": "5558102137",
+"street": "1627 Osprey Ct",
+"city": "Harrow Landing",
+"postcode": "04163",
+"since": "2015-09-11",
+"owesCents": 0,
+"mayEmail": null,
+"extra": {
+"Customer #": "5552958",
+"Bike": "Trek 520",
+"Frame no": "5631952423",
+"Last service": "2025-09-29",
+"Credit limit": "0.00",
+"Points": "51"
+}
+},
+{
+"name": "Walter Achterberg",
+"email": "walter_achterberg@lakemail.example",
+"phone": "5552824014",
+"street": "1733 Sedge Rd",
+"city": "Marl Bay",
+"postcode": "04219",
+"since": "2013-04-17",
+"owesCents": 0,
+"mayEmail": null,
+"extra": {
+"Customer #": "5558665",
+"Bike": "Trek 520",
+"Frame no": "5472628217",
+"Last service": "2025-05-11",
+"Credit limit": "500.00",
+"Points": "278"
+}
+},
+{
+"name": "Karen Bassett",
+"email": "karenbassett52@lakemail.example",
+"phone": "5558241044",
+"street": "120 Osprey Ct",
+"city": "Cutter's Bend",
+"postcode": "04188",
+"since": "2020-09-17",
+"owesCents": 0,
+"mayEmail": null,
+"extra": {
+"Customer #": "5559504",
+"Bike": "Trek 520",
+"Frame no": "5303551782",
+"Last service": "2025-05-28",
+"Credit limit": "500.00",
+"Points": "264"
+}
+},
+{
+"name": "Ramona Grønning",
+"email": "ramona.gronning29@shoreline.example",
+"phone": "5553843251",
+"street": "460 Loon Ln",
+"city": "Marl Bay",
+"postcode": "04219",
+"since": "2009-06-07",
+"owesCents": 9392,
+"mayEmail": null,
+"extra": {
+"Customer #": "5553143",
+"Bike": "Trek 520",
+"Frame no": "5124937438",
+"Last service": "2025-08-12",
+"Credit limit": "200.00",
+"Points": "508"
+}
+},
+{
+"name": "Bernice Müller",
+"email": "bernice.muller45@post.example",
+"phone": "5557559211",
+"street": "744 Boathouse Ln",
+"city": "Cutter's Bend",
+"postcode": "04188",
+"since": "2022-06-07",
+"owesCents": -8586,
+"mayEmail": null,
+"extra": {
+"Customer #": "5557191",
+"Bike": null,
+"Frame no": "5494646643",
+"Last service": "2026-08-17",
+"Credit limit": "500.00",
+"Points": "819"
+}
+},
+{
+"name": "Stella Lefèvre",
+"email": "stellalefevre33@lakemail.example",
+"phone": "5558359327",
+"street": "1834 Sawmill Rd",
+"city": "Marl Bay",
+"postcode": "04219",
+"since": "2019-06-28",
+"owesCents": 0,
+"mayEmail": null,
+"extra": {
+"Customer #": "5552776",
+"Bike": "Trek 520",
+"Frame no": "5208490405",
+"Last service": "2025-09-09",
+"Credit limit": "0.00",
+"Points": "713"
+}
+},
+{
+"name": "Carol Nakamura",
+"email": "carolnakamura@shoreline.example",
+"phone": "5558550709",
+"street": "1353 Depot St",
+"city": "Orrin Falls",
+"postcode": "04021",
+"since": "2013-05-17",
+"owesCents": 4349,
+"mayEmail": null,
+"extra": {
+"Customer #": "5552168",
+"Bike": "Surly Straggler",
+"Frame no": "5747127613",
+"Last service": "2026-08-18",
+"Credit limit": "200.00",
+"Points": "349"
+}
+},
+{
+"name": "Zach Kimball",
+"email": "zach_kimball95@post.example",
+"phone": "5558567023",
+"street": "182 Beaver Dam Rd",
+"city": "Cutter's Bend",
+"postcode": "04188",
+"since": "2018-09-20",
+"owesCents": -4235,
+"mayEmail": null,
+"extra": {
+"Customer #": "5550816",
+"Bike": "Trek 520",
+"Frame no": "5229484276",
+"Last service": "2025-02-26",
+"Credit limit": "500.00",
+"Points": "817"
+}
+},
+{
+"name": "Priya Ellery",
+"email": "priyaellery@shoreline.example",
+"phone": "5552512081",
+"street": "1212 County Road 14",
+"city": "Little Sedge",
+"postcode": "04033",
+"since": "2009-09-28",
+"owesCents": 0,
+"mayEmail": null,
+"extra": {
+"Customer #": "5550448",
+"Bike": "Trek 520",
+"Frame no": "5017461611",
+"Last service": "2025-04-23",
+"Credit limit": "200.00",
+"Points": "488"
+}
+},
+{
+"name": "Ben Larkin",
+"email": "benlarkin@shoreline.example",
+"phone": "5554523244",
+"street": "556 Sedge Rd",
+"city": "Cutter's Bend",
+"postcode": "04188",
+"since": "2015-06-19",
+"owesCents": 0,
+"mayEmail": null,
+"extra": {
+"Customer #": "5559786",
+"Bike": null,
+"Frame no": "5275110493",
+"Last service": "2025-07-20",
+"Credit limit": "0.00",
+"Points": "730"
+}
+},
+{
+"name": "Keisha Smith-Jones",
+"email": null,
+"phone": "5554253144",
+"street": "515 Pike Hollow Rd",
+"city": "Little Sedge",
+"postcode": "04033",
+"since": null,
+"owesCents": 0,
+"mayEmail": null,
+"extra": {
+"Customer #": "5555106",
+"Bike": "Surly Straggler",
+"Frame no": "5217803496",
+"Last service": "2025-12-13",
+"Credit limit": "200.00",
+"Points": "805"
+}
+},
+{
+"name": "Fatima O'Rourke",
+"email": "fatima_orourke@post.example",
+"phone": "5558195467",
+"street": "1117 Dam Rd",
+"city": "Birchmere",
+"postcode": "04107",
+"since": "2015-07-24",
+"owesCents": 18051,
+"mayEmail": null,
+"extra": {
+"Customer #": "5551191",
+"Bike": "Brompton M6L",
+"Frame no": "5742287339",
+"Last service": "2025-11-12",
+"Credit limit": "500.00",
+"Points": "783"
+}
+},
+{
+"name": "Carl Vogel",
+"email": "carl_vogel@orrinnet.example",
+"phone": null,
+"street": "152 Sedge Rd",
+"city": "Harrow Landing",
+"postcode": "04163",
+"since": "2024-09-25",
+"owesCents": 16748,
+"mayEmail": null,
+"extra": {
+"Customer #": "5556109",
+"Bike": "Trek 520",
+"Frame no": "5610013139",
+"Last service": "2026-05-06",
+"Credit limit": "500.00",
+"Points": "634"
+}
+},
+{
+"name": "Quentin Pacheco",
+"email": "quentin.pacheco@shoreline.example",
+"phone": "5559728511",
+"street": "281 Shore Rd",
+"city": "Birchmere",
+"postcode": "04107",
+"since": "2022-02-12",
+"owesCents": 1236,
+"mayEmail": null,
+"extra": {
+"Customer #": "5557446",
+"Bike": "Brompton M6L",
+"Frame no": "5214162827",
+"Last service": "2025-01-04",
+"Credit limit": "500.00",
+"Points": "71"
+}
+},
+{
+"name": "Ida Salazar",
+"email": "ida.salazar@orrinnet.example",
+"phone": "5554487066",
+"street": "1860 Tamarack Dr",
+"city": "Harrow Landing",
+"postcode": "04163",
+"since": "2015-08-29",
+"owesCents": 20632,
+"mayEmail": null,
+"extra": {
+"Customer #": "5550838",
+"Bike": "Brompton M6L",
+"Frame no": "5025472710",
+"Last service": "2025-01-17",
+"Credit limit": "200.00",
+"Points": "825"
+}
+},
+{
+"name": "Jean-Luc Smith-Jones",
+"email": "jeanluc.smithjones82@orrinnet.example",
+"phone": "5558645155",
+"street": "80 Whistler Ln",
+"city": "Cutter's Bend",
+"postcode": "04188",
+"since": "2021-09-15",
+"owesCents": 0,
+"mayEmail": null,
+"extra": {
+"Customer #": "5554536",
+"Bike": "Brompton M6L",
+"Frame no": "5822458513",
+"Last service": "2026-05-23",
+"Credit limit": "500.00",
+"Points": "5"
+}
+},
+{
+"name": "Rachel O'Rourke",
+"email": "rachel.orourke94@post.example",
+"phone": "5559015692",
+"street": "757 County Road 14",
+"city": "Marl Bay",
+"postcode": "04219",
+"since": "2013-07-10",
+"owesCents": 0,
+"mayEmail": null,
+"extra": {
+"Customer #": "5551561",
+"Bike": "Trek 520",
+"Frame no": "5496053186",
+"Last service": "2025-03-18",
+"Credit limit": "200.00",
+"Points": "360"
+}
+},
+{
+"name": "Walter Dunlap",
+"email": "walterdunlap43@post.example",
+"phone": "5554872121",
+"street": "726 Shore Rd",
+"city": "Marl Bay",
+"postcode": "04219",
+"since": "2013-03-28",
+"owesCents": 0,
+"mayEmail": null,
+"extra": {
+"Customer #": "5554587",
+"Bike": "Trek 520",
+"Frame no": "5606068855",
+"Last service": "2025-12-02",
+"Credit limit": "500.00",
+"Points": "308"
+}
+},
+{
+"name": "Wendell Cheung",
+"email": null,
+"phone": "5557259101",
+"street": "1004 Landing Rd",
+"city": "Orrin Falls",
+"postcode": "04021",
+"since": "2016-04-04",
+"owesCents": 20847,
+"mayEmail": null,
+"extra": {
+"Customer #": "5552508",
+"Bike": "Trek 520",
+"Frame no": "5296132256",
+"Last service": "2026-06-11",
+"Credit limit": "0.00",
+"Points": "491"
+}
+},
+{
+"name": "Elaine Cheung",
+"email": "elaine_cheung@shoreline.example",
+"phone": "5556974797",
+"street": "1095 Heron Way",
+"city": "Harrow Landing",
+"postcode": "04163",
+"since": "2025-11-06",
+"owesCents": 142415,
+"mayEmail": null,
+"extra": {
+"Customer #": "5559803",
+"Bike": null,
+"Frame no": "5145569157",
+"Last service": "2026-07-08",
+"Credit limit": "0.00",
+"Points": "307"
+}
+},
+{
+"name": "Núria Ellery",
+"email": "nuria.ellery4@lakemail.example",
+"phone": "5558231384",
+"street": "1465 Shore Rd",
+"city": "Marl Bay",
+"postcode": "04219",
+"since": "2020-04-13",
+"owesCents": 0,
+"mayEmail": null,
+"extra": {
+"Customer #": "5556707",
+"Bike": "Brompton M6L",
+"Frame no": "5766279588",
+"Last service": "2025-07-12",
+"Credit limit": "0.00",
+"Points": "170"
+}
+},
+{
+"name": "Tomas Leung",
+"email": "tomas.leung73@orrinnet.example",
+"phone": "5554776756",
+"street": "91 Landing Rd",
+"city": "Birchmere",
+"postcode": "04107",
+"since": "2017-10-19",
+"owesCents": 0,
+"mayEmail": null,
+"extra": {
+"Customer #": "5551284",
+"Bike": "Surly Straggler",
+"Frame no": "5658672966",
+"Last service": "2025-03-01",
+"Credit limit": "200.00",
+"Points": "476"
+}
+},
+{
+"name": "Stanley Dahlberg",
+"email": "stanleydahlberg81@lakemail.example",
+"phone": "5558741728",
+"street": "300 Lantern Hill Rd",
+"city": "Orrin Falls",
+"postcode": "04021",
+"since": "2016-02-09",
+"owesCents": 11879,
+"mayEmail": null,
+"extra": {
+"Customer #": "5555981",
+"Bike": "Surly Straggler",
+"Frame no": "5127965618",
+"Last service": "2026-01-09",
+"Credit limit": "200.00",
+"Points": "665"
+}
+},
+{
+"name": "Pablo Byrne",
+"email": "pablobyrne@lakemail.example",
+"phone": "5554361027",
+"street": "1747 Sawmill Rd",
+"city": "Marl Bay",
+"postcode": "04219",
+"since": "2021-04-25",
+"owesCents": 3234,
+"mayEmail": null,
+"extra": {
+"Customer #": "5552619",
+"Bike": null,
+"Frame no": "5292903613",
+"Last service": "2025-05-08",
+"Credit limit": "0.00",
+"Points": "522"
+}
+},
+{
+"name": "Irene Bodine",
+"email": "irene_bodine32@shoreline.example",
+"phone": "5557300425",
+"street": "601 Stone Bridge Rd",
+"city": "Birchmere",
+"postcode": "04107",
+"since": "2012-04-19",
+"owesCents": 0,
+"mayEmail": null,
+"extra": {
+"Customer #": "5559654",
+"Bike": null,
+"Frame no": "5817999627",
+"Last service": "2026-03-13",
+"Credit limit": "500.00",
+"Points": "868"
+}
+},
+{
+"name": "Marvin Amundsen",
+"email": "marvinamundsen19@lakemail.example",
+"phone": "5557235729",
+"street": "1696 Lantern Hill Rd",
+"city": "Little Sedge",
+"postcode": "04033",
+"since": "2012-09-13",
+"owesCents": 18871,
+"mayEmail": null,
+"extra": {
+"Customer #": "5559878",
+"Bike": "Brompton M6L",
+"Frame no": "5574232176",
+"Last service": "2026-05-23",
+"Credit limit": "200.00",
+"Points": "79"
+}
+},
+{
+"name": "Curtis Drummond",
+"email": "curtis.drummond@post.example",
+"phone": "5554243257",
+"street": "997 Osprey Ct",
+"city": "Birchmere",
+"postcode": "04107",
+"since": "2013-12-25",
+"owesCents": 0,
+"mayEmail": null,
+"extra": {
+"Customer #": "5558974",
+"Bike": null,
+"Frame no": "5402042275",
+"Last service": "2025-11-19",
+"Credit limit": "500.00",
+"Points": "316"
+}
+},
+{
+"name": "Sean Quintero",
+"email": "seanquintero@shoreline.example",
+"phone": "5557833166",
+"street": "821 Landing Rd",
+"city": "Little Sedge",
+"postcode": "04033",
+"since": "2023-07-22",
+"owesCents": 2045,
+"mayEmail": null,
+"extra": {
+"Customer #": "5550310",
+"Bike": "Brompton M6L",
+"Frame no": "5387534942",
+"Last service": "2025-11-23",
+"Credit limit": "0.00",
+"Points": "193"
+}
+},
+{
+"name": "Priya Wexler",
+"email": "priyawexler@lakemail.example",
+"phone": null,
+"street": "1477 Old Ferry Rd",
+"city": "Orrin Falls",
+"postcode": "04021",
+"since": "2025-05-20",
+"owesCents": 21975,
+"mayEmail": null,
+"extra": {
+"Customer #": "5555948",
+"Bike": "Surly Straggler",
+"Frame no": "5819409001",
+"Last service": "2025-07-13",
+"Credit limit": "0.00",
+"Points": "483"
+}
+},
+{
+"name": "Steve Bodine",
+"email": "steve_bodine@orrinnet.example",
+"phone": "5559891650",
+"street": "973 Boathouse Ln",
+"city": "Harrow Landing",
+"postcode": "04163",
+"since": "2013-07-05",
+"owesCents": 1633,
+"mayEmail": null,
+"extra": {
+"Customer #": "5554411",
+"Bike": "Trek 520",
+"Frame no": "5297311393",
+"Last service": "2025-05-11",
+"Credit limit": "0.00",
+"Points": "684"
+}
+},
+{
+"name": "Joyce O'Rourke",
+"email": "joyce_orourke69@post.example",
+"phone": "5552081572",
+"street": "844 Kettle Pond Rd",
+"city": "Orrin Falls",
+"postcode": "04021",
+"since": "2015-08-12",
+"owesCents": 15156,
+"mayEmail": null,
+"extra": {
+"Customer #": "5558928",
+"Bike": "Surly Straggler",
+"Frame no": "5580656850",
+"Last service": "2026-01-01",
+"Credit limit": "200.00",
+"Points": "248"
+}
+},
+{
+"name": "Joyce Osei",
+"email": "joyceosei@orrinnet.example",
+"phone": "5558068832",
+"street": "239 Whistler Ln",
+"city": "Harrow Landing",
+"postcode": "04163",
+"since": "2022-08-29",
+"owesCents": 2289,
+"mayEmail": null,
+"extra": {
+"Customer #": "5554125",
+"Bike": "Brompton M6L",
+"Frame no": "5668904224",
+"Last service": "2025-12-04",
+"Credit limit": "0.00",
+"Points": "571"
+}
+},
+{
+"name": "Irene Cardenas",
+"email": "irene_cardenas@shoreline.example",
+"phone": "5554902443",
+"street": "1062 Beaver Dam Rd",
+"city": "Orrin Falls",
+"postcode": "04021",
+"since": null,
+"owesCents": 0,
+"mayEmail": null,
+"extra": {
+"Customer #": "5555129",
+"Bike": "Brompton M6L",
+"Frame no": "5326166228",
+"Last service": "2026-01-23",
+"Credit limit": "200.00",
+"Points": "19"
+}
+},
+{
+"name": "Duane Radcliffe",
+"email": "duane.radcliffe@post.example",
+"phone": "5552457018",
+"street": "466 Cattail Ln",
+"city": "Marl Bay",
+"postcode": "04219",
+"since": null,
+"owesCents": 0,
+"mayEmail": null,
+"extra": {
+"Customer #": "5558131",
+"Bike": null,
+"Frame no": "5774672874",
+"Last service": "2026-06-07",
+"Credit limit": "500.00",
+"Points": "194"
+}
+},
+{
+"name": "Joseph Wexler",
+"email": "josephwexler@orrinnet.example",
+"phone": "5555784706",
+"street": "220 Sedge Rd",
+"city": "Little Sedge",
+"postcode": "04033",
+"since": "2023-08-04",
+"owesCents": -811,
+"mayEmail": null,
+"extra": {
+"Customer #": "5556634",
+"Bike": "Surly Straggler",
+"Frame no": "5266782621",
+"Last service": "2025-12-18",
+"Credit limit": "500.00",
+"Points": "273"
+}
+},
+{
+"name": "Odessa De la Cruz",
+"email": "odessadelacruz99@shoreline.example",
+"phone": "5556062601",
+"street": "915 Cedar St",
+"city": "Birchmere",
+"postcode": "04107",
+"since": "2013-06-19",
+"owesCents": 0,
+"mayEmail": null,
+"extra": {
+"Customer #": "5556128",
+"Bike": "Trek 520",
+"Frame no": "5969429885",
+"Last service": "2025-12-07",
+"Credit limit": "0.00",
+"Points": "361"
+}
+},
+{
+"name": "Greg Neumann",
+"email": "greg_neumann97@shoreline.example",
+"phone": "5553076001",
+"street": "455 Beaver Dam Rd",
+"city": "Little Sedge",
+"postcode": "04033",
+"since": "2019-03-08",
+"owesCents": 7479,
+"mayEmail": null,
+"extra": {
+"Customer #": "5555812",
+"Bike": "Brompton M6L",
+"Frame no": "5903130014",
+"Last service": "2026-07-10",
+"Credit limit": "0.00",
+"Points": "807"
+}
+},
+{
+"name": "Darnell Quintero",
+"email": "darnell_quintero86@shoreline.example",
+"phone": "5554054280",
+"street": "965 Perch Cove Rd",
+"city": "Marl Bay",
+"postcode": "04219",
+"since": "2009-09-24",
+"owesCents": 0,
+"mayEmail": null,
+"extra": {
+"Customer #": "5554027",
+"Bike": null,
+"Frame no": "5641185382",
+"Last service": "2025-11-07",
+"Credit limit": "200.00",
+"Points": "669"
+}
+},
+{
+"name": "Joyce Wexler",
+"email": "joycewexler@post.example",
+"phone": null,
+"street": "1200 Whistler Ln",
+"city": "Little Sedge",
+"postcode": "04033",
+"since": "2011-07-22",
+"owesCents": 0,
+"mayEmail": null,
+"extra": {
+"Customer #": "5550557",
+"Bike": "Surly Straggler",
+"Frame no": "5778526294",
+"Last service": "2026-03-31",
+"Credit limit": "500.00",
+"Points": "228"
+}
+},
+{
+"name": "Hannah Radcliffe",
+"email": null,
+"phone": "5555826312",
+"street": "953 Quarry Rd",
+"city": "Cutter's Bend",
+"postcode": "04188",
+"since": "2012-12-26",
+"owesCents": 0,
+"mayEmail": null,
+"extra": {
+"Customer #": "5555803",
+"Bike": "Brompton M6L",
+"Frame no": "5277950854",
+"Last service": "2025-05-08",
+"Credit limit": "500.00",
+"Points": "760"
+}
+},
+{
+"name": "Viola Achterberg",
+"email": "viola_achterberg67@lakemail.example",
+"phone": "5556722573",
+"street": "1126 Depot St",
+"city": "Marl Bay",
+"postcode": "04219",
+"since": "2022-09-13",
+"owesCents": 0,
+"mayEmail": null,
+"extra": {
+"Customer #": "5554004",
+"Bike": "Trek 520",
+"Frame no": "5950994322",
+"Last service": "2025-09-13",
+"Credit limit": "500.00",
+"Points": "265"
+}
+},
+{
+"name": "Björn Kimball",
+"email": "bjornkimball@post.example",
+"phone": null,
+"street": "1440 Fiddler's Green",
+"city": "Birchmere",
+"postcode": "04107",
+"since": "2013-07-29",
+"owesCents": 166937,
+"mayEmail": null,
+"extra": {
+"Customer #": "5555564",
+"Bike": "Trek 520",
+"Frame no": "5841174261",
+"Last service": "2025-09-08",
+"Credit limit": "0.00",
+"Points": "92"
+}
+},
+{
+"name": "Yvonne Ouellette",
+"email": null,
+"phone": "5554908027",
+"street": "1885 Fiddler's Green",
+"city": "Birchmere",
+"postcode": "04107",
+"since": "2023-03-15",
+"owesCents": 22756,
+"mayEmail": null,
+"extra": {
+"Customer #": "5558954",
+"Bike": null,
+"Frame no": "5393511243",
+"Last service": "2025-07-16",
+"Credit limit": "0.00",
+"Points": "370"
+}
+},
+{
+"name": "Hannah Merriweather",
+"email": "hannah.merriweather95@orrinnet.example",
+"phone": "5557602560",
+"street": "1629 Landing Rd",
+"city": "Marl Bay",
+"postcode": "04219",
+"since": "2017-10-04",
+"owesCents": 10444,
+"mayEmail": null,
+"extra": {
+"Customer #": "5559311",
+"Bike": "Trek 520",
+"Frame no": "5775700675",
+"Last service": "2025-01-05",
+"Credit limit": "0.00",
+"Points": "44"
+}
+},
+{
+"name": "Vernon Birdsall",
+"email": "vernonbirdsall@orrinnet.example",
+"phone": "5558506345",
+"street": "142 Sedge Rd",
+"city": "Orrin Falls",
+"postcode": "04021",
+"since": "2019-01-13",
+"owesCents": 21492,
+"mayEmail": null,
+"extra": {
+"Customer #": "5550235",
+"Bike": "Trek 520",
+"Frame no": "5854934644",
+"Last service": "2025-01-24",
+"Credit limit": "0.00",
+"Points": "197"
+}
+},
+{
+"name": "Cecil Sandoval",
+"email": "cecil.sandoval@orrinnet.example",
+"phone": "5557075744",
+"street": "1143 Old Ferry Rd",
+"city": "Birchmere",
+"postcode": "04107",
+"since": "2018-09-13",
+"owesCents": 0,
+"mayEmail": null,
+"extra": {
+"Customer #": "5554018",
+"Bike": "Trek 520",
+"Frame no": "5151379601",
+"Last service": "2026-03-31",
+"Credit limit": "200.00",
+"Points": "872"
+}
+},
+{
+"name": "Angela Voss",
+"email": "angelavoss@post.example",
+"phone": "5552309884",
+"street": "1561 Depot St",
+"city": "Birchmere",
+"postcode": "04107",
+"since": "2017-05-08",
+"owesCents": 0,
+"mayEmail": null,
+"extra": {
+"Customer #": "5554172",
+"Bike": "Surly Straggler",
+"Frame no": "5468063593",
+"Last service": "2026-05-16",
+"Credit limit": "200.00",
+"Points": "344"
+}
+},
+{
+"name": "Eileen Hightower",
+"email": "eileen.hightower19@post.example",
+"phone": "5557783829",
+"street": "1313 Perch Cove Rd",
+"city": "Little Sedge",
+"postcode": "04033",
+"since": "2020-08-24",
+"owesCents": 0,
+"mayEmail": null,
+"extra": {
+"Customer #": "5556018",
+"Bike": null,
+"Frame no": "5323681903",
+"Last service": "2025-03-26",
+"Credit limit": "0.00",
+"Points": "158"
+}
+},
+{
+"name": "Eric Bodine",
+"email": "eric.bodine@shoreline.example",
+"phone": "5552097543",
+"street": "923 Osprey Ct",
+"city": "Harrow Landing",
+"postcode": "04163",
+"since": "2017-06-05",
+"owesCents": 17790,
+"mayEmail": null,
+"extra": {
+"Customer #": "5559861",
+"Bike": "Surly Straggler",
+"Frame no": "5697208977",
+"Last service": "2025-11-25",
+"Credit limit": "200.00",
+"Points": "530"
+}
+},
+{
+"name": "Steve Parkhurst",
+"email": "steve_parkhurst@lakemail.example",
+"phone": null,
+"street": "409 Ridge Rd",
+"city": "Little Sedge",
+"postcode": "04033",
+"since": null,
+"owesCents": 1412,
+"mayEmail": null,
+"extra": {
+"Customer #": "5554461",
+"Bike": "Surly Straggler",
+"Frame no": "5166997695",
+"Last service": "2025-01-22",
+"Credit limit": "0.00",
+"Points": "478"
+}
+},
+{
+"name": "Andre O'Rourke",
+"email": "andre.orourke@orrinnet.example",
+"phone": null,
+"street": "1371 Shore Rd",
+"city": "Cutter's Bend",
+"postcode": "04188",
+"since": "2014-07-21",
+"owesCents": -6263,
+"mayEmail": null,
+"extra": {
+"Customer #": "5553707",
+"Bike": "Trek 520",
+"Frame no": "5552479787",
+"Last service": "2026-07-16",
+"Credit limit": "0.00",
+"Points": "515"
+}
+},
+{
+"name": "Joseph Lefèvre",
+"email": "joseph_lefevre@shoreline.example",
+"phone": "5558776605",
+"street": "209 Fiddler's Green",
+"city": "Marl Bay",
+"postcode": "04219",
+"since": "2018-12-08",
+"owesCents": 0,
+"mayEmail": null,
+"extra": {
+"Customer #": "5558566",
+"Bike": "Brompton M6L",
+"Frame no": "5621418044",
+"Last service": "2025-03-09",
+"Credit limit": "200.00",
+"Points": "534"
+}
+},
+{
+"name": "Pete Quintero",
+"email": "pete_quintero@post.example",
+"phone": "5559970083",
+"street": "1898 Osprey Ct",
+"city": "Marl Bay",
+"postcode": "04219",
+"since": "2016-10-04",
+"owesCents": 0,
+"mayEmail": null,
+"extra": {
+"Customer #": "5552164",
+"Bike": "Trek 520",
+"Frame no": "5730537019",
+"Last service": "2025-08-03",
+"Credit limit": "200.00",
+"Points": "131"
+}
+},
+{
+"name": "Nina Ouellette",
+"email": "nina_ouellette71@orrinnet.example",
+"phone": "5553365368",
+"street": "929 Heron Way",
+"city": "Little Sedge",
+"postcode": "04033",
+"since": "2023-04-29",
+"owesCents": 20702,
+"mayEmail": null,
+"extra": {
+"Customer #": "5558863",
+"Bike": "Trek 520",
+"Frame no": "5582746839",
+"Last service": "2025-10-01",
+"Credit limit": "500.00",
+"Points": "355"
+}
+},
+{
+"name": "Mabel Amundsen",
+"email": "mabelamundsen@shoreline.example",
+"phone": "5553178010",
+"street": "754 Chapel Hill Rd",
+"city": "Orrin Falls",
+"postcode": "04021",
+"since": "2016-12-19",
+"owesCents": 3636,
+"mayEmail": null,
+"extra": {
+"Customer #": "5557336",
+"Bike": "Trek 520",
+"Frame no": "5765166860",
+"Last service": "2025-03-27",
+"Credit limit": "0.00",
+"Points": "594"
+}
+},
+{
+"name": "Ben Kimball",
+"email": "benkimball55@lakemail.example",
+"phone": null,
+"street": "1066 County Road 14",
+"city": "Cutter's Bend",
+"postcode": "04188",
+"since": null,
+"owesCents": 0,
+"mayEmail": null,
+"extra": {
+"Customer #": "5555938",
+"Bike": "Brompton M6L",
+"Frame no": "5880140129",
+"Last service": "2026-05-30",
+"Credit limit": "200.00",
+"Points": "834"
+}
+},
+{
+"name": "José Quintero",
+"email": null,
+"phone": "5558112541",
+"street": "446 Landing Rd",
+"city": "Little Sedge",
+"postcode": "04033",
+"since": "2010-10-19",
+"owesCents": 0,
+"mayEmail": null,
+"extra": {
+"Customer #": "5552903",
+"Bike": "Trek 520",
+"Frame no": "5031023121",
+"Last service": "2025-08-03",
+"Credit limit": "200.00",
+"Points": "51"
+}
+},
+{
+"name": "Lois Salazar",
+"email": "loissalazar@lakemail.example",
+"phone": "5556933384",
+"street": "927 Tamarack Dr",
+"city": "Birchmere",
+"postcode": "04107",
+"since": "2011-08-20",
+"owesCents": 18058,
+"mayEmail": null,
+"extra": {
+"Customer #": "5553140",
+"Bike": null,
+"Frame no": "5860739980",
+"Last service": "2025-01-21",
+"Credit limit": "200.00",
+"Points": "559"
+}
+},
+{
+"name": "Greg Parkhurst",
+"email": "greg_parkhurst16@orrinnet.example",
+"phone": "5555414247",
+"street": "1166 Cattail Ln",
+"city": "Orrin Falls",
+"postcode": "04021",
+"since": "2025-08-17",
+"owesCents": 0,
+"mayEmail": null,
+"extra": {
+"Customer #": "5558852",
+"Bike": "Brompton M6L",
+"Frame no": "5175341504",
+"Last service": "2025-11-30",
+"Credit limit": "200.00",
+"Points": "307"
+}
+},
+{
+"name": "Fatima Khoury",
+"email": "fatimakhoury@lakemail.example",
+"phone": "5558822670",
+"street": "1514 Church St",
+"city": "Cutter's Bend",
+"postcode": "04188",
+"since": "2019-08-16",
+"owesCents": -1947,
+"mayEmail": null,
+"extra": {
+"Customer #": "5559657",
+"Bike": null,
+"Frame no": "5754525771",
+"Last service": "2025-08-20",
+"Credit limit": "200.00",
+"Points": "220"
+}
+},
+{
+"name": "Ida Engstrom",
+"email": "idaengstrom@orrinnet.example",
+"phone": "5553766137",
+"street": "1001 Creamery Rd",
+"city": "Marl Bay",
+"postcode": "04219",
+"since": "2023-12-25",
+"owesCents": 0,
+"mayEmail": null,
+"extra": {
+"Customer #": "5556266",
+"Bike": "Trek 520",
+"Frame no": "5523315535",
+"Last service": "2026-03-25",
+"Credit limit": "200.00",
+"Points": "165"
+}
+},
+{
+"name": "Hannah MacAllister",
+"email": "hannah.macallister@shoreline.example",
+"phone": "5558283647",
+"street": "1548 Perch Cove Rd",
+"city": "Cutter's Bend",
+"postcode": "04188",
+"since": "2015-03-19",
+"owesCents": -8825,
+"mayEmail": null,
+"extra": {
+"Customer #": "5553728",
+"Bike": "Brompton M6L",
+"Frame no": "5039484682",
+"Last service": "2025-06-22",
+"Credit limit": "500.00",
+"Points": "356"
+}
+},
+{
+"name": "Hannah Gundersen",
+"email": "hannah.gundersen@shoreline.example",
+"phone": "5552279429",
+"street": "259 Kettle Pond Rd",
+"city": "Birchmere",
+"postcode": "04107",
+"since": "2024-12-24",
+"owesCents": 0,
+"mayEmail": null,
+"extra": {
+"Customer #": "5559839",
+"Bike": null,
+"Frame no": "5045310105",
+"Last service": "2025-10-20",
+"Credit limit": "500.00",
+"Points": "131"
+}
+},
+{
+"name": "Carol Rasmussen",
+"email": null,
+"phone": "5559827146",
+"street": "605 Shore Rd",
+"city": "Harrow Landing",
+"postcode": "04163",
+"since": "2022-05-25",
+"owesCents": 23008,
+"mayEmail": null,
+"extra": {
+"Customer #": "5559322",
+"Bike": null,
+"Frame no": "5192100212",
+"Last service": "2026-04-06",
+"Credit limit": "200.00",
+"Points": "780"
+}
+},
+{
+"name": "Isabel Pacheco",
+"email": "isabel_pacheco@lakemail.example",
+"phone": "5557327535",
+"street": "1782 County Road 14",
+"city": "Harrow Landing",
+"postcode": "04163",
+"since": "2023-08-12",
+"owesCents": 169410,
+"mayEmail": null,
+"extra": {
+"Customer #": "5559075",
+"Bike": "Surly Straggler",
+"Frame no": "5001996424",
+"Last service": "2026-07-03",
+"Credit limit": "0.00",
+"Points": "614"
+}
+},
+{
+"name": "Lorna Cardenas",
+"email": "lorna_cardenas54@shoreline.example",
+"phone": "5559710970",
+"street": "1640 Shore Rd",
+"city": "Harrow Landing",
+"postcode": "04163",
+"since": "2010-10-09",
+"owesCents": 0,
+"mayEmail": null,
+"extra": {
+"Customer #": "5556946",
+"Bike": null,
+"Frame no": "5642304759",
+"Last service": "2026-01-12",
+"Credit limit": "200.00",
+"Points": "482"
+}
+},
+{
+"name": "Alan Duarte",
+"email": null,
+"phone": "5557379448",
+"street": "165 Beaver Dam Rd",
+"city": "Orrin Falls",
+"postcode": "04021",
+"since": null,
+"owesCents": 0,
+"mayEmail": null,
+"extra": {
+"Customer #": "5557896",
+"Bike": "Surly Straggler",
+"Frame no": "5741243077",
+"Last service": "2025-05-20",
+"Credit limit": "200.00",
+"Points": "137"
+}
+},
+{
+"name": "Luther Grabowski",
+"email": "luther.grabowski@lakemail.example",
+"phone": "5555023950",
+"street": "905 Mill St",
+"city": "Cutter's Bend",
+"postcode": "04188",
+"since": "2024-08-22",
+"owesCents": -6353,
+"mayEmail": null,
+"extra": {
+"Customer #": "5558407",
+"Bike": "Surly Straggler",
+"Frame no": "5733324347",
+"Last service": "2026-01-08",
+"Credit limit": "500.00",
+"Points": "149"
+}
+},
+{
+"name": "Stella Halvorsen",
+"email": "stellahalvorsen35@post.example",
+"phone": null,
+"street": "1773 Osprey Ct",
+"city": "Birchmere",
+"postcode": "04107",
+"since": "2009-01-21",
+"owesCents": -9170,
+"mayEmail": null,
+"extra": {
+"Customer #": "5552419",
+"Bike": "Brompton M6L",
+"Frame no": "5448122336",
+"Last service": "2025-03-10",
+"Credit limit": "0.00",
+"Points": "416"
+}
+},
+{
+"name": "Earl Kimball",
+"email": "earl.kimball@post.example",
+"phone": "5555685291",
+"street": "1456 Stone Bridge Rd",
+"city": "Harrow Landing",
+"postcode": "04163",
+"since": "2009-06-13",
+"owesCents": 19290,
+"mayEmail": null,
+"extra": {
+"Customer #": "5553136",
+"Bike": null,
+"Frame no": "5013487566",
+"Last service": "2026-08-22",
+"Credit limit": "500.00",
+"Points": "149"
+}
+},
+{
+"name": "Lillian Kasprzak",
+"email": "lillian.kasprzak@post.example",
+"phone": "5553600315",
+"street": "772 Boathouse Ln",
+"city": "Harrow Landing",
+"postcode": "04163",
+"since": "2025-09-18",
+"owesCents": 0,
+"mayEmail": null,
+"extra": {
+"Customer #": "5552978",
+"Bike": "Surly Straggler",
+"Frame no": "5511085487",
+"Last service": "2025-06-16",
+"Credit limit": "200.00",
+"Points": "847"
+}
+},
+{
+"name": "Duane Fairbanks",
+"email": "duane_fairbanks@orrinnet.example",
+"phone": "5555828564",
+"street": "569 Heron Way",
+"city": "Harrow Landing",
+"postcode": "04163",
+"since": "2014-09-12",
+"owesCents": 0,
+"mayEmail": null,
+"extra": {
+"Customer #": "5559080",
+"Bike": "Brompton M6L",
+"Frame no": "5420409048",
+"Last service": "2026-02-09",
+"Credit limit": "200.00",
+"Points": "679"
+}
+},
+{
+"name": "Judith Langford",
+"email": "judith_langford@orrinnet.example",
+"phone": "5552450257",
+"street": "1601 Alder Ct",
+"city": "Birchmere",
+"postcode": "04107",
+"since": "2019-05-27",
+"owesCents": 0,
+"mayEmail": null,
+"extra": {
+"Customer #": "5553825",
+"Bike": "Trek 520",
+"Frame no": "5313086506",
+"Last service": "2026-03-18",
+"Credit limit": "500.00",
+"Points": "125"
+}
+},
+{
+"name": "Irene Zapata",
+"email": "irene_zapata40@orrinnet.example",
+"phone": "5559657113",
+"street": "80 Beaver Dam Rd",
+"city": "Cutter's Bend",
+"postcode": "04188",
+"since": "2010-10-22",
+"owesCents": 0,
+"mayEmail": null,
+"extra": {
+"Customer #": "5556908",
+"Bike": "Surly Straggler",
+"Frame no": "5854521507",
+"Last service": "2025-12-21",
+"Credit limit": "500.00",
+"Points": "133"
+}
+},
+{
+"name": "Yvonne Fairbanks",
+"email": "yvonnefairbanks@post.example",
+"phone": "5557186497",
+"street": "257 County Road 14",
+"city": "Marl Bay",
+"postcode": "04219",
+"since": "2024-06-12",
+"owesCents": 0,
+"mayEmail": null,
+"extra": {
+"Customer #": "5553699",
+"Bike": "Brompton M6L",
+"Frame no": "5521918227",
+"Last service": "2026-06-02",
+"Credit limit": "500.00",
+"Points": "52"
+}
+},
+{
+"name": "Troy Slattery",
+"email": "troyslattery80@shoreline.example",
+"phone": "5554067931",
+"street": "208 Whistler Ln",
+"city": "Harrow Landing",
+"postcode": "04163",
+"since": "2012-11-28",
+"owesCents": 0,
+"mayEmail": null,
+"extra": {
+"Customer #": "5552914",
+"Bike": "Trek 520",
+"Frame no": "5568658364",
+"Last service": "2025-12-01",
+"Credit limit": "0.00",
+"Points": "680"
+}
+},
+{
+"name": "Andre Zapata",
+"email": "andre.zapata@shoreline.example",
+"phone": "5558761047",
+"street": "832 Loon Ln",
+"city": "Harrow Landing",
+"postcode": "04163",
+"since": "2018-02-27",
+"owesCents": 0,
+"mayEmail": null,
+"extra": {
+"Customer #": "5557838",
+"Bike": "Surly Straggler",
+"Frame no": "5390576633",
+"Last service": "2025-04-21",
+"Credit limit": "500.00",
+"Points": "12"
+}
+},
+{
+"name": "Frances Kasprzak",
+"email": "frances.kasprzak@orrinnet.example",
+"phone": "5553530272",
+"street": "637 Stone Bridge Rd",
+"city": "Harrow Landing",
+"postcode": "04163",
+"since": "2012-07-19",
+"owesCents": -7101,
+"mayEmail": null,
+"extra": {
+"Customer #": "5554080",
+"Bike": "Trek 520",
+"Frame no": "5958281431",
+"Last service": "2026-05-16",
+"Credit limit": "500.00",
+"Points": "551"
+}
+},
+{
+"name": "Curtis Amundsen",
+"email": "curtis_amundsen@lakemail.example",
+"phone": "5554077516",
+"street": "689 Sedge Rd",
+"city": "Birchmere",
+"postcode": "04107",
+"since": "2025-03-06",
+"owesCents": 0,
+"mayEmail": null,
+"extra": {
+"Customer #": "5558959",
+"Bike": "Surly Straggler",
+"Frame no": "5210510268",
+"Last service": "2026-02-08",
+"Credit limit": "500.00",
+"Points": "555"
+}
+},
+{
+"name": "Elaine Dahlberg",
+"email": "elaine_dahlberg79@shoreline.example",
+"phone": "5558031507",
+"street": "1118 Whistler Ln",
+"city": "Little Sedge",
+"postcode": "04033",
+"since": "2009-10-29",
+"owesCents": 0,
+"mayEmail": null,
+"extra": {
+"Customer #": "5558045",
+"Bike": "Surly Straggler",
+"Frame no": "5872057035",
+"Last service": "2025-04-07",
+"Credit limit": "200.00",
+"Points": "137"
+}
+},
+{
+"name": "Otis Langford",
+"email": "otis_langford90@orrinnet.example",
+"phone": "5552293417",
+"street": "315 Chapel Hill Rd",
+"city": "Harrow Landing",
+"postcode": "04163",
+"since": "2017-05-06",
+"owesCents": 0,
+"mayEmail": null,
+"extra": {
+"Customer #": "5553166",
+"Bike": "Trek 520",
+"Frame no": "5836637724",
+"Last service": "2025-08-29",
+"Credit limit": "200.00",
+"Points": "509"
+}
+},
+{
+"name": "Joseph Finnegan",
+"email": "joseph_finnegan98@orrinnet.example",
+"phone": "5552547381",
+"street": "1951 Quarry Rd",
+"city": "Little Sedge",
+"postcode": "04033",
+"since": "2017-04-11",
+"owesCents": 0,
+"mayEmail": null,
+"extra": {
+"Customer #": "5556356",
+"Bike": "Brompton M6L",
+"Frame no": "5114222551",
+"Last service": "2025-05-05",
+"Credit limit": "200.00",
+"Points": "877"
+}
+},
+{
+"name": "Zoë Slattery",
+"email": "zoe.slattery@orrinnet.example",
+"phone": "5558643936",
+"street": "607 Dam Rd",
+"city": "Harrow Landing",
+"postcode": "04163",
+"since": "2021-05-03",
+"owesCents": 181052,
+"mayEmail": null,
+"extra": {
+"Customer #": "5558826",
+"Bike": "Surly Straggler",
+"Frame no": "5835828254",
+"Last service": "2026-08-03",
+"Credit limit": "0.00",
+"Points": "306"
+}
+},
+{
+"name": "Duane Slattery",
+"email": "duaneslattery@post.example",
+"phone": "5558096703",
+"street": "1595 Chapel Hill Rd",
+"city": "Orrin Falls",
+"postcode": "04021",
+"since": "2014-12-16",
+"owesCents": 285344,
+"mayEmail": null,
+"extra": {
+"Customer #": "5551832",
+"Bike": null,
+"Frame no": "5696722298",
+"Last service": "2026-01-08",
+"Credit limit": "200.00",
+"Points": "806"
+}
+},
+{
+"name": "Greg Alvarado",
+"email": "greg.alvarado15@orrinnet.example",
+"phone": "5554494387",
+"street": "770 Creamery Rd",
+"city": "Orrin Falls",
+"postcode": "04021",
+"since": "2018-01-14",
+"owesCents": 21979,
+"mayEmail": null,
+"extra": {
+"Customer #": "5555196",
+"Bike": "Trek 520",
+"Frame no": "5476875703",
+"Last service": "2026-02-28",
+"Credit limit": "200.00",
+"Points": "581"
+}
+}
+]
+}

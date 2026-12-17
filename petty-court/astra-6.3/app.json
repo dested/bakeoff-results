@@ -1,0 +1,31 @@
+{
+  "expo": {
+    "name": "Petty Court",
+    "slug": "petty-court",
+    "scheme": "pettycourt",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "plugins": [
+      "expo-router",
+      "expo-font",
+      [
+        "expo-image-picker",
+        {
+          "photosPermission": "Choose a photo as private evidence in this case.",
+          "cameraPermission": "Take a photo as private evidence in this case.",
+          "microphonePermission": false
+        }
+      ]
+    ],
+    "web": {
+      "output": "single",
+      "bundler": "metro",
+      "favicon": "./assets/icon.png"
+    },
+    "ios": {
+      "supportsTablet": false
+    },
+    "icon": "./assets/icon.png"
+  }
+}

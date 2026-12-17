@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>HADAL BREACH - trench defence</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 32 32%22%3E%3Ccircle cx=%2216%22 cy=%2216%22 r=%2213%22 fill=%22%23062030%22 stroke=%22%234fd8ff%22 stroke-width=%222%22/%3E%3Ccircle cx=%2216%22 cy=%2216%22 r=%225%22 fill=%22%239ff0ff%22/%3E%3C/svg%3E">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div id="app">
+  <header id="bar">
+    <div class="brand"><span class="mark"></span>HADAL BREACH</div>
+    <div class="stats">
+      <div class="stat" id="stat-lives" title="Hatchery integrity"><label>LIVES</label><b>20</b></div>
+      <div class="stat" id="stat-gold" title="Gold"><label>GOLD</label><b>320</b></div>
+      <div class="stat" id="stat-wave" title="Wave"><label>WAVE</label><b>0/30</b></div>
+      <div class="stat" id="stat-kills" title="Kills"><label>KILLS</label><b>0</b></div>
+    </div>
+    <div class="controls">
+      <button id="btn-pause" class="ctl" title="Pause (Space)">PAUSE</button>
+      <button id="btn-speed" class="ctl" title="Game speed (F)">1&times;</button>
+      <button id="btn-start" class="ctl" title="Call the next wave early (Enter)">CALL WAVE</button>
+      <button id="btn-undo" class="ctl" title="Undo the last build, while paused (Z)">UNDO</button>
+      <button id="btn-sound" class="ctl" title="Sound (M)">SOUND</button>
+    </div>
+  </header>
+
+  <main id="stage">
+    <div id="field">
+      <canvas id="cv" width="1560" height="1000"></canvas>
+      <div id="wave-banner"></div>
+      <div id="hint"></div>
+    </div>
+
+    <aside id="side">
+      <section class="panel">
+        <h2>BUILD</h2>
+        <div id="palette"></div>
+      </section>
+      <section class="panel grow" id="inspector">
+        <h2 id="inspector-title">SELECT A TOWER</h2>
+        <div id="inspector-body">
+          <p class="muted">Click a card, then a glowing site on the trench. Click a built tower to inspect it.</p>
+        </div>
+      </section>
+      <section class="panel" id="previewpanel">
+        <h2>INCOMING</h2>
+        <div id="preview"></div>
+      </section>
+      <section class="panel" id="logpanel">
+        <h2>TRENCH LOG</h2>
+        <div id="log"></div>
+      </section>
+    </aside>
+  </main>
+</div>
+<script type="module" src="src/main.js"></script>
+</body>
+</html>

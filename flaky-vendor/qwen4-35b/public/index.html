@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Pinwheel — kites that fly on a windy Saturday</title>
+<link rel="icon" href="/kite.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/style.css">
+</head>
+<body class="theme-shop">
+<div class="shop-wrap">
+  <div class="shop-head">
+    <div class="shop-brand">
+      <img class="brand-kite" src="/kite.svg" alt="">
+      <div>
+        <div class="shop-title">Pinwheel</div>
+        <div class="shop-tag">kites, flown on a windy Saturday</div>
+      </div>
+    </div>
+    <div class="shop-nav"><a href="/admin">live desk →</a></div>
+  </div>
+
+  <div class="hero">
+    <h1>Find your line.</h1>
+    <p>Pick a kite, tell us your name, and pay once. Our payment partner has a rough day sometimes — we double-check every charge so you are never billed twice and never lose a kite you paid for.</p>
+  </div>
+
+  <div class="kites" id="kites"></div>
+
+  <div class="order-panel">
+    <h2 id="op-title">Choose a kite to begin</h2>
+    <div class="op-sub" id="op-sub">Select one above, then fill in your details.</div>
+    <div class="field-row">
+      <div class="field">
+        <label for="f-name">Your name</label>
+        <input id="f-name" type="text" placeholder="Ada L." autocomplete="name">
+      </div>
+      <div class="field">
+        <label for="f-card">Card number</label>
+        <input id="f-card" class="mono" type="text" inputmode="numeric" placeholder="4100 0000 0000 0791" autocomplete="cc-number">
+        <div class="hint">Test cards: any card works; a card ending 0000 is always declined.</div>
+      </div>
+    </div>
+    <button class="btn" id="buy" disabled>Pay $0.00</button>
+    <div class="order-result hidden" id="result">
+      <div class="or-head">
+        <div>
+          <div class="or-id" id="r-id"></div>
+          <h3 id="r-title"></h3>
+        </div>
+        <span class="badge" id="r-badge"><span class="bdot"></span><span id="r-status"></span></span>
+      </div>
+      <div class="or-msg" id="r-msg"></div>
+      <div class="status-line" id="r-line"><div class="spinner" id="r-spin"></div><span id="r-line-text">confirming with our payment partner…</span></div>
+    </div>
+
+    <div class="lookup">
+      <div class="field"><label for="f-track">Already ordered? Track it</label></div>
+      <div class="lookup-row">
+        <input id="f-track" class="mono" type="text" placeholder="ord_000001">
+        <button class="btn ghost" id="track" style="width:auto">Track</button>
+      </div>
+      <div class="tracked" id="tracked"></div>
+    </div>
+  </div>
+</div>
+<script src="/app.js"></script>
+</body>
+</html>

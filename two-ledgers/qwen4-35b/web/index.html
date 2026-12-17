@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tern Street Bindery — the bank against the books</title>
+<link rel="stylesheet" href="/style.css">
+</head>
+<body>
+
+<header class="top">
+  <div class="brand">
+    <span class="mark">TSB</span>
+    <div>
+      <h1>Tern Street Bindery</h1>
+      <p class="sub" id="sub">the bank statement against the books</p>
+    </div>
+  </div>
+  <div class="tally" id="tally"></div>
+</header>
+
+<nav class="tabs" id="tabs">
+  <button data-view="matches" class="on">Matched <b id="c-matches">0</b></button>
+  <button data-view="onlyb">Only in bank <b id="c-onlyb">0</b></button>
+  <button data-view="onlye">Only in books <b id="c-onlye">0</b></button>
+  <button data-view="owner">Tell the owner <b id="c-owner">0</b></button>
+  <button data-view="load">Another year</button>
+</nav>
+
+<main id="main">
+  <section class="view on" id="v-matches">
+    <div class="bar">
+      <input type="search" id="q" placeholder="filter by name, reference, text or reason">
+      <select id="sort">
+        <option value="date">by date</option>
+        <option value="size">by size</option>
+        <option value="odd">by what is odd</option>
+      </select>
+      <span class="hint" id="mhint"></span>
+    </div>
+    <ol class="rows" id="rows"></ol>
+  </section>
+
+  <section class="view" id="v-onlyb">
+    <div class="bar"><span class="hint">Money the bank moved that the books never wrote down.</span></div>
+    <ol class="rows" id="rows-onlyb"></ol>
+  </section>
+
+  <section class="view" id="v-onlye">
+    <div class="bar"><span class="hint">Entries in the books that the bank never moved.</span></div>
+    <ol class="rows" id="rows-onlye"></ol>
+  </section>
+
+  <section class="view" id="v-owner">
+    <div class="bar"><span class="hint">Things worth a person looking at.</span></div>
+    <ol class="rows" id="rows-owner"></ol>
+  </section>
+
+  <section class="view" id="v-load">
+    <div class="load">
+      <h2>Another year</h2>
+      <p>Drop in a bank statement and a set of books and the same reconciliation runs over them. Nothing leaves this machine.</p>
+      <div class="drop" id="drop">
+        <label class="file"><input type="file" id="f-bank" accept=".csv,text/csv"><span>bank.csv</span><em id="n-bank">nothing chosen</em></label>
+        <label class="file"><input type="file" id="f-books" accept=".csv,text/csv"><span>books.csv</span><em id="n-books">nothing chosen</em></label>
+      </div>
+      <button class="go" id="go" disabled>Reconcile</button>
+      <p class="err" id="err"></p>
+      <p class="fine">Or look at the year that came with it: <a href="#" id="reseeds">the seed year</a>.</p>
+    </div>
+  </section>
+</main>
+
+<footer class="foot">
+  <span id="foot-l">Tern Street Bindery</span>
+  <span id="foot-r"></span>
+</footer>
+
+<script src="/app.js"></script>
+<script src="/film.js"></script>
+</body>
+</html>

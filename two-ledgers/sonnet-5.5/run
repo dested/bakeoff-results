@@ -1,0 +1,4 @@
+#!/bin/sh
+# ./run --port <n>
+DIR="$(cd "$(dirname "$0")" && pwd)"
+exec python3 "$DIR/server/server.py" "$@"

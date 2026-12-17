@@ -1,0 +1,103 @@
+asset otter_sonnet_xhigh "River otter" complexity=5
+let way = byseed(0, 1, 2, 3)
+let furC = sel(way, walnut, shade(walnut, .55), mix(sandstone, walnut, .35), rockCool)
+let darkC = shade(furC, .8)
+let pawC = shade(furC, .72)
+let bellyC = cream
+let S = 1
+
+// body: a chubby sleek hull, cream belly band underneath, the root bone
+ball body at=(0, .2, -.03) r=(.145, .125, .23) color=furC under=bellyC segs=20 rings=12 joint
+ball chest on=body at=(0, -.02, .15) r=(.115, .105, .1) color=furC under=bellyC segs=14 rings=9
+ball haunch on=body at=(.085, -.01, -.1) mirror r=(.07, .09, .11) color=furC segs=12 rings=8
+ball rump on=body at=(0, .0, -.19) r=(.09, .085, .08) color=furC segs=12 rings=8
+
+// tail: thick at the root, tapering, tip curls up
+tube tail on=body at=(0, -.01, -.17) pts=[0,0,0 0,-.02,-.09 0,-.015,-.16 0,.04,-.21 0,.1,-.23] r=(.085, .025) smooth color=furC sides=8 joint
+ball tailtip on=tail at=end r=(.022, .022, .03) color=darkC segs=8 rings=6
+
+// legs: short and sturdy, front pair under the chest, hind pair under the haunches
+limb legF on=body at=(.085, -.07, .16) mirror len=.095 r=(.047, .042) color=furC segs=10 joint
+ball pawF on=legF at=end+(0, .005, .02) r=(.05, .022, .06) color=pawC segs=10 rings=6
+ball toeF x3 on=pawF at=(0, -.002, .055) row=(.03, 0, 0) r=(.016, .014, .02) color=pawC segs=6 rings=4
+limb legB on=body at=(.09, -.06, -.12) mirror len=.095 r=(.052, .044) color=furC segs=10 joint
+ball pawB on=legB at=end+(0, .005, .025) r=(.052, .022, .065) color=pawC segs=10 rings=6
+ball toeB x3 on=pawB at=(0, -.002, .065) row=(.03, 0, 0) r=(.016, .014, .02) color=pawC segs=6 rings=4
+
+// head: big and round, cream jaw and face, small ears
+ball head on=body at=(0, .12, .2) r=(.135, .12, .12) color=furC under=bellyC segs=20 rings=12 joint
+ball cheek on=head at=(.06, -.035, .06) mirror r=(.065, .06, .06) color=bellyC segs=12 rings=8
+ball muzzle on=head at=(0, -.04, .09) r=(.07, .052, .06) color=bellyC segs=14 rings=9
+ball nose on=muzzle at=(0, .03, .05) r=(.026, .02, .018) color=plum segs=8 rings=6 ink=none
+ball brow on=head at=(.045, .075, .06) mirror r=(.04, .028, .035) color=furC segs=8 rings=6
+ball ear on=head at=(.095, .08, -.02) mirror r=(.033, .035, .02) color=furC segs=10 rings=7 joint
+ball earIn on=ear at=(0, 0, .014) r=(.02, .024, .012) color=peach segs=8 rings=5 ink=none
+face look on=head eyes=round mouth=cat size=.26 spacing=26 eyeY=12 mouthY=-34 mouthW=.3 blush detail=.6 skin=bellyC
+
+// whiskers, a fan of three each side
+rod whisker x3 on=muzzle at=(.04, -.005, .035) row=(0, .014, 0) mirror to=(.09, 0, .015) r=.005 color=cream sides=5 ink=none joint
+
+// pebble, only in juggle
+ball pebble on=body at=(0, -.1, .22) r=(.028, .022, .026) color=rockCool segs=8 rings=6 joint
+
+// fx
+fx hurt: sparkle on=head at=(0, .1, 0) n=8 size=.02 color=lemon color2=white spread=.12 hz=2
+
+// pebble hidden except in juggle
+anim pebble s keys=[0:-1 1:-1]
+anim juggle: pebble s keys=[0:1 1:1]
+
+// idle: sniff, look round, whiskers twitch, tail sway
+anim idle: head rx keys=[0:0 .1:-6 .2:6 .3:-6 .4:6 .5:0 1:0] hz=.4
+anim idle: head ry keys=[0:0 .3:-22 .5:0 .75:20 1:0] hz=.18
+anim idle: body breathe amp=.025
+anim idle: whisker rz sin amp=14 hz=5
+anim idle: tail ry sin amp=14 hz=.6
+anim idle: ear rz sin amp=5 hz=.5
+
+// walk: a bounding lope; front pair reaches while hind pair pushes, back arches
+anim walk: body py bounce amp=.05 hz=1.6
+anim walk: body rx sin amp=9 hz=1.6
+anim walk: head rx sin amp=-9 hz=1.6
+anim walk: legF rx sin amp=-42 hz=1.6
+anim walk: legB rx sin amp=42 hz=1.6 phase=.15
+anim walk: tail rx sin amp=14 hz=1.6 phase=.3
+anim walk: tail ry sin amp=8 hz=.8
+anim walk: whisker rz sin amp=8 hz=3.2
+
+// float: flipped onto its back, paws on the chest, gentle bob
+anim float: body rz keys=[0:180 1:180] hz=1
+anim float: body py keys=[0:-.06 1:-.06] hz=1
+anim float: body py sin amp=.012 hz=.45
+anim float: body rx sin amp=3 hz=.35
+anim float: head rz keys=[0:180 1:180] hz=1
+anim float: head rx keys=[0:-22 1:-22] hz=1
+anim float: head py keys=[0:-.17 1:-.17] hz=1
+anim float: legF rz keys=[0:-62 1:-62] hz=1
+anim float: legF rx keys=[0:-48 1:-48] hz=1
+anim float: legB rx keys=[0:-35 1:-35] hz=1
+anim float: tail rx keys=[0:-20 1:-20] hz=1
+anim float: tail ry sin amp=10 hz=.4
+
+// juggle: sits up, paws tossing a pebble back and forth
+anim juggle: body rx keys=[0:-42 1:-42] hz=1
+anim juggle: body py keys=[0:0 1:0] hz=1
+anim juggle: body rx sin amp=3 hz=1.5
+anim juggle: head rx keys=[0:28 1:28] hz=1
+anim juggle: head rx sin amp=-8 hz=1.5
+anim juggle: legF rx keys=[0:-62 1:-62] hz=1
+anim juggle: legF rz sin amp=-14 hz=1.5
+anim juggle: legB rx keys=[0:-85 1:-85] hz=1
+anim juggle: tail rx keys=[0:25 1:25] hz=1
+anim juggle: pebble px sin amp=.07 hz=1.5
+anim juggle: pebble py bounce amp=.1 hz=3
+anim juggle: pebble pz keys=[0:0 .5:.03 1:0] hz=1.5
+
+// hurt: a recoil, squashed and yelping, once
+anim hurt: body rx keys=[0:0 .25:-14 .6:6 1:0] hz=2.2 once
+anim hurt: body py keys=[0:0 .2:.04 .6:-.02 1:0] hz=2.2 once
+anim hurt: body s keys=[0:0 .3:-.08 1:0] hz=2.2 once
+anim hurt: head rx keys=[0:0 .25:-18 .7:8 1:0] hz=2.2 once
+anim hurt: head rz keys=[0:0 .3:14 .7:-8 1:0] hz=2.2 once
+anim hurt: tail rx keys=[0:0 .3:-30 1:0] hz=2.2 once
+anim hurt: legF rx keys=[0:0 .3:-30 1:0] hz=2.2 once

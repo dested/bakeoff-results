@@ -1,0 +1,105 @@
+#!/usr/bin/env node
+/**
+ * Petty static server. No dependencies. No internet at runtime.
+ * Usage: ./run --port <n>
+ */
+const http = require('http');
+const fs = require('fs');
+const path = require('path');
+
+const args = process.argv.slice(2);
+let port = 8080;
+for (let i = 0; i < args.length; i++) {
+  if (args[i] === '--port' && args[i + 1]) {
+    port = parseInt(args[i + 1], 10);
+    i++;
+  } else if (/^\d+$/.test(args[i])) {
+    port = parseInt(args[i], 10);
+  }
+}
+
+const root = path.join(__dirname, 'dist');
+if (!fs.existsSync(root)) {
+  console.error('dist/ not found. Run ./build first.');
+  process.exit(1);
+}
+
+const MIME = {
+  '.html': 'text/html; charset=utf-8',
+  '.js': 'text/javascript; charset=utf-8',
+  '.mjs': 'text/javascript; charset=utf-8',
+  '.css': 'text/css; charset=utf-8',
+  '.json': 'application/json; charset=utf-8',
+  '.png': 'image/png',
+  '.jpg': 'image/jpeg',
+  '.jpeg': 'image/jpeg',
+  '.gif': 'image/gif',
+  '.webp': 'image/webp',
+  '.svg': 'image/svg+xml',
+  '.ico': 'image/x-icon',
+  '.wav': 'audio/wav',
+  '.mp3': 'audio/mpeg',
+  '.m4a': 'audio/mp4',
+  '.ttf': 'font/ttf',
+  '.otf': 'font/otf',
+  '.woff': 'font/woff',
+  '.woff2': 'font/woff2',
+  '.map': 'application/json',
+  '.txt': 'text/plain; charset=utf-8',
+};
+
+function send(res, code, body, headers = {}) {
+  res.writeHead(code, {
+    'Cache-Control': 'no-cache',
+    'Access-Control-Allow-Origin': '*',
+    ...headers,
+  });
+  res.end(body);
+}
+
+function serveFile(res, filePath) {
+  const ext = path.extname(filePath).toLowerCase();
+  const mime = MIME[ext] || 'application/octet-stream';
+  const stat = fs.statSync(filePath);
+  res.writeHead(200, {
+    'Content-Type': mime,
+    'Content-Length': stat.size,
+    'Cache-Control': ext === '.html' ? 'no-cache' : 'public, max-age=60',
+    'Access-Control-Allow-Origin': '*',
+  });
+  fs.createReadStream(filePath).pipe(res);
+}
+
+const server = http.createServer((req, res) => {
+  try {
+    const url = new URL(req.url || '/', `http://127.0.0.1:${port}`);
+    let pathname = decodeURIComponent(url.pathname);
+    if (pathname.endsWith('/')) pathname += 'index.html';
+
+    let filePath = path.normalize(path.join(root, pathname));
+    if (!filePath.startsWith(root)) {
+      send(res, 403, 'Forbidden');
+      return;
+    }
+
+    if (fs.existsSync(filePath) && fs.statSync(filePath).isFile()) {
+      serveFile(res, filePath);
+      return;
+    }
+
+    const indexPath = path.join(root, 'index.html');
+    if (fs.existsSync(indexPath)) {
+      serveFile(res, indexPath);
+      return;
+    }
+
+    send(res, 404, 'Not found');
+  } catch (err) {
+    send(res, 500, 'Server error: ' + String(err));
+  }
+});
+
+server.listen(port, '127.0.0.1', () => {
+  console.log(`Petty court is in session at http://127.0.0.1:${port}/`);
+  console.log(`Film: http://127.0.0.1:${port}/?film=1`);
+});

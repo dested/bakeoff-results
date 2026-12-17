@@ -1,0 +1,158 @@
+{
+"file": "new this week.csv",
+"what": "4 rows, one waits",
+"rows": 4,
+"waiting": [
+{
+"line": 4,
+"fields": [
+"email"
+],
+"fix": {
+"email": "danarutledge@post.example"
+},
+"n": 1
+}
+],
+"records": [
+{
+"line": 2,
+"rec": {
+"name": "Agnes Smith-Jones",
+"email": "agnes.smithjones@orrinnet.example",
+"phone": "5559052156",
+"street": null,
+"city": null,
+"postcode": null,
+"since": null,
+"owesCents": 0,
+"mayEmail": null,
+"extra": {}
+},
+"waits": null
+},
+{
+"line": 3,
+"rec": {
+"name": "Otis Eastman",
+"email": "otis.eastman1@shoreline.example",
+"phone": "5557620631",
+"street": null,
+"city": null,
+"postcode": null,
+"since": null,
+"owesCents": 0,
+"mayEmail": null,
+"extra": {}
+},
+"waits": null
+},
+{
+"line": 4,
+"rec": {
+"name": "Dana Rutledge",
+"email": "danarutledge@post.example",
+"phone": "5554030835",
+"street": null,
+"city": null,
+"postcode": null,
+"since": null,
+"owesCents": 23961,
+"mayEmail": null,
+"extra": {}
+},
+"waits": {
+"line": 4,
+"fields": [
+"email"
+],
+"fix": {
+"email": "danarutledge@post.example"
+},
+"n": 1
+}
+},
+{
+"line": 5,
+"rec": {
+"name": "Curtis Castellano",
+"email": "curtis.castellano@post.example",
+"phone": "5553304796",
+"street": null,
+"city": null,
+"postcode": null,
+"since": null,
+"owesCents": 0,
+"mayEmail": null,
+"extra": {}
+},
+"waits": null
+}
+],
+"columns": [
+[
+"Name",
+[
+"name"
+]
+],
+[
+"Email",
+[
+"email"
+]
+],
+[
+"Phone",
+[
+"phone"
+]
+],
+[
+"Owes",
+[
+"owesCents"
+]
+]
+],
+"headless": false,
+"id": "g12",
+"customers": [
+{
+"name": "Agnes Smith-Jones",
+"email": "agnes.smithjones@orrinnet.example",
+"phone": "5559052156",
+"street": null,
+"city": null,
+"postcode": null,
+"since": null,
+"owesCents": 0,
+"mayEmail": null,
+"extra": {}
+},
+{
+"name": "Otis Eastman",
+"email": "otis.eastman1@shoreline.example",
+"phone": "5557620631",
+"street": null,
+"city": null,
+"postcode": null,
+"since": null,
+"owesCents": 0,
+"mayEmail": null,
+"extra": {}
+},
+{
+"name": "Curtis Castellano",
+"email": "curtis.castellano@post.example",
+"phone": "5553304796",
+"street": null,
+"city": null,
+"postcode": null,
+"since": null,
+"owesCents": 0,
+"mayEmail": null,
+"extra": {}
+}
+]
+}

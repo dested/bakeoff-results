@@ -1,0 +1,118 @@
+{
+  "tempo": 126,
+  "key": "F minor",
+  "space": "abyss",
+  "echo": { "time": "1/8.", "feedback": 0.52 },
+  "tracks": {
+    "main": {
+      "form": "A B A2 C D B2",
+      "bars": 8,
+      "pump": 0.45,
+      "chords": {
+        "A": "Fm | Fm | Dbmaj7 | Dbmaj7 | Fm | Fm | Bbm7 | Cm7",
+        "B": "Fm | Eb | Ab | Fm | Dbmaj7 | Bbm7 | Bbm6 | C",
+        "C": "Fm | Fm | Gbmaj7 | Gbmaj7 | Fm | Fm | Ebm7 | Gb",
+        "D": "Dbmaj9 | Dbmaj9 | Eb | Eb | Fm9 | Fm9 | Bbm7 | C7sus4"
+      },
+      "parts": [
+        { "inst": "padDark", "play": "chords", "gain": 0.5, "filter": { "freq": 420, "to": 1700, "q": 1.2, "lfo": 8, "depth": 0.8 }, "reverb": 0.5 },
+        { "inst": "padIce", "play": { "B": "chords", "C": "chords", "D": "chords" }, "gain": 0.34, "at": 0.12, "pan": 0.15 },
+        { "inst": "sonar", "play": { "A": ["1:16", ".", "5:16", "."], "B": ["5':16", ".", ".", "."], "C": ["1:16", ".", "b2:16", "."], "D": ["5:16", ".", "1':16", "."] }, "gain": 0.5, "echo": 0.6, "reverb": 0.8, "pan": -0.35 },
+        { "inst": "bubbles", "play": { "*": [".", ".", ".", "x.......", ".", ".", ".", "......x........."] }, "gain": 0.3, "pan": 0.5, "until": 0.7 },
+        { "inst": "bassSub", "play": { "*": ["1:6 . . 1:4 . . . .", "1:6 . . 1:2 . . 5, . 7, ."] }, "gain": 0.6, "until": 0.36, "gate": 0.95 },
+        { "inst": "kickDeep", "play": { "*": "x.........x....." }, "gain": 0.55, "until": 0.36 },
+
+        { "inst": "pluckIce", "play": { "A": ["x..x..x...x..x..", "..x..x..x...x..."], "B": "x..x..x..x..x.x.", "C": ["x..x..x...x..x..", "..x..x..x...x..."], "D": "x.x..x.x..x.x..x" }, "arp": "updown", "range": 2, "gain": 0.46, "pan": 0.3, "echo": 0.45, "reverb": 0.5, "human": 0.35 },
+        { "inst": "bells", "play": { "B": ["5:6 6:2 5:4 3:4", "4:6 3:2 2:8", "3:6 4:2 5:4 7:4", "5:16", "8:6 7:2 6:4 5:4", "6:6 5:2 3:8", "4:6 5:2 6:4 2:4", "3:8 2:8"], "D": ["5:12 3:4", "5:16", "7:12 4:4", "7:16", "8:12 9:4", "10:8 9:4 7:4", "8:8 6:8", "5:16"] }, "oct": 5, "gain": 0.46, "reverb": 0.6, "echo": 0.3, "at": 0.08 },
+
+        { "inst": "shaker", "play": "oxoxoxoxoxoxoxox", "gain": 0.56, "at": 0.15, "pan": -0.4 },
+        { "inst": "rim", "play": ["...x......x.....", "...x......x..x.."], "gain": 0.34, "at": 0.15, "pan": 0.45, "echo": 0.55, "reverb": 0.4 },
+        { "inst": "choirLow", "play": { "B": "chords", "D": "chords" }, "gain": 0.42, "at": 0.25 },
+
+        { "inst": "kick", "play": { "A": "x...x...x...x...", "B": "x...x...x...x...", "C": "x...x...x...x..x", "D": [".", ".", ".", ".", "x...............", ".", "x...x...x...x...", "x.x.x.x.xxxxxxxx"] }, "gain": 0.76, "at": 0.36 },
+        { "inst": "bassSub", "play": { "A": ". . 1:2 . . 1:2 . . 1:2 . . 1:2", "B": ". . 1:2 . . 1:2 . . 1:2 . . 1:2", "C": ". . 1:2 . . 1:2 . . 1:2 . . 1:2", "D": "1:16" }, "gain": 0.58, "at": 0.36, "duck": 1 },
+        { "inst": "bassReese", "oct": 2, "play": { "A": [". 1 1 1 . 1 1 1 . 1 1 1 . 1 1 1", ". 1 1 1 . 1 1 1 . 1 1 1 . 1 7, 8"], "B": ". 1 1 1 . 1 1 1 . 1 1 1 . 1 5 1", "C": [". 1 1 1 . 1 1 1 . 1 1 1 . 1 1 1", ". 1 1 8 . 1 1 7 . 1 1 5 . 1 3 2"], "D": "." }, "gain": 0.6, "gate": 0.7, "at": 0.3, "filter": { "freq": 260, "to": 2400, "q": 1.6, "lfo": 4, "depth": 0.5 } },
+        { "inst": "hatOpen", "play": { "A": "..x...x...x...x.", "B": "..x...x...x...x.", "C": "..x...x...x...x." }, "gain": 0.74, "at": 0.44 },
+        { "inst": "hat", "play": { "A": ["x.ox..oxx.ox..ox", "x.ox..oxx.oxxxox"], "B": "x.ox..oxx.ox..ox", "C": "xoxxxoxxxoxxxoxx", "D": ["....", "....", "....", "....", "x...x...x...x...", "x...x...x...x...", "x.x.x.x.x.x.x.x.", "xxxxxxxxxxxxxxxx"] }, "gain": 0.64, "at": 0.3, "pan": 0.15 },
+        { "inst": "clap", "play": { "A": "....x.......x...", "B": "....x.......x...", "C": "....x.......x..o" }, "fill": "....x..x..x.x.xx", "gain": 0.66, "at": 0.5, "reverb": 0.3 },
+        { "inst": "pluck", "play": { "A": ["1 5 8 1 5 10 1 5 8 1 5 7 1 5 8 10", "%", "%", "1 5 8 1 5 10 1 5 12 1 5 10 8 7 5 3"], "B": "x*16", "C": "1 8 1 b9 1 8 1 5 1 8 1 b9 7 5 b2 1", "D": "x*16" }, "arp": "up", "range": 2, "follow": true, "oct": 3, "gain": 0.5, "at": 0.55, "pan": -0.3, "filter": { "freq": 500, "to": 5200, "q": 2.2, "lfo": 16, "depth": 1 }, "echo": 0.25 },
+        { "inst": "stab", "play": { "A": [". . . @ . . @ . . . . @ . . . .", ".", ". . . @ . . @ . . @ . . @ . . .", "."], "C": ". . . @ . . @ . . . @ . . @ . ." }, "gain": 0.58, "at": 0.66, "echo": 0.35, "reverb": 0.4, "filter": { "freq": 900, "to": 6500 } },
+        { "inst": "supersaw", "play": { "B": ["5:6 6:2 5:4 3:4", "4:6 3:2 2:8", "3:6 4:2 5:4 7:4", "5:16", "8:6 7:2 6:4 5:4", "6:6 5:2 3:8", "4:6 5:2 6:4 2:4", "3:8 2:8"] }, "oct": 4, "gain": 0.54, "at": 0.74, "filter": { "freq": 1500, "to": 8000 } },
+        { "inst": "ride", "play": { "A": "..x...x...x...x.", "B": "x.x.x.x.x.x.x.x.", "C": "x.x.x.x.x.x.x.x." }, "gain": 0.5, "at": 0.82, "pan": 0.25 },
+        { "inst": "crash", "play": { "A": ["x", ".*7"], "B": ["x", ".*7"], "C": ["x", ".*7"] }, "gain": 0.45, "at": 0.36 },
+        { "inst": "impact", "play": { "A": ["x", ".*7"], "C": ["x", ".*7"], "D": ["x", ".*7"] }, "gain": 0.6, "at": 0.1 },
+        { "inst": "riser", "play": { "D": [".*6", "1:32"], "A2": [".*6", "1:32"] }, "gain": 0.55, "at": 0.3 },
+        { "inst": "taiko", "play": { "D": [".", ".", ".", ".", "x.....x...x.....", "x.....x...x.....", "x..x..x...x..x..", "x.x.x.x.xxxxxxxx"] }, "gain": 0.6, "at": 0.3 }
+      ]
+    },
+    "multiball": {
+      "tempo": 128,
+      "form": "A B A C",
+      "bars": 8,
+      "pump": 0.55,
+      "chords": {
+        "A": "Fm | Fm | Db | Eb | Fm | Fm | Gb | C",
+        "B": "Fm | Eb | Ab | Fm | Db | Bbm7 | Bbm6 | C",
+        "C": "Fm | Gb | Fm | Gb | Fm | Gb | Ebm | C"
+      },
+      "parts": [
+        { "inst": "kick", "play": "x...x...x...x...", "fill": "x...x...x.x.xxxx", "gain": 0.78 },
+        { "inst": "clap", "play": ["....X.......X...", "....X.......X..x"], "fill": "....X..X..X.XXXX", "gain": 0.55, "reverb": 0.25 },
+        { "inst": "snare", "play": { "*": ".", "C": "....o..o....o.oo" }, "fill": "x.x.x.x.xxxxXXXX", "gain": 0.42 },
+        { "inst": "hatOpen", "play": "..x...x...x...x.", "gain": 0.64 },
+        { "inst": "hat", "play": "xoxxxoxxxoxxxoxx", "gain": 0.5, "pan": 0.15 },
+        { "inst": "ride", "play": "x.x.x.x.x.x.x.x.", "gain": 0.36, "pan": -0.25 },
+        { "inst": "crash", "play": ["x", ".*3"], "gain": 0.42 },
+        { "inst": "bassSub", "play": ". . 1:2 . . 1:2 . . 1:2 . . 1:2", "gain": 0.6 },
+        { "inst": "bassReese", "oct": 2, "play": { "A": [". 1 1 1 . 1 1 1 . 1 1 1 . 1 1 8", ". 1 1 1 . 1 1 1 . 1 5 1 . 7, 1 8"], "B": ". 1 1 8 . 1 1 8 . 1 1 8 . 1 5 8", "C": ". 1 1 1 . 1 1 1 . 1 1 1 . 1 1 1" }, "gain": 0.64, "gate": 0.7, "filter": { "freq": 900, "to": 3000, "q": 1.4, "lfo": 4, "depth": 0.7 } },
+        { "inst": "bassAcid", "oct": 3, "play": { "A": "1 1 8 1 ~5 1 1 7 1 8 1 ~3 1 7 8 5", "C": "1 8 1 b9 1 8 ~7 5 1 8 1 b9 7 5 ~b2 1" }, "follow": true, "gain": 0.42, "pan": 0.2, "filter": { "freq": 1200, "to": 5000, "q": 3, "lfo": 8, "depth": 1 }, "echo": 0.2 },
+        { "inst": "pluck", "play": "x*16", "arp": "updown", "range": 2, "gain": 0.46, "pan": -0.3, "echo": 0.25, "filter": { "freq": 2200, "to": 8000 } },
+        { "inst": "supersaw", "play": { "A": ["@:3 @:3 @:2 . . @:3 @:3", "@:3 @:3 @:2 . . @:2 @:2 @:2"], "B": ["5:6 6:2 5:4 3:4", "4:6 3:2 2:8", "3:6 4:2 5:4 7:4", "5:16", "8:6 7:2 6:4 5:4", "6:6 5:2 3:8", "4:6 5:2 6:4 2:4", "3:8 2:8"], "C": ". . . @ . . @ . . . @ . . @ . ." }, "gain": 0.56 },
+        { "inst": "lead", "play": { "B": ["5:6 6:2 5:4 3:4", "4:6 3:2 2:8", "3:6 4:2 5:4 7:4", "5:16", "8:6 7:2 6:4 5:4", "6:6 5:2 3:8", "4:6 5:2 6:4 2:4", "3:8 2:8"] }, "oct": 5, "gain": 0.36, "echo": 0.3 },
+        { "inst": "choir", "play": { "B": "chords", "C": "chords" }, "gain": 0.46 },
+        { "inst": "bells", "play": { "A": ["8:16", ".", "10:16", "9:16"] }, "gain": 0.4, "echo": 0.4 },
+        { "inst": "sonar", "play": ["5':16", ".", ".", "."], "gain": 0.4, "echo": 0.5, "pan": -0.4 },
+        { "inst": "riser", "play": { "B": [".*6", "1:32"], "C": [".*6", "1:32"] }, "gain": 0.5 }
+      ]
+    },
+    "mode": {
+      "form": "A B A C",
+      "bars": 8,
+      "key": "F phrygian",
+      "pump": 0.3,
+      "chords": { "A": "Fm | Fm | Gb | Fm", "B": "Bbm | Bbm | Fm | Fm | Gb | Gb | Ebm | C", "C": "Db | Eb | Fm | Fm | Db | Eb | Gb | C" },
+      "parts": [
+        { "inst": "kickDeep", "play": ["x.....x.........", "x.....x...x....."], "gain": 0.72 },
+        { "inst": "snare", "play": ["........X.......", "........X.....oo"], "fill": "........X..xX.XX", "gain": 0.62, "reverb": 0.4 },
+        { "inst": "taiko", "play": ["x..x..x.....x...", "x..x..x...x.x.x."], "gain": 0.5 },
+        { "inst": "hat", "play": ["x.x.x.x.x.x.x.xx", "x.x.x.xxx.x.xxxx"], "gain": 0.48 },
+        { "inst": "bassReese", "play": ["1:6 1:6 1:4", "1:6 1:4 b2:6"], "follow": true, "gain": 0.72, "filter": { "freq": 500, "to": 1800, "lfo": 2, "depth": 1.2, "q": 1.5 } },
+        { "inst": "stringsShort", "play": { "A": "1 1 5 1 1 b6 1 5 1 1 5 1 8 7 5 3", "B": "x.xxx.xxx.xxx.xx", "C": "xxx.xxx.xxx.xxxx" }, "follow": true, "arp": "up", "range": 2, "oct": 4, "gain": 0.55, "pan": 0.2 },
+        { "inst": "horns", "play": { "B": "chords", "C": ["@:12 . . . .", "@:12 . . . .", "@:16", "."] }, "gain": 0.6, "at": 0.15 },
+        { "inst": "choir", "play": { "C": "chords" }, "gain": 0.5 },
+        { "inst": "pluckIce", "play": ["....x.......x..x", "..x.......x....."], "arp": "random", "range": 2, "gain": 0.42, "echo": 0.5 },
+        { "inst": "kick", "play": "x...x...x...x...", "gain": 0.66, "at": 0.55 },
+        { "inst": "hatOpen", "play": "..x...x...x...x.", "gain": 0.5, "at": 0.6 },
+        { "inst": "padDark", "play": "chords", "gain": 0.42 },
+        { "inst": "sonar", "play": ["1:16", ".", ".", "."], "gain": 0.45, "echo": 0.6 },
+        { "inst": "riser", "play": { "C": [".*6", "1:32"] }, "gain": 0.5 }
+      ]
+    },
+    "attract": {
+      "tempo": 84,
+      "form": "A B",
+      "bars": 8,
+      "chords": { "A": "Fm9 | Fm9 | Dbmaj7 | Dbmaj7", "B": "Bbm7 | Fm9 | Gbmaj7 | C7sus4" },
+      "parts": [
+        { "inst": "padDark", "play": "chords", "gain": 0.6, "filter": { "freq": 900, "lfo": 8, "depth": 1 } },
+        { "inst": "padIce", "play": { "B": "chords" }, "gain": 0.35 },
+        { "inst": "bassSub", "play": ["1:14 . .", "1:10 . . 5,:4"], "gain": 0.6 },
+        { "inst": "sonar", "play": ["1:16", ".", "5:16", "."], "gain": 0.55, "echo": 0.6, "reverb": 0.9, "pan": -0.3 },
+        { "inst": "pluckIce", "play": ["x.....x...x.....", "....x.....x...x."], "arp": "updown", "range": 2, "gain": 0.42, "echo": 0.5, "pan": 0.3 },
+        { "inst": "bells", "play": { "B": ["5:8 6:4 5:4", "3:16", "4:8 6:8", "5:16"] }, "gain": 0.4, "reverb": 0.7 },
+        { "inst": "bubbles", "play": [".", "........x.......", ".", "."], "gain": 0.35, "pan": 0.5 },
+        { "inst": "choirLow", "play": { "B": "chords" }, "gain": 0.4 }
+      ]
+    }
+  }
+}

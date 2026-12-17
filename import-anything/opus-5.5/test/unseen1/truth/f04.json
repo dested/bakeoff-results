@@ -1,0 +1,2964 @@
+{
+"file": "Kunden Fahrradladen.csv",
+"what": "UTF-16LE without BOM, German, whole address in one cell",
+"rows": 90,
+"waiting": [
+{
+"line": 10,
+"fields": [
+"email"
+],
+"fix": {
+"email": "mareikelorenzen@seepost.example"
+},
+"n": 1
+},
+{
+"line": 27,
+"fields": [
+"since"
+],
+"fix": {
+"since": "9.9.25"
+},
+"n": 1
+},
+{
+"line": 76,
+"fields": [
+"email",
+"phone"
+],
+"fix": {
+"email": "gretehansen62@ahlnetz.example",
+"phone": "05552023430"
+},
+"n": 1
+}
+],
+"records": [
+{
+"line": 2,
+"rec": {
+"name": "Björn Möller",
+"email": null,
+"phone": "05556618704",
+"street": "Lindenallee 57",
+"city": "Nieder-Ahl",
+"postcode": "23706",
+"since": "2025-08-17",
+"owesCents": 19200,
+"mayEmail": false,
+"extra": {
+"Fahrrad": "Rennrad"
+}
+},
+"waits": null
+},
+{
+"line": 3,
+"rec": {
+"name": "Hauke Möller",
+"email": "hauke_moller99@seepost.example",
+"phone": "05552018320",
+"street": "Mühlenstraße 36",
+"city": "Ahlsee",
+"postcode": "27786",
+"since": "2013-05-16",
+"owesCents": 8551,
+"mayEmail": false,
+"extra": {
+"Fahrrad": "Hollandrad"
+}
+},
+"waits": null
+},
+{
+"line": 4,
+"rec": {
+"name": "Elke Tönnies",
+"email": "elke_tonnies@seepost.example",
+"phone": null,
+"street": "Hafenstraße 115",
+"city": "Nieder-Ahl",
+"postcode": "23706",
+"since": "2010-12-15",
+"owesCents": 116795,
+"mayEmail": false,
+"extra": {
+"Fahrrad": null
+}
+},
+"waits": null
+},
+{
+"line": 5,
+"rec": {
+"name": "Grete Thießen",
+"email": "grete.thiessen52@seepost.example",
+"phone": "05559992177",
+"street": "Hafenstraße 13",
+"city": "Ahlsee",
+"postcode": "27786",
+"since": "2009-04-29",
+"owesCents": 207728,
+"mayEmail": true,
+"extra": {
+"Fahrrad": "Lastenrad"
+}
+},
+"waits": null
+},
+{
+"line": 6,
+"rec": {
+"name": "Hannelore Hansen",
+"email": "hannelore.hansen@ahlnetz.example",
+"phone": "05553815192",
+"street": "Mühlenstraße 2",
+"city": "Nieder-Ahl",
+"postcode": "23706",
+"since": "2011-05-17",
+"owesCents": 0,
+"mayEmail": false,
+"extra": {
+"Fahrrad": "Hollandrad"
+}
+},
+"waits": null
+},
+{
+"line": 7,
+"rec": {
+"name": "Sören Großmann",
+"email": "sorengrossmann5@ahlnetz.example",
+"phone": "05558954277",
+"street": "Schulstraße 156",
+"city": "Ahlsee",
+"postcode": "27786",
+"since": "2019-04-24",
+"owesCents": -5060,
+"mayEmail": true,
+"extra": {
+"Fahrrad": null
+}
+},
+"waits": null
+},
+{
+"line": 8,
+"rec": {
+"name": "Wiebke Müller",
+"email": "wiebke.muller30@ahlnetz.example",
+"phone": "05556517061",
+"street": "Seestraße 109",
+"city": "Ahlsee",
+"postcode": "27786",
+"since": "2019-03-08",
+"owesCents": -808,
+"mayEmail": null,
+"extra": {
+"Fahrrad": null
+}
+},
+"waits": null
+},
+{
+"line": 9,
+"rec": {
+"name": "Hauke Bäumler",
+"email": "hauke.baumler1@seepost.example",
+"phone": "05556789021",
+"street": "Hafenstraße 93a",
+"city": "Süderbrück",
+"postcode": "22933",
+"since": "2023-03-23",
+"owesCents": -4876,
+"mayEmail": false,
+"extra": {
+"Fahrrad": null
+}
+},
+"waits": null
+},
+{
+"line": 10,
+"rec": {
+"name": "Mareike Lorenzen",
+"email": "mareikelorenzen@seepost.example",
+"phone": "05557760981",
+"street": "Fährgasse 94",
+"city": "Ahlsee",
+"postcode": "27786",
+"since": "2023-01-17",
+"owesCents": -6739,
+"mayEmail": false,
+"extra": {
+"Fahrrad": "Rennrad"
+}
+},
+"waits": {
+"line": 10,
+"fields": [
+"email"
+],
+"fix": {
+"email": "mareikelorenzen@seepost.example"
+},
+"n": 1
+}
+},
+{
+"line": 11,
+"rec": {
+"name": "Heike Krüger",
+"email": "heikekruger@ahlnetz.example",
+"phone": "05552339539",
+"street": "Seestraße 148",
+"city": "Nieder-Ahl",
+"postcode": "23706",
+"since": "2013-05-14",
+"owesCents": 14074,
+"mayEmail": true,
+"extra": {
+"Fahrrad": null
+}
+},
+"waits": null
+},
+{
+"line": 12,
+"rec": {
+"name": "Jörg Müller",
+"email": "jorgmuller@seepost.example",
+"phone": "05551647070",
+"street": "Seestraße 87",
+"city": "Nieder-Ahl",
+"postcode": "23706",
+"since": "2017-11-03",
+"owesCents": 0,
+"mayEmail": true,
+"extra": {
+"Fahrrad": null
+}
+},
+"waits": null
+},
+{
+"line": 13,
+"rec": {
+"name": "Ingo Krüger",
+"email": "ingo.kruger44@seepost.example",
+"phone": "05555817791",
+"street": "Schulstraße 59",
+"city": "Nieder-Ahl",
+"postcode": "23706",
+"since": "2023-03-27",
+"owesCents": 0,
+"mayEmail": false,
+"extra": {
+"Fahrrad": "Rennrad"
+}
+},
+"waits": null
+},
+{
+"line": 14,
+"rec": {
+"name": "Lüder Rössler",
+"email": "luder.rossler@seepost.example",
+"phone": "05559214661",
+"street": "Schulstraße 156",
+"city": "Süderbrück",
+"postcode": "22933",
+"since": null,
+"owesCents": 7015,
+"mayEmail": null,
+"extra": {
+"Fahrrad": "Rennrad"
+}
+},
+"waits": null
+},
+{
+"line": 15,
+"rec": {
+"name": "Grete Petersen",
+"email": null,
+"phone": "05557277584",
+"street": "Seestraße 70b",
+"city": "Ahlsee",
+"postcode": "27786",
+"since": "2010-08-17",
+"owesCents": 112667,
+"mayEmail": false,
+"extra": {
+"Fahrrad": "Lastenrad"
+}
+},
+"waits": null
+},
+{
+"line": 16,
+"rec": {
+"name": "Heike Jessen",
+"email": null,
+"phone": "05555982793",
+"street": "Wiesengrund 40",
+"city": "Ahlsee",
+"postcode": "27786",
+"since": "2012-08-18",
+"owesCents": 0,
+"mayEmail": false,
+"extra": {
+"Fahrrad": null
+}
+},
+"waits": null
+},
+{
+"line": 17,
+"rec": {
+"name": "Sören Tönnies",
+"email": "soren.tonnies@ahlnetz.example",
+"phone": "05551587299",
+"street": "Deichweg 125",
+"city": "Ahlsee",
+"postcode": "27786",
+"since": "2025-01-25",
+"owesCents": 0,
+"mayEmail": null,
+"extra": {
+"Fahrrad": "Rennrad"
+}
+},
+"waits": null
+},
+{
+"line": 18,
+"rec": {
+"name": "Björn Bäumler",
+"email": "bjorn_baumler@seepost.example",
+"phone": "05557832443",
+"street": "Hafenstraße 71b",
+"city": "Süderbrück",
+"postcode": "22933",
+"since": "2021-11-29",
+"owesCents": 0,
+"mayEmail": false,
+"extra": {
+"Fahrrad": "Lastenrad"
+}
+},
+"waits": null
+},
+{
+"line": 19,
+"rec": {
+"name": "Sören Bäumler",
+"email": "soren.baumler@ahlnetz.example",
+"phone": null,
+"street": "Deichweg 75",
+"city": "Kleinmöhr",
+"postcode": "24910",
+"since": null,
+"owesCents": 10473,
+"mayEmail": false,
+"extra": {
+"Fahrrad": "Rennrad"
+}
+},
+"waits": null
+},
+{
+"line": 20,
+"rec": {
+"name": "Frauke Schröder",
+"email": "frauke_schroder83@seepost.example",
+"phone": null,
+"street": "Schulstraße 85",
+"city": "Ahlsee",
+"postcode": "27786",
+"since": "2009-12-31",
+"owesCents": 2549,
+"mayEmail": false,
+"extra": {
+"Fahrrad": "Rennrad"
+}
+},
+"waits": null
+},
+{
+"line": 21,
+"rec": {
+"name": "Mareike Voß",
+"email": "mareike_voss@ahlnetz.example",
+"phone": "05557186357",
+"street": "Fährgasse 155",
+"city": "Nieder-Ahl",
+"postcode": "23706",
+"since": "2017-06-24",
+"owesCents": 3524,
+"mayEmail": false,
+"extra": {
+"Fahrrad": "Rennrad"
+}
+},
+"waits": null
+},
+{
+"line": 22,
+"rec": {
+"name": "Silke Grunwald",
+"email": "silke_grunwald@ahlnetz.example",
+"phone": "05554583948",
+"street": "Seestraße 70",
+"city": "Süderbrück",
+"postcode": "22933",
+"since": "2011-07-24",
+"owesCents": 8725,
+"mayEmail": null,
+"extra": {
+"Fahrrad": "Hollandrad"
+}
+},
+"waits": null
+},
+{
+"line": 23,
+"rec": {
+"name": "Hauke Petersen",
+"email": "hauke_petersen@ahlnetz.example",
+"phone": "05558356951",
+"street": "Hafenstraße 141",
+"city": "Süderbrück",
+"postcode": "22933",
+"since": "2017-08-07",
+"owesCents": 0,
+"mayEmail": false,
+"extra": {
+"Fahrrad": "Lastenrad"
+}
+},
+"waits": null
+},
+{
+"line": 24,
+"rec": {
+"name": "Frauke Voß",
+"email": "frauke.voss92@ahlnetz.example",
+"phone": "05555036984",
+"street": "Hafenstraße 78",
+"city": "Nieder-Ahl",
+"postcode": "23706",
+"since": "2009-02-05",
+"owesCents": 19799,
+"mayEmail": false,
+"extra": {
+"Fahrrad": "Hollandrad"
+}
+},
+"waits": null
+},
+{
+"line": 25,
+"rec": {
+"name": "Günter Nissen",
+"email": "gunter_nissen@seepost.example",
+"phone": "05553287800",
+"street": "Mühlenstraße 107",
+"city": "Süderbrück",
+"postcode": "22933",
+"since": "2023-09-13",
+"owesCents": 20386,
+"mayEmail": true,
+"extra": {
+"Fahrrad": "Lastenrad"
+}
+},
+"waits": null
+},
+{
+"line": 26,
+"rec": {
+"name": "Heike Großmann",
+"email": "heike_grossmann78@ahlnetz.example",
+"phone": "05553264943",
+"street": "Wiesengrund 16",
+"city": "Kleinmöhr",
+"postcode": "24910",
+"since": "2012-09-16",
+"owesCents": -7630,
+"mayEmail": true,
+"extra": {
+"Fahrrad": null
+}
+},
+"waits": null
+},
+{
+"line": 27,
+"rec": {
+"name": "Wiebke Kühl",
+"email": "wiebke.kuhl@ahlnetz.example",
+"phone": "05552368304",
+"street": "Schulstraße 21",
+"city": "Ahlsee",
+"postcode": "27786",
+"since": "2025-09-09",
+"owesCents": 0,
+"mayEmail": true,
+"extra": {
+"Fahrrad": "Lastenrad"
+}
+},
+"waits": {
+"line": 27,
+"fields": [
+"since"
+],
+"fix": {
+"since": "9.9.25"
+},
+"n": 1
+}
+},
+{
+"line": 28,
+"rec": {
+"name": "Lüder Feddersen",
+"email": "luder.feddersen@seepost.example",
+"phone": null,
+"street": "Fährgasse 40",
+"city": "Ahlsee",
+"postcode": "27786",
+"since": null,
+"owesCents": 122386,
+"mayEmail": true,
+"extra": {
+"Fahrrad": "Lastenrad"
+}
+},
+"waits": null
+},
+{
+"line": 29,
+"rec": {
+"name": "Torben Müller",
+"email": "torben_muller53@ahlnetz.example",
+"phone": null,
+"street": "Fährgasse 120",
+"city": "Nieder-Ahl",
+"postcode": "23706",
+"since": "2021-09-25",
+"owesCents": 289198,
+"mayEmail": true,
+"extra": {
+"Fahrrad": "Rennrad"
+}
+},
+"waits": null
+},
+{
+"line": 30,
+"rec": {
+"name": "Günter Tönnies",
+"email": "gunter_tonnies73@ahlnetz.example",
+"phone": "05552218089",
+"street": "Deichweg 151",
+"city": "Süderbrück",
+"postcode": "22933",
+"since": "2024-03-14",
+"owesCents": 0,
+"mayEmail": false,
+"extra": {
+"Fahrrad": "Lastenrad"
+}
+},
+"waits": null
+},
+{
+"line": 31,
+"rec": {
+"name": "Käthe Nissen",
+"email": "kathe_nissen@ahlnetz.example",
+"phone": "05557879576",
+"street": "Seestraße 74",
+"city": "Süderbrück",
+"postcode": "22933",
+"since": "2010-04-15",
+"owesCents": 0,
+"mayEmail": true,
+"extra": {
+"Fahrrad": "Lastenrad"
+}
+},
+"waits": null
+},
+{
+"line": 32,
+"rec": {
+"name": "Torben Kühl",
+"email": "torbenkuhl53@seepost.example",
+"phone": "05555349932",
+"street": "Deichweg 65",
+"city": "Nieder-Ahl",
+"postcode": "23706",
+"since": null,
+"owesCents": 128736,
+"mayEmail": false,
+"extra": {
+"Fahrrad": "Hollandrad"
+}
+},
+"waits": null
+},
+{
+"line": 33,
+"rec": {
+"name": "Uwe Bäumler",
+"email": "uwebaumler43@ahlnetz.example",
+"phone": "05558559338",
+"street": "Deichweg 105",
+"city": "Nieder-Ahl",
+"postcode": "23706",
+"since": "2009-06-14",
+"owesCents": 0,
+"mayEmail": false,
+"extra": {
+"Fahrrad": "Rennrad"
+}
+},
+"waits": null
+},
+{
+"line": 34,
+"rec": {
+"name": "Hannelore Müller",
+"email": "hannelore.muller@ahlnetz.example",
+"phone": "05558599815",
+"street": "Seestraße 102",
+"city": "Süderbrück",
+"postcode": "22933",
+"since": "2022-01-20",
+"owesCents": 0,
+"mayEmail": false,
+"extra": {
+"Fahrrad": "Lastenrad"
+}
+},
+"waits": null
+},
+{
+"line": 35,
+"rec": {
+"name": "Silke Großmann",
+"email": "silkegrossmann56@ahlnetz.example",
+"phone": "05557653747",
+"street": "Lindenallee 33",
+"city": "Süderbrück",
+"postcode": "22933",
+"since": "2019-03-24",
+"owesCents": -2239,
+"mayEmail": true,
+"extra": {
+"Fahrrad": "Hollandrad"
+}
+},
+"waits": null
+},
+{
+"line": 36,
+"rec": {
+"name": "Torben Wörner",
+"email": "torben_worner45@seepost.example",
+"phone": "05555608769",
+"street": "Deichweg 4",
+"city": "Ahlsee",
+"postcode": "27786",
+"since": "2017-05-06",
+"owesCents": 0,
+"mayEmail": null,
+"extra": {
+"Fahrrad": "Rennrad"
+}
+},
+"waits": null
+},
+{
+"line": 37,
+"rec": {
+"name": "Wiebke Nissen",
+"email": "wiebke.nissen@ahlnetz.example",
+"phone": null,
+"street": "Deichweg 131",
+"city": "Kleinmöhr",
+"postcode": "24910",
+"since": "2017-09-17",
+"owesCents": 4130,
+"mayEmail": true,
+"extra": {
+"Fahrrad": "Hollandrad"
+}
+},
+"waits": null
+},
+{
+"line": 38,
+"rec": {
+"name": "Antje Höft",
+"email": "antje.hoft17@seepost.example",
+"phone": "05556632372",
+"street": "Seestraße 113",
+"city": "Nieder-Ahl",
+"postcode": "23706",
+"since": "2022-10-12",
+"owesCents": 286665,
+"mayEmail": false,
+"extra": {
+"Fahrrad": "Rennrad"
+}
+},
+"waits": null
+},
+{
+"line": 39,
+"rec": {
+"name": "Silke Tönnies",
+"email": "silketonnies86@seepost.example",
+"phone": "05555568526",
+"street": "Hafenstraße 118",
+"city": "Kleinmöhr",
+"postcode": "24910",
+"since": "2020-09-11",
+"owesCents": 0,
+"mayEmail": false,
+"extra": {
+"Fahrrad": "Lastenrad"
+}
+},
+"waits": null
+},
+{
+"line": 40,
+"rec": {
+"name": "Mareike Kühl",
+"email": "mareike.kuhl53@seepost.example",
+"phone": "05559742791",
+"street": "Mühlenstraße 20",
+"city": "Nieder-Ahl",
+"postcode": "23706",
+"since": "2011-07-28",
+"owesCents": -3749,
+"mayEmail": true,
+"extra": {
+"Fahrrad": "Lastenrad"
+}
+},
+"waits": null
+},
+{
+"line": 41,
+"rec": {
+"name": "Anne Thießen",
+"email": "anne.thiessen@ahlnetz.example",
+"phone": "05551720506",
+"street": "Lindenallee 65",
+"city": "Ahlsee",
+"postcode": "27786",
+"since": "2020-12-27",
+"owesCents": 14533,
+"mayEmail": true,
+"extra": {
+"Fahrrad": null
+}
+},
+"waits": null
+},
+{
+"line": 42,
+"rec": {
+"name": "Grete Krüger",
+"email": "gretekruger46@ahlnetz.example",
+"phone": "05553738848",
+"street": "Schulstraße 57",
+"city": "Ahlsee",
+"postcode": "27786",
+"since": "2010-03-03",
+"owesCents": 0,
+"mayEmail": true,
+"extra": {
+"Fahrrad": "Lastenrad"
+}
+},
+"waits": null
+},
+{
+"line": 43,
+"rec": {
+"name": "Antje Müller",
+"email": "antje.muller@seepost.example",
+"phone": "05551341965",
+"street": "Wiesengrund 51",
+"city": "Nieder-Ahl",
+"postcode": "23706",
+"since": "2011-05-08",
+"owesCents": 17610,
+"mayEmail": true,
+"extra": {
+"Fahrrad": "Rennrad"
+}
+},
+"waits": null
+},
+{
+"line": 44,
+"rec": {
+"name": "Käthe Thießen",
+"email": "kathe_thiessen@seepost.example",
+"phone": "05559726513",
+"street": "Deichweg 17",
+"city": "Ahlsee",
+"postcode": "27786",
+"since": "2012-10-28",
+"owesCents": 22580,
+"mayEmail": false,
+"extra": {
+"Fahrrad": "Rennrad"
+}
+},
+"waits": null
+},
+{
+"line": 45,
+"rec": {
+"name": "Silke Höft",
+"email": "silkehoft@ahlnetz.example",
+"phone": "05555476101",
+"street": "Hafenstraße 75",
+"city": "Süderbrück",
+"postcode": "22933",
+"since": "2013-12-20",
+"owesCents": 0,
+"mayEmail": null,
+"extra": {
+"Fahrrad": "Lastenrad"
+}
+},
+"waits": null
+},
+{
+"line": 46,
+"rec": {
+"name": "Wiebke Petersen",
+"email": "wiebke.petersen81@seepost.example",
+"phone": "05555167356",
+"street": "Wiesengrund 10",
+"city": "Kleinmöhr",
+"postcode": "24910",
+"since": "2010-03-16",
+"owesCents": 16419,
+"mayEmail": true,
+"extra": {
+"Fahrrad": null
+}
+},
+"waits": null
+},
+{
+"line": 47,
+"rec": {
+"name": "Uwe Thießen",
+"email": "uwe_thiessen@ahlnetz.example",
+"phone": "05551129009",
+"street": "Wiesengrund 4",
+"city": "Ahlsee",
+"postcode": "27786",
+"since": "2014-11-14",
+"owesCents": 0,
+"mayEmail": false,
+"extra": {
+"Fahrrad": null
+}
+},
+"waits": null
+},
+{
+"line": 48,
+"rec": {
+"name": "Elke Brodersen",
+"email": "elke.brodersen@seepost.example",
+"phone": "05556689159",
+"street": "Lindenallee 22",
+"city": "Süderbrück",
+"postcode": "22933",
+"since": "2025-07-26",
+"owesCents": 0,
+"mayEmail": true,
+"extra": {
+"Fahrrad": null
+}
+},
+"waits": null
+},
+{
+"line": 49,
+"rec": {
+"name": "Jörg Petersen",
+"email": "jorg.petersen@seepost.example",
+"phone": "05556898252",
+"street": "Seestraße 45",
+"city": "Kleinmöhr",
+"postcode": "24910",
+"since": "2016-01-06",
+"owesCents": -5566,
+"mayEmail": null,
+"extra": {
+"Fahrrad": "Rennrad"
+}
+},
+"waits": null
+},
+{
+"line": 50,
+"rec": {
+"name": "Jörg Grunwald",
+"email": "jorg.grunwald@ahlnetz.example",
+"phone": "05559979971",
+"street": "Fährgasse 111",
+"city": "Kleinmöhr",
+"postcode": "24910",
+"since": "2013-01-19",
+"owesCents": 0,
+"mayEmail": false,
+"extra": {
+"Fahrrad": "Hollandrad"
+}
+},
+"waits": null
+},
+{
+"line": 51,
+"rec": {
+"name": "Anne Kühl",
+"email": "anne_kuhl@seepost.example",
+"phone": "05551401213",
+"street": "Mühlenstraße 152",
+"city": "Ahlsee",
+"postcode": "27786",
+"since": "2022-01-04",
+"owesCents": 20945,
+"mayEmail": true,
+"extra": {
+"Fahrrad": null
+}
+},
+"waits": null
+},
+{
+"line": 52,
+"rec": {
+"name": "Käthe Tönnies",
+"email": "kathe.tonnies75@seepost.example",
+"phone": null,
+"street": "Schulstraße 60",
+"city": "Ahlsee",
+"postcode": "27786",
+"since": null,
+"owesCents": 0,
+"mayEmail": null,
+"extra": {
+"Fahrrad": null
+}
+},
+"waits": null
+},
+{
+"line": 53,
+"rec": {
+"name": "Sören Höft",
+"email": "soren_hoft6@ahlnetz.example",
+"phone": null,
+"street": "Seestraße 136",
+"city": "Nieder-Ahl",
+"postcode": "23706",
+"since": "2009-09-27",
+"owesCents": 2375,
+"mayEmail": false,
+"extra": {
+"Fahrrad": null
+}
+},
+"waits": null
+},
+{
+"line": 54,
+"rec": {
+"name": "Jürgen Bäumler",
+"email": "jurgenbaumler70@ahlnetz.example",
+"phone": "05554198050",
+"street": "Seestraße 4",
+"city": "Ahlsee",
+"postcode": "27786",
+"since": "2024-07-05",
+"owesCents": 9124,
+"mayEmail": true,
+"extra": {
+"Fahrrad": "Rennrad"
+}
+},
+"waits": null
+},
+{
+"line": 55,
+"rec": {
+"name": "Heike Claußen",
+"email": "heike_claussen39@seepost.example",
+"phone": null,
+"street": "Fährgasse 10",
+"city": "Süderbrück",
+"postcode": "22933",
+"since": "2010-10-03",
+"owesCents": 0,
+"mayEmail": true,
+"extra": {
+"Fahrrad": null
+}
+},
+"waits": null
+},
+{
+"line": 56,
+"rec": {
+"name": "Hannelore Lorenzen",
+"email": "hannelore_lorenzen57@ahlnetz.example",
+"phone": "05556239203",
+"street": "Wiesengrund 8",
+"city": "Nieder-Ahl",
+"postcode": "23706",
+"since": "2020-10-03",
+"owesCents": -7669,
+"mayEmail": true,
+"extra": {
+"Fahrrad": "Hollandrad"
+}
+},
+"waits": null
+},
+{
+"line": 57,
+"rec": {
+"name": "Frauke Brodersen",
+"email": "fraukebrodersen21@seepost.example",
+"phone": "05552517713",
+"street": "Hafenstraße 51",
+"city": "Süderbrück",
+"postcode": "22933",
+"since": "2019-04-16",
+"owesCents": 21059,
+"mayEmail": true,
+"extra": {
+"Fahrrad": null
+}
+},
+"waits": null
+},
+{
+"line": 58,
+"rec": {
+"name": "Günter Rössler",
+"email": "gunter_rossler@seepost.example",
+"phone": "05554523372",
+"street": "Hafenstraße 99",
+"city": "Nieder-Ahl",
+"postcode": "23706",
+"since": "2009-12-28",
+"owesCents": 0,
+"mayEmail": null,
+"extra": {
+"Fahrrad": "Rennrad"
+}
+},
+"waits": null
+},
+{
+"line": 59,
+"rec": {
+"name": "Jürgen Rössler",
+"email": "jurgen.rossler58@seepost.example",
+"phone": null,
+"street": "Seestraße 43",
+"city": "Kleinmöhr",
+"postcode": "24910",
+"since": "2017-11-25",
+"owesCents": 298334,
+"mayEmail": false,
+"extra": {
+"Fahrrad": "Rennrad"
+}
+},
+"waits": null
+},
+{
+"line": 60,
+"rec": {
+"name": "Grete Feddersen",
+"email": "grete_feddersen@seepost.example",
+"phone": "05555143133",
+"street": "Mühlenstraße 36b",
+"city": "Süderbrück",
+"postcode": "22933",
+"since": "2024-03-21",
+"owesCents": 0,
+"mayEmail": false,
+"extra": {
+"Fahrrad": "Hollandrad"
+}
+},
+"waits": null
+},
+{
+"line": 61,
+"rec": {
+"name": "Grete Grunwald",
+"email": "grete.grunwald@ahlnetz.example",
+"phone": "05557465166",
+"street": "Fährgasse 8",
+"city": "Ahlsee",
+"postcode": "27786",
+"since": "2022-03-03",
+"owesCents": 9124,
+"mayEmail": false,
+"extra": {
+"Fahrrad": "Lastenrad"
+}
+},
+"waits": null
+},
+{
+"line": 62,
+"rec": {
+"name": "Hannelore Brodersen",
+"email": null,
+"phone": "05551554564",
+"street": "Deichweg 148",
+"city": "Ahlsee",
+"postcode": "27786",
+"since": "2019-05-19",
+"owesCents": 20020,
+"mayEmail": null,
+"extra": {
+"Fahrrad": "Rennrad"
+}
+},
+"waits": null
+},
+{
+"line": 63,
+"rec": {
+"name": "Hauke Nissen",
+"email": "hauke.nissen@ahlnetz.example",
+"phone": "05552370100",
+"street": "Lindenallee 155",
+"city": "Ahlsee",
+"postcode": "27786",
+"since": "2017-11-25",
+"owesCents": 0,
+"mayEmail": true,
+"extra": {
+"Fahrrad": "Lastenrad"
+}
+},
+"waits": null
+},
+{
+"line": 64,
+"rec": {
+"name": "Hannelore Rössler",
+"email": "hannelore_rossler@seepost.example",
+"phone": "05551866828",
+"street": "Lindenallee 69",
+"city": "Süderbrück",
+"postcode": "22933",
+"since": "2020-06-28",
+"owesCents": 0,
+"mayEmail": true,
+"extra": {
+"Fahrrad": "Lastenrad"
+}
+},
+"waits": null
+},
+{
+"line": 65,
+"rec": {
+"name": "Anne Bäumler",
+"email": "annebaumler@ahlnetz.example",
+"phone": "05555137013",
+"street": "Wiesengrund 117b",
+"city": "Süderbrück",
+"postcode": "22933",
+"since": null,
+"owesCents": 16009,
+"mayEmail": true,
+"extra": {
+"Fahrrad": null
+}
+},
+"waits": null
+},
+{
+"line": 66,
+"rec": {
+"name": "Heike Tönnies",
+"email": "heike.tonnies@seepost.example",
+"phone": null,
+"street": "Fährgasse 39",
+"city": "Nieder-Ahl",
+"postcode": "23706",
+"since": "2020-02-02",
+"owesCents": 0,
+"mayEmail": true,
+"extra": {
+"Fahrrad": "Rennrad"
+}
+},
+"waits": null
+},
+{
+"line": 67,
+"rec": {
+"name": "Sören Petersen",
+"email": "sorenpetersen@seepost.example",
+"phone": "05558576266",
+"street": "Seestraße 10",
+"city": "Ahlsee",
+"postcode": "27786",
+"since": "2020-04-20",
+"owesCents": -402,
+"mayEmail": true,
+"extra": {
+"Fahrrad": "Rennrad"
+}
+},
+"waits": null
+},
+{
+"line": 68,
+"rec": {
+"name": "Grete Nissen",
+"email": "grete_nissen59@ahlnetz.example",
+"phone": "05553300323",
+"street": "Fährgasse 96",
+"city": "Nieder-Ahl",
+"postcode": "23706",
+"since": "2018-11-09",
+"owesCents": 20550,
+"mayEmail": true,
+"extra": {
+"Fahrrad": "Rennrad"
+}
+},
+"waits": null
+},
+{
+"line": 69,
+"rec": {
+"name": "Uwe Krüger",
+"email": "uwe.kruger@ahlnetz.example",
+"phone": "05559784490",
+"street": "Lindenallee 4",
+"city": "Ahlsee",
+"postcode": "27786",
+"since": "2010-04-29",
+"owesCents": 0,
+"mayEmail": false,
+"extra": {
+"Fahrrad": null
+}
+},
+"waits": null
+},
+{
+"line": 70,
+"rec": {
+"name": "Silke Thießen",
+"email": "silkethiessen8@ahlnetz.example",
+"phone": null,
+"street": "Deichweg 133",
+"city": "Süderbrück",
+"postcode": "22933",
+"since": null,
+"owesCents": 0,
+"mayEmail": true,
+"extra": {
+"Fahrrad": "Rennrad"
+}
+},
+"waits": null
+},
+{
+"line": 71,
+"rec": {
+"name": "Hauke Claußen",
+"email": "hauke_claussen@seepost.example",
+"phone": "05557547503",
+"street": "Schulstraße 95",
+"city": "Kleinmöhr",
+"postcode": "24910",
+"since": "2017-04-22",
+"owesCents": 0,
+"mayEmail": true,
+"extra": {
+"Fahrrad": "Hollandrad"
+}
+},
+"waits": null
+},
+{
+"line": 72,
+"rec": {
+"name": "Heike Feddersen",
+"email": "heike_feddersen66@seepost.example",
+"phone": "05559438559",
+"street": "Wiesengrund 141",
+"city": "Kleinmöhr",
+"postcode": "24910",
+"since": "2022-10-04",
+"owesCents": 0,
+"mayEmail": false,
+"extra": {
+"Fahrrad": "Rennrad"
+}
+},
+"waits": null
+},
+{
+"line": 73,
+"rec": {
+"name": "Antje Thießen",
+"email": "antjethiessen@seepost.example",
+"phone": "05556326369",
+"street": "Deichweg 61",
+"city": "Ahlsee",
+"postcode": "27786",
+"since": "2025-01-22",
+"owesCents": 12046,
+"mayEmail": true,
+"extra": {
+"Fahrrad": "Lastenrad"
+}
+},
+"waits": null
+},
+{
+"line": 74,
+"rec": {
+"name": "Ingo Hansen",
+"email": "ingohansen@ahlnetz.example",
+"phone": "05556281336",
+"street": "Deichweg 29",
+"city": "Ahlsee",
+"postcode": "27786",
+"since": "2017-08-25",
+"owesCents": 0,
+"mayEmail": false,
+"extra": {
+"Fahrrad": "Rennrad"
+}
+},
+"waits": null
+},
+{
+"line": 75,
+"rec": {
+"name": "Silke Claußen",
+"email": "silke.claussen61@ahlnetz.example",
+"phone": "05551898206",
+"street": "Schulstraße 7",
+"city": "Nieder-Ahl",
+"postcode": "23706",
+"since": "2010-06-09",
+"owesCents": 21742,
+"mayEmail": true,
+"extra": {
+"Fahrrad": "Rennrad"
+}
+},
+"waits": null
+},
+{
+"line": 76,
+"rec": {
+"name": "Grete Hansen",
+"email": "gretehansen62@ahlnetz.example",
+"phone": null,
+"street": "Mühlenstraße 2",
+"city": "Ahlsee",
+"postcode": "27786",
+"since": "2025-07-23",
+"owesCents": 12930,
+"mayEmail": true,
+"extra": {
+"Fahrrad": "Hollandrad"
+}
+},
+"waits": {
+"line": 76,
+"fields": [
+"email",
+"phone"
+],
+"fix": {
+"email": "gretehansen62@ahlnetz.example",
+"phone": "05552023430"
+},
+"n": 1
+}
+},
+{
+"line": 77,
+"rec": {
+"name": "Frauke Müller",
+"email": "frauke.muller1@ahlnetz.example",
+"phone": null,
+"street": "Schulstraße 143",
+"city": "Süderbrück",
+"postcode": "22933",
+"since": "2009-09-26",
+"owesCents": 0,
+"mayEmail": true,
+"extra": {
+"Fahrrad": "Hollandrad"
+}
+},
+"waits": null
+},
+{
+"line": 78,
+"rec": {
+"name": "Jörg Tönnies",
+"email": null,
+"phone": "05558388538",
+"street": "Fährgasse 145",
+"city": "Ahlsee",
+"postcode": "27786",
+"since": "2021-10-06",
+"owesCents": 0,
+"mayEmail": true,
+"extra": {
+"Fahrrad": "Rennrad"
+}
+},
+"waits": null
+},
+{
+"line": 79,
+"rec": {
+"name": "Hannelore Bäumler",
+"email": "hannelore_baumler@ahlnetz.example",
+"phone": "05554390678",
+"street": "Lindenallee 147a",
+"city": "Nieder-Ahl",
+"postcode": "23706",
+"since": "2019-07-08",
+"owesCents": 0,
+"mayEmail": true,
+"extra": {
+"Fahrrad": null
+}
+},
+"waits": null
+},
+{
+"line": 80,
+"rec": {
+"name": "Heike Thießen",
+"email": "heike.thiessen@ahlnetz.example",
+"phone": "05557214621",
+"street": "Wiesengrund 54",
+"city": "Kleinmöhr",
+"postcode": "24910",
+"since": "2010-11-05",
+"owesCents": 0,
+"mayEmail": true,
+"extra": {
+"Fahrrad": null
+}
+},
+"waits": null
+},
+{
+"line": 81,
+"rec": {
+"name": "Antje Jessen",
+"email": "antjejessen@seepost.example",
+"phone": "05553081646",
+"street": "Mühlenstraße 36",
+"city": "Ahlsee",
+"postcode": "27786",
+"since": "2010-03-16",
+"owesCents": 0,
+"mayEmail": true,
+"extra": {
+"Fahrrad": "Hollandrad"
+}
+},
+"waits": null
+},
+{
+"line": 82,
+"rec": {
+"name": "Sören Grunwald",
+"email": "soren_grunwald76@seepost.example",
+"phone": "05551769564",
+"street": "Mühlenstraße 77",
+"city": "Nieder-Ahl",
+"postcode": "23706",
+"since": "2015-04-23",
+"owesCents": 0,
+"mayEmail": true,
+"extra": {
+"Fahrrad": null
+}
+},
+"waits": null
+},
+{
+"line": 83,
+"rec": {
+"name": "Birte Bäumler",
+"email": "birte_baumler@ahlnetz.example",
+"phone": "05555231558",
+"street": "Seestraße 77",
+"city": "Ahlsee",
+"postcode": "27786",
+"since": "2018-03-10",
+"owesCents": 0,
+"mayEmail": true,
+"extra": {
+"Fahrrad": null
+}
+},
+"waits": null
+},
+{
+"line": 84,
+"rec": {
+"name": "Wiebke Bäumler",
+"email": "wiebkebaumler@ahlnetz.example",
+"phone": "05556024423",
+"street": "Deichweg 54",
+"city": "Ahlsee",
+"postcode": "27786",
+"since": "2013-06-07",
+"owesCents": 315479,
+"mayEmail": true,
+"extra": {
+"Fahrrad": "Lastenrad"
+}
+},
+"waits": null
+},
+{
+"line": 85,
+"rec": {
+"name": "Anne Nissen",
+"email": "anne.nissen96@ahlnetz.example",
+"phone": "05557268032",
+"street": "Fährgasse 143",
+"city": "Ahlsee",
+"postcode": "27786",
+"since": "2014-10-04",
+"owesCents": -3002,
+"mayEmail": true,
+"extra": {
+"Fahrrad": "Lastenrad"
+}
+},
+"waits": null
+},
+{
+"line": 86,
+"rec": {
+"name": "Antje Feddersen",
+"email": null,
+"phone": "05558182482",
+"street": "Mühlenstraße 4",
+"city": "Süderbrück",
+"postcode": "22933",
+"since": "2009-05-04",
+"owesCents": 815,
+"mayEmail": false,
+"extra": {
+"Fahrrad": "Rennrad"
+}
+},
+"waits": null
+},
+{
+"line": 87,
+"rec": {
+"name": "Anne Tönnies",
+"email": "annetonnies@seepost.example",
+"phone": "05553682848",
+"street": "Schulstraße 24",
+"city": "Süderbrück",
+"postcode": "22933",
+"since": "2019-07-06",
+"owesCents": 0,
+"mayEmail": true,
+"extra": {
+"Fahrrad": "Hollandrad"
+}
+},
+"waits": null
+},
+{
+"line": 88,
+"rec": {
+"name": "Silke Wörner",
+"email": "silke.worner@ahlnetz.example",
+"phone": "05554185056",
+"street": "Wiesengrund 102a",
+"city": "Süderbrück",
+"postcode": "22933",
+"since": "2016-10-13",
+"owesCents": -8103,
+"mayEmail": true,
+"extra": {
+"Fahrrad": "Hollandrad"
+}
+},
+"waits": null
+},
+{
+"line": 89,
+"rec": {
+"name": "Birte Kühl",
+"email": "birte.kuhl48@seepost.example",
+"phone": "05559770187",
+"street": "Mühlenstraße 42",
+"city": "Ahlsee",
+"postcode": "27786",
+"since": null,
+"owesCents": 0,
+"mayEmail": true,
+"extra": {
+"Fahrrad": "Rennrad"
+}
+},
+"waits": null
+},
+{
+"line": 90,
+"rec": {
+"name": "Jörg Höft",
+"email": "jorg.hoft@ahlnetz.example",
+"phone": "05555723291",
+"street": "Mühlenstraße 74",
+"city": "Nieder-Ahl",
+"postcode": "23706",
+"since": "2025-01-27",
+"owesCents": 9641,
+"mayEmail": true,
+"extra": {
+"Fahrrad": "Lastenrad"
+}
+},
+"waits": null
+},
+{
+"line": 91,
+"rec": {
+"name": "Käthe Brodersen",
+"email": "kathebrodersen@ahlnetz.example",
+"phone": "05554719941",
+"street": "Fährgasse 76",
+"city": "Nieder-Ahl",
+"postcode": "23706",
+"since": "2015-06-06",
+"owesCents": 0,
+"mayEmail": null,
+"extra": {
+"Fahrrad": "Lastenrad"
+}
+},
+"waits": null
+}
+],
+"columns": [
+[
+"Name",
+[
+"name"
+]
+],
+[
+"Anschrift",
+[
+"street",
+"postcode",
+"city"
+]
+],
+[
+"Rufnummer",
+[
+"phone"
+]
+],
+[
+"Mailadresse",
+[
+"email"
+]
+],
+[
+"Kunde seit",
+[
+"since"
+]
+],
+[
+"Saldo",
+[
+"owesCents"
+]
+],
+[
+"Werbung erlaubt",
+[
+"mayEmail"
+]
+],
+[
+"Fahrrad",
+[
+"x"
+]
+]
+],
+"headless": false,
+"id": "f04",
+"customers": [
+{
+"name": "Björn Möller",
+"email": null,
+"phone": "05556618704",
+"street": "Lindenallee 57",
+"city": "Nieder-Ahl",
+"postcode": "23706",
+"since": "2025-08-17",
+"owesCents": 19200,
+"mayEmail": false,
+"extra": {
+"Fahrrad": "Rennrad"
+}
+},
+{
+"name": "Hauke Möller",
+"email": "hauke_moller99@seepost.example",
+"phone": "05552018320",
+"street": "Mühlenstraße 36",
+"city": "Ahlsee",
+"postcode": "27786",
+"since": "2013-05-16",
+"owesCents": 8551,
+"mayEmail": false,
+"extra": {
+"Fahrrad": "Hollandrad"
+}
+},
+{
+"name": "Elke Tönnies",
+"email": "elke_tonnies@seepost.example",
+"phone": null,
+"street": "Hafenstraße 115",
+"city": "Nieder-Ahl",
+"postcode": "23706",
+"since": "2010-12-15",
+"owesCents": 116795,
+"mayEmail": false,
+"extra": {
+"Fahrrad": null
+}
+},
+{
+"name": "Grete Thießen",
+"email": "grete.thiessen52@seepost.example",
+"phone": "05559992177",
+"street": "Hafenstraße 13",
+"city": "Ahlsee",
+"postcode": "27786",
+"since": "2009-04-29",
+"owesCents": 207728,
+"mayEmail": true,
+"extra": {
+"Fahrrad": "Lastenrad"
+}
+},
+{
+"name": "Hannelore Hansen",
+"email": "hannelore.hansen@ahlnetz.example",
+"phone": "05553815192",
+"street": "Mühlenstraße 2",
+"city": "Nieder-Ahl",
+"postcode": "23706",
+"since": "2011-05-17",
+"owesCents": 0,
+"mayEmail": false,
+"extra": {
+"Fahrrad": "Hollandrad"
+}
+},
+{
+"name": "Sören Großmann",
+"email": "sorengrossmann5@ahlnetz.example",
+"phone": "05558954277",
+"street": "Schulstraße 156",
+"city": "Ahlsee",
+"postcode": "27786",
+"since": "2019-04-24",
+"owesCents": -5060,
+"mayEmail": true,
+"extra": {
+"Fahrrad": null
+}
+},
+{
+"name": "Wiebke Müller",
+"email": "wiebke.muller30@ahlnetz.example",
+"phone": "05556517061",
+"street": "Seestraße 109",
+"city": "Ahlsee",
+"postcode": "27786",
+"since": "2019-03-08",
+"owesCents": -808,
+"mayEmail": null,
+"extra": {
+"Fahrrad": null
+}
+},
+{
+"name": "Hauke Bäumler",
+"email": "hauke.baumler1@seepost.example",
+"phone": "05556789021",
+"street": "Hafenstraße 93a",
+"city": "Süderbrück",
+"postcode": "22933",
+"since": "2023-03-23",
+"owesCents": -4876,
+"mayEmail": false,
+"extra": {
+"Fahrrad": null
+}
+},
+{
+"name": "Heike Krüger",
+"email": "heikekruger@ahlnetz.example",
+"phone": "05552339539",
+"street": "Seestraße 148",
+"city": "Nieder-Ahl",
+"postcode": "23706",
+"since": "2013-05-14",
+"owesCents": 14074,
+"mayEmail": true,
+"extra": {
+"Fahrrad": null
+}
+},
+{
+"name": "Jörg Müller",
+"email": "jorgmuller@seepost.example",
+"phone": "05551647070",
+"street": "Seestraße 87",
+"city": "Nieder-Ahl",
+"postcode": "23706",
+"since": "2017-11-03",
+"owesCents": 0,
+"mayEmail": true,
+"extra": {
+"Fahrrad": null
+}
+},
+{
+"name": "Ingo Krüger",
+"email": "ingo.kruger44@seepost.example",
+"phone": "05555817791",
+"street": "Schulstraße 59",
+"city": "Nieder-Ahl",
+"postcode": "23706",
+"since": "2023-03-27",
+"owesCents": 0,
+"mayEmail": false,
+"extra": {
+"Fahrrad": "Rennrad"
+}
+},
+{
+"name": "Lüder Rössler",
+"email": "luder.rossler@seepost.example",
+"phone": "05559214661",
+"street": "Schulstraße 156",
+"city": "Süderbrück",
+"postcode": "22933",
+"since": null,
+"owesCents": 7015,
+"mayEmail": null,
+"extra": {
+"Fahrrad": "Rennrad"
+}
+},
+{
+"name": "Grete Petersen",
+"email": null,
+"phone": "05557277584",
+"street": "Seestraße 70b",
+"city": "Ahlsee",
+"postcode": "27786",
+"since": "2010-08-17",
+"owesCents": 112667,
+"mayEmail": false,
+"extra": {
+"Fahrrad": "Lastenrad"
+}
+},
+{
+"name": "Heike Jessen",
+"email": null,
+"phone": "05555982793",
+"street": "Wiesengrund 40",
+"city": "Ahlsee",
+"postcode": "27786",
+"since": "2012-08-18",
+"owesCents": 0,
+"mayEmail": false,
+"extra": {
+"Fahrrad": null
+}
+},
+{
+"name": "Sören Tönnies",
+"email": "soren.tonnies@ahlnetz.example",
+"phone": "05551587299",
+"street": "Deichweg 125",
+"city": "Ahlsee",
+"postcode": "27786",
+"since": "2025-01-25",
+"owesCents": 0,
+"mayEmail": null,
+"extra": {
+"Fahrrad": "Rennrad"
+}
+},
+{
+"name": "Björn Bäumler",
+"email": "bjorn_baumler@seepost.example",
+"phone": "05557832443",
+"street": "Hafenstraße 71b",
+"city": "Süderbrück",
+"postcode": "22933",
+"since": "2021-11-29",
+"owesCents": 0,
+"mayEmail": false,
+"extra": {
+"Fahrrad": "Lastenrad"
+}
+},
+{
+"name": "Sören Bäumler",
+"email": "soren.baumler@ahlnetz.example",
+"phone": null,
+"street": "Deichweg 75",
+"city": "Kleinmöhr",
+"postcode": "24910",
+"since": null,
+"owesCents": 10473,
+"mayEmail": false,
+"extra": {
+"Fahrrad": "Rennrad"
+}
+},
+{
+"name": "Frauke Schröder",
+"email": "frauke_schroder83@seepost.example",
+"phone": null,
+"street": "Schulstraße 85",
+"city": "Ahlsee",
+"postcode": "27786",
+"since": "2009-12-31",
+"owesCents": 2549,
+"mayEmail": false,
+"extra": {
+"Fahrrad": "Rennrad"
+}
+},
+{
+"name": "Mareike Voß",
+"email": "mareike_voss@ahlnetz.example",
+"phone": "05557186357",
+"street": "Fährgasse 155",
+"city": "Nieder-Ahl",
+"postcode": "23706",
+"since": "2017-06-24",
+"owesCents": 3524,
+"mayEmail": false,
+"extra": {
+"Fahrrad": "Rennrad"
+}
+},
+{
+"name": "Silke Grunwald",
+"email": "silke_grunwald@ahlnetz.example",
+"phone": "05554583948",
+"street": "Seestraße 70",
+"city": "Süderbrück",
+"postcode": "22933",
+"since": "2011-07-24",
+"owesCents": 8725,
+"mayEmail": null,
+"extra": {
+"Fahrrad": "Hollandrad"
+}
+},
+{
+"name": "Hauke Petersen",
+"email": "hauke_petersen@ahlnetz.example",
+"phone": "05558356951",
+"street": "Hafenstraße 141",
+"city": "Süderbrück",
+"postcode": "22933",
+"since": "2017-08-07",
+"owesCents": 0,
+"mayEmail": false,
+"extra": {
+"Fahrrad": "Lastenrad"
+}
+},
+{
+"name": "Frauke Voß",
+"email": "frauke.voss92@ahlnetz.example",
+"phone": "05555036984",
+"street": "Hafenstraße 78",
+"city": "Nieder-Ahl",
+"postcode": "23706",
+"since": "2009-02-05",
+"owesCents": 19799,
+"mayEmail": false,
+"extra": {
+"Fahrrad": "Hollandrad"
+}
+},
+{
+"name": "Günter Nissen",
+"email": "gunter_nissen@seepost.example",
+"phone": "05553287800",
+"street": "Mühlenstraße 107",
+"city": "Süderbrück",
+"postcode": "22933",
+"since": "2023-09-13",
+"owesCents": 20386,
+"mayEmail": true,
+"extra": {
+"Fahrrad": "Lastenrad"
+}
+},
+{
+"name": "Heike Großmann",
+"email": "heike_grossmann78@ahlnetz.example",
+"phone": "05553264943",
+"street": "Wiesengrund 16",
+"city": "Kleinmöhr",
+"postcode": "24910",
+"since": "2012-09-16",
+"owesCents": -7630,
+"mayEmail": true,
+"extra": {
+"Fahrrad": null
+}
+},
+{
+"name": "Lüder Feddersen",
+"email": "luder.feddersen@seepost.example",
+"phone": null,
+"street": "Fährgasse 40",
+"city": "Ahlsee",
+"postcode": "27786",
+"since": null,
+"owesCents": 122386,
+"mayEmail": true,
+"extra": {
+"Fahrrad": "Lastenrad"
+}
+},
+{
+"name": "Torben Müller",
+"email": "torben_muller53@ahlnetz.example",
+"phone": null,
+"street": "Fährgasse 120",
+"city": "Nieder-Ahl",
+"postcode": "23706",
+"since": "2021-09-25",
+"owesCents": 289198,
+"mayEmail": true,
+"extra": {
+"Fahrrad": "Rennrad"
+}
+},
+{
+"name": "Günter Tönnies",
+"email": "gunter_tonnies73@ahlnetz.example",
+"phone": "05552218089",
+"street": "Deichweg 151",
+"city": "Süderbrück",
+"postcode": "22933",
+"since": "2024-03-14",
+"owesCents": 0,
+"mayEmail": false,
+"extra": {
+"Fahrrad": "Lastenrad"
+}
+},
+{
+"name": "Käthe Nissen",
+"email": "kathe_nissen@ahlnetz.example",
+"phone": "05557879576",
+"street": "Seestraße 74",
+"city": "Süderbrück",
+"postcode": "22933",
+"since": "2010-04-15",
+"owesCents": 0,
+"mayEmail": true,
+"extra": {
+"Fahrrad": "Lastenrad"
+}
+},
+{
+"name": "Torben Kühl",
+"email": "torbenkuhl53@seepost.example",
+"phone": "05555349932",
+"street": "Deichweg 65",
+"city": "Nieder-Ahl",
+"postcode": "23706",
+"since": null,
+"owesCents": 128736,
+"mayEmail": false,
+"extra": {
+"Fahrrad": "Hollandrad"
+}
+},
+{
+"name": "Uwe Bäumler",
+"email": "uwebaumler43@ahlnetz.example",
+"phone": "05558559338",
+"street": "Deichweg 105",
+"city": "Nieder-Ahl",
+"postcode": "23706",
+"since": "2009-06-14",
+"owesCents": 0,
+"mayEmail": false,
+"extra": {
+"Fahrrad": "Rennrad"
+}
+},
+{
+"name": "Hannelore Müller",
+"email": "hannelore.muller@ahlnetz.example",
+"phone": "05558599815",
+"street": "Seestraße 102",
+"city": "Süderbrück",
+"postcode": "22933",
+"since": "2022-01-20",
+"owesCents": 0,
+"mayEmail": false,
+"extra": {
+"Fahrrad": "Lastenrad"
+}
+},
+{
+"name": "Silke Großmann",
+"email": "silkegrossmann56@ahlnetz.example",
+"phone": "05557653747",
+"street": "Lindenallee 33",
+"city": "Süderbrück",
+"postcode": "22933",
+"since": "2019-03-24",
+"owesCents": -2239,
+"mayEmail": true,
+"extra": {
+"Fahrrad": "Hollandrad"
+}
+},
+{
+"name": "Torben Wörner",
+"email": "torben_worner45@seepost.example",
+"phone": "05555608769",
+"street": "Deichweg 4",
+"city": "Ahlsee",
+"postcode": "27786",
+"since": "2017-05-06",
+"owesCents": 0,
+"mayEmail": null,
+"extra": {
+"Fahrrad": "Rennrad"
+}
+},
+{
+"name": "Wiebke Nissen",
+"email": "wiebke.nissen@ahlnetz.example",
+"phone": null,
+"street": "Deichweg 131",
+"city": "Kleinmöhr",
+"postcode": "24910",
+"since": "2017-09-17",
+"owesCents": 4130,
+"mayEmail": true,
+"extra": {
+"Fahrrad": "Hollandrad"
+}
+},
+{
+"name": "Antje Höft",
+"email": "antje.hoft17@seepost.example",
+"phone": "05556632372",
+"street": "Seestraße 113",
+"city": "Nieder-Ahl",
+"postcode": "23706",
+"since": "2022-10-12",
+"owesCents": 286665,
+"mayEmail": false,
+"extra": {
+"Fahrrad": "Rennrad"
+}
+},
+{
+"name": "Silke Tönnies",
+"email": "silketonnies86@seepost.example",
+"phone": "05555568526",
+"street": "Hafenstraße 118",
+"city": "Kleinmöhr",
+"postcode": "24910",
+"since": "2020-09-11",
+"owesCents": 0,
+"mayEmail": false,
+"extra": {
+"Fahrrad": "Lastenrad"
+}
+},
+{
+"name": "Mareike Kühl",
+"email": "mareike.kuhl53@seepost.example",
+"phone": "05559742791",
+"street": "Mühlenstraße 20",
+"city": "Nieder-Ahl",
+"postcode": "23706",
+"since": "2011-07-28",
+"owesCents": -3749,
+"mayEmail": true,
+"extra": {
+"Fahrrad": "Lastenrad"
+}
+},
+{
+"name": "Anne Thießen",
+"email": "anne.thiessen@ahlnetz.example",
+"phone": "05551720506",
+"street": "Lindenallee 65",
+"city": "Ahlsee",
+"postcode": "27786",
+"since": "2020-12-27",
+"owesCents": 14533,
+"mayEmail": true,
+"extra": {
+"Fahrrad": null
+}
+},
+{
+"name": "Grete Krüger",
+"email": "gretekruger46@ahlnetz.example",
+"phone": "05553738848",
+"street": "Schulstraße 57",
+"city": "Ahlsee",
+"postcode": "27786",
+"since": "2010-03-03",
+"owesCents": 0,
+"mayEmail": true,
+"extra": {
+"Fahrrad": "Lastenrad"
+}
+},
+{
+"name": "Antje Müller",
+"email": "antje.muller@seepost.example",
+"phone": "05551341965",
+"street": "Wiesengrund 51",
+"city": "Nieder-Ahl",
+"postcode": "23706",
+"since": "2011-05-08",
+"owesCents": 17610,
+"mayEmail": true,
+"extra": {
+"Fahrrad": "Rennrad"
+}
+},
+{
+"name": "Käthe Thießen",
+"email": "kathe_thiessen@seepost.example",
+"phone": "05559726513",
+"street": "Deichweg 17",
+"city": "Ahlsee",
+"postcode": "27786",
+"since": "2012-10-28",
+"owesCents": 22580,
+"mayEmail": false,
+"extra": {
+"Fahrrad": "Rennrad"
+}
+},
+{
+"name": "Silke Höft",
+"email": "silkehoft@ahlnetz.example",
+"phone": "05555476101",
+"street": "Hafenstraße 75",
+"city": "Süderbrück",
+"postcode": "22933",
+"since": "2013-12-20",
+"owesCents": 0,
+"mayEmail": null,
+"extra": {
+"Fahrrad": "Lastenrad"
+}
+},
+{
+"name": "Wiebke Petersen",
+"email": "wiebke.petersen81@seepost.example",
+"phone": "05555167356",
+"street": "Wiesengrund 10",
+"city": "Kleinmöhr",
+"postcode": "24910",
+"since": "2010-03-16",
+"owesCents": 16419,
+"mayEmail": true,
+"extra": {
+"Fahrrad": null
+}
+},
+{
+"name": "Uwe Thießen",
+"email": "uwe_thiessen@ahlnetz.example",
+"phone": "05551129009",
+"street": "Wiesengrund 4",
+"city": "Ahlsee",
+"postcode": "27786",
+"since": "2014-11-14",
+"owesCents": 0,
+"mayEmail": false,
+"extra": {
+"Fahrrad": null
+}
+},
+{
+"name": "Elke Brodersen",
+"email": "elke.brodersen@seepost.example",
+"phone": "05556689159",
+"street": "Lindenallee 22",
+"city": "Süderbrück",
+"postcode": "22933",
+"since": "2025-07-26",
+"owesCents": 0,
+"mayEmail": true,
+"extra": {
+"Fahrrad": null
+}
+},
+{
+"name": "Jörg Petersen",
+"email": "jorg.petersen@seepost.example",
+"phone": "05556898252",
+"street": "Seestraße 45",
+"city": "Kleinmöhr",
+"postcode": "24910",
+"since": "2016-01-06",
+"owesCents": -5566,
+"mayEmail": null,
+"extra": {
+"Fahrrad": "Rennrad"
+}
+},
+{
+"name": "Jörg Grunwald",
+"email": "jorg.grunwald@ahlnetz.example",
+"phone": "05559979971",
+"street": "Fährgasse 111",
+"city": "Kleinmöhr",
+"postcode": "24910",
+"since": "2013-01-19",
+"owesCents": 0,
+"mayEmail": false,
+"extra": {
+"Fahrrad": "Hollandrad"
+}
+},
+{
+"name": "Anne Kühl",
+"email": "anne_kuhl@seepost.example",
+"phone": "05551401213",
+"street": "Mühlenstraße 152",
+"city": "Ahlsee",
+"postcode": "27786",
+"since": "2022-01-04",
+"owesCents": 20945,
+"mayEmail": true,
+"extra": {
+"Fahrrad": null
+}
+},
+{
+"name": "Käthe Tönnies",
+"email": "kathe.tonnies75@seepost.example",
+"phone": null,
+"street": "Schulstraße 60",
+"city": "Ahlsee",
+"postcode": "27786",
+"since": null,
+"owesCents": 0,
+"mayEmail": null,
+"extra": {
+"Fahrrad": null
+}
+},
+{
+"name": "Sören Höft",
+"email": "soren_hoft6@ahlnetz.example",
+"phone": null,
+"street": "Seestraße 136",
+"city": "Nieder-Ahl",
+"postcode": "23706",
+"since": "2009-09-27",
+"owesCents": 2375,
+"mayEmail": false,
+"extra": {
+"Fahrrad": null
+}
+},
+{
+"name": "Jürgen Bäumler",
+"email": "jurgenbaumler70@ahlnetz.example",
+"phone": "05554198050",
+"street": "Seestraße 4",
+"city": "Ahlsee",
+"postcode": "27786",
+"since": "2024-07-05",
+"owesCents": 9124,
+"mayEmail": true,
+"extra": {
+"Fahrrad": "Rennrad"
+}
+},
+{
+"name": "Heike Claußen",
+"email": "heike_claussen39@seepost.example",
+"phone": null,
+"street": "Fährgasse 10",
+"city": "Süderbrück",
+"postcode": "22933",
+"since": "2010-10-03",
+"owesCents": 0,
+"mayEmail": true,
+"extra": {
+"Fahrrad": null
+}
+},
+{
+"name": "Hannelore Lorenzen",
+"email": "hannelore_lorenzen57@ahlnetz.example",
+"phone": "05556239203",
+"street": "Wiesengrund 8",
+"city": "Nieder-Ahl",
+"postcode": "23706",
+"since": "2020-10-03",
+"owesCents": -7669,
+"mayEmail": true,
+"extra": {
+"Fahrrad": "Hollandrad"
+}
+},
+{
+"name": "Frauke Brodersen",
+"email": "fraukebrodersen21@seepost.example",
+"phone": "05552517713",
+"street": "Hafenstraße 51",
+"city": "Süderbrück",
+"postcode": "22933",
+"since": "2019-04-16",
+"owesCents": 21059,
+"mayEmail": true,
+"extra": {
+"Fahrrad": null
+}
+},
+{
+"name": "Günter Rössler",
+"email": "gunter_rossler@seepost.example",
+"phone": "05554523372",
+"street": "Hafenstraße 99",
+"city": "Nieder-Ahl",
+"postcode": "23706",
+"since": "2009-12-28",
+"owesCents": 0,
+"mayEmail": null,
+"extra": {
+"Fahrrad": "Rennrad"
+}
+},
+{
+"name": "Jürgen Rössler",
+"email": "jurgen.rossler58@seepost.example",
+"phone": null,
+"street": "Seestraße 43",
+"city": "Kleinmöhr",
+"postcode": "24910",
+"since": "2017-11-25",
+"owesCents": 298334,
+"mayEmail": false,
+"extra": {
+"Fahrrad": "Rennrad"
+}
+},
+{
+"name": "Grete Feddersen",
+"email": "grete_feddersen@seepost.example",
+"phone": "05555143133",
+"street": "Mühlenstraße 36b",
+"city": "Süderbrück",
+"postcode": "22933",
+"since": "2024-03-21",
+"owesCents": 0,
+"mayEmail": false,
+"extra": {
+"Fahrrad": "Hollandrad"
+}
+},
+{
+"name": "Grete Grunwald",
+"email": "grete.grunwald@ahlnetz.example",
+"phone": "05557465166",
+"street": "Fährgasse 8",
+"city": "Ahlsee",
+"postcode": "27786",
+"since": "2022-03-03",
+"owesCents": 9124,
+"mayEmail": false,
+"extra": {
+"Fahrrad": "Lastenrad"
+}
+},
+{
+"name": "Hannelore Brodersen",
+"email": null,
+"phone": "05551554564",
+"street": "Deichweg 148",
+"city": "Ahlsee",
+"postcode": "27786",
+"since": "2019-05-19",
+"owesCents": 20020,
+"mayEmail": null,
+"extra": {
+"Fahrrad": "Rennrad"
+}
+},
+{
+"name": "Hauke Nissen",
+"email": "hauke.nissen@ahlnetz.example",
+"phone": "05552370100",
+"street": "Lindenallee 155",
+"city": "Ahlsee",
+"postcode": "27786",
+"since": "2017-11-25",
+"owesCents": 0,
+"mayEmail": true,
+"extra": {
+"Fahrrad": "Lastenrad"
+}
+},
+{
+"name": "Hannelore Rössler",
+"email": "hannelore_rossler@seepost.example",
+"phone": "05551866828",
+"street": "Lindenallee 69",
+"city": "Süderbrück",
+"postcode": "22933",
+"since": "2020-06-28",
+"owesCents": 0,
+"mayEmail": true,
+"extra": {
+"Fahrrad": "Lastenrad"
+}
+},
+{
+"name": "Anne Bäumler",
+"email": "annebaumler@ahlnetz.example",
+"phone": "05555137013",
+"street": "Wiesengrund 117b",
+"city": "Süderbrück",
+"postcode": "22933",
+"since": null,
+"owesCents": 16009,
+"mayEmail": true,
+"extra": {
+"Fahrrad": null
+}
+},
+{
+"name": "Heike Tönnies",
+"email": "heike.tonnies@seepost.example",
+"phone": null,
+"street": "Fährgasse 39",
+"city": "Nieder-Ahl",
+"postcode": "23706",
+"since": "2020-02-02",
+"owesCents": 0,
+"mayEmail": true,
+"extra": {
+"Fahrrad": "Rennrad"
+}
+},
+{
+"name": "Sören Petersen",
+"email": "sorenpetersen@seepost.example",
+"phone": "05558576266",
+"street": "Seestraße 10",
+"city": "Ahlsee",
+"postcode": "27786",
+"since": "2020-04-20",
+"owesCents": -402,
+"mayEmail": true,
+"extra": {
+"Fahrrad": "Rennrad"
+}
+},
+{
+"name": "Grete Nissen",
+"email": "grete_nissen59@ahlnetz.example",
+"phone": "05553300323",
+"street": "Fährgasse 96",
+"city": "Nieder-Ahl",
+"postcode": "23706",
+"since": "2018-11-09",
+"owesCents": 20550,
+"mayEmail": true,
+"extra": {
+"Fahrrad": "Rennrad"
+}
+},
+{
+"name": "Uwe Krüger",
+"email": "uwe.kruger@ahlnetz.example",
+"phone": "05559784490",
+"street": "Lindenallee 4",
+"city": "Ahlsee",
+"postcode": "27786",
+"since": "2010-04-29",
+"owesCents": 0,
+"mayEmail": false,
+"extra": {
+"Fahrrad": null
+}
+},
+{
+"name": "Silke Thießen",
+"email": "silkethiessen8@ahlnetz.example",
+"phone": null,
+"street": "Deichweg 133",
+"city": "Süderbrück",
+"postcode": "22933",
+"since": null,
+"owesCents": 0,
+"mayEmail": true,
+"extra": {
+"Fahrrad": "Rennrad"
+}
+},
+{
+"name": "Hauke Claußen",
+"email": "hauke_claussen@seepost.example",
+"phone": "05557547503",
+"street": "Schulstraße 95",
+"city": "Kleinmöhr",
+"postcode": "24910",
+"since": "2017-04-22",
+"owesCents": 0,
+"mayEmail": true,
+"extra": {
+"Fahrrad": "Hollandrad"
+}
+},
+{
+"name": "Heike Feddersen",
+"email": "heike_feddersen66@seepost.example",
+"phone": "05559438559",
+"street": "Wiesengrund 141",
+"city": "Kleinmöhr",
+"postcode": "24910",
+"since": "2022-10-04",
+"owesCents": 0,
+"mayEmail": false,
+"extra": {
+"Fahrrad": "Rennrad"
+}
+},
+{
+"name": "Antje Thießen",
+"email": "antjethiessen@seepost.example",
+"phone": "05556326369",
+"street": "Deichweg 61",
+"city": "Ahlsee",
+"postcode": "27786",
+"since": "2025-01-22",
+"owesCents": 12046,
+"mayEmail": true,
+"extra": {
+"Fahrrad": "Lastenrad"
+}
+},
+{
+"name": "Ingo Hansen",
+"email": "ingohansen@ahlnetz.example",
+"phone": "05556281336",
+"street": "Deichweg 29",
+"city": "Ahlsee",
+"postcode": "27786",
+"since": "2017-08-25",
+"owesCents": 0,
+"mayEmail": false,
+"extra": {
+"Fahrrad": "Rennrad"
+}
+},
+{
+"name": "Silke Claußen",
+"email": "silke.claussen61@ahlnetz.example",
+"phone": "05551898206",
+"street": "Schulstraße 7",
+"city": "Nieder-Ahl",
+"postcode": "23706",
+"since": "2010-06-09",
+"owesCents": 21742,
+"mayEmail": true,
+"extra": {
+"Fahrrad": "Rennrad"
+}
+},
+{
+"name": "Frauke Müller",
+"email": "frauke.muller1@ahlnetz.example",
+"phone": null,
+"street": "Schulstraße 143",
+"city": "Süderbrück",
+"postcode": "22933",
+"since": "2009-09-26",
+"owesCents": 0,
+"mayEmail": true,
+"extra": {
+"Fahrrad": "Hollandrad"
+}
+},
+{
+"name": "Jörg Tönnies",
+"email": null,
+"phone": "05558388538",
+"street": "Fährgasse 145",
+"city": "Ahlsee",
+"postcode": "27786",
+"since": "2021-10-06",
+"owesCents": 0,
+"mayEmail": true,
+"extra": {
+"Fahrrad": "Rennrad"
+}
+},
+{
+"name": "Hannelore Bäumler",
+"email": "hannelore_baumler@ahlnetz.example",
+"phone": "05554390678",
+"street": "Lindenallee 147a",
+"city": "Nieder-Ahl",
+"postcode": "23706",
+"since": "2019-07-08",
+"owesCents": 0,
+"mayEmail": true,
+"extra": {
+"Fahrrad": null
+}
+},
+{
+"name": "Heike Thießen",
+"email": "heike.thiessen@ahlnetz.example",
+"phone": "05557214621",
+"street": "Wiesengrund 54",
+"city": "Kleinmöhr",
+"postcode": "24910",
+"since": "2010-11-05",
+"owesCents": 0,
+"mayEmail": true,
+"extra": {
+"Fahrrad": null
+}
+},
+{
+"name": "Antje Jessen",
+"email": "antjejessen@seepost.example",
+"phone": "05553081646",
+"street": "Mühlenstraße 36",
+"city": "Ahlsee",
+"postcode": "27786",
+"since": "2010-03-16",
+"owesCents": 0,
+"mayEmail": true,
+"extra": {
+"Fahrrad": "Hollandrad"
+}
+},
+{
+"name": "Sören Grunwald",
+"email": "soren_grunwald76@seepost.example",
+"phone": "05551769564",
+"street": "Mühlenstraße 77",
+"city": "Nieder-Ahl",
+"postcode": "23706",
+"since": "2015-04-23",
+"owesCents": 0,
+"mayEmail": true,
+"extra": {
+"Fahrrad": null
+}
+},
+{
+"name": "Birte Bäumler",
+"email": "birte_baumler@ahlnetz.example",
+"phone": "05555231558",
+"street": "Seestraße 77",
+"city": "Ahlsee",
+"postcode": "27786",
+"since": "2018-03-10",
+"owesCents": 0,
+"mayEmail": true,
+"extra": {
+"Fahrrad": null
+}
+},
+{
+"name": "Wiebke Bäumler",
+"email": "wiebkebaumler@ahlnetz.example",
+"phone": "05556024423",
+"street": "Deichweg 54",
+"city": "Ahlsee",
+"postcode": "27786",
+"since": "2013-06-07",
+"owesCents": 315479,
+"mayEmail": true,
+"extra": {
+"Fahrrad": "Lastenrad"
+}
+},
+{
+"name": "Anne Nissen",
+"email": "anne.nissen96@ahlnetz.example",
+"phone": "05557268032",
+"street": "Fährgasse 143",
+"city": "Ahlsee",
+"postcode": "27786",
+"since": "2014-10-04",
+"owesCents": -3002,
+"mayEmail": true,
+"extra": {
+"Fahrrad": "Lastenrad"
+}
+},
+{
+"name": "Antje Feddersen",
+"email": null,
+"phone": "05558182482",
+"street": "Mühlenstraße 4",
+"city": "Süderbrück",
+"postcode": "22933",
+"since": "2009-05-04",
+"owesCents": 815,
+"mayEmail": false,
+"extra": {
+"Fahrrad": "Rennrad"
+}
+},
+{
+"name": "Anne Tönnies",
+"email": "annetonnies@seepost.example",
+"phone": "05553682848",
+"street": "Schulstraße 24",
+"city": "Süderbrück",
+"postcode": "22933",
+"since": "2019-07-06",
+"owesCents": 0,
+"mayEmail": true,
+"extra": {
+"Fahrrad": "Hollandrad"
+}
+},
+{
+"name": "Silke Wörner",
+"email": "silke.worner@ahlnetz.example",
+"phone": "05554185056",
+"street": "Wiesengrund 102a",
+"city": "Süderbrück",
+"postcode": "22933",
+"since": "2016-10-13",
+"owesCents": -8103,
+"mayEmail": true,
+"extra": {
+"Fahrrad": "Hollandrad"
+}
+},
+{
+"name": "Birte Kühl",
+"email": "birte.kuhl48@seepost.example",
+"phone": "05559770187",
+"street": "Mühlenstraße 42",
+"city": "Ahlsee",
+"postcode": "27786",
+"since": null,
+"owesCents": 0,
+"mayEmail": true,
+"extra": {
+"Fahrrad": "Rennrad"
+}
+},
+{
+"name": "Jörg Höft",
+"email": "jorg.hoft@ahlnetz.example",
+"phone": "05555723291",
+"street": "Mühlenstraße 74",
+"city": "Nieder-Ahl",
+"postcode": "23706",
+"since": "2025-01-27",
+"owesCents": 9641,
+"mayEmail": true,
+"extra": {
+"Fahrrad": "Lastenrad"
+}
+},
+{
+"name": "Käthe Brodersen",
+"email": "kathebrodersen@ahlnetz.example",
+"phone": "05554719941",
+"street": "Fährgasse 76",
+"city": "Nieder-Ahl",
+"postcode": "23706",
+"since": "2015-06-06",
+"owesCents": 0,
+"mayEmail": null,
+"extra": {
+"Fahrrad": "Lastenrad"
+}
+}
+]
+}

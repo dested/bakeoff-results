@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600" role="img" aria-labelledby="t d">
+  <title id="t">Close view of the dried water stain</title>
+  <desc id="d">The kitchen ceiling seen from straight below. The dried stain has dark rings at its edges, the paint is flaking and a joint in the ceiling has opened.</desc>
+
+  <!-- ceiling fills the frame -->
+  <rect width="800" height="600" fill="#FBF8F0"/>
+
+  <!-- the top of the wall and the cupboards, along the bottom edge -->
+  <polygon points="0,528 800,556 800,600 0,600" fill="#E8DEC8"/>
+  <line x1="0" y1="528" x2="800" y2="556" stroke="#16382B" stroke-opacity="0.22" stroke-width="3"/>
+  <polygon points="470,575 800,586 800,600 470,600" fill="#16382B"/>
+
+  <!-- ceiling light, half out of the picture -->
+  <circle cx="58" cy="118" r="74" fill="#16382B"/>
+  <circle cx="58" cy="118" r="60" fill="#F2B84B"/>
+  <circle cx="40" cy="100" r="20" fill="#FBE3A6"/>
+
+  <!-- the stain: three tide marks -->
+  <path d="M196,282 C182,196 268,118 392,112 C500,92 640,132 676,226 C708,312 640,404 528,424 C452,452 330,440 268,398 C222,372 202,332 196,282 Z" fill="#EEDDB6" stroke="#B07A3C" stroke-width="4" stroke-linejoin="round"/>
+  <path d="M250,280 C242,214 310,158 404,154 C494,140 600,170 626,238 C650,304 596,368 510,384 C446,404 352,396 304,364 C270,344 254,316 250,280 Z" fill="#E2C285" stroke="#B07A3C" stroke-opacity="0.8" stroke-width="3.5" stroke-linejoin="round"/>
+  <path d="M330,274 C328,232 374,202 432,200 C494,194 552,216 562,258 C572,300 532,336 478,342 C430,352 372,342 348,316 C336,304 331,290 330,274 Z" fill="#D2A45C" stroke="#A66F33" stroke-opacity="0.85" stroke-width="3" stroke-linejoin="round"/>
+  <path d="M398,268 C400,246 424,234 452,234 C482,232 506,246 508,268 C510,290 488,304 458,306 C428,308 402,294 398,268 Z" fill="#C08A44"/>
+  <ellipse cx="176" cy="430" rx="34" ry="24" fill="#EEDDB6" stroke="#B07A3C" stroke-width="3.5"/>
+  <ellipse cx="706" cy="150" rx="22" ry="16" fill="#EEDDB6" stroke="#B07A3C" stroke-width="3.5"/>
+  <ellipse cx="648" cy="452" rx="14" ry="10" fill="#EEDDB6" stroke="#B07A3C" stroke-width="3"/>
+
+  <!-- the joint in the ceiling that has opened -->
+  <line x1="120" y1="20" x2="760" y2="500" stroke="#16382B" stroke-opacity="0.16" stroke-width="3"/>
+  <polyline points="352,194 392,226 418,240 452,272 492,296 520,322 556,346" fill="none" stroke="#16382B" stroke-opacity="0.7" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  <polyline points="452,272 440,300 446,326" fill="none" stroke="#16382B" stroke-opacity="0.55" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <polyline points="418,240 442,222 470,220" fill="none" stroke="#16382B" stroke-opacity="0.55" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <!-- paint flaking away -->
+  <g>
+    <polygon points="512,214 548,206 558,232 526,244" fill="#16382B" fill-opacity="0.16"/>
+    <polygon points="506,208 542,200 552,226 520,238" fill="#FFFDF8" stroke="#B07A3C" stroke-opacity="0.5" stroke-width="1.5"/>
+    <polygon points="352,330 384,340 376,368 346,356" fill="#16382B" fill-opacity="0.16"/>
+    <polygon points="346,324 378,334 370,362 340,350" fill="#FFFDF8" stroke="#B07A3C" stroke-opacity="0.5" stroke-width="1.5"/>
+    <polygon points="572,300 596,292 606,314 584,324" fill="#16382B" fill-opacity="0.16"/>
+    <polygon points="567,295 591,287 601,309 579,319" fill="#FFFDF8" stroke="#B07A3C" stroke-opacity="0.5" stroke-width="1.5"/>
+    <polygon points="300,236 322,226 334,246 312,258" fill="#16382B" fill-opacity="0.16"/>
+    <polygon points="295,231 317,221 329,241 307,253" fill="#FFFDF8" stroke="#B07A3C" stroke-opacity="0.5" stroke-width="1.5"/>
+  </g>
+
+  <!-- a pencil mark the adjuster left at the edge of the stain -->
+  <g fill="none" stroke="#B8442A" stroke-width="3" stroke-linecap="round">
+    <line x1="690" y1="300" x2="726" y2="300"/>
+    <line x1="708" y1="282" x2="708" y2="318"/>
+  </g>
+</svg>

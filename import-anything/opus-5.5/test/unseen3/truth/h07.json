@@ -1,0 +1,3078 @@
+{
+"file": "Velo Zentral Kunden.csv",
+"what": "Swiss: 1'234.50, 4-digit PLZ, people twice",
+"rows": 96,
+"waiting": [
+{
+"line": 37,
+"fields": [
+"email"
+],
+"fix": {
+"email": "antjeworner@ahlnetz.example"
+},
+"n": 1
+},
+{
+"line": 39,
+"fields": [
+"email"
+],
+"fix": {
+"email": "silke_jessen92@ahlnetz.example"
+},
+"n": 1
+},
+{
+"line": 92,
+"fields": [
+"since"
+],
+"fix": {
+"since": "29.06.2015"
+},
+"n": 1
+}
+],
+"records": [
+{
+"line": 2,
+"rec": {
+"name": "Hauke Grossmann",
+"email": "hauke_grossmann@seepost.example",
+"phone": "05552008082",
+"street": "Mühlenstrasse 19",
+"city": "Bergdorf",
+"postcode": "6021",
+"since": "2009-07-13",
+"owesCents": 12217,
+"mayEmail": true,
+"extra": {
+"Velo": "E-Bike"
+}
+},
+"waits": null
+},
+{
+"line": 3,
+"rec": {
+"name": "Anne Schröder",
+"email": "anne.schroder@ahlnetz.example",
+"phone": "05559422500",
+"street": "Deichweg 143",
+"city": "Bergdorf",
+"postcode": "6021",
+"since": "2018-04-26",
+"owesCents": 150955,
+"mayEmail": true,
+"extra": {
+"Velo": "Tourer"
+}
+},
+"waits": null
+},
+{
+"line": 4,
+"rec": {
+"name": "Günter Tönnies",
+"email": "guntertonnies@ahlnetz.example",
+"phone": "05553018953",
+"street": "Fährgasse 160",
+"city": "Seewil",
+"postcode": "8188",
+"since": "2023-10-11",
+"owesCents": 0,
+"mayEmail": false,
+"extra": {
+"Velo": "Tourer"
+}
+},
+"waits": null
+},
+{
+"line": 5,
+"rec": {
+"name": "Hauke Jessen",
+"email": "hauke.jessen@ahlnetz.example",
+"phone": "05554533436",
+"street": "Lindenallee 29",
+"city": "Niederahl",
+"postcode": "3163",
+"since": "2011-09-19",
+"owesCents": 223648,
+"mayEmail": false,
+"extra": {
+"Velo": "Renner"
+}
+},
+"waits": null
+},
+{
+"line": 6,
+"rec": {
+"name": "Sören Grunwald",
+"email": "soren.grunwald@seepost.example",
+"phone": "05555393924",
+"street": "Lindenallee 3",
+"city": "Seewil",
+"postcode": "8188",
+"since": "2024-12-02",
+"owesCents": 5735,
+"mayEmail": true,
+"extra": {
+"Velo": "Tourer"
+}
+},
+"waits": null
+},
+{
+"line": 7,
+"rec": {
+"name": "Heike Jessen",
+"email": "heike.jessen@seepost.example",
+"phone": "05555688161",
+"street": "Mühlenstrasse 55",
+"city": "Bergdorf",
+"postcode": "6021",
+"since": "2012-08-10",
+"owesCents": 0,
+"mayEmail": null,
+"extra": {
+"Velo": null
+}
+},
+"waits": null
+},
+{
+"line": 8,
+"rec": {
+"name": "Frauke Möller",
+"email": "fraukemoller@ahlnetz.example",
+"phone": "05552235586",
+"street": "Lindenallee 135",
+"city": "Bergdorf",
+"postcode": "6021",
+"since": "2014-03-24",
+"owesCents": 0,
+"mayEmail": true,
+"extra": {
+"Velo": null
+}
+},
+"waits": null
+},
+{
+"line": 9,
+"rec": {
+"name": "Jürgen Höft",
+"email": "jurgenhoft14@seepost.example",
+"phone": "05552636990",
+"street": "Deichweg 46",
+"city": "Seewil",
+"postcode": "8188",
+"since": "2010-03-07",
+"owesCents": 20234,
+"mayEmail": true,
+"extra": {
+"Velo": "Tourer"
+}
+},
+"waits": null
+},
+{
+"line": 10,
+"rec": {
+"name": "Lüder Nissen",
+"email": "luder_nissen@ahlnetz.example",
+"phone": null,
+"street": "Mühlenstrasse 83",
+"city": "Niederahl",
+"postcode": "3163",
+"since": null,
+"owesCents": 0,
+"mayEmail": false,
+"extra": {
+"Velo": null
+}
+},
+"waits": null
+},
+{
+"line": 11,
+"rec": {
+"name": "Elke Jessen",
+"email": "elkejessen@seepost.example",
+"phone": "05551032108",
+"street": "Deichweg 98",
+"city": "Bergdorf",
+"postcode": "6021",
+"since": "2013-04-08",
+"owesCents": -7958,
+"mayEmail": false,
+"extra": {
+"Velo": "Renner"
+}
+},
+"waits": null
+},
+{
+"line": 12,
+"rec": {
+"name": "Lüder Kühl",
+"email": "luderkuhl@ahlnetz.example",
+"phone": "05556994084",
+"street": "Fährgasse 17",
+"city": "Niederahl",
+"postcode": "3163",
+"since": "2022-07-23",
+"owesCents": 0,
+"mayEmail": false,
+"extra": {
+"Velo": "Renner"
+}
+},
+"waits": null
+},
+{
+"line": 13,
+"rec": {
+"name": "Hannelore Grunwald",
+"email": null,
+"phone": "05558301425",
+"street": "Schulstrasse 55",
+"city": "Seewil",
+"postcode": "8188",
+"since": null,
+"owesCents": 160392,
+"mayEmail": null,
+"extra": {
+"Velo": "Tourer"
+}
+},
+"waits": null
+},
+{
+"line": 14,
+"rec": {
+"name": "Elke Petersen",
+"email": "elke_petersen55@ahlnetz.example",
+"phone": "05555728499",
+"street": "Mühlenstrasse 46a",
+"city": "Bergdorf",
+"postcode": "6021",
+"since": null,
+"owesCents": 0,
+"mayEmail": false,
+"extra": {
+"Velo": "Tourer"
+}
+},
+"waits": null
+},
+{
+"line": 15,
+"rec": {
+"name": "Ingo Thiessen",
+"email": "ingo_thiessen80@seepost.example",
+"phone": "05551815203",
+"street": "Mühlenstrasse 150",
+"city": "Bergdorf",
+"postcode": "6021",
+"since": "2015-06-23",
+"owesCents": 5736,
+"mayEmail": true,
+"extra": {
+"Velo": "E-Bike"
+}
+},
+"waits": null
+},
+{
+"line": 16,
+"rec": {
+"name": "Käthe Krüger",
+"email": "kathe.kruger@ahlnetz.example",
+"phone": "05556262609",
+"street": "Schulstrasse 72",
+"city": "Bergdorf",
+"postcode": "6021",
+"since": "2022-06-27",
+"owesCents": 0,
+"mayEmail": false,
+"extra": {
+"Velo": null
+}
+},
+"waits": null
+},
+{
+"line": 17,
+"rec": {
+"name": "Björn Petersen",
+"email": "bjorn.petersen71@ahlnetz.example",
+"phone": null,
+"street": "Lindenallee 31",
+"city": "Seewil",
+"postcode": "8188",
+"since": "2010-12-06",
+"owesCents": 16502,
+"mayEmail": true,
+"extra": {
+"Velo": "Renner"
+}
+},
+"waits": null
+},
+{
+"line": 18,
+"rec": {
+"name": "Silke Rössler",
+"email": "silkerossler10@ahlnetz.example",
+"phone": "05558855410",
+"street": "Seestrasse 85",
+"city": "Bergdorf",
+"postcode": "6021",
+"since": "2021-05-17",
+"owesCents": 15484,
+"mayEmail": true,
+"extra": {
+"Velo": null
+}
+},
+"waits": null
+},
+{
+"line": 19,
+"rec": {
+"name": "Elke Thiessen",
+"email": "elke.thiessen49@seepost.example",
+"phone": "05555530000",
+"street": "Deichweg 86",
+"city": "Niederahl",
+"postcode": "3163",
+"since": null,
+"owesCents": -9213,
+"mayEmail": true,
+"extra": {
+"Velo": "E-Bike"
+}
+},
+"waits": null
+},
+{
+"line": 20,
+"rec": {
+"name": "Hannelore Grossmann",
+"email": "hanneloregrossmann43@seepost.example",
+"phone": "05559623275",
+"street": "Lindenallee 62a",
+"city": "Seewil",
+"postcode": "8188",
+"since": "2020-04-11",
+"owesCents": -4702,
+"mayEmail": null,
+"extra": {
+"Velo": "Tourer"
+}
+},
+"waits": null
+},
+{
+"line": 21,
+"rec": {
+"name": "Antje Höft",
+"email": "antje.hoft@ahlnetz.example",
+"phone": null,
+"street": "Schulstrasse 88",
+"city": "Seewil",
+"postcode": "8188",
+"since": "2014-02-20",
+"owesCents": -2776,
+"mayEmail": true,
+"extra": {
+"Velo": "Renner"
+}
+},
+"waits": null
+},
+{
+"line": 22,
+"rec": {
+"name": "Hauke Nissen",
+"email": "hauke_nissen32@seepost.example",
+"phone": "05554013314",
+"street": "Seestrasse 98",
+"city": "Seewil",
+"postcode": "8188",
+"since": null,
+"owesCents": 0,
+"mayEmail": true,
+"extra": {
+"Velo": null
+}
+},
+"waits": null
+},
+{
+"line": 23,
+"rec": {
+"name": "Hannelore Claussen",
+"email": "hannelore.claussen@ahlnetz.example",
+"phone": "05554152274",
+"street": "Wiesengrund 53",
+"city": "Bergdorf",
+"postcode": "6021",
+"since": "2009-07-01",
+"owesCents": 0,
+"mayEmail": true,
+"extra": {
+"Velo": null
+}
+},
+"waits": null
+},
+{
+"line": 24,
+"rec": {
+"name": "Käthe Bäumler",
+"email": "kathe_baumler@ahlnetz.example",
+"phone": "05553259421",
+"street": "Schulstrasse 41",
+"city": "Seewil",
+"postcode": "8188",
+"since": "2016-02-09",
+"owesCents": -3966,
+"mayEmail": false,
+"extra": {
+"Velo": "Tourer"
+}
+},
+"waits": null
+},
+{
+"line": 25,
+"rec": {
+"name": "Anne Tönnies",
+"email": "annetonnies53@ahlnetz.example",
+"phone": "05554236571",
+"street": "Fährgasse 78",
+"city": "Niederahl",
+"postcode": "3163",
+"since": "2013-06-08",
+"owesCents": 6292,
+"mayEmail": false,
+"extra": {
+"Velo": "Renner"
+}
+},
+"waits": null
+},
+{
+"line": 26,
+"rec": {
+"name": "Elke Höft",
+"email": "elke.hoft56@seepost.example",
+"phone": "05559922512",
+"street": "Wiesengrund 140",
+"city": "Bergdorf",
+"postcode": "6021",
+"since": "2012-12-13",
+"owesCents": 0,
+"mayEmail": true,
+"extra": {
+"Velo": null
+}
+},
+"waits": null
+},
+{
+"line": 27,
+"rec": {
+"name": "Günter Brodersen",
+"email": "gunter_brodersen@ahlnetz.example",
+"phone": "05553730366",
+"street": "Hafenstrasse 73",
+"city": "Niederahl",
+"postcode": "3163",
+"since": "2020-10-01",
+"owesCents": 17728,
+"mayEmail": true,
+"extra": {
+"Velo": null
+}
+},
+"waits": null
+},
+{
+"line": 28,
+"rec": {
+"name": "Sören Kühl",
+"email": "soren_kuhl16@ahlnetz.example",
+"phone": "05559148678",
+"street": "Wiesengrund 58",
+"city": "Seewil",
+"postcode": "8188",
+"since": "2009-05-03",
+"owesCents": 0,
+"mayEmail": true,
+"extra": {
+"Velo": "E-Bike"
+}
+},
+"waits": null
+},
+{
+"line": 29,
+"rec": {
+"name": "Anne Höft",
+"email": "anne_hoft@ahlnetz.example",
+"phone": "05553959927",
+"street": "Wiesengrund 43",
+"city": "Niederahl",
+"postcode": "3163",
+"since": "2010-12-30",
+"owesCents": 0,
+"mayEmail": true,
+"extra": {
+"Velo": null
+}
+},
+"waits": null
+},
+{
+"line": 30,
+"rec": {
+"name": "Jürgen Schröder",
+"email": "jurgenschroder56@seepost.example",
+"phone": "05556835426",
+"street": "Wiesengrund 61",
+"city": "Seewil",
+"postcode": "8188",
+"since": "2011-08-15",
+"owesCents": 133357,
+"mayEmail": true,
+"extra": {
+"Velo": "Tourer"
+}
+},
+"waits": null
+},
+{
+"line": 31,
+"rec": {
+"name": "Hannelore Müller",
+"email": "hannelore_muller39@ahlnetz.example",
+"phone": "05551461829",
+"street": "Wiesengrund 35",
+"city": "Seewil",
+"postcode": "8188",
+"since": "2016-02-10",
+"owesCents": 171049,
+"mayEmail": true,
+"extra": {
+"Velo": "Renner"
+}
+},
+"waits": null
+},
+{
+"line": 32,
+"rec": {
+"name": "Anne Höft",
+"email": "anne_hoft@ahlnetz.example",
+"phone": "05553959927",
+"street": "Wiesengrund 43",
+"city": "Niederahl",
+"postcode": "3163",
+"since": "2010-12-30",
+"owesCents": 0,
+"mayEmail": true,
+"extra": {
+"Velo": null
+}
+},
+"waits": null
+},
+{
+"line": 33,
+"rec": {
+"name": "Elke Rössler",
+"email": "elkerossler4@seepost.example",
+"phone": "05558806333",
+"street": "Hafenstrasse 47",
+"city": "Seewil",
+"postcode": "8188",
+"since": "2012-07-08",
+"owesCents": 0,
+"mayEmail": false,
+"extra": {
+"Velo": null
+}
+},
+"waits": null
+},
+{
+"line": 34,
+"rec": {
+"name": "Birte Schröder",
+"email": "birte.schroder@ahlnetz.example",
+"phone": "05554035847",
+"street": "Deichweg 106",
+"city": "Bergdorf",
+"postcode": "6021",
+"since": "2010-10-25",
+"owesCents": 226733,
+"mayEmail": true,
+"extra": {
+"Velo": "Renner"
+}
+},
+"waits": null
+},
+{
+"line": 35,
+"rec": {
+"name": "Ingo Voss",
+"email": "ingo_voss@ahlnetz.example",
+"phone": "05559262741",
+"street": "Wiesengrund 3",
+"city": "Niederahl",
+"postcode": "3163",
+"since": "2016-05-24",
+"owesCents": 17458,
+"mayEmail": true,
+"extra": {
+"Velo": null
+}
+},
+"waits": null
+},
+{
+"line": 36,
+"rec": {
+"name": "Torben Lorenzen",
+"email": "torben.lorenzen16@seepost.example",
+"phone": "05558974529",
+"street": "Fährgasse 17",
+"city": "Bergdorf",
+"postcode": "6021",
+"since": "2014-08-07",
+"owesCents": 304307,
+"mayEmail": true,
+"extra": {
+"Velo": "Renner"
+}
+},
+"waits": null
+},
+{
+"line": 37,
+"rec": {
+"name": "Antje Wörner",
+"email": "antjeworner@ahlnetz.example",
+"phone": "05558960201",
+"street": "Fährgasse 54",
+"city": "Niederahl",
+"postcode": "3163",
+"since": null,
+"owesCents": -7522,
+"mayEmail": true,
+"extra": {
+"Velo": "Tourer"
+}
+},
+"waits": {
+"line": 37,
+"fields": [
+"email"
+],
+"fix": {
+"email": "antjeworner@ahlnetz.example"
+},
+"n": 1
+}
+},
+{
+"line": 38,
+"rec": {
+"name": "Anne Brodersen",
+"email": "anne_brodersen66@ahlnetz.example",
+"phone": "05554928234",
+"street": "Hafenstrasse 75a",
+"city": "Seewil",
+"postcode": "8188",
+"since": "2020-04-29",
+"owesCents": 0,
+"mayEmail": false,
+"extra": {
+"Velo": null
+}
+},
+"waits": null
+},
+{
+"line": 39,
+"rec": {
+"name": "Silke Jessen",
+"email": "silke_jessen92@ahlnetz.example",
+"phone": "05553599897",
+"street": "Schulstrasse 42",
+"city": "Seewil",
+"postcode": "8188",
+"since": "2011-01-10",
+"owesCents": 18530,
+"mayEmail": null,
+"extra": {
+"Velo": "Renner"
+}
+},
+"waits": {
+"line": 39,
+"fields": [
+"email"
+],
+"fix": {
+"email": "silke_jessen92@ahlnetz.example"
+},
+"n": 1
+}
+},
+{
+"line": 40,
+"rec": {
+"name": "Wiebke Feddersen",
+"email": "wiebke_feddersen@seepost.example",
+"phone": "05553239990",
+"street": "Fährgasse 78",
+"city": "Niederahl",
+"postcode": "3163",
+"since": "2021-06-23",
+"owesCents": -6273,
+"mayEmail": true,
+"extra": {
+"Velo": "E-Bike"
+}
+},
+"waits": null
+},
+{
+"line": 41,
+"rec": {
+"name": "Björn Claussen",
+"email": "bjornclaussen@ahlnetz.example",
+"phone": "05559421266",
+"street": "Hafenstrasse 46",
+"city": "Bergdorf",
+"postcode": "6021",
+"since": null,
+"owesCents": 0,
+"mayEmail": null,
+"extra": {
+"Velo": null
+}
+},
+"waits": null
+},
+{
+"line": 42,
+"rec": {
+"name": "Sören Nissen",
+"email": "sorennissen@ahlnetz.example",
+"phone": "05553874993",
+"street": "Wiesengrund 123b",
+"city": "Bergdorf",
+"postcode": "6021",
+"since": "2017-05-09",
+"owesCents": 18545,
+"mayEmail": true,
+"extra": {
+"Velo": "Renner"
+}
+},
+"waits": null
+},
+{
+"line": 43,
+"rec": {
+"name": "Birte Feddersen",
+"email": "birte_feddersen10@seepost.example",
+"phone": "05553697207",
+"street": "Hafenstrasse 27",
+"city": "Seewil",
+"postcode": "8188",
+"since": "2023-02-21",
+"owesCents": 0,
+"mayEmail": false,
+"extra": {
+"Velo": null
+}
+},
+"waits": null
+},
+{
+"line": 44,
+"rec": {
+"name": "Uwe Grunwald",
+"email": "uwe_grunwald@ahlnetz.example",
+"phone": "05557029001",
+"street": "Seestrasse 36",
+"city": "Bergdorf",
+"postcode": "6021",
+"since": "2019-10-28",
+"owesCents": 7480,
+"mayEmail": true,
+"extra": {
+"Velo": "Tourer"
+}
+},
+"waits": null
+},
+{
+"line": 45,
+"rec": {
+"name": "Günter Thiessen",
+"email": "gunter.thiessen1@seepost.example",
+"phone": "05559436195",
+"street": "Wiesengrund 14",
+"city": "Seewil",
+"postcode": "8188",
+"since": "2014-02-04",
+"owesCents": -1735,
+"mayEmail": false,
+"extra": {
+"Velo": null
+}
+},
+"waits": null
+},
+{
+"line": 46,
+"rec": {
+"name": "Jörg Müller",
+"email": "jorgmuller76@ahlnetz.example",
+"phone": "05558697730",
+"street": "Mühlenstrasse 118",
+"city": "Niederahl",
+"postcode": "3163",
+"since": null,
+"owesCents": -2183,
+"mayEmail": true,
+"extra": {
+"Velo": "Tourer"
+}
+},
+"waits": null
+},
+{
+"line": 47,
+"rec": {
+"name": "Hauke Krüger",
+"email": "haukekruger94@seepost.example",
+"phone": "05557078829",
+"street": "Mühlenstrasse 94a",
+"city": "Bergdorf",
+"postcode": "6021",
+"since": "2020-07-27",
+"owesCents": 0,
+"mayEmail": true,
+"extra": {
+"Velo": "E-Bike"
+}
+},
+"waits": null
+},
+{
+"line": 48,
+"rec": {
+"name": "Uwe Tönnies",
+"email": "uwetonnies98@seepost.example",
+"phone": "05552862820",
+"street": "Schulstrasse 146a",
+"city": "Seewil",
+"postcode": "8188",
+"since": "2016-08-08",
+"owesCents": -8547,
+"mayEmail": true,
+"extra": {
+"Velo": "Renner"
+}
+},
+"waits": null
+},
+{
+"line": 49,
+"rec": {
+"name": "Anne Hansen",
+"email": null,
+"phone": "05555495213",
+"street": "Seestrasse 88",
+"city": "Niederahl",
+"postcode": "3163",
+"since": "2025-12-19",
+"owesCents": 317094,
+"mayEmail": false,
+"extra": {
+"Velo": "E-Bike"
+}
+},
+"waits": null
+},
+{
+"line": 50,
+"rec": {
+"name": "Käthe Brodersen",
+"email": "kathebrodersen@seepost.example",
+"phone": "05559515935",
+"street": "Fährgasse 94",
+"city": "Seewil",
+"postcode": "8188",
+"since": "2020-01-04",
+"owesCents": 0,
+"mayEmail": true,
+"extra": {
+"Velo": "E-Bike"
+}
+},
+"waits": null
+},
+{
+"line": 51,
+"rec": {
+"name": "Jürgen Möller",
+"email": "jurgenmoller46@ahlnetz.example",
+"phone": "05555584272",
+"street": "Deichweg 12",
+"city": "Seewil",
+"postcode": "8188",
+"since": "2009-03-31",
+"owesCents": 201164,
+"mayEmail": false,
+"extra": {
+"Velo": "E-Bike"
+}
+},
+"waits": null
+},
+{
+"line": 52,
+"rec": {
+"name": "Björn Bäumler",
+"email": "bjorn.baumler@seepost.example",
+"phone": "05552221691",
+"street": "Mühlenstrasse 38",
+"city": "Bergdorf",
+"postcode": "6021",
+"since": "2011-08-21",
+"owesCents": 18768,
+"mayEmail": true,
+"extra": {
+"Velo": "Tourer"
+}
+},
+"waits": null
+},
+{
+"line": 53,
+"rec": {
+"name": "Ingo Lorenzen",
+"email": "ingo.lorenzen31@ahlnetz.example",
+"phone": "05555037848",
+"street": "Deichweg 129",
+"city": "Bergdorf",
+"postcode": "6021",
+"since": "2014-07-13",
+"owesCents": -6550,
+"mayEmail": null,
+"extra": {
+"Velo": "E-Bike"
+}
+},
+"waits": null
+},
+{
+"line": 54,
+"rec": {
+"name": "Sören Jessen",
+"email": "sorenjessen@seepost.example",
+"phone": "05555300162",
+"street": "Deichweg 138",
+"city": "Seewil",
+"postcode": "8188",
+"since": "2022-09-26",
+"owesCents": 0,
+"mayEmail": true,
+"extra": {
+"Velo": null
+}
+},
+"waits": null
+},
+{
+"line": 55,
+"rec": {
+"name": "SÖREN Jessen",
+"email": "sorenjessen@seepost.example",
+"phone": "5552190798",
+"street": "Deichweg 138",
+"city": "Seewil",
+"postcode": "8188",
+"since": null,
+"owesCents": 3723,
+"mayEmail": null,
+"extra": {
+"Velo": null
+}
+},
+"waits": null
+},
+{
+"line": 56,
+"rec": {
+"name": "Birte Petersen",
+"email": "birtepetersen15@seepost.example",
+"phone": "05559590020",
+"street": "Fährgasse 152",
+"city": "Niederahl",
+"postcode": "3163",
+"since": "2014-05-14",
+"owesCents": 0,
+"mayEmail": false,
+"extra": {
+"Velo": "Tourer"
+}
+},
+"waits": null
+},
+{
+"line": 57,
+"rec": {
+"name": "Björn Thiessen",
+"email": "bjornthiessen@seepost.example",
+"phone": null,
+"street": "Seestrasse 115",
+"city": "Niederahl",
+"postcode": "3163",
+"since": "2019-09-04",
+"owesCents": 20676,
+"mayEmail": false,
+"extra": {
+"Velo": "E-Bike"
+}
+},
+"waits": null
+},
+{
+"line": 58,
+"rec": {
+"name": "Jörg Brodersen",
+"email": "jorg.brodersen15@seepost.example",
+"phone": "05556916034",
+"street": "Deichweg 59",
+"city": "Seewil",
+"postcode": "8188",
+"since": "2019-04-25",
+"owesCents": 249545,
+"mayEmail": true,
+"extra": {
+"Velo": null
+}
+},
+"waits": null
+},
+{
+"line": 59,
+"rec": {
+"name": "Jürgen Grunwald",
+"email": "jurgen.grunwald@ahlnetz.example",
+"phone": "05555709207",
+"street": "Seestrasse 158",
+"city": "Bergdorf",
+"postcode": "6021",
+"since": "2023-02-19",
+"owesCents": 8143,
+"mayEmail": false,
+"extra": {
+"Velo": null
+}
+},
+"waits": null
+},
+{
+"line": 60,
+"rec": {
+"name": "Käthe Hansen",
+"email": "kathehansen16@seepost.example",
+"phone": "05557070804",
+"street": "Mühlenstrasse 17",
+"city": "Seewil",
+"postcode": "8188",
+"since": "2014-09-19",
+"owesCents": 9438,
+"mayEmail": true,
+"extra": {
+"Velo": "Renner"
+}
+},
+"waits": null
+},
+{
+"line": 61,
+"rec": {
+"name": "Birte Brodersen",
+"email": "birtebrodersen@seepost.example",
+"phone": "05553423208",
+"street": "Deichweg 22",
+"city": "Bergdorf",
+"postcode": "6021",
+"since": "2013-12-04",
+"owesCents": 0,
+"mayEmail": false,
+"extra": {
+"Velo": null
+}
+},
+"waits": null
+},
+{
+"line": 62,
+"rec": {
+"name": "Lüder Müller",
+"email": "ludermuller18@ahlnetz.example",
+"phone": "05552618246",
+"street": "Fährgasse 60",
+"city": "Bergdorf",
+"postcode": "6021",
+"since": "2025-04-05",
+"owesCents": 0,
+"mayEmail": true,
+"extra": {
+"Velo": "Tourer"
+}
+},
+"waits": null
+},
+{
+"line": 63,
+"rec": {
+"name": "Silke Krüger",
+"email": "silkekruger@seepost.example",
+"phone": "05553068960",
+"street": "Deichweg 86",
+"city": "Niederahl",
+"postcode": "3163",
+"since": "2021-10-16",
+"owesCents": 220520,
+"mayEmail": true,
+"extra": {
+"Velo": "Renner"
+}
+},
+"waits": null
+},
+{
+"line": 64,
+"rec": {
+"name": "Uwe Thiessen",
+"email": "uwe.thiessen@ahlnetz.example",
+"phone": "05557864365",
+"street": "Hafenstrasse 49",
+"city": "Seewil",
+"postcode": "8188",
+"since": "2010-08-05",
+"owesCents": -9136,
+"mayEmail": true,
+"extra": {
+"Velo": "Renner"
+}
+},
+"waits": null
+},
+{
+"line": 65,
+"rec": {
+"name": "Elke Grunwald",
+"email": "elke.grunwald35@ahlnetz.example",
+"phone": "05558685112",
+"street": "Fährgasse 143",
+"city": "Niederahl",
+"postcode": "3163",
+"since": null,
+"owesCents": 12786,
+"mayEmail": false,
+"extra": {
+"Velo": "Renner"
+}
+},
+"waits": null
+},
+{
+"line": 66,
+"rec": {
+"name": "Grete Bäumler",
+"email": "grete.baumler41@ahlnetz.example",
+"phone": "05555636044",
+"street": "Wiesengrund 128",
+"city": "Seewil",
+"postcode": "8188",
+"since": "2014-09-02",
+"owesCents": 0,
+"mayEmail": true,
+"extra": {
+"Velo": "E-Bike"
+}
+},
+"waits": null
+},
+{
+"line": 67,
+"rec": {
+"name": "Uwe Krüger",
+"email": "uwe.kruger@seepost.example",
+"phone": null,
+"street": "Wiesengrund 89",
+"city": "Seewil",
+"postcode": "8188",
+"since": "2020-12-09",
+"owesCents": 0,
+"mayEmail": false,
+"extra": {
+"Velo": null
+}
+},
+"waits": null
+},
+{
+"line": 68,
+"rec": {
+"name": "Torben Rössler",
+"email": "torben.rossler@ahlnetz.example",
+"phone": "05553983259",
+"street": "Schulstrasse 147",
+"city": "Bergdorf",
+"postcode": "6021",
+"since": "2011-01-19",
+"owesCents": 0,
+"mayEmail": false,
+"extra": {
+"Velo": null
+}
+},
+"waits": null
+},
+{
+"line": 69,
+"rec": {
+"name": "Jürgen MÖLLER",
+"email": "jurgenmoller46@ahlnetz.example",
+"phone": "5555726768",
+"street": "Deichweg 12",
+"city": "Seewil",
+"postcode": "8188",
+"since": null,
+"owesCents": null,
+"mayEmail": null,
+"extra": {
+"Velo": "E-Bike"
+}
+},
+"waits": null
+},
+{
+"line": 70,
+"rec": {
+"name": "Jürgen Grossmann",
+"email": "jurgengrossmann@seepost.example",
+"phone": "05553467438",
+"street": "Wiesengrund 65",
+"city": "Seewil",
+"postcode": "8188",
+"since": "2024-12-20",
+"owesCents": 0,
+"mayEmail": true,
+"extra": {
+"Velo": "Renner"
+}
+},
+"waits": null
+},
+{
+"line": 71,
+"rec": {
+"name": "Hauke Grunwald",
+"email": "haukegrunwald@ahlnetz.example",
+"phone": "05554869310",
+"street": "Deichweg 154",
+"city": "Seewil",
+"postcode": "8188",
+"since": "2024-06-23",
+"owesCents": 0,
+"mayEmail": true,
+"extra": {
+"Velo": "Tourer"
+}
+},
+"waits": null
+},
+{
+"line": 72,
+"rec": {
+"name": "Frauke Müller",
+"email": "fraukemuller@ahlnetz.example",
+"phone": "05558476417",
+"street": "Hafenstrasse 13b",
+"city": "Bergdorf",
+"postcode": "6021",
+"since": "2020-03-10",
+"owesCents": 0,
+"mayEmail": true,
+"extra": {
+"Velo": "E-Bike"
+}
+},
+"waits": null
+},
+{
+"line": 73,
+"rec": {
+"name": "Günter Grunwald",
+"email": "gunter_grunwald@ahlnetz.example",
+"phone": "05553370179",
+"street": "Deichweg 70",
+"city": "Bergdorf",
+"postcode": "6021",
+"since": "2023-07-14",
+"owesCents": 0,
+"mayEmail": null,
+"extra": {
+"Velo": "E-Bike"
+}
+},
+"waits": null
+},
+{
+"line": 74,
+"rec": {
+"name": "Antje Grunwald",
+"email": "antjegrunwald@seepost.example",
+"phone": "05554520043",
+"street": "Mühlenstrasse 11",
+"city": "Bergdorf",
+"postcode": "6021",
+"since": "2025-03-28",
+"owesCents": 308599,
+"mayEmail": true,
+"extra": {
+"Velo": "Renner"
+}
+},
+"waits": null
+},
+{
+"line": 75,
+"rec": {
+"name": "Mareike Schröder",
+"email": "mareikeschroder@seepost.example",
+"phone": "05551697356",
+"street": "Lindenallee 97",
+"city": "Seewil",
+"postcode": "8188",
+"since": "2024-11-14",
+"owesCents": 0,
+"mayEmail": true,
+"extra": {
+"Velo": "Renner"
+}
+},
+"waits": null
+},
+{
+"line": 76,
+"rec": {
+"name": "Wiebke Rössler",
+"email": null,
+"phone": "05553555406",
+"street": "Deichweg 23",
+"city": "Bergdorf",
+"postcode": "6021",
+"since": "2022-04-12",
+"owesCents": 0,
+"mayEmail": false,
+"extra": {
+"Velo": "Renner"
+}
+},
+"waits": null
+},
+{
+"line": 77,
+"rec": {
+"name": "Ingo Jessen",
+"email": null,
+"phone": "05552252653",
+"street": "Fährgasse 65a",
+"city": "Bergdorf",
+"postcode": "6021",
+"since": "2013-03-26",
+"owesCents": 0,
+"mayEmail": false,
+"extra": {
+"Velo": "Tourer"
+}
+},
+"waits": null
+},
+{
+"line": 78,
+"rec": {
+"name": "Grete Grunwald",
+"email": "gretegrunwald@seepost.example",
+"phone": "05555587138",
+"street": "Wiesengrund 142",
+"city": "Niederahl",
+"postcode": "3163",
+"since": "2025-09-16",
+"owesCents": -7603,
+"mayEmail": true,
+"extra": {
+"Velo": "Renner"
+}
+},
+"waits": null
+},
+{
+"line": 79,
+"rec": {
+"name": "Ingo Höft",
+"email": "ingo_hoft56@ahlnetz.example",
+"phone": "05557325400",
+"street": "Schulstrasse 145a",
+"city": "Seewil",
+"postcode": "8188",
+"since": "2011-05-07",
+"owesCents": -8014,
+"mayEmail": false,
+"extra": {
+"Velo": null
+}
+},
+"waits": null
+},
+{
+"line": 80,
+"rec": {
+"name": "LÜDER Kühl",
+"email": "luderkuhl@ahlnetz.example",
+"phone": "5559161277",
+"street": "Fährgasse 17",
+"city": "Niederahl",
+"postcode": "3163",
+"since": null,
+"owesCents": null,
+"mayEmail": null,
+"extra": {
+"Velo": null
+}
+},
+"waits": null
+},
+{
+"line": 81,
+"rec": {
+"name": "Jürgen Nissen",
+"email": "jurgennissen@ahlnetz.example",
+"phone": "05553936242",
+"street": "Wiesengrund 97",
+"city": "Niederahl",
+"postcode": "3163",
+"since": "2025-01-25",
+"owesCents": 0,
+"mayEmail": null,
+"extra": {
+"Velo": "Renner"
+}
+},
+"waits": null
+},
+{
+"line": 82,
+"rec": {
+"name": "Silke Lorenzen",
+"email": "silke_lorenzen@ahlnetz.example",
+"phone": "05553309519",
+"street": "Fährgasse 67",
+"city": "Bergdorf",
+"postcode": "6021",
+"since": "2012-10-05",
+"owesCents": 0,
+"mayEmail": false,
+"extra": {
+"Velo": "Tourer"
+}
+},
+"waits": null
+},
+{
+"line": 83,
+"rec": {
+"name": "Jürgen Brodersen",
+"email": "jurgen.brodersen71@ahlnetz.example",
+"phone": "05553520906",
+"street": "Schulstrasse 46",
+"city": "Seewil",
+"postcode": "8188",
+"since": "2014-08-04",
+"owesCents": 0,
+"mayEmail": false,
+"extra": {
+"Velo": "E-Bike"
+}
+},
+"waits": null
+},
+{
+"line": 84,
+"rec": {
+"name": "Antje Lorenzen",
+"email": "antje_lorenzen@seepost.example",
+"phone": "05551421567",
+"street": "Schulstrasse 37",
+"city": "Niederahl",
+"postcode": "3163",
+"since": "2013-12-15",
+"owesCents": 0,
+"mayEmail": true,
+"extra": {
+"Velo": "Renner"
+}
+},
+"waits": null
+},
+{
+"line": 85,
+"rec": {
+"name": "Anne Jessen",
+"email": "annejessen@ahlnetz.example",
+"phone": "05555228369",
+"street": "Wiesengrund 35",
+"city": "Bergdorf",
+"postcode": "6021",
+"since": "2023-10-15",
+"owesCents": 1331,
+"mayEmail": true,
+"extra": {
+"Velo": "Tourer"
+}
+},
+"waits": null
+},
+{
+"line": 86,
+"rec": {
+"name": "Björn Möller",
+"email": "bjorn_moller15@seepost.example",
+"phone": "05553580927",
+"street": "Fährgasse 110",
+"city": "Seewil",
+"postcode": "8188",
+"since": "2019-03-07",
+"owesCents": 0,
+"mayEmail": true,
+"extra": {
+"Velo": "Tourer"
+}
+},
+"waits": null
+},
+{
+"line": 87,
+"rec": {
+"name": "Jörg Brodersen",
+"email": "jorg.brodersen15@seepost.example",
+"phone": null,
+"street": "Deichweg 59",
+"city": "Seewil",
+"postcode": "8188",
+"since": null,
+"owesCents": null,
+"mayEmail": null,
+"extra": {
+"Velo": null
+}
+},
+"waits": null
+},
+{
+"line": 88,
+"rec": {
+"name": "Jörg Kühl",
+"email": "jorg.kuhl@seepost.example",
+"phone": "05559457160",
+"street": "Seestrasse 133",
+"city": "Niederahl",
+"postcode": "3163",
+"since": "2024-09-16",
+"owesCents": 0,
+"mayEmail": true,
+"extra": {
+"Velo": "Renner"
+}
+},
+"waits": null
+},
+{
+"line": 89,
+"rec": {
+"name": "Jörg Feddersen",
+"email": "jorg.feddersen89@ahlnetz.example",
+"phone": "05551872116",
+"street": "Mühlenstrasse 48",
+"city": "Bergdorf",
+"postcode": "6021",
+"since": "2016-08-18",
+"owesCents": 0,
+"mayEmail": true,
+"extra": {
+"Velo": "Renner"
+}
+},
+"waits": null
+},
+{
+"line": 90,
+"rec": {
+"name": "Jürgen Lorenzen",
+"email": "jurgen_lorenzen@ahlnetz.example",
+"phone": "05558965560",
+"street": "Mühlenstrasse 81",
+"city": "Niederahl",
+"postcode": "3163",
+"since": "2022-08-21",
+"owesCents": 16361,
+"mayEmail": true,
+"extra": {
+"Velo": "E-Bike"
+}
+},
+"waits": null
+},
+{
+"line": 91,
+"rec": {
+"name": "Birte Krüger",
+"email": "birtekruger@seepost.example",
+"phone": "05556767860",
+"street": "Fährgasse 105",
+"city": "Seewil",
+"postcode": "8188",
+"since": "2014-05-18",
+"owesCents": 0,
+"mayEmail": null,
+"extra": {
+"Velo": "E-Bike"
+}
+},
+"waits": null
+},
+{
+"line": 92,
+"rec": {
+"name": "Käthe Höft",
+"email": "kathe.hoft@ahlnetz.example",
+"phone": "05559352167",
+"street": "Schulstrasse 56",
+"city": "Seewil",
+"postcode": "8188",
+"since": "2015-06-29",
+"owesCents": 309532,
+"mayEmail": null,
+"extra": {
+"Velo": "Tourer"
+}
+},
+"waits": {
+"line": 92,
+"fields": [
+"since"
+],
+"fix": {
+"since": "29.06.2015"
+},
+"n": 1
+}
+},
+{
+"line": 93,
+"rec": {
+"name": "Torben Jessen",
+"email": "torben_jessen6@ahlnetz.example",
+"phone": "05552588136",
+"street": "Schulstrasse 82",
+"city": "Bergdorf",
+"postcode": "6021",
+"since": "2010-01-08",
+"owesCents": 11685,
+"mayEmail": true,
+"extra": {
+"Velo": "Renner"
+}
+},
+"waits": null
+},
+{
+"line": 94,
+"rec": {
+"name": "Torben Claussen",
+"email": "torbenclaussen@ahlnetz.example",
+"phone": null,
+"street": "Hafenstrasse 15",
+"city": "Bergdorf",
+"postcode": "6021",
+"since": "2025-11-13",
+"owesCents": 0,
+"mayEmail": true,
+"extra": {
+"Velo": "Tourer"
+}
+},
+"waits": null
+},
+{
+"line": 95,
+"rec": {
+"name": "LÜDER Müller",
+"email": "LUDERMULLER18@AHLNETZ.EXAMPLE",
+"phone": null,
+"street": "Fährgasse 60",
+"city": "Bergdorf",
+"postcode": "6021",
+"since": null,
+"owesCents": 3225,
+"mayEmail": null,
+"extra": {
+"Velo": null
+}
+},
+"waits": null
+},
+{
+"line": 96,
+"rec": {
+"name": "Torben Petersen",
+"email": null,
+"phone": "05553845986",
+"street": "Wiesengrund 134",
+"city": "Bergdorf",
+"postcode": "6021",
+"since": "2013-11-24",
+"owesCents": 19432,
+"mayEmail": false,
+"extra": {
+"Velo": "Renner"
+}
+},
+"waits": null
+},
+{
+"line": 97,
+"rec": {
+"name": "Jörg Voss",
+"email": "jorg_voss@seepost.example",
+"phone": "05556256006",
+"street": "Mühlenstrasse 74",
+"city": "Seewil",
+"postcode": "8188",
+"since": "2018-11-25",
+"owesCents": 316149,
+"mayEmail": false,
+"extra": {
+"Velo": null
+}
+},
+"waits": null
+}
+],
+"columns": [
+[
+"Name",
+[
+"name"
+]
+],
+[
+"Strasse",
+[
+"street"
+]
+],
+[
+"PLZ",
+[
+"postcode"
+]
+],
+[
+"Ort",
+[
+"city"
+]
+],
+[
+"Natel",
+[
+"phone"
+]
+],
+[
+"Mail",
+[
+"email"
+]
+],
+[
+"Kunde seit",
+[
+"since"
+]
+],
+[
+"Saldo CHF",
+[
+"owesCents"
+]
+],
+[
+"Newsletter",
+[
+"mayEmail"
+]
+],
+[
+"Velo",
+[
+"x"
+]
+]
+],
+"headless": false,
+"id": "h07",
+"customers": [
+{
+"name": "Hauke Grossmann",
+"email": "hauke_grossmann@seepost.example",
+"phone": "05552008082",
+"street": "Mühlenstrasse 19",
+"city": "Bergdorf",
+"postcode": "6021",
+"since": "2009-07-13",
+"owesCents": 12217,
+"mayEmail": true,
+"extra": {
+"Velo": "E-Bike"
+}
+},
+{
+"name": "Anne Schröder",
+"email": "anne.schroder@ahlnetz.example",
+"phone": "05559422500",
+"street": "Deichweg 143",
+"city": "Bergdorf",
+"postcode": "6021",
+"since": "2018-04-26",
+"owesCents": 150955,
+"mayEmail": true,
+"extra": {
+"Velo": "Tourer"
+}
+},
+{
+"name": "Günter Tönnies",
+"email": "guntertonnies@ahlnetz.example",
+"phone": "05553018953",
+"street": "Fährgasse 160",
+"city": "Seewil",
+"postcode": "8188",
+"since": "2023-10-11",
+"owesCents": 0,
+"mayEmail": false,
+"extra": {
+"Velo": "Tourer"
+}
+},
+{
+"name": "Hauke Jessen",
+"email": "hauke.jessen@ahlnetz.example",
+"phone": "05554533436",
+"street": "Lindenallee 29",
+"city": "Niederahl",
+"postcode": "3163",
+"since": "2011-09-19",
+"owesCents": 223648,
+"mayEmail": false,
+"extra": {
+"Velo": "Renner"
+}
+},
+{
+"name": "Sören Grunwald",
+"email": "soren.grunwald@seepost.example",
+"phone": "05555393924",
+"street": "Lindenallee 3",
+"city": "Seewil",
+"postcode": "8188",
+"since": "2024-12-02",
+"owesCents": 5735,
+"mayEmail": true,
+"extra": {
+"Velo": "Tourer"
+}
+},
+{
+"name": "Heike Jessen",
+"email": "heike.jessen@seepost.example",
+"phone": "05555688161",
+"street": "Mühlenstrasse 55",
+"city": "Bergdorf",
+"postcode": "6021",
+"since": "2012-08-10",
+"owesCents": 0,
+"mayEmail": null,
+"extra": {
+"Velo": null
+}
+},
+{
+"name": "Frauke Möller",
+"email": "fraukemoller@ahlnetz.example",
+"phone": "05552235586",
+"street": "Lindenallee 135",
+"city": "Bergdorf",
+"postcode": "6021",
+"since": "2014-03-24",
+"owesCents": 0,
+"mayEmail": true,
+"extra": {
+"Velo": null
+}
+},
+{
+"name": "Jürgen Höft",
+"email": "jurgenhoft14@seepost.example",
+"phone": "05552636990",
+"street": "Deichweg 46",
+"city": "Seewil",
+"postcode": "8188",
+"since": "2010-03-07",
+"owesCents": 20234,
+"mayEmail": true,
+"extra": {
+"Velo": "Tourer"
+}
+},
+{
+"name": "Lüder Nissen",
+"email": "luder_nissen@ahlnetz.example",
+"phone": null,
+"street": "Mühlenstrasse 83",
+"city": "Niederahl",
+"postcode": "3163",
+"since": null,
+"owesCents": 0,
+"mayEmail": false,
+"extra": {
+"Velo": null
+}
+},
+{
+"name": "Elke Jessen",
+"email": "elkejessen@seepost.example",
+"phone": "05551032108",
+"street": "Deichweg 98",
+"city": "Bergdorf",
+"postcode": "6021",
+"since": "2013-04-08",
+"owesCents": -7958,
+"mayEmail": false,
+"extra": {
+"Velo": "Renner"
+}
+},
+{
+"name": "LÜDER Kühl",
+"email": "luderkuhl@ahlnetz.example",
+"phone": "5559161277",
+"street": "Fährgasse 17",
+"city": "Niederahl",
+"postcode": "3163",
+"since": "2022-07-23",
+"owesCents": 0,
+"mayEmail": false,
+"extra": {
+"Velo": "Renner"
+}
+},
+{
+"name": "Hannelore Grunwald",
+"email": null,
+"phone": "05558301425",
+"street": "Schulstrasse 55",
+"city": "Seewil",
+"postcode": "8188",
+"since": null,
+"owesCents": 160392,
+"mayEmail": null,
+"extra": {
+"Velo": "Tourer"
+}
+},
+{
+"name": "Elke Petersen",
+"email": "elke_petersen55@ahlnetz.example",
+"phone": "05555728499",
+"street": "Mühlenstrasse 46a",
+"city": "Bergdorf",
+"postcode": "6021",
+"since": null,
+"owesCents": 0,
+"mayEmail": false,
+"extra": {
+"Velo": "Tourer"
+}
+},
+{
+"name": "Ingo Thiessen",
+"email": "ingo_thiessen80@seepost.example",
+"phone": "05551815203",
+"street": "Mühlenstrasse 150",
+"city": "Bergdorf",
+"postcode": "6021",
+"since": "2015-06-23",
+"owesCents": 5736,
+"mayEmail": true,
+"extra": {
+"Velo": "E-Bike"
+}
+},
+{
+"name": "Käthe Krüger",
+"email": "kathe.kruger@ahlnetz.example",
+"phone": "05556262609",
+"street": "Schulstrasse 72",
+"city": "Bergdorf",
+"postcode": "6021",
+"since": "2022-06-27",
+"owesCents": 0,
+"mayEmail": false,
+"extra": {
+"Velo": null
+}
+},
+{
+"name": "Björn Petersen",
+"email": "bjorn.petersen71@ahlnetz.example",
+"phone": null,
+"street": "Lindenallee 31",
+"city": "Seewil",
+"postcode": "8188",
+"since": "2010-12-06",
+"owesCents": 16502,
+"mayEmail": true,
+"extra": {
+"Velo": "Renner"
+}
+},
+{
+"name": "Silke Rössler",
+"email": "silkerossler10@ahlnetz.example",
+"phone": "05558855410",
+"street": "Seestrasse 85",
+"city": "Bergdorf",
+"postcode": "6021",
+"since": "2021-05-17",
+"owesCents": 15484,
+"mayEmail": true,
+"extra": {
+"Velo": null
+}
+},
+{
+"name": "Elke Thiessen",
+"email": "elke.thiessen49@seepost.example",
+"phone": "05555530000",
+"street": "Deichweg 86",
+"city": "Niederahl",
+"postcode": "3163",
+"since": null,
+"owesCents": -9213,
+"mayEmail": true,
+"extra": {
+"Velo": "E-Bike"
+}
+},
+{
+"name": "Hannelore Grossmann",
+"email": "hanneloregrossmann43@seepost.example",
+"phone": "05559623275",
+"street": "Lindenallee 62a",
+"city": "Seewil",
+"postcode": "8188",
+"since": "2020-04-11",
+"owesCents": -4702,
+"mayEmail": null,
+"extra": {
+"Velo": "Tourer"
+}
+},
+{
+"name": "Antje Höft",
+"email": "antje.hoft@ahlnetz.example",
+"phone": null,
+"street": "Schulstrasse 88",
+"city": "Seewil",
+"postcode": "8188",
+"since": "2014-02-20",
+"owesCents": -2776,
+"mayEmail": true,
+"extra": {
+"Velo": "Renner"
+}
+},
+{
+"name": "Hauke Nissen",
+"email": "hauke_nissen32@seepost.example",
+"phone": "05554013314",
+"street": "Seestrasse 98",
+"city": "Seewil",
+"postcode": "8188",
+"since": null,
+"owesCents": 0,
+"mayEmail": true,
+"extra": {
+"Velo": null
+}
+},
+{
+"name": "Hannelore Claussen",
+"email": "hannelore.claussen@ahlnetz.example",
+"phone": "05554152274",
+"street": "Wiesengrund 53",
+"city": "Bergdorf",
+"postcode": "6021",
+"since": "2009-07-01",
+"owesCents": 0,
+"mayEmail": true,
+"extra": {
+"Velo": null
+}
+},
+{
+"name": "Käthe Bäumler",
+"email": "kathe_baumler@ahlnetz.example",
+"phone": "05553259421",
+"street": "Schulstrasse 41",
+"city": "Seewil",
+"postcode": "8188",
+"since": "2016-02-09",
+"owesCents": -3966,
+"mayEmail": false,
+"extra": {
+"Velo": "Tourer"
+}
+},
+{
+"name": "Anne Tönnies",
+"email": "annetonnies53@ahlnetz.example",
+"phone": "05554236571",
+"street": "Fährgasse 78",
+"city": "Niederahl",
+"postcode": "3163",
+"since": "2013-06-08",
+"owesCents": 6292,
+"mayEmail": false,
+"extra": {
+"Velo": "Renner"
+}
+},
+{
+"name": "Elke Höft",
+"email": "elke.hoft56@seepost.example",
+"phone": "05559922512",
+"street": "Wiesengrund 140",
+"city": "Bergdorf",
+"postcode": "6021",
+"since": "2012-12-13",
+"owesCents": 0,
+"mayEmail": true,
+"extra": {
+"Velo": null
+}
+},
+{
+"name": "Günter Brodersen",
+"email": "gunter_brodersen@ahlnetz.example",
+"phone": "05553730366",
+"street": "Hafenstrasse 73",
+"city": "Niederahl",
+"postcode": "3163",
+"since": "2020-10-01",
+"owesCents": 17728,
+"mayEmail": true,
+"extra": {
+"Velo": null
+}
+},
+{
+"name": "Sören Kühl",
+"email": "soren_kuhl16@ahlnetz.example",
+"phone": "05559148678",
+"street": "Wiesengrund 58",
+"city": "Seewil",
+"postcode": "8188",
+"since": "2009-05-03",
+"owesCents": 0,
+"mayEmail": true,
+"extra": {
+"Velo": "E-Bike"
+}
+},
+{
+"name": "Anne Höft",
+"email": "anne_hoft@ahlnetz.example",
+"phone": "05553959927",
+"street": "Wiesengrund 43",
+"city": "Niederahl",
+"postcode": "3163",
+"since": "2010-12-30",
+"owesCents": 0,
+"mayEmail": true,
+"extra": {
+"Velo": null
+}
+},
+{
+"name": "Jürgen Schröder",
+"email": "jurgenschroder56@seepost.example",
+"phone": "05556835426",
+"street": "Wiesengrund 61",
+"city": "Seewil",
+"postcode": "8188",
+"since": "2011-08-15",
+"owesCents": 133357,
+"mayEmail": true,
+"extra": {
+"Velo": "Tourer"
+}
+},
+{
+"name": "Hannelore Müller",
+"email": "hannelore_muller39@ahlnetz.example",
+"phone": "05551461829",
+"street": "Wiesengrund 35",
+"city": "Seewil",
+"postcode": "8188",
+"since": "2016-02-10",
+"owesCents": 171049,
+"mayEmail": true,
+"extra": {
+"Velo": "Renner"
+}
+},
+{
+"name": "Elke Rössler",
+"email": "elkerossler4@seepost.example",
+"phone": "05558806333",
+"street": "Hafenstrasse 47",
+"city": "Seewil",
+"postcode": "8188",
+"since": "2012-07-08",
+"owesCents": 0,
+"mayEmail": false,
+"extra": {
+"Velo": null
+}
+},
+{
+"name": "Birte Schröder",
+"email": "birte.schroder@ahlnetz.example",
+"phone": "05554035847",
+"street": "Deichweg 106",
+"city": "Bergdorf",
+"postcode": "6021",
+"since": "2010-10-25",
+"owesCents": 226733,
+"mayEmail": true,
+"extra": {
+"Velo": "Renner"
+}
+},
+{
+"name": "Ingo Voss",
+"email": "ingo_voss@ahlnetz.example",
+"phone": "05559262741",
+"street": "Wiesengrund 3",
+"city": "Niederahl",
+"postcode": "3163",
+"since": "2016-05-24",
+"owesCents": 17458,
+"mayEmail": true,
+"extra": {
+"Velo": null
+}
+},
+{
+"name": "Torben Lorenzen",
+"email": "torben.lorenzen16@seepost.example",
+"phone": "05558974529",
+"street": "Fährgasse 17",
+"city": "Bergdorf",
+"postcode": "6021",
+"since": "2014-08-07",
+"owesCents": 304307,
+"mayEmail": true,
+"extra": {
+"Velo": "Renner"
+}
+},
+{
+"name": "Anne Brodersen",
+"email": "anne_brodersen66@ahlnetz.example",
+"phone": "05554928234",
+"street": "Hafenstrasse 75a",
+"city": "Seewil",
+"postcode": "8188",
+"since": "2020-04-29",
+"owesCents": 0,
+"mayEmail": false,
+"extra": {
+"Velo": null
+}
+},
+{
+"name": "Wiebke Feddersen",
+"email": "wiebke_feddersen@seepost.example",
+"phone": "05553239990",
+"street": "Fährgasse 78",
+"city": "Niederahl",
+"postcode": "3163",
+"since": "2021-06-23",
+"owesCents": -6273,
+"mayEmail": true,
+"extra": {
+"Velo": "E-Bike"
+}
+},
+{
+"name": "Björn Claussen",
+"email": "bjornclaussen@ahlnetz.example",
+"phone": "05559421266",
+"street": "Hafenstrasse 46",
+"city": "Bergdorf",
+"postcode": "6021",
+"since": null,
+"owesCents": 0,
+"mayEmail": null,
+"extra": {
+"Velo": null
+}
+},
+{
+"name": "Sören Nissen",
+"email": "sorennissen@ahlnetz.example",
+"phone": "05553874993",
+"street": "Wiesengrund 123b",
+"city": "Bergdorf",
+"postcode": "6021",
+"since": "2017-05-09",
+"owesCents": 18545,
+"mayEmail": true,
+"extra": {
+"Velo": "Renner"
+}
+},
+{
+"name": "Birte Feddersen",
+"email": "birte_feddersen10@seepost.example",
+"phone": "05553697207",
+"street": "Hafenstrasse 27",
+"city": "Seewil",
+"postcode": "8188",
+"since": "2023-02-21",
+"owesCents": 0,
+"mayEmail": false,
+"extra": {
+"Velo": null
+}
+},
+{
+"name": "Uwe Grunwald",
+"email": "uwe_grunwald@ahlnetz.example",
+"phone": "05557029001",
+"street": "Seestrasse 36",
+"city": "Bergdorf",
+"postcode": "6021",
+"since": "2019-10-28",
+"owesCents": 7480,
+"mayEmail": true,
+"extra": {
+"Velo": "Tourer"
+}
+},
+{
+"name": "Günter Thiessen",
+"email": "gunter.thiessen1@seepost.example",
+"phone": "05559436195",
+"street": "Wiesengrund 14",
+"city": "Seewil",
+"postcode": "8188",
+"since": "2014-02-04",
+"owesCents": -1735,
+"mayEmail": false,
+"extra": {
+"Velo": null
+}
+},
+{
+"name": "Jörg Müller",
+"email": "jorgmuller76@ahlnetz.example",
+"phone": "05558697730",
+"street": "Mühlenstrasse 118",
+"city": "Niederahl",
+"postcode": "3163",
+"since": null,
+"owesCents": -2183,
+"mayEmail": true,
+"extra": {
+"Velo": "Tourer"
+}
+},
+{
+"name": "Hauke Krüger",
+"email": "haukekruger94@seepost.example",
+"phone": "05557078829",
+"street": "Mühlenstrasse 94a",
+"city": "Bergdorf",
+"postcode": "6021",
+"since": "2020-07-27",
+"owesCents": 0,
+"mayEmail": true,
+"extra": {
+"Velo": "E-Bike"
+}
+},
+{
+"name": "Uwe Tönnies",
+"email": "uwetonnies98@seepost.example",
+"phone": "05552862820",
+"street": "Schulstrasse 146a",
+"city": "Seewil",
+"postcode": "8188",
+"since": "2016-08-08",
+"owesCents": -8547,
+"mayEmail": true,
+"extra": {
+"Velo": "Renner"
+}
+},
+{
+"name": "Anne Hansen",
+"email": null,
+"phone": "05555495213",
+"street": "Seestrasse 88",
+"city": "Niederahl",
+"postcode": "3163",
+"since": "2025-12-19",
+"owesCents": 317094,
+"mayEmail": false,
+"extra": {
+"Velo": "E-Bike"
+}
+},
+{
+"name": "Käthe Brodersen",
+"email": "kathebrodersen@seepost.example",
+"phone": "05559515935",
+"street": "Fährgasse 94",
+"city": "Seewil",
+"postcode": "8188",
+"since": "2020-01-04",
+"owesCents": 0,
+"mayEmail": true,
+"extra": {
+"Velo": "E-Bike"
+}
+},
+{
+"name": "Jürgen MÖLLER",
+"email": "jurgenmoller46@ahlnetz.example",
+"phone": "5555726768",
+"street": "Deichweg 12",
+"city": "Seewil",
+"postcode": "8188",
+"since": "2009-03-31",
+"owesCents": 201164,
+"mayEmail": false,
+"extra": {
+"Velo": "E-Bike"
+}
+},
+{
+"name": "Björn Bäumler",
+"email": "bjorn.baumler@seepost.example",
+"phone": "05552221691",
+"street": "Mühlenstrasse 38",
+"city": "Bergdorf",
+"postcode": "6021",
+"since": "2011-08-21",
+"owesCents": 18768,
+"mayEmail": true,
+"extra": {
+"Velo": "Tourer"
+}
+},
+{
+"name": "Ingo Lorenzen",
+"email": "ingo.lorenzen31@ahlnetz.example",
+"phone": "05555037848",
+"street": "Deichweg 129",
+"city": "Bergdorf",
+"postcode": "6021",
+"since": "2014-07-13",
+"owesCents": -6550,
+"mayEmail": null,
+"extra": {
+"Velo": "E-Bike"
+}
+},
+{
+"name": "SÖREN Jessen",
+"email": "sorenjessen@seepost.example",
+"phone": "5552190798",
+"street": "Deichweg 138",
+"city": "Seewil",
+"postcode": "8188",
+"since": "2022-09-26",
+"owesCents": 3723,
+"mayEmail": true,
+"extra": {
+"Velo": null
+}
+},
+{
+"name": "Birte Petersen",
+"email": "birtepetersen15@seepost.example",
+"phone": "05559590020",
+"street": "Fährgasse 152",
+"city": "Niederahl",
+"postcode": "3163",
+"since": "2014-05-14",
+"owesCents": 0,
+"mayEmail": false,
+"extra": {
+"Velo": "Tourer"
+}
+},
+{
+"name": "Björn Thiessen",
+"email": "bjornthiessen@seepost.example",
+"phone": null,
+"street": "Seestrasse 115",
+"city": "Niederahl",
+"postcode": "3163",
+"since": "2019-09-04",
+"owesCents": 20676,
+"mayEmail": false,
+"extra": {
+"Velo": "E-Bike"
+}
+},
+{
+"name": "Jörg Brodersen",
+"email": "jorg.brodersen15@seepost.example",
+"phone": "05556916034",
+"street": "Deichweg 59",
+"city": "Seewil",
+"postcode": "8188",
+"since": "2019-04-25",
+"owesCents": 249545,
+"mayEmail": true,
+"extra": {
+"Velo": null
+}
+},
+{
+"name": "Jürgen Grunwald",
+"email": "jurgen.grunwald@ahlnetz.example",
+"phone": "05555709207",
+"street": "Seestrasse 158",
+"city": "Bergdorf",
+"postcode": "6021",
+"since": "2023-02-19",
+"owesCents": 8143,
+"mayEmail": false,
+"extra": {
+"Velo": null
+}
+},
+{
+"name": "Käthe Hansen",
+"email": "kathehansen16@seepost.example",
+"phone": "05557070804",
+"street": "Mühlenstrasse 17",
+"city": "Seewil",
+"postcode": "8188",
+"since": "2014-09-19",
+"owesCents": 9438,
+"mayEmail": true,
+"extra": {
+"Velo": "Renner"
+}
+},
+{
+"name": "Birte Brodersen",
+"email": "birtebrodersen@seepost.example",
+"phone": "05553423208",
+"street": "Deichweg 22",
+"city": "Bergdorf",
+"postcode": "6021",
+"since": "2013-12-04",
+"owesCents": 0,
+"mayEmail": false,
+"extra": {
+"Velo": null
+}
+},
+{
+"name": "LÜDER Müller",
+"email": "LUDERMULLER18@AHLNETZ.EXAMPLE",
+"phone": "05552618246",
+"street": "Fährgasse 60",
+"city": "Bergdorf",
+"postcode": "6021",
+"since": "2025-04-05",
+"owesCents": 3225,
+"mayEmail": true,
+"extra": {
+"Velo": "Tourer"
+}
+},
+{
+"name": "Silke Krüger",
+"email": "silkekruger@seepost.example",
+"phone": "05553068960",
+"street": "Deichweg 86",
+"city": "Niederahl",
+"postcode": "3163",
+"since": "2021-10-16",
+"owesCents": 220520,
+"mayEmail": true,
+"extra": {
+"Velo": "Renner"
+}
+},
+{
+"name": "Uwe Thiessen",
+"email": "uwe.thiessen@ahlnetz.example",
+"phone": "05557864365",
+"street": "Hafenstrasse 49",
+"city": "Seewil",
+"postcode": "8188",
+"since": "2010-08-05",
+"owesCents": -9136,
+"mayEmail": true,
+"extra": {
+"Velo": "Renner"
+}
+},
+{
+"name": "Elke Grunwald",
+"email": "elke.grunwald35@ahlnetz.example",
+"phone": "05558685112",
+"street": "Fährgasse 143",
+"city": "Niederahl",
+"postcode": "3163",
+"since": null,
+"owesCents": 12786,
+"mayEmail": false,
+"extra": {
+"Velo": "Renner"
+}
+},
+{
+"name": "Grete Bäumler",
+"email": "grete.baumler41@ahlnetz.example",
+"phone": "05555636044",
+"street": "Wiesengrund 128",
+"city": "Seewil",
+"postcode": "8188",
+"since": "2014-09-02",
+"owesCents": 0,
+"mayEmail": true,
+"extra": {
+"Velo": "E-Bike"
+}
+},
+{
+"name": "Uwe Krüger",
+"email": "uwe.kruger@seepost.example",
+"phone": null,
+"street": "Wiesengrund 89",
+"city": "Seewil",
+"postcode": "8188",
+"since": "2020-12-09",
+"owesCents": 0,
+"mayEmail": false,
+"extra": {
+"Velo": null
+}
+},
+{
+"name": "Torben Rössler",
+"email": "torben.rossler@ahlnetz.example",
+"phone": "05553983259",
+"street": "Schulstrasse 147",
+"city": "Bergdorf",
+"postcode": "6021",
+"since": "2011-01-19",
+"owesCents": 0,
+"mayEmail": false,
+"extra": {
+"Velo": null
+}
+},
+{
+"name": "Jürgen Grossmann",
+"email": "jurgengrossmann@seepost.example",
+"phone": "05553467438",
+"street": "Wiesengrund 65",
+"city": "Seewil",
+"postcode": "8188",
+"since": "2024-12-20",
+"owesCents": 0,
+"mayEmail": true,
+"extra": {
+"Velo": "Renner"
+}
+},
+{
+"name": "Hauke Grunwald",
+"email": "haukegrunwald@ahlnetz.example",
+"phone": "05554869310",
+"street": "Deichweg 154",
+"city": "Seewil",
+"postcode": "8188",
+"since": "2024-06-23",
+"owesCents": 0,
+"mayEmail": true,
+"extra": {
+"Velo": "Tourer"
+}
+},
+{
+"name": "Frauke Müller",
+"email": "fraukemuller@ahlnetz.example",
+"phone": "05558476417",
+"street": "Hafenstrasse 13b",
+"city": "Bergdorf",
+"postcode": "6021",
+"since": "2020-03-10",
+"owesCents": 0,
+"mayEmail": true,
+"extra": {
+"Velo": "E-Bike"
+}
+},
+{
+"name": "Günter Grunwald",
+"email": "gunter_grunwald@ahlnetz.example",
+"phone": "05553370179",
+"street": "Deichweg 70",
+"city": "Bergdorf",
+"postcode": "6021",
+"since": "2023-07-14",
+"owesCents": 0,
+"mayEmail": null,
+"extra": {
+"Velo": "E-Bike"
+}
+},
+{
+"name": "Antje Grunwald",
+"email": "antjegrunwald@seepost.example",
+"phone": "05554520043",
+"street": "Mühlenstrasse 11",
+"city": "Bergdorf",
+"postcode": "6021",
+"since": "2025-03-28",
+"owesCents": 308599,
+"mayEmail": true,
+"extra": {
+"Velo": "Renner"
+}
+},
+{
+"name": "Mareike Schröder",
+"email": "mareikeschroder@seepost.example",
+"phone": "05551697356",
+"street": "Lindenallee 97",
+"city": "Seewil",
+"postcode": "8188",
+"since": "2024-11-14",
+"owesCents": 0,
+"mayEmail": true,
+"extra": {
+"Velo": "Renner"
+}
+},
+{
+"name": "Wiebke Rössler",
+"email": null,
+"phone": "05553555406",
+"street": "Deichweg 23",
+"city": "Bergdorf",
+"postcode": "6021",
+"since": "2022-04-12",
+"owesCents": 0,
+"mayEmail": false,
+"extra": {
+"Velo": "Renner"
+}
+},
+{
+"name": "Ingo Jessen",
+"email": null,
+"phone": "05552252653",
+"street": "Fährgasse 65a",
+"city": "Bergdorf",
+"postcode": "6021",
+"since": "2013-03-26",
+"owesCents": 0,
+"mayEmail": false,
+"extra": {
+"Velo": "Tourer"
+}
+},
+{
+"name": "Grete Grunwald",
+"email": "gretegrunwald@seepost.example",
+"phone": "05555587138",
+"street": "Wiesengrund 142",
+"city": "Niederahl",
+"postcode": "3163",
+"since": "2025-09-16",
+"owesCents": -7603,
+"mayEmail": true,
+"extra": {
+"Velo": "Renner"
+}
+},
+{
+"name": "Ingo Höft",
+"email": "ingo_hoft56@ahlnetz.example",
+"phone": "05557325400",
+"street": "Schulstrasse 145a",
+"city": "Seewil",
+"postcode": "8188",
+"since": "2011-05-07",
+"owesCents": -8014,
+"mayEmail": false,
+"extra": {
+"Velo": null
+}
+},
+{
+"name": "Jürgen Nissen",
+"email": "jurgennissen@ahlnetz.example",
+"phone": "05553936242",
+"street": "Wiesengrund 97",
+"city": "Niederahl",
+"postcode": "3163",
+"since": "2025-01-25",
+"owesCents": 0,
+"mayEmail": null,
+"extra": {
+"Velo": "Renner"
+}
+},
+{
+"name": "Silke Lorenzen",
+"email": "silke_lorenzen@ahlnetz.example",
+"phone": "05553309519",
+"street": "Fährgasse 67",
+"city": "Bergdorf",
+"postcode": "6021",
+"since": "2012-10-05",
+"owesCents": 0,
+"mayEmail": false,
+"extra": {
+"Velo": "Tourer"
+}
+},
+{
+"name": "Jürgen Brodersen",
+"email": "jurgen.brodersen71@ahlnetz.example",
+"phone": "05553520906",
+"street": "Schulstrasse 46",
+"city": "Seewil",
+"postcode": "8188",
+"since": "2014-08-04",
+"owesCents": 0,
+"mayEmail": false,
+"extra": {
+"Velo": "E-Bike"
+}
+},
+{
+"name": "Antje Lorenzen",
+"email": "antje_lorenzen@seepost.example",
+"phone": "05551421567",
+"street": "Schulstrasse 37",
+"city": "Niederahl",
+"postcode": "3163",
+"since": "2013-12-15",
+"owesCents": 0,
+"mayEmail": true,
+"extra": {
+"Velo": "Renner"
+}
+},
+{
+"name": "Anne Jessen",
+"email": "annejessen@ahlnetz.example",
+"phone": "05555228369",
+"street": "Wiesengrund 35",
+"city": "Bergdorf",
+"postcode": "6021",
+"since": "2023-10-15",
+"owesCents": 1331,
+"mayEmail": true,
+"extra": {
+"Velo": "Tourer"
+}
+},
+{
+"name": "Björn Möller",
+"email": "bjorn_moller15@seepost.example",
+"phone": "05553580927",
+"street": "Fährgasse 110",
+"city": "Seewil",
+"postcode": "8188",
+"since": "2019-03-07",
+"owesCents": 0,
+"mayEmail": true,
+"extra": {
+"Velo": "Tourer"
+}
+},
+{
+"name": "Jörg Kühl",
+"email": "jorg.kuhl@seepost.example",
+"phone": "05559457160",
+"street": "Seestrasse 133",
+"city": "Niederahl",
+"postcode": "3163",
+"since": "2024-09-16",
+"owesCents": 0,
+"mayEmail": true,
+"extra": {
+"Velo": "Renner"
+}
+},
+{
+"name": "Jörg Feddersen",
+"email": "jorg.feddersen89@ahlnetz.example",
+"phone": "05551872116",
+"street": "Mühlenstrasse 48",
+"city": "Bergdorf",
+"postcode": "6021",
+"since": "2016-08-18",
+"owesCents": 0,
+"mayEmail": true,
+"extra": {
+"Velo": "Renner"
+}
+},
+{
+"name": "Jürgen Lorenzen",
+"email": "jurgen_lorenzen@ahlnetz.example",
+"phone": "05558965560",
+"street": "Mühlenstrasse 81",
+"city": "Niederahl",
+"postcode": "3163",
+"since": "2022-08-21",
+"owesCents": 16361,
+"mayEmail": true,
+"extra": {
+"Velo": "E-Bike"
+}
+},
+{
+"name": "Birte Krüger",
+"email": "birtekruger@seepost.example",
+"phone": "05556767860",
+"street": "Fährgasse 105",
+"city": "Seewil",
+"postcode": "8188",
+"since": "2014-05-18",
+"owesCents": 0,
+"mayEmail": null,
+"extra": {
+"Velo": "E-Bike"
+}
+},
+{
+"name": "Torben Jessen",
+"email": "torben_jessen6@ahlnetz.example",
+"phone": "05552588136",
+"street": "Schulstrasse 82",
+"city": "Bergdorf",
+"postcode": "6021",
+"since": "2010-01-08",
+"owesCents": 11685,
+"mayEmail": true,
+"extra": {
+"Velo": "Renner"
+}
+},
+{
+"name": "Torben Claussen",
+"email": "torbenclaussen@ahlnetz.example",
+"phone": null,
+"street": "Hafenstrasse 15",
+"city": "Bergdorf",
+"postcode": "6021",
+"since": "2025-11-13",
+"owesCents": 0,
+"mayEmail": true,
+"extra": {
+"Velo": "Tourer"
+}
+},
+{
+"name": "Torben Petersen",
+"email": null,
+"phone": "05553845986",
+"street": "Wiesengrund 134",
+"city": "Bergdorf",
+"postcode": "6021",
+"since": "2013-11-24",
+"owesCents": 19432,
+"mayEmail": false,
+"extra": {
+"Velo": "Renner"
+}
+},
+{
+"name": "Jörg Voss",
+"email": "jorg_voss@seepost.example",
+"phone": "05556256006",
+"street": "Mühlenstrasse 74",
+"city": "Seewil",
+"postcode": "8188",
+"since": "2018-11-25",
+"owesCents": 316149,
+"mayEmail": false,
+"extra": {
+"Velo": null
+}
+}
+]
+}

@@ -1,0 +1,12 @@
+#!/usr/bin/env bash
+# Builds everything from a clean checkout. No packages to install: the page is
+# plain JavaScript modules, so building is checking them and laying out dist/.
+set -euo pipefail
+cd "$(dirname "$0")"
+command -v node >/dev/null || { echo "node is needed (20 or newer)" >&2; exit 1; }
+for f in server.js src/sim/*.js src/view/*.js tools/*.mjs; do node --check "$f"; done
+rm -rf dist
+mkdir -p dist
+cp -r index.html style.css src dist/
+node tools/check.mjs
+echo "built dist/  (serve it with ./run --port <n>)"

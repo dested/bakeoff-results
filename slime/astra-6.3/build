@@ -1,0 +1,21 @@
+#!/bin/sh
+set -eu
+cd "$(dirname "$0")"
+# All modules and the opening culture are native browser assets. No network
+# or package manager is needed. Check the exact files that run will serve.
+for file in *.js; do node --check "$file"; done
+node --input-type=module <<'JS'
+import {readFileSync, statSync} from 'node:fs'
+import {WIDTH, HEIGHT, POPULATION} from './culture.js'
+import './film.js'
+import './gpu.js'
+import './optics.js'
+import './sim.js'
+import './sound.js'
+const expected = 6*POPULATION + 4*WIDTH*HEIGHT
+if(statSync('culture.bin').size!==expected) throw Error('Incomplete opening culture')
+for(const path of ['index.html','style.css','main.js']){
+  if(!readFileSync(path).length)throw Error('Empty asset '+path)
+}
+JS
+python3 -c "compile(open('server.py').read(), 'server.py', 'exec')"

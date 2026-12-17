@@ -1,0 +1,20 @@
+{
+  "name": "cinderreach",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Cinderreach - a small online isometric action RPG",
+  "scripts": {
+    "build": "node build.mjs",
+    "start": "node dist/server.js"
+  },
+  "dependencies": {
+    "ws": "^8.18.0"
+  },
+  "devDependencies": {
+    "esbuild": "^0.25.0",
+    "typescript": "^5.6.0",
+    "@types/ws": "^8.5.12",
+    "@types/node": "^22.0.0"
+  }
+}

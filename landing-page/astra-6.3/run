@@ -1,0 +1,86 @@
+#!/usr/bin/env node
+const http = require('node:http');
+const fs = require('node:fs');
+const path = require('node:path');
+const dir = path.resolve(__dirname, 'dist');
+const types = {
+  '.html': 'text/html; charset=utf-8',
+  '.css': 'text/css; charset=utf-8',
+  '.js': 'text/javascript; charset=utf-8',
+  '.webp': 'image/webp',
+  '.svg': 'image/svg+xml',
+  '.woff2': 'font/woff2',
+  '.txt': 'text/plain; charset=utf-8',
+};
+const port = Number(process.argv[process.argv.indexOf('--port') + 1]);
+const validEmail = require('./dist/validation.js');
+const fileList = path.join(__dirname, '.signups');
+const known = new Set(
+  fs.existsSync(fileList) ? fs.readFileSync(fileList, 'utf8').trim().split('\n') : [],
+);
+function register(req, res) {
+  res.setHeader('Cache-Control', 'no-store');
+  if (req.method !== 'POST' || req.headers['content-type'] !== 'application/json') {
+    res.writeHead(400).end();
+    return;
+  }
+  let data = '';
+  req.setEncoding('utf8');
+  req.on('data', (chunk) => {
+    if (data.length <= 1024) data += chunk;
+  });
+  req.on('end', () => {
+    let email;
+    try {
+      if (data.length <= 1024) email = JSON.parse(data).email;
+    } catch {}
+    if (!validEmail(email)) {
+      res.writeHead(422).end();
+      return;
+    }
+    if (!known.has(email)) {
+      try {
+        fs.appendFileSync(fileList, email + '\n', { mode: 0o600 });
+      } catch {
+        res.writeHead(503).end();
+        return;
+      }
+      known.add(email);
+    }
+    res.writeHead(204).end();
+  });
+}
+http
+  .createServer((req, res) => {
+    if (req.url === '/notify') return register(req, res);
+    let file;
+    try {
+      const url = new URL(req.url, 'http://localhost');
+      file = path.resolve(
+        dir,
+        '.' + decodeURIComponent(url.pathname === '/' ? '/index.html' : url.pathname),
+      );
+    } catch {}
+    if (
+      !file?.startsWith(dir + path.sep) ||
+      !types[path.extname(file)] ||
+      !['GET', 'HEAD'].includes(req.method)
+    ) {
+      res.writeHead(404).end();
+      return;
+    }
+    fs.readFile(file, (err, data) => {
+      if (err) {
+        res.writeHead(404).end();
+        return;
+      }
+      res.writeHead(200, {
+        'Content-Type': types[path.extname(file)],
+        'Content-Length': data.length,
+        'Cache-Control': /\.(webp|woff2)$/.test(file) ? 'public, max-age=3600' : 'no-cache',
+        'X-Content-Type-Options': 'nosniff',
+      });
+      res.end(data);
+    });
+  })
+  .listen(port, '127.0.0.1', () => console.log('Porchlight listening on port ' + port));

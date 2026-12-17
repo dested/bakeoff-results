@@ -1,0 +1,21 @@
+#!/usr/bin/env bash
+set -euo pipefail
+cd "$(dirname "$0")"
+
+echo "[build] Installing dependencies..."
+if [ -f package-lock.json ]; then
+  npm ci --no-audit --no-fund || npm install --no-audit --no-fund
+else
+  npm install --no-audit --no-fund
+fi
+
+echo "[build] Exporting Expo web bundle..."
+rm -rf dist
+npx expo export --platform web --clear
+
+if [ ! -f dist/index.html ]; then
+  echo "[build] ERROR: dist/index.html not generated" >&2
+  exit 1
+fi
+
+echo "[build] Done. Web export ready in dist/."

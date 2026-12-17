@@ -1,0 +1,84 @@
+#!/usr/bin/env node
+// TRENCH run — tiny static server. Usage: ./run --port 8080
+import http from 'node:http';
+import fs from 'node:fs';
+import path from 'node:path';
+import { fileURLToPath } from 'node:url';
+
+const root = path.dirname(fileURLToPath(import.meta.url));
+
+let port = 8080;
+const argv = process.argv.slice(2);
+for (let i = 0; i < argv.length; i++) {
+  if (argv[i] === '--port' && argv[i + 1]) port = Number(argv[i + 1]);
+  if (argv[i] === '--help' || argv[i] === '-h') {
+    console.log('Usage: ./run --port <n>');
+    process.exit(0);
+  }
+}
+if (!Number.isInteger(port) || port < 1 || port > 65535) {
+  console.error('bad port');
+  process.exit(1);
+}
+
+const MIME = {
+  '.html': 'text/html; charset=utf-8',
+  '.js': 'text/javascript; charset=utf-8',
+  '.mjs': 'text/javascript; charset=utf-8',
+  '.json': 'application/json; charset=utf-8',
+  '.css': 'text/css; charset=utf-8',
+  '.png': 'image/png',
+  '.jpg': 'image/jpeg',
+  '.svg': 'image/svg+xml',
+  '.ico': 'image/x-icon',
+  '.wav': 'audio/wav',
+  '.mp3': 'audio/mpeg',
+  '.woff2': 'font/woff2',
+};
+
+// Prefer dist/ if built, else the repo root (identical content).
+const serveRoot = fs.existsSync(path.join(root, 'dist', 'index.html'))
+  ? path.join(root, 'dist')
+  : root;
+
+const server = http.createServer((req, res) => {
+  try {
+    let urlPath = decodeURIComponent((req.url || '/').split('?')[0]);
+    if (urlPath === '/') urlPath = '/index.html';
+    // prevent traversal
+    const filePath = path.join(serveRoot, path.normalize(urlPath).replace(/^(\.\.[/\\])+/, ''));
+    if (!filePath.startsWith(serveRoot)) {
+      res.writeHead(403);
+      res.end('forbidden');
+      return;
+    }
+    if (!fs.existsSync(filePath) || !fs.statSync(filePath).isFile()) {
+      res.writeHead(404, { 'content-type': 'text/plain' });
+      res.end('not found');
+      return;
+    }
+    const ext = path.extname(filePath).toLowerCase();
+    const mime = MIME[ext] || 'application/octet-stream';
+    const data = fs.readFileSync(filePath);
+    res.writeHead(200, {
+      'content-type': mime,
+      'content-length': data.length,
+      'cache-control': 'no-cache',
+      // keep everything local — no CDN, no remote fonts
+      'cross-origin-resource-policy': 'same-origin',
+    });
+    res.end(data);
+  } catch (e) {
+    res.writeHead(500, { 'content-type': 'text/plain' });
+    res.end('error');
+  }
+});
+
+server.listen(port, '127.0.0.1', () => {
+  console.log(`TRENCH serving ${path.relative(root, serveRoot) || '.'} at http://127.0.0.1:${port}/`);
+  console.log(`Film mode: http://127.0.0.1:${port}/?film=1`);
+});
+process.on('SIGINT', () => {
+  server.close(() => process.exit(0));
+  setTimeout(() => process.exit(0), 500);
+});

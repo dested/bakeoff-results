@@ -1,0 +1,156 @@
+{
+"file": "pottery evening.csv",
+"what": "4 rows, one date says day first",
+"rows": 4,
+"waiting": [],
+"records": [
+{
+"line": 2,
+"rec": {
+"name": "José Reyes",
+"email": "josereyes@shoreline.example",
+"phone": "5556472648",
+"street": null,
+"city": null,
+"postcode": null,
+"since": "2019-04-03",
+"owesCents": 0,
+"mayEmail": null,
+"extra": {}
+},
+"waits": null
+},
+{
+"line": 3,
+"rec": {
+"name": "Eric Zimmerman",
+"email": "eric_zimmerman@post.example",
+"phone": "5552821284",
+"street": null,
+"city": null,
+"postcode": null,
+"since": "2020-11-25",
+"owesCents": 109040,
+"mayEmail": null,
+"extra": {}
+},
+"waits": null
+},
+{
+"line": 4,
+"rec": {
+"name": "Marcy Ledbetter",
+"email": "marcyledbetter6@orrinnet.example",
+"phone": "5555465602",
+"street": null,
+"city": null,
+"postcode": null,
+"since": "2021-06-07",
+"owesCents": 0,
+"mayEmail": null,
+"extra": {}
+},
+"waits": null
+},
+{
+"line": 5,
+"rec": {
+"name": "Lillian Satterfield",
+"email": "lilliansatterfield80@orrinnet.example",
+"phone": "5555601396",
+"street": null,
+"city": null,
+"postcode": null,
+"since": "2018-02-09",
+"owesCents": 4746,
+"mayEmail": null,
+"extra": {}
+},
+"waits": null
+}
+],
+"columns": [
+[
+"Account name",
+[
+"name"
+]
+],
+[
+"Mail",
+[
+"email"
+]
+],
+[
+"Tel.",
+[
+"phone"
+]
+],
+[
+"Customer from",
+[
+"since"
+]
+],
+[
+"Outstanding",
+[
+"owesCents"
+]
+]
+],
+"headless": false,
+"id": "t10",
+"customers": [
+{
+"name": "José Reyes",
+"email": "josereyes@shoreline.example",
+"phone": "5556472648",
+"street": null,
+"city": null,
+"postcode": null,
+"since": "2019-04-03",
+"owesCents": 0,
+"mayEmail": null,
+"extra": {}
+},
+{
+"name": "Eric Zimmerman",
+"email": "eric_zimmerman@post.example",
+"phone": "5552821284",
+"street": null,
+"city": null,
+"postcode": null,
+"since": "2020-11-25",
+"owesCents": 109040,
+"mayEmail": null,
+"extra": {}
+},
+{
+"name": "Marcy Ledbetter",
+"email": "marcyledbetter6@orrinnet.example",
+"phone": "5555465602",
+"street": null,
+"city": null,
+"postcode": null,
+"since": "2021-06-07",
+"owesCents": 0,
+"mayEmail": null,
+"extra": {}
+},
+{
+"name": "Lillian Satterfield",
+"email": "lilliansatterfield80@orrinnet.example",
+"phone": "5555601396",
+"street": null,
+"city": null,
+"postcode": null,
+"since": "2018-02-09",
+"owesCents": 4746,
+"mayEmail": null,
+"extra": {}
+}
+]
+}

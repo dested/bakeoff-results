@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Harbor &amp; Pine · Claims Desk</title>
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+  <div id="app" class="app hidden">
+    <aside class="sidebar" id="sidebar" aria-label="Main navigation">
+      <a class="brand" href="#/today" aria-label="Harbor & Pine home">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 40 40" width="34" height="34"><rect width="40" height="40" rx="9" fill="#1f5a49"/><path d="M9 22.5c3.4-5.4 7.7-5.4 11 0 3.3-5.4 7.6-5.4 11 0" fill="none" stroke="#f4e9cf" stroke-width="2.2" stroke-linecap="round"/><path d="M9 28c3.4-4.2 7.7-4.2 11 0 3.3-4.2 7.6-4.2 11 0" fill="none" stroke="#c9a35f" stroke-width="1.8" stroke-linecap="round"/><path d="M20 7.5v8M15.8 11h8.4" stroke="#f4e9cf" stroke-width="2.2" stroke-linecap="round"/><path d="M20 7.2c1.7 1.5 3.4 1.8 4.6 1.5-.7 2-2.2 3.2-4.6 3.3-2.4-.1-3.9-1.3-4.6-3.3 1.2.3 2.9 0 4.6-1.5z" fill="#c9a35f"/></svg>
+        </span>
+        <span class="brand-text">
+          <strong>Harbor &amp; Pine</strong>
+          <small>Claims Desk</small>
+        </span>
+      </a>
+      <nav class="nav" id="nav"></nav>
+      <div class="sidebar-foot" id="sidebar-foot"></div>
+    </aside>
+
+    <div class="workspace">
+      <header class="topbar" id="topbar">
+        <button class="icon-btn mobile-only" id="menu-toggle" aria-label="Open navigation">
+          <svg viewBox="0 0 24 24" width="20" height="20"><path d="M4 7h16M4 12h16M4 17h16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
+        </button>
+        <div class="crumbs" id="crumbs"></div>
+        <div class="topbar-right">
+          <button class="search-trigger" id="search-trigger" type="button" aria-label="Search everything">
+            <svg viewBox="0 0 24 24" width="16" height="16"><circle cx="11" cy="11" r="6.5" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M16 16l4.2 4.2" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
+            <span>Search claims, people, policies…</span>
+            <kbd>⌘K</kbd>
+          </button>
+          <span class="date-chip" id="date-chip"></span>
+          <button class="icon-btn" id="help-btn" type="button" title="Keyboard shortcuts" aria-label="Keyboard shortcuts">
+            <svg viewBox="0 0 24 24" width="18" height="18"><rect x="3" y="6" width="18" height="12" rx="2.5" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M7 10h.01M10.3 10h.01M13.7 10h.01M17 10h.01M8 14h8" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
+          </button>
+        </div>
+      </header>
+      <main id="view" class="view" tabindex="-1"></main>
+    </div>
+  </div>
+
+  <div id="signin" class="signin hidden"></div>
+  <div id="palette" class="palette-layer hidden" role="dialog" aria-modal="true" aria-label="Search Harbor & Pine"></div>
+  <div id="modal-root"></div>
+  <div id="toasts" class="toasts" aria-live="polite"></div>
+  <div id="film-layer" class="film-layer hidden" aria-hidden="true"></div>
+
+  <noscript><div class="noscript">The Harbor &amp; Pine Claims Desk needs JavaScript enabled.</div></noscript>
+  <script src="/app.js" defer></script>
+</body>
+</html>

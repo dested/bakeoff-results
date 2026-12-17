@@ -1,0 +1,17 @@
+#!/usr/bin/env bash
+set -euo pipefail
+
+cd "$(dirname "$0")"
+
+echo "[Harbor & Pine] Installing dependencies..."
+if [ -f package-lock.json ]; then
+  npm ci --no-audit --no-fund
+else
+  npm install --no-audit --no-fund
+fi
+
+echo "[Harbor & Pine] Exporting Expo app for web..."
+rm -rf dist
+CI=1 npx expo export --platform web --clear
+
+echo "[Harbor & Pine] Build complete -> dist/"

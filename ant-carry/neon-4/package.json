@@ -1,0 +1,10 @@
+{
+  "name": "ants-t-maze",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "./build",
+    "bench": "bun scripts/bench.ts"
+  }
+}

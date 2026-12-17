@@ -1,0 +1,22 @@
+{
+  "name": "rimshock",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "@fontsource/bungee": "^5.1.0",
+    "@fontsource/chakra-petch": "^5.1.0",
+    "@fontsource/russo-one": "^5.1.0",
+    "three": "^0.172.0"
+  },
+  "devDependencies": {
+    "@types/three": "^0.172.0",
+    "typescript": "^5.7.3",
+    "vite": "^6.0.7"
+  }
+}

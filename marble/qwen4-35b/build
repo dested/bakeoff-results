@@ -1,0 +1,23 @@
+#!/bin/sh
+# Builds everything from a clean checkout.
+#
+# There is nothing to compile and no package to fetch: the game is plain ES
+# modules served straight off disk, so "building" means verifying the tree and
+# proving the world generator is survivable before we ship it.
+set -eu
+cd "$(dirname "$0")"
+
+if ! command -v node >/dev/null 2>&1; then
+  echo "build: node is required but was not found" >&2
+  exit 1
+fi
+
+echo "build: marble — checking tree"
+node tools/check.mjs
+
+for f in build run server.mjs; do
+  if [ ! -f "$f" ]; then echo "build: missing $f" >&2; exit 1; fi
+done
+chmod +x build run 2>/dev/null || true
+
+echo "build: done — run with ./run --port <n>"

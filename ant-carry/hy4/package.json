@@ -1,0 +1,17 @@
+{
+  "name": "ants-t-slits",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "A swarm of locally-sensing ants carries a T-shaped load through two slits",
+  "scripts": {
+    "build": "esbuild src/main.js --bundle --format=esm --outfile=dist/app.js --minify",
+    "dev": "node tools/serve.mjs --port 8080"
+  },
+  "dependencies": {
+    "planck": "1.5.1"
+  },
+  "devDependencies": {
+    "esbuild": "0.25.5"
+  }
+}

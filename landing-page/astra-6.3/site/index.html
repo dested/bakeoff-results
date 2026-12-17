@@ -1,0 +1,360 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Porchlight — Know who’s home</title>
+    <meta
+      name="description"
+      content="A small brass lamp by the door, with one switch for each person. See who’s home without an app, an account or the internet. Made in Duluth, Minnesota."
+    />
+    <meta name="theme-color" content="#0b162b" />
+    <link rel="icon" href="house.svg" type="image/svg+xml" />
+    <link rel="preload" href="fonts/newsreader.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="preload" href="fonts/newsreader-i.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="stylesheet" href="style.css" />
+    <script src="validation.js" defer></script>
+    <script src="page.js" defer></script>
+  </head>
+  <body>
+    <a class="skip" href="#intro">Skip to content</a>
+    <svg class="icons" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+      <defs>
+        <symbol id="arrow" viewBox="0 0 24 24">
+          <path
+            d="M3 12h17m-7-7 7 7-7 7"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="1.8"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+          />
+        </symbol>
+        <symbol id="sun" viewBox="0 0 24 24">
+          <g fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round">
+            <circle cx="12" cy="12" r="4" />
+            <path
+              d="M12 1.7v2.6m0 15.4v2.6m-10.3-10.3h2.6m15.4 0h2.6M4.7 4.7l1.9 1.9m10.8 10.8 1.9 1.9m-14.6 0 1.9-1.9M17.4 6.6l1.9-1.9"
+            />
+          </g>
+        </symbol>
+        <symbol id="moon" viewBox="0 0 24 24">
+          <path fill="currentColor" d="M20.8 14.3a9.1 9.1 0 0 1-11-11.4A9.5 9.5 0 1 0 21 14.2Z" />
+        </symbol>
+        <symbol id="star" viewBox="0 0 16 16">
+          <path
+            fill="currentColor"
+            d="M8 0C8.8 6.6 9.4 7.2 16 8 9.4 8.8 8.8 9.4 8 16 7.2 9.4 6.6 8.8 0 8 6.6 7.2 7.2 6.6 8 0"
+          />
+        </symbol>
+        <symbol id="house" viewBox="0 0 440 292">
+          <g
+            stroke="currentColor"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+            stroke-width="2.2"
+            fill="none"
+          >
+            <path d="M81 95V37h28v43M78 36h34v-7H78Z" fill="#f7ddb0" />
+            <path d="M38 124 220 15l182 109-5 9L220 28 43 133Z" fill="#f2c479" />
+            <path d="M59 126v150h323V126M37 276h365M13 276h13m388 0h15M83 283h103m13 0h21" />
+            <circle cx="220" cy="84" r="18" fill="#ffdb8b" />
+            <circle cx="220" cy="84" r="23" />
+            <path d="M220 66v36m-18-18h36M75 260h290" />
+            <path d="M70 264h301M70 267h301" stroke-width="1.3" />
+            <g stroke-width="1.8">
+              <path
+                d="M39 275q1-48-6-72m5 36q-6-24-20-24 0 15 20 24Zm1 8q17-11 13-26-13 1-13 26Zm0 17q-12-21-23-16 4 14 23 16ZM33 206q-13-9-9-24 11 8 9 24Zm361 70q-3-24 9-36m-7 15q7-21 20-19-2 13-20 19Zm-3 8q-11-10-7-18 10 6 7 18Zm3 5q11-10 18-6-4 8-18 6Z"
+                fill="#9dada1"
+              />
+              <path d="M128 95h22m-39 9h49m-17 9h26m109-11h29m-40 9h22" />
+            </g>
+            <g fill="#c28235" stroke="none">
+              <path
+                d="M345 5q0 16 11 16-11 0-11 16 0-16-11-16 11 0 11-16Zm31 26q0 11 9 12-9 0-9 12 0-12-8-12 8-1 8-12Z"
+              />
+            </g>
+          </g>
+        </symbol>
+      </defs>
+    </svg>
+    <header class="mast">
+      <a class="brand" href="#top"><img src="house.svg" width="44" height="44" alt="" />Porchlight</a>
+      <button class="time" type="button" role="switch" aria-label="Night view" aria-checked="true">
+        <svg aria-hidden="true"><use href="#sun" /></svg
+        ><svg aria-hidden="true"><use href="#moon" /></svg>
+      </button>
+      <button class="menu" type="button" aria-label="Menu" aria-expanded="false" aria-controls="links">
+        <span></span><span></span>
+      </button>
+      <nav id="links" aria-label="Main">
+        <a href="#how">How it works</a>
+        <a href="#story">Our story</a>
+        <a href="#details">Details &amp; pricing</a>
+      </nav>
+    </header>
+    <main id="top">
+      <section class="hero" aria-labelledby="intro">
+        <div class="shore" aria-hidden="true">
+          <picture>
+            <source media="(max-width: 939px)" srcset="images/dusk-small.webp" />
+            <img src="images/dusk.webp" alt="" fetchpriority="high" width="2880" height="1200" />
+          </picture>
+          <div class="daylight"></div>
+          <svg class="crescent" viewBox="0 0 60 60">
+            <path d="M36 3a26.7 26.7 0 1 0 20.4 36A25 25 0 0 1 36 3" fill="currentColor" />
+          </svg>
+          <svg class="spark s1"><use href="#star" /></svg
+          ><svg class="spark s2"><use href="#star" /></svg>
+          <svg class="spark s3"><use href="#star" /></svg
+          ><svg class="spark s4"><use href="#star" /></svg>
+          <svg class="spark s5"><use href="#star" /></svg
+          ><svg class="spark s6"><use href="#star" /></svg>
+        </div>
+        <div class="intro">
+          <h1 id="intro">Know who’s<br /><em>home.</em></h1>
+          <p class="lede">
+            A little brass lamp by the door. Press your switch on the way&nbsp;in and again on the way
+            out.
+          </p>
+        </div>
+        <div
+          class="lamp"
+          role="group"
+          aria-label="Interactive Porchlight. Press a switch to turn its light on or off."
+        >
+          <img
+            class="base"
+            src="images/brass.webp"
+            alt=""
+            width="1900"
+            height="1330"
+            fetchpriority="high"
+          />
+          <img
+            class="base dark"
+            src="images/black.webp"
+            alt=""
+            width="1900"
+            height="1330"
+            fetchpriority="low"
+          />
+          <button
+            aria-label="Sun light"
+            aria-pressed="true"
+            style="--x: 20.15%; --y: 54.19%; --gx: 46.4%"
+          >
+            <span></span>
+          </button>
+          <img class="light" style="left: 3%" src="images/light0.webp" alt="" />
+          <button
+            aria-label="Moon light"
+            aria-pressed="false"
+            style="--x: 30.36%; --y: 55.52%; --gx: 43.3%"
+          >
+            <span></span>
+          </button>
+          <img class="light" style="left: 13%" src="images/light1.webp" alt="" />
+          <button aria-label="Pine light" aria-pressed="true" style="--x: 40.91%; --y: 56.9%; --gx: 40%">
+            <span></span>
+          </button>
+          <img class="light" style="left: 23%" src="images/light2.webp" alt="" />
+          <button
+            aria-label="Star light"
+            aria-pressed="true"
+            style="--x: 51.83%; --y: 58.33%; --gx: 36.5%"
+          >
+            <span></span>
+          </button>
+          <img class="light" style="left: 33%" src="images/light3.webp" alt="" />
+          <button
+            aria-label="Wave light"
+            aria-pressed="false"
+            style="--x: 63.11%; --y: 59.81%; --gx: 32.8%"
+          >
+            <span></span>
+          </button>
+          <img class="light" style="left: 44%" src="images/light4.webp" alt="" />
+          <button
+            aria-label="Heart light"
+            aria-pressed="true"
+            style="--x: 74.8%; --y: 61.34%; --gx: 28.8%"
+          >
+            <span></span>
+          </button>
+          <img class="light" style="left: 56%" src="images/light5.webp" alt="" />
+          <div class="hint" aria-hidden="true">
+            <svg
+              viewBox="0 0 90 64"
+              fill="none"
+              stroke="currentColor"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              stroke-width="1.9"
+            >
+              <path d="M83 51C40 62 11 38 12 7m-9 14Q9 9 12 6q4 8 12 13" /></svg
+            >Try a switch
+          </div>
+        </div>
+        <div class="signup" id="notify">
+          <form novalidate action="/notify" method="post">
+            <label for="address" class="sr">Email address</label>
+            <input
+              type="email"
+              name="email"
+              id="address"
+              required
+              maxlength="254"
+              autocomplete="email"
+              placeholder="Your email address"
+              aria-describedby="answer"
+              spellcheck="false"
+              autocapitalize="none"
+            />
+            <button class="gold" type="submit">
+              Notify me <svg aria-hidden="true"><use href="#arrow" /></svg>
+            </button>
+          </form>
+          <p role="status" id="answer"></p>
+          <p class="date"><span></span>Orders open January 1</p>
+        </div>
+        <div class="footbar">
+          <a href="#how" class="scroll"
+            ><svg aria-hidden="true"><use href="#arrow" /></svg>How it works</a
+          >
+          <div class="finish" role="group" aria-label="Preview a finish">
+            <button type="button" aria-pressed="true" data-finish="brass">Brass</button>
+            <button type="button" aria-pressed="false" data-finish="black">Black</button>
+          </div>
+        </div>
+      </section>
+      <section id="how" class="paper how" aria-labelledby="how-title">
+        <div class="section-copy">
+          <p class="eyebrow">How it works</p>
+          <h2 id="how-title">One switch <em>each.</em></h2>
+          <p>
+            Pick a symbol for each person, up to six. Press your switch and you can see its warm glow
+            from the top of the stairs.
+          </p>
+        </div>
+        <div class="pair" role="group" aria-label="Try any switch to see both lamps change together">
+          <figure class="place">
+            <div class="facade">
+              <svg aria-hidden="true" viewBox="0 0 440 292"><use href="#house" /></svg>
+              <div class="mini" role="group" aria-label="Your hall">
+                <img width="1140" height="456" src="images/frontbrass.webp" alt="" />
+              </div>
+            </div>
+            <figcaption>Your hall</figcaption>
+          </figure>
+          <div class="radio">
+            <svg
+              aria-hidden="true"
+              viewBox="0 0 48 48"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2.6"
+              stroke-linecap="round"
+            >
+              <circle cx="24" cy="24" r="3.4" fill="currentColor" />
+              <path d="M16.3 16a11 11 0 0 0 0 16m15.4-16a11 11 0 0 1 0 16" />
+              <path d="M11 11a18 18 0 0 0 0 26m26-26a18 18 0 0 1 0 26" />
+            </svg>
+            <span>Up to 3 km</span>
+          </div>
+          <figure class="place">
+            <div class="facade">
+              <svg aria-hidden="true" viewBox="0 0 440 292"><use href="#house" /></svg>
+              <div class="mini" role="group" aria-label="Grandma’s hall">
+                <img width="1140" height="456" src="images/frontblack.webp" alt="" />
+              </div>
+            </div>
+            <figcaption>Grandma’s hall</figcaption>
+          </figure>
+        </div>
+        <div class="section-copy other-door">
+          <p>
+            If Grandma lives two streets away, a second Porchlight in her hall can show her the same
+            lights. The lamps talk directly to each other by radio.
+          </p>
+          <p><strong>No app, no account, no internet.</strong></p>
+        </div>
+      </section>
+      <section id="story" class="story" aria-labelledby="story-title">
+        <img
+          width="1560"
+          height="1341"
+          src="images/hall.webp"
+          alt="A Porchlight glowing on a table next to the front door, below a child’s drawing of a house."
+          fetchpriority="low"
+        />
+        <div class="section-copy">
+          <p class="eyebrow">Our story</p>
+          <h2 id="story-title">It started on the <em>night shift.</em></h2>
+          <p>
+            Ines Okafor is a nurse who works nights. In the morning, her kids wanted to know if she was
+            home. They didn’t want to wake her to find out.
+          </p>
+          <p>So Ines made a lamp that could tell them.</p>
+          <p>Today, eleven people make Porchlight in a workshop in Duluth, Minnesota.</p>
+        </div>
+      </section>
+      <section id="details" class="paper details" aria-labelledby="details-title">
+        <div class="section-copy">
+          <p class="eyebrow">Details &amp; pricing</p>
+          <h2 id="details-title">Bring it <em>home.</em></h2>
+          <dl>
+            <div>
+              <dt>One Porchlight</dt>
+              <dd>$140</dd>
+            </div>
+            <div>
+              <dt>Two Porchlights</dt>
+              <dd>$250</dd>
+            </div>
+            <div>
+              <dt>Finishes</dt>
+              <dd>Brass or black</dd>
+            </div>
+            <div>
+              <dt>Switches</dt>
+              <dd>Up to six people</dd>
+            </div>
+            <div>
+              <dt>Battery life</dt>
+              <dd>One year on four AA batteries</dd>
+            </div>
+            <div>
+              <dt>Radio range</dt>
+              <dd>Up to three kilometres</dd>
+            </div>
+            <div>
+              <dt>Ships in</dt>
+              <dd>January</dd>
+            </div>
+          </dl>
+          <div class="cta">
+            <a href="#notify" class="gold"
+              >Notify me <svg aria-hidden="true"><use href="#arrow" /></svg
+            ></a>
+            <p>Orders open January 1</p>
+          </div>
+        </div>
+        <img
+          width="1440"
+          height="1360"
+          src="images/finishes.webp"
+          alt="Brass and black Porchlight lamps side by side."
+          fetchpriority="low"
+        />
+      </section>
+    </main>
+    <footer>
+      <a class="brand" href="#top"><img src="house.svg" width="44" height="44" alt="" />Porchlight</a>
+      <p>Duluth, Minnesota</p>
+      <a class="return" href="#top"
+        >Back to top <svg aria-hidden="true"><use href="#arrow" /></svg
+      ></a>
+    </footer>
+  </body>
+</html>

@@ -1,0 +1,31 @@
+#!/usr/bin/env bash
+set -euo pipefail
+cd "$(dirname "$0")"
+
+echo "[build] Installing dependencies..."
+bun install --frozen-lockfile || bun install
+
+echo "[build] Building Pinwheel frontend bundle (100% offline assets + fonts)..."
+rm -rf dist
+mkdir -p dist
+
+./node_modules/.bin/esbuild src/web/main.tsx \
+  --bundle \
+  --minify \
+  --sourcemap \
+  --format=esm \
+  --jsx=automatic \
+  --outdir=dist \
+  --entry-names=app \
+  --asset-names=assets/[name]-[hash] \
+  --loader:.woff2=file \
+  --loader:.woff=file \
+  --loader:.svg=file \
+  --public-path=/
+
+cp src/web/index.html dist/index.html
+
+echo "[build] Typechecking TypeScript..."
+./node_modules/.bin/tsc --noEmit
+
+echo "[build] Build complete."

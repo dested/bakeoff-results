@@ -1,0 +1,3499 @@
+{
+"file": "Kundenliste Skiverleih.csv",
+"what": "Austrian: 4-digit PLZ (no nought to add), € 1.234,50, d.m.yy",
+"rows": 100,
+"waiting": [
+{
+"line": 66,
+"fields": [
+"email"
+],
+"fix": {
+"email": "kathe.claussen@seepost.example"
+},
+"n": 1
+},
+{
+"line": 92,
+"fields": [
+"email"
+],
+"fix": {
+"email": "jurgenlorenzen@ahlnetz.example"
+},
+"n": 1
+},
+{
+"line": 95,
+"fields": [
+"since"
+],
+"fix": {
+"since": "16.4.19"
+},
+"n": 1
+}
+],
+"records": [
+{
+"line": 2,
+"rec": {
+"name": "Björn Lorenzen",
+"email": "bjorn_lorenzen@ahlnetz.example",
+"phone": "05558861477",
+"street": "Fährgasse 84",
+"city": "Seeberg",
+"postcode": "4188",
+"since": "2013-04-22",
+"owesCents": 0,
+"mayEmail": true,
+"extra": {
+"Anrede": null,
+"Schuhgröße": "39"
+}
+},
+"waits": null
+},
+{
+"line": 3,
+"rec": {
+"name": "Grete Hansen",
+"email": null,
+"phone": "05551887104",
+"street": "Fährgasse 93",
+"city": "Kleinsee",
+"postcode": "5033",
+"since": "2016-10-18",
+"owesCents": 8464,
+"mayEmail": false,
+"extra": {
+"Anrede": "Herr",
+"Schuhgröße": "42"
+}
+},
+"waits": null
+},
+{
+"line": 4,
+"rec": {
+"name": "Hauke Tönnies",
+"email": null,
+"phone": "05557056227",
+"street": "Deichweg 96",
+"city": "Kleinsee",
+"postcode": "5033",
+"since": "2022-07-25",
+"owesCents": 0,
+"mayEmail": true,
+"extra": {
+"Anrede": "Herr",
+"Schuhgröße": "42"
+}
+},
+"waits": null
+},
+{
+"line": 5,
+"rec": {
+"name": "Günter Claußen",
+"email": "gunter.claussen37@ahlnetz.example",
+"phone": "05555308069",
+"street": "Lindenallee 140",
+"city": "Mühlbach",
+"postcode": "4021",
+"since": "2013-11-14",
+"owesCents": 145321,
+"mayEmail": true,
+"extra": {
+"Anrede": "Frau",
+"Schuhgröße": "38"
+}
+},
+"waits": null
+},
+{
+"line": 6,
+"rec": {
+"name": "Mareike Schröder",
+"email": "mareikeschroder@seepost.example",
+"phone": "05557263014",
+"street": "Mühlenstraße 97",
+"city": "Kleinsee",
+"postcode": "5033",
+"since": "2024-01-03",
+"owesCents": 0,
+"mayEmail": false,
+"extra": {
+"Anrede": "Herr",
+"Schuhgröße": "42"
+}
+},
+"waits": null
+},
+{
+"line": 7,
+"rec": {
+"name": "Mareike Jessen",
+"email": "mareike_jessen@seepost.example",
+"phone": "05555719172",
+"street": "Lindenallee 6",
+"city": "Kleinsee",
+"postcode": "5033",
+"since": "2023-07-16",
+"owesCents": 0,
+"mayEmail": false,
+"extra": {
+"Anrede": null,
+"Schuhgröße": "39"
+}
+},
+"waits": null
+},
+{
+"line": 8,
+"rec": {
+"name": "Heike Bäumler",
+"email": "heike_baumler@seepost.example",
+"phone": "05555555079",
+"street": "Wiesengrund 125b",
+"city": "Seeberg",
+"postcode": "4188",
+"since": "2023-08-11",
+"owesCents": 14920,
+"mayEmail": false,
+"extra": {
+"Anrede": "Frau Dr.",
+"Schuhgröße": "44"
+}
+},
+"waits": null
+},
+{
+"line": 9,
+"rec": {
+"name": "Mareike Brodersen",
+"email": null,
+"phone": "05552654451",
+"street": "Seestraße 80",
+"city": "Kleinsee",
+"postcode": "5033",
+"since": "2017-06-15",
+"owesCents": 0,
+"mayEmail": true,
+"extra": {
+"Anrede": "Frau",
+"Schuhgröße": "38"
+}
+},
+"waits": null
+},
+{
+"line": 10,
+"rec": {
+"name": "Torben Bäumler",
+"email": "torben.baumler@seepost.example",
+"phone": "05558517795",
+"street": "Wiesengrund 93",
+"city": "Mühlbach",
+"postcode": "4021",
+"since": "2016-03-08",
+"owesCents": 14306,
+"mayEmail": true,
+"extra": {
+"Anrede": null,
+"Schuhgröße": "39"
+}
+},
+"waits": null
+},
+{
+"line": 11,
+"rec": {
+"name": "Birte Nissen",
+"email": "birtenissen@seepost.example",
+"phone": "05553303331",
+"street": "Wiesengrund 108",
+"city": "Mühlbach",
+"postcode": "4021",
+"since": "2012-04-09",
+"owesCents": 0,
+"mayEmail": true,
+"extra": {
+"Anrede": "Herr",
+"Schuhgröße": "42"
+}
+},
+"waits": null
+},
+{
+"line": 12,
+"rec": {
+"name": "Lüder Claußen",
+"email": "luder.claussen@ahlnetz.example",
+"phone": "05556789899",
+"street": "Seestraße 146",
+"city": "Kleinsee",
+"postcode": "5033",
+"since": "2014-09-23",
+"owesCents": 0,
+"mayEmail": true,
+"extra": {
+"Anrede": "Frau",
+"Schuhgröße": "38"
+}
+},
+"waits": null
+},
+{
+"line": 13,
+"rec": {
+"name": "Günter Möller",
+"email": "guntermoller40@seepost.example",
+"phone": "05556357003",
+"street": "Wiesengrund 69",
+"city": "Mühlbach",
+"postcode": "4021",
+"since": "2017-05-02",
+"owesCents": 0,
+"mayEmail": true,
+"extra": {
+"Anrede": "Frau",
+"Schuhgröße": "38"
+}
+},
+"waits": null
+},
+{
+"line": 14,
+"rec": {
+"name": "Lüder Petersen",
+"email": "luderpetersen30@ahlnetz.example",
+"phone": "05557133033",
+"street": "Schulstraße 38b",
+"city": "Seeberg",
+"postcode": "4188",
+"since": "2009-10-13",
+"owesCents": 7535,
+"mayEmail": false,
+"extra": {
+"Anrede": "Frau",
+"Schuhgröße": "38"
+}
+},
+"waits": null
+},
+{
+"line": 15,
+"rec": {
+"name": "Frauke Petersen",
+"email": "frauke.petersen@ahlnetz.example",
+"phone": "05555548903",
+"street": "Fährgasse 1",
+"city": "Oberahl",
+"postcode": "4163",
+"since": "2012-09-04",
+"owesCents": 0,
+"mayEmail": false,
+"extra": {
+"Anrede": null,
+"Schuhgröße": "39"
+}
+},
+"waits": null
+},
+{
+"line": 16,
+"rec": {
+"name": "Antje Rössler",
+"email": null,
+"phone": "05551657575",
+"street": "Mühlenstraße 83",
+"city": "Kleinsee",
+"postcode": "5033",
+"since": "2016-02-06",
+"owesCents": 0,
+"mayEmail": true,
+"extra": {
+"Anrede": null,
+"Schuhgröße": "39"
+}
+},
+"waits": null
+},
+{
+"line": 17,
+"rec": {
+"name": "Hauke Rössler",
+"email": null,
+"phone": "05555673052",
+"street": "Fährgasse 80",
+"city": "Seeberg",
+"postcode": "4188",
+"since": "2014-01-20",
+"owesCents": 0,
+"mayEmail": false,
+"extra": {
+"Anrede": "Herr",
+"Schuhgröße": "42"
+}
+},
+"waits": null
+},
+{
+"line": 18,
+"rec": {
+"name": "Silke Kühl",
+"email": "silkekuhl@seepost.example",
+"phone": "05556692981",
+"street": "Mühlenstraße 33a",
+"city": "Oberahl",
+"postcode": "4163",
+"since": "2015-04-27",
+"owesCents": 161757,
+"mayEmail": false,
+"extra": {
+"Anrede": null,
+"Schuhgröße": "39"
+}
+},
+"waits": null
+},
+{
+"line": 19,
+"rec": {
+"name": "Torben Thießen",
+"email": null,
+"phone": "05556018949",
+"street": "Hafenstraße 75a",
+"city": "Mühlbach",
+"postcode": "4021",
+"since": "2011-06-02",
+"owesCents": 0,
+"mayEmail": null,
+"extra": {
+"Anrede": "Frau",
+"Schuhgröße": "38"
+}
+},
+"waits": null
+},
+{
+"line": 20,
+"rec": {
+"name": "Frauke Möller",
+"email": "fraukemoller@ahlnetz.example",
+"phone": "05558181542",
+"street": "Mühlenstraße 106",
+"city": "Kleinsee",
+"postcode": "5033",
+"since": "2022-04-08",
+"owesCents": 0,
+"mayEmail": true,
+"extra": {
+"Anrede": "Frau Dr.",
+"Schuhgröße": "44"
+}
+},
+"waits": null
+},
+{
+"line": 21,
+"rec": {
+"name": "Torben Jessen",
+"email": "torben_jessen@ahlnetz.example",
+"phone": "05552183297",
+"street": "Schulstraße 116",
+"city": "Mühlbach",
+"postcode": "4021",
+"since": "2012-03-28",
+"owesCents": 4714,
+"mayEmail": false,
+"extra": {
+"Anrede": "Frau Dr.",
+"Schuhgröße": "44"
+}
+},
+"waits": null
+},
+{
+"line": 22,
+"rec": {
+"name": "Birte Grunwald",
+"email": "birte_grunwald94@seepost.example",
+"phone": null,
+"street": "Fährgasse 52",
+"city": "Mühlbach",
+"postcode": "4021",
+"since": null,
+"owesCents": 10789,
+"mayEmail": true,
+"extra": {
+"Anrede": "Frau Dr.",
+"Schuhgröße": "44"
+}
+},
+"waits": null
+},
+{
+"line": 23,
+"rec": {
+"name": "Günter Grunwald",
+"email": "gunter_grunwald@ahlnetz.example",
+"phone": "05553263230",
+"street": "Fährgasse 34",
+"city": "Seeberg",
+"postcode": "4188",
+"since": "2024-07-24",
+"owesCents": 0,
+"mayEmail": null,
+"extra": {
+"Anrede": "Frau",
+"Schuhgröße": "38"
+}
+},
+"waits": null
+},
+{
+"line": 24,
+"rec": {
+"name": "Grete Tönnies",
+"email": "gretetonnies77@ahlnetz.example",
+"phone": null,
+"street": "Seestraße 156",
+"city": "Mühlbach",
+"postcode": "4021",
+"since": "2014-03-22",
+"owesCents": 16438,
+"mayEmail": false,
+"extra": {
+"Anrede": "Frau",
+"Schuhgröße": "38"
+}
+},
+"waits": null
+},
+{
+"line": 25,
+"rec": {
+"name": "Käthe Thießen",
+"email": "kathe.thiessen@ahlnetz.example",
+"phone": "05557775881",
+"street": "Mühlenstraße 155",
+"city": "Kleinsee",
+"postcode": "5033",
+"since": "2019-12-13",
+"owesCents": 0,
+"mayEmail": true,
+"extra": {
+"Anrede": null,
+"Schuhgröße": "39"
+}
+},
+"waits": null
+},
+{
+"line": 26,
+"rec": {
+"name": "Grete Petersen",
+"email": "grete.petersen15@ahlnetz.example",
+"phone": "05554948168",
+"street": "Lindenallee 99",
+"city": "Oberahl",
+"postcode": "4163",
+"since": "2010-11-14",
+"owesCents": 0,
+"mayEmail": true,
+"extra": {
+"Anrede": "Frau",
+"Schuhgröße": "38"
+}
+},
+"waits": null
+},
+{
+"line": 27,
+"rec": {
+"name": "Anne Petersen",
+"email": "annepetersen10@ahlnetz.example",
+"phone": null,
+"street": "Wiesengrund 130",
+"city": "Kleinsee",
+"postcode": "5033",
+"since": "2011-11-27",
+"owesCents": 0,
+"mayEmail": true,
+"extra": {
+"Anrede": "Frau Dr.",
+"Schuhgröße": "44"
+}
+},
+"waits": null
+},
+{
+"line": 28,
+"rec": {
+"name": "Jörg Jessen",
+"email": "jorg_jessen@seepost.example",
+"phone": "05556102887",
+"street": "Mühlenstraße 53",
+"city": "Mühlbach",
+"postcode": "4021",
+"since": "2018-12-15",
+"owesCents": 0,
+"mayEmail": false,
+"extra": {
+"Anrede": "Frau Dr.",
+"Schuhgröße": "44"
+}
+},
+"waits": null
+},
+{
+"line": 29,
+"rec": {
+"name": "Elke Voß",
+"email": "elke_voss75@seepost.example",
+"phone": null,
+"street": "Fährgasse 26",
+"city": "Kleinsee",
+"postcode": "5033",
+"since": "2024-06-26",
+"owesCents": 0,
+"mayEmail": null,
+"extra": {
+"Anrede": "Frau Dr.",
+"Schuhgröße": "44"
+}
+},
+"waits": null
+},
+{
+"line": 30,
+"rec": {
+"name": "Birte Höft",
+"email": "birtehoft88@seepost.example",
+"phone": "05553476573",
+"street": "Wiesengrund 89",
+"city": "Mühlbach",
+"postcode": "4021",
+"since": "2022-12-03",
+"owesCents": 9934,
+"mayEmail": true,
+"extra": {
+"Anrede": "Frau",
+"Schuhgröße": "38"
+}
+},
+"waits": null
+},
+{
+"line": 31,
+"rec": {
+"name": "Birte Petersen",
+"email": "birtepetersen@ahlnetz.example",
+"phone": "05557473100",
+"street": "Wiesengrund 67",
+"city": "Seeberg",
+"postcode": "4188",
+"since": "2013-09-13",
+"owesCents": -8796,
+"mayEmail": false,
+"extra": {
+"Anrede": "Herr",
+"Schuhgröße": "42"
+}
+},
+"waits": null
+},
+{
+"line": 32,
+"rec": {
+"name": "Heike Möller",
+"email": "heike.moller@ahlnetz.example",
+"phone": "05553250773",
+"street": "Fährgasse 130",
+"city": "Mühlbach",
+"postcode": "4021",
+"since": "2009-05-25",
+"owesCents": 15836,
+"mayEmail": false,
+"extra": {
+"Anrede": "Frau Dr.",
+"Schuhgröße": "44"
+}
+},
+"waits": null
+},
+{
+"line": 33,
+"rec": {
+"name": "Silke Großmann",
+"email": "silkegrossmann63@ahlnetz.example",
+"phone": "05556954131",
+"street": "Wiesengrund 38",
+"city": "Seeberg",
+"postcode": "4188",
+"since": "2021-06-18",
+"owesCents": 0,
+"mayEmail": true,
+"extra": {
+"Anrede": "Frau",
+"Schuhgröße": "38"
+}
+},
+"waits": null
+},
+{
+"line": 34,
+"rec": {
+"name": "Björn Jessen",
+"email": "bjorn.jessen@ahlnetz.example",
+"phone": "05555246543",
+"street": "Lindenallee 83",
+"city": "Oberahl",
+"postcode": "4163",
+"since": "2024-06-22",
+"owesCents": 2422,
+"mayEmail": false,
+"extra": {
+"Anrede": null,
+"Schuhgröße": "39"
+}
+},
+"waits": null
+},
+{
+"line": 35,
+"rec": {
+"name": "Grete Müller",
+"email": "gretemuller78@seepost.example",
+"phone": "05552469003",
+"street": "Fährgasse 25",
+"city": "Mühlbach",
+"postcode": "4021",
+"since": "2016-06-12",
+"owesCents": 182890,
+"mayEmail": true,
+"extra": {
+"Anrede": null,
+"Schuhgröße": "39"
+}
+},
+"waits": null
+},
+{
+"line": 36,
+"rec": {
+"name": "Lüder Schröder",
+"email": "luder.schroder@seepost.example",
+"phone": "05558684105",
+"street": "Fährgasse 83a",
+"city": "Mühlbach",
+"postcode": "4021",
+"since": "2014-10-29",
+"owesCents": -3558,
+"mayEmail": true,
+"extra": {
+"Anrede": "Herr",
+"Schuhgröße": "42"
+}
+},
+"waits": null
+},
+{
+"line": 37,
+"rec": {
+"name": "Björn Hansen",
+"email": "bjornhansen70@ahlnetz.example",
+"phone": null,
+"street": "Fährgasse 115",
+"city": "Seeberg",
+"postcode": "4188",
+"since": "2019-07-24",
+"owesCents": 18964,
+"mayEmail": true,
+"extra": {
+"Anrede": "Frau",
+"Schuhgröße": "38"
+}
+},
+"waits": null
+},
+{
+"line": 38,
+"rec": {
+"name": "Sören Rössler",
+"email": "soren.rossler@ahlnetz.example",
+"phone": "05551787835",
+"street": "Wiesengrund 46",
+"city": "Oberahl",
+"postcode": "4163",
+"since": "2016-02-09",
+"owesCents": -3317,
+"mayEmail": true,
+"extra": {
+"Anrede": "Frau Dr.",
+"Schuhgröße": "44"
+}
+},
+"waits": null
+},
+{
+"line": 39,
+"rec": {
+"name": "Sören Nissen",
+"email": "sorennissen@seepost.example",
+"phone": "05552172724",
+"street": "Fährgasse 25a",
+"city": "Oberahl",
+"postcode": "4163",
+"since": "2025-09-06",
+"owesCents": -7551,
+"mayEmail": false,
+"extra": {
+"Anrede": "Herr",
+"Schuhgröße": "42"
+}
+},
+"waits": null
+},
+{
+"line": 40,
+"rec": {
+"name": "Frauke Feddersen",
+"email": "frauke_feddersen12@seepost.example",
+"phone": "05556981848",
+"street": "Hafenstraße 103",
+"city": "Mühlbach",
+"postcode": "4021",
+"since": "2012-10-12",
+"owesCents": 102988,
+"mayEmail": true,
+"extra": {
+"Anrede": "Frau Dr.",
+"Schuhgröße": "44"
+}
+},
+"waits": null
+},
+{
+"line": 41,
+"rec": {
+"name": "Elke Lorenzen",
+"email": "elke_lorenzen87@ahlnetz.example",
+"phone": "05558999738",
+"street": "Lindenallee 68",
+"city": "Mühlbach",
+"postcode": "4021",
+"since": "2023-06-20",
+"owesCents": 247447,
+"mayEmail": false,
+"extra": {
+"Anrede": null,
+"Schuhgröße": "39"
+}
+},
+"waits": null
+},
+{
+"line": 42,
+"rec": {
+"name": "Ingo Wörner",
+"email": "ingo_worner@seepost.example",
+"phone": "05552362626",
+"street": "Deichweg 84",
+"city": "Oberahl",
+"postcode": "4163",
+"since": "2016-09-29",
+"owesCents": 0,
+"mayEmail": true,
+"extra": {
+"Anrede": "Herr",
+"Schuhgröße": "42"
+}
+},
+"waits": null
+},
+{
+"line": 43,
+"rec": {
+"name": "Käthe Müller",
+"email": "kathe.muller13@ahlnetz.example",
+"phone": "05559495720",
+"street": "Mühlenstraße 128",
+"city": "Seeberg",
+"postcode": "4188",
+"since": "2022-05-13",
+"owesCents": -9002,
+"mayEmail": null,
+"extra": {
+"Anrede": "Herr",
+"Schuhgröße": "42"
+}
+},
+"waits": null
+},
+{
+"line": 44,
+"rec": {
+"name": "Heike Grunwald",
+"email": "heike_grunwald@seepost.example",
+"phone": "05557426105",
+"street": "Lindenallee 92",
+"city": "Oberahl",
+"postcode": "4163",
+"since": "2014-10-18",
+"owesCents": 0,
+"mayEmail": false,
+"extra": {
+"Anrede": null,
+"Schuhgröße": "39"
+}
+},
+"waits": null
+},
+{
+"line": 45,
+"rec": {
+"name": "Frauke Hansen",
+"email": "frauke.hansen@ahlnetz.example",
+"phone": "05551732460",
+"street": "Fährgasse 107",
+"city": "Mühlbach",
+"postcode": "4021",
+"since": "2015-06-25",
+"owesCents": 16400,
+"mayEmail": null,
+"extra": {
+"Anrede": "Frau",
+"Schuhgröße": "38"
+}
+},
+"waits": null
+},
+{
+"line": 46,
+"rec": {
+"name": "Käthe Grunwald",
+"email": "kathe_grunwald@seepost.example",
+"phone": "05554672526",
+"street": "Seestraße 108",
+"city": "Kleinsee",
+"postcode": "5033",
+"since": "2022-07-10",
+"owesCents": 0,
+"mayEmail": false,
+"extra": {
+"Anrede": "Frau Dr.",
+"Schuhgröße": "44"
+}
+},
+"waits": null
+},
+{
+"line": 47,
+"rec": {
+"name": "Ingo Bäumler",
+"email": "ingobaumler90@seepost.example",
+"phone": "05557706412",
+"street": "Lindenallee 9",
+"city": "Mühlbach",
+"postcode": "4021",
+"since": "2023-05-06",
+"owesCents": 21864,
+"mayEmail": true,
+"extra": {
+"Anrede": "Frau",
+"Schuhgröße": "38"
+}
+},
+"waits": null
+},
+{
+"line": 48,
+"rec": {
+"name": "Jörg Kühl",
+"email": "jorg_kuhl4@seepost.example",
+"phone": "05559278971",
+"street": "Lindenallee 151",
+"city": "Mühlbach",
+"postcode": "4021",
+"since": "2023-09-13",
+"owesCents": 0,
+"mayEmail": true,
+"extra": {
+"Anrede": null,
+"Schuhgröße": "39"
+}
+},
+"waits": null
+},
+{
+"line": 49,
+"rec": {
+"name": "Uwe Rössler",
+"email": "uwerossler@seepost.example",
+"phone": "05551285559",
+"street": "Mühlenstraße 31",
+"city": "Oberahl",
+"postcode": "4163",
+"since": "2009-04-15",
+"owesCents": 0,
+"mayEmail": true,
+"extra": {
+"Anrede": null,
+"Schuhgröße": "39"
+}
+},
+"waits": null
+},
+{
+"line": 50,
+"rec": {
+"name": "Björn Möller",
+"email": "bjorn_moller@ahlnetz.example",
+"phone": "05556139758",
+"street": "Lindenallee 18",
+"city": "Mühlbach",
+"postcode": "4021",
+"since": "2018-11-05",
+"owesCents": 0,
+"mayEmail": true,
+"extra": {
+"Anrede": "Herr",
+"Schuhgröße": "42"
+}
+},
+"waits": null
+},
+{
+"line": 51,
+"rec": {
+"name": "Heike Rössler",
+"email": "heikerossler@ahlnetz.example",
+"phone": null,
+"street": "Lindenallee 41",
+"city": "Oberahl",
+"postcode": "4163",
+"since": "2021-06-16",
+"owesCents": 0,
+"mayEmail": false,
+"extra": {
+"Anrede": null,
+"Schuhgröße": "39"
+}
+},
+"waits": null
+},
+{
+"line": 52,
+"rec": {
+"name": "Frauke Brodersen",
+"email": "frauke_brodersen@seepost.example",
+"phone": "05553756169",
+"street": "Hafenstraße 39",
+"city": "Kleinsee",
+"postcode": "5033",
+"since": "2022-08-27",
+"owesCents": -7396,
+"mayEmail": null,
+"extra": {
+"Anrede": "Frau Dr.",
+"Schuhgröße": "44"
+}
+},
+"waits": null
+},
+{
+"line": 53,
+"rec": {
+"name": "Ingo Schröder",
+"email": "ingoschroder@seepost.example",
+"phone": "05555587300",
+"street": "Fährgasse 141",
+"city": "Kleinsee",
+"postcode": "5033",
+"since": "2009-02-21",
+"owesCents": 15861,
+"mayEmail": false,
+"extra": {
+"Anrede": "Herr",
+"Schuhgröße": "42"
+}
+},
+"waits": null
+},
+{
+"line": 54,
+"rec": {
+"name": "Ingo Jessen",
+"email": "ingo_jessen6@ahlnetz.example",
+"phone": "05557900628",
+"street": "Fährgasse 157a",
+"city": "Mühlbach",
+"postcode": "4021",
+"since": "2018-03-17",
+"owesCents": 0,
+"mayEmail": true,
+"extra": {
+"Anrede": "Herr",
+"Schuhgröße": "42"
+}
+},
+"waits": null
+},
+{
+"line": 55,
+"rec": {
+"name": "Uwe Wörner",
+"email": "uwe_worner@seepost.example",
+"phone": null,
+"street": "Hafenstraße 79",
+"city": "Oberahl",
+"postcode": "4163",
+"since": null,
+"owesCents": 22784,
+"mayEmail": true,
+"extra": {
+"Anrede": "Frau Dr.",
+"Schuhgröße": "44"
+}
+},
+"waits": null
+},
+{
+"line": 56,
+"rec": {
+"name": "Heike Großmann",
+"email": "heikegrossmann@ahlnetz.example",
+"phone": null,
+"street": "Schulstraße 77",
+"city": "Kleinsee",
+"postcode": "5033",
+"since": "2011-02-21",
+"owesCents": 172446,
+"mayEmail": true,
+"extra": {
+"Anrede": "Frau Dr.",
+"Schuhgröße": "44"
+}
+},
+"waits": null
+},
+{
+"line": 57,
+"rec": {
+"name": "Uwe Schröder",
+"email": "uwe_schroder@ahlnetz.example",
+"phone": "05559083772",
+"street": "Wiesengrund 4",
+"city": "Oberahl",
+"postcode": "4163",
+"since": "2010-05-24",
+"owesCents": 8316,
+"mayEmail": true,
+"extra": {
+"Anrede": "Herr",
+"Schuhgröße": "42"
+}
+},
+"waits": null
+},
+{
+"line": 58,
+"rec": {
+"name": "Heike Feddersen",
+"email": "heike_feddersen33@seepost.example",
+"phone": "05558567561",
+"street": "Fährgasse 151",
+"city": "Oberahl",
+"postcode": "4163",
+"since": "2011-04-17",
+"owesCents": 185787,
+"mayEmail": false,
+"extra": {
+"Anrede": "Frau Dr.",
+"Schuhgröße": "44"
+}
+},
+"waits": null
+},
+{
+"line": 59,
+"rec": {
+"name": "Grete Wörner",
+"email": "greteworner@ahlnetz.example",
+"phone": "05552416779",
+"street": "Hafenstraße 115",
+"city": "Seeberg",
+"postcode": "4188",
+"since": "2013-01-23",
+"owesCents": 0,
+"mayEmail": null,
+"extra": {
+"Anrede": "Frau Dr.",
+"Schuhgröße": "44"
+}
+},
+"waits": null
+},
+{
+"line": 60,
+"rec": {
+"name": "Elke Tönnies",
+"email": "elke.tonnies44@seepost.example",
+"phone": "05556204727",
+"street": "Hafenstraße 138",
+"city": "Kleinsee",
+"postcode": "5033",
+"since": "2021-10-22",
+"owesCents": 9841,
+"mayEmail": null,
+"extra": {
+"Anrede": "Frau",
+"Schuhgröße": "38"
+}
+},
+"waits": null
+},
+{
+"line": 61,
+"rec": {
+"name": "Käthe Brodersen",
+"email": "kathe_brodersen@seepost.example",
+"phone": "05559424066",
+"street": "Fährgasse 118",
+"city": "Oberahl",
+"postcode": "4163",
+"since": "2015-02-04",
+"owesCents": 0,
+"mayEmail": true,
+"extra": {
+"Anrede": null,
+"Schuhgröße": "39"
+}
+},
+"waits": null
+},
+{
+"line": 62,
+"rec": {
+"name": "Jörg Nissen",
+"email": "jorg_nissen@ahlnetz.example",
+"phone": "05555812583",
+"street": "Seestraße 43",
+"city": "Mühlbach",
+"postcode": "4021",
+"since": null,
+"owesCents": 0,
+"mayEmail": false,
+"extra": {
+"Anrede": "Frau Dr.",
+"Schuhgröße": "44"
+}
+},
+"waits": null
+},
+{
+"line": 63,
+"rec": {
+"name": "Björn Kühl",
+"email": "bjornkuhl58@ahlnetz.example",
+"phone": "05557845699",
+"street": "Schulstraße 142",
+"city": "Kleinsee",
+"postcode": "5033",
+"since": "2023-08-27",
+"owesCents": 0,
+"mayEmail": true,
+"extra": {
+"Anrede": "Frau Dr.",
+"Schuhgröße": "44"
+}
+},
+"waits": null
+},
+{
+"line": 64,
+"rec": {
+"name": "Lüder Großmann",
+"email": "luder.grossmann@ahlnetz.example",
+"phone": null,
+"street": "Lindenallee 63",
+"city": "Mühlbach",
+"postcode": "4021",
+"since": "2022-03-07",
+"owesCents": -505,
+"mayEmail": true,
+"extra": {
+"Anrede": null,
+"Schuhgröße": "39"
+}
+},
+"waits": null
+},
+{
+"line": 65,
+"rec": {
+"name": "Günter Großmann",
+"email": "gunter_grossmann@seepost.example",
+"phone": "05555626773",
+"street": "Hafenstraße 84",
+"city": "Kleinsee",
+"postcode": "5033",
+"since": "2015-10-10",
+"owesCents": 0,
+"mayEmail": true,
+"extra": {
+"Anrede": "Herr",
+"Schuhgröße": "42"
+}
+},
+"waits": null
+},
+{
+"line": 66,
+"rec": {
+"name": "Käthe Claußen",
+"email": "kathe.claussen@seepost.example",
+"phone": "05557309307",
+"street": "Fährgasse 98a",
+"city": "Kleinsee",
+"postcode": "5033",
+"since": "2014-12-16",
+"owesCents": 0,
+"mayEmail": false,
+"extra": {
+"Anrede": "Herr",
+"Schuhgröße": "42"
+}
+},
+"waits": {
+"line": 66,
+"fields": [
+"email"
+],
+"fix": {
+"email": "kathe.claussen@seepost.example"
+},
+"n": 1
+}
+},
+{
+"line": 67,
+"rec": {
+"name": "Uwe Lorenzen",
+"email": "uwe_lorenzen@seepost.example",
+"phone": "05552536440",
+"street": "Wiesengrund 132",
+"city": "Kleinsee",
+"postcode": "5033",
+"since": "2021-11-27",
+"owesCents": 299359,
+"mayEmail": false,
+"extra": {
+"Anrede": null,
+"Schuhgröße": "39"
+}
+},
+"waits": null
+},
+{
+"line": 68,
+"rec": {
+"name": "Käthe Nissen",
+"email": "kathenissen@ahlnetz.example",
+"phone": "05552852113",
+"street": "Mühlenstraße 64",
+"city": "Oberahl",
+"postcode": "4163",
+"since": "2017-03-12",
+"owesCents": 0,
+"mayEmail": true,
+"extra": {
+"Anrede": "Frau Dr.",
+"Schuhgröße": "44"
+}
+},
+"waits": null
+},
+{
+"line": 69,
+"rec": {
+"name": "Günter Bäumler",
+"email": "gunter_baumler@seepost.example",
+"phone": "05552583906",
+"street": "Fährgasse 105b",
+"city": "Oberahl",
+"postcode": "4163",
+"since": "2022-03-19",
+"owesCents": 0,
+"mayEmail": true,
+"extra": {
+"Anrede": "Frau",
+"Schuhgröße": "38"
+}
+},
+"waits": null
+},
+{
+"line": 70,
+"rec": {
+"name": "Wiebke Krüger",
+"email": null,
+"phone": "05551473688",
+"street": "Seestraße 70",
+"city": "Seeberg",
+"postcode": "4188",
+"since": "2020-08-28",
+"owesCents": 0,
+"mayEmail": false,
+"extra": {
+"Anrede": "Herr",
+"Schuhgröße": "42"
+}
+},
+"waits": null
+},
+{
+"line": 71,
+"rec": {
+"name": "Uwe Grunwald",
+"email": "uwegrunwald@seepost.example",
+"phone": "05557058399",
+"street": "Seestraße 54",
+"city": "Mühlbach",
+"postcode": "4021",
+"since": "2024-02-23",
+"owesCents": 0,
+"mayEmail": false,
+"extra": {
+"Anrede": null,
+"Schuhgröße": "39"
+}
+},
+"waits": null
+},
+{
+"line": 72,
+"rec": {
+"name": "Frauke Krüger",
+"email": "fraukekruger@ahlnetz.example",
+"phone": "05557344950",
+"street": "Lindenallee 13",
+"city": "Oberahl",
+"postcode": "4163",
+"since": "2018-05-25",
+"owesCents": 0,
+"mayEmail": null,
+"extra": {
+"Anrede": "Frau",
+"Schuhgröße": "38"
+}
+},
+"waits": null
+},
+{
+"line": 73,
+"rec": {
+"name": "Sören Thießen",
+"email": "sorenthiessen44@ahlnetz.example",
+"phone": "05554214101",
+"street": "Schulstraße 2",
+"city": "Oberahl",
+"postcode": "4163",
+"since": "2019-05-16",
+"owesCents": 0,
+"mayEmail": true,
+"extra": {
+"Anrede": "Herr",
+"Schuhgröße": "42"
+}
+},
+"waits": null
+},
+{
+"line": 74,
+"rec": {
+"name": "Frauke Müller",
+"email": "frauke.muller@seepost.example",
+"phone": "05557166620",
+"street": "Hafenstraße 146",
+"city": "Kleinsee",
+"postcode": "5033",
+"since": "2018-10-09",
+"owesCents": -7579,
+"mayEmail": null,
+"extra": {
+"Anrede": "Frau Dr.",
+"Schuhgröße": "44"
+}
+},
+"waits": null
+},
+{
+"line": 75,
+"rec": {
+"name": "Björn Nissen",
+"email": "bjorn.nissen@ahlnetz.example",
+"phone": "05559750452",
+"street": "Lindenallee 18",
+"city": "Seeberg",
+"postcode": "4188",
+"since": null,
+"owesCents": 0,
+"mayEmail": false,
+"extra": {
+"Anrede": "Frau Dr.",
+"Schuhgröße": "44"
+}
+},
+"waits": null
+},
+{
+"line": 76,
+"rec": {
+"name": "Hannelore Claußen",
+"email": "hanneloreclaussen@seepost.example",
+"phone": "05556518489",
+"street": "Schulstraße 128",
+"city": "Kleinsee",
+"postcode": "5033",
+"since": "2010-06-28",
+"owesCents": 0,
+"mayEmail": true,
+"extra": {
+"Anrede": null,
+"Schuhgröße": "39"
+}
+},
+"waits": null
+},
+{
+"line": 77,
+"rec": {
+"name": "Antje Bäumler",
+"email": "antje_baumler@seepost.example",
+"phone": "05556043328",
+"street": "Deichweg 26",
+"city": "Kleinsee",
+"postcode": "5033",
+"since": "2024-04-10",
+"owesCents": 0,
+"mayEmail": false,
+"extra": {
+"Anrede": null,
+"Schuhgröße": "39"
+}
+},
+"waits": null
+},
+{
+"line": 78,
+"rec": {
+"name": "Silke Rössler",
+"email": "silke_rossler@seepost.example",
+"phone": "05557648672",
+"street": "Deichweg 109",
+"city": "Oberahl",
+"postcode": "4163",
+"since": "2022-04-26",
+"owesCents": 19659,
+"mayEmail": true,
+"extra": {
+"Anrede": "Herr",
+"Schuhgröße": "42"
+}
+},
+"waits": null
+},
+{
+"line": 79,
+"rec": {
+"name": "Hannelore Hansen",
+"email": "hannelore_hansen@seepost.example",
+"phone": null,
+"street": "Seestraße 139",
+"city": "Oberahl",
+"postcode": "4163",
+"since": "2013-01-27",
+"owesCents": 0,
+"mayEmail": true,
+"extra": {
+"Anrede": "Frau Dr.",
+"Schuhgröße": "44"
+}
+},
+"waits": null
+},
+{
+"line": 80,
+"rec": {
+"name": "Grete Rössler",
+"email": "grete.rossler@seepost.example",
+"phone": "05553947749",
+"street": "Schulstraße 30",
+"city": "Mühlbach",
+"postcode": "4021",
+"since": null,
+"owesCents": 0,
+"mayEmail": true,
+"extra": {
+"Anrede": null,
+"Schuhgröße": "39"
+}
+},
+"waits": null
+},
+{
+"line": 81,
+"rec": {
+"name": "Lüder Wörner",
+"email": "luderworner@ahlnetz.example",
+"phone": "05553952342",
+"street": "Wiesengrund 70",
+"city": "Oberahl",
+"postcode": "4163",
+"since": "2009-07-29",
+"owesCents": 0,
+"mayEmail": true,
+"extra": {
+"Anrede": "Herr",
+"Schuhgröße": "42"
+}
+},
+"waits": null
+},
+{
+"line": 82,
+"rec": {
+"name": "Käthe Möller",
+"email": "kathe_moller@seepost.example",
+"phone": "05551333000",
+"street": "Lindenallee 54",
+"city": "Kleinsee",
+"postcode": "5033",
+"since": "2024-01-18",
+"owesCents": -7010,
+"mayEmail": true,
+"extra": {
+"Anrede": null,
+"Schuhgröße": "39"
+}
+},
+"waits": null
+},
+{
+"line": 83,
+"rec": {
+"name": "Käthe Höft",
+"email": "kathe.hoft8@ahlnetz.example",
+"phone": "05552464051",
+"street": "Seestraße 31",
+"city": "Mühlbach",
+"postcode": "4021",
+"since": "2019-06-14",
+"owesCents": 6366,
+"mayEmail": true,
+"extra": {
+"Anrede": null,
+"Schuhgröße": "39"
+}
+},
+"waits": null
+},
+{
+"line": 84,
+"rec": {
+"name": "Jörg Bäumler",
+"email": "jorg.baumler@seepost.example",
+"phone": "05557611248",
+"street": "Schulstraße 115",
+"city": "Oberahl",
+"postcode": "4163",
+"since": "2010-08-21",
+"owesCents": 515,
+"mayEmail": true,
+"extra": {
+"Anrede": "Frau Dr.",
+"Schuhgröße": "44"
+}
+},
+"waits": null
+},
+{
+"line": 85,
+"rec": {
+"name": "Björn Thießen",
+"email": "bjorn_thiessen@ahlnetz.example",
+"phone": "05554057820",
+"street": "Fährgasse 160",
+"city": "Oberahl",
+"postcode": "4163",
+"since": "2018-05-22",
+"owesCents": 0,
+"mayEmail": null,
+"extra": {
+"Anrede": "Herr",
+"Schuhgröße": "42"
+}
+},
+"waits": null
+},
+{
+"line": 86,
+"rec": {
+"name": "Hannelore Brodersen",
+"email": "hannelore.brodersen86@ahlnetz.example",
+"phone": "05559720838",
+"street": "Seestraße 35",
+"city": "Oberahl",
+"postcode": "4163",
+"since": "2009-06-04",
+"owesCents": 3854,
+"mayEmail": true,
+"extra": {
+"Anrede": null,
+"Schuhgröße": "39"
+}
+},
+"waits": null
+},
+{
+"line": 87,
+"rec": {
+"name": "Hannelore Lorenzen",
+"email": "hannelore.lorenzen@seepost.example",
+"phone": "05551754983",
+"street": "Seestraße 10",
+"city": "Seeberg",
+"postcode": "4188",
+"since": "2013-03-02",
+"owesCents": -6110,
+"mayEmail": false,
+"extra": {
+"Anrede": "Frau Dr.",
+"Schuhgröße": "44"
+}
+},
+"waits": null
+},
+{
+"line": 88,
+"rec": {
+"name": "Hauke Brodersen",
+"email": "haukebrodersen71@seepost.example",
+"phone": "05556825503",
+"street": "Mühlenstraße 75b",
+"city": "Seeberg",
+"postcode": "4188",
+"since": "2014-08-16",
+"owesCents": 0,
+"mayEmail": true,
+"extra": {
+"Anrede": null,
+"Schuhgröße": "39"
+}
+},
+"waits": null
+},
+{
+"line": 89,
+"rec": {
+"name": "Käthe Rössler",
+"email": "katherossler@ahlnetz.example",
+"phone": "05556505097",
+"street": "Mühlenstraße 132",
+"city": "Oberahl",
+"postcode": "4163",
+"since": "2022-09-15",
+"owesCents": 0,
+"mayEmail": true,
+"extra": {
+"Anrede": "Frau",
+"Schuhgröße": "38"
+}
+},
+"waits": null
+},
+{
+"line": 90,
+"rec": {
+"name": "Silke Tönnies",
+"email": "silketonnies@ahlnetz.example",
+"phone": "05555077821",
+"street": "Lindenallee 39",
+"city": "Seeberg",
+"postcode": "4188",
+"since": "2010-05-05",
+"owesCents": 1311,
+"mayEmail": true,
+"extra": {
+"Anrede": "Frau",
+"Schuhgröße": "38"
+}
+},
+"waits": null
+},
+{
+"line": 91,
+"rec": {
+"name": "Antje Petersen",
+"email": "antje_petersen54@seepost.example",
+"phone": "05555238761",
+"street": "Lindenallee 113",
+"city": "Kleinsee",
+"postcode": "5033",
+"since": "2018-09-27",
+"owesCents": 0,
+"mayEmail": true,
+"extra": {
+"Anrede": "Frau Dr.",
+"Schuhgröße": "44"
+}
+},
+"waits": null
+},
+{
+"line": 92,
+"rec": {
+"name": "Jürgen Lorenzen",
+"email": "jurgenlorenzen@ahlnetz.example",
+"phone": "05559822440",
+"street": "Schulstraße 9",
+"city": "Oberahl",
+"postcode": "4163",
+"since": "2017-01-23",
+"owesCents": 0,
+"mayEmail": true,
+"extra": {
+"Anrede": "Frau Dr.",
+"Schuhgröße": "44"
+}
+},
+"waits": {
+"line": 92,
+"fields": [
+"email"
+],
+"fix": {
+"email": "jurgenlorenzen@ahlnetz.example"
+},
+"n": 1
+}
+},
+{
+"line": 93,
+"rec": {
+"name": "Grete Großmann",
+"email": "grete.grossmann@ahlnetz.example",
+"phone": null,
+"street": "Mühlenstraße 106",
+"city": "Kleinsee",
+"postcode": "5033",
+"since": "2024-12-27",
+"owesCents": 0,
+"mayEmail": null,
+"extra": {
+"Anrede": "Herr",
+"Schuhgröße": "42"
+}
+},
+"waits": null
+},
+{
+"line": 94,
+"rec": {
+"name": "Uwe Hansen",
+"email": "uwe_hansen@ahlnetz.example",
+"phone": "05558885117",
+"street": "Fährgasse 154",
+"city": "Kleinsee",
+"postcode": "5033",
+"since": "2016-01-14",
+"owesCents": 0,
+"mayEmail": true,
+"extra": {
+"Anrede": "Frau Dr.",
+"Schuhgröße": "44"
+}
+},
+"waits": null
+},
+{
+"line": 95,
+"rec": {
+"name": "Käthe Schröder",
+"email": "kathe.schroder@seepost.example",
+"phone": "05554075111",
+"street": "Lindenallee 71",
+"city": "Mühlbach",
+"postcode": "4021",
+"since": "2019-04-16",
+"owesCents": 1958,
+"mayEmail": true,
+"extra": {
+"Anrede": "Frau Dr.",
+"Schuhgröße": "44"
+}
+},
+"waits": {
+"line": 95,
+"fields": [
+"since"
+],
+"fix": {
+"since": "16.4.19"
+},
+"n": 1
+}
+},
+{
+"line": 96,
+"rec": {
+"name": "Hauke Voß",
+"email": "hauke.voss@ahlnetz.example",
+"phone": null,
+"street": "Schulstraße 125",
+"city": "Mühlbach",
+"postcode": "4021",
+"since": "2016-10-18",
+"owesCents": 7301,
+"mayEmail": false,
+"extra": {
+"Anrede": "Herr",
+"Schuhgröße": "42"
+}
+},
+"waits": null
+},
+{
+"line": 97,
+"rec": {
+"name": "Antje Großmann",
+"email": "antje_grossmann@seepost.example",
+"phone": "05552851764",
+"street": "Seestraße 71",
+"city": "Mühlbach",
+"postcode": "4021",
+"since": "2020-12-24",
+"owesCents": 0,
+"mayEmail": null,
+"extra": {
+"Anrede": "Frau",
+"Schuhgröße": "38"
+}
+},
+"waits": null
+},
+{
+"line": 98,
+"rec": {
+"name": "Hauke Wörner",
+"email": null,
+"phone": "05554107580",
+"street": "Schulstraße 57",
+"city": "Oberahl",
+"postcode": "4163",
+"since": "2020-09-13",
+"owesCents": 0,
+"mayEmail": false,
+"extra": {
+"Anrede": "Frau Dr.",
+"Schuhgröße": "44"
+}
+},
+"waits": null
+},
+{
+"line": 99,
+"rec": {
+"name": "Frauke Wörner",
+"email": "frauke.worner@ahlnetz.example",
+"phone": "05553009128",
+"street": "Fährgasse 37",
+"city": "Oberahl",
+"postcode": "4163",
+"since": "2015-10-04",
+"owesCents": 0,
+"mayEmail": false,
+"extra": {
+"Anrede": null,
+"Schuhgröße": "39"
+}
+},
+"waits": null
+},
+{
+"line": 100,
+"rec": {
+"name": "Hauke Schröder",
+"email": null,
+"phone": "05553854052",
+"street": "Deichweg 61a",
+"city": "Oberahl",
+"postcode": "4163",
+"since": "2020-06-27",
+"owesCents": 0,
+"mayEmail": true,
+"extra": {
+"Anrede": "Frau Dr.",
+"Schuhgröße": "44"
+}
+},
+"waits": null
+},
+{
+"line": 101,
+"rec": {
+"name": "Torben Rössler",
+"email": "torben.rossler@seepost.example",
+"phone": "05557305854",
+"street": "Mühlenstraße 132",
+"city": "Seeberg",
+"postcode": "4188",
+"since": "2019-03-06",
+"owesCents": 0,
+"mayEmail": true,
+"extra": {
+"Anrede": "Frau Dr.",
+"Schuhgröße": "44"
+}
+},
+"waits": null
+}
+],
+"columns": [
+[
+"Anrede",
+[
+"x"
+]
+],
+[
+"Vorname",
+[
+"first"
+]
+],
+[
+"Zuname",
+[
+"last"
+]
+],
+[
+"Anschrift",
+[
+"street"
+]
+],
+[
+"PLZ",
+[
+"postcode"
+]
+],
+[
+"Ort",
+[
+"city"
+]
+],
+[
+"Telefon",
+[
+"phone"
+]
+],
+[
+"E-Mail",
+[
+"email"
+]
+],
+[
+"Kunde seit",
+[
+"since"
+]
+],
+[
+"Offen",
+[
+"owesCents"
+]
+],
+[
+"Newsletter",
+[
+"mayEmail"
+]
+],
+[
+"Schuhgröße",
+[
+"x"
+]
+]
+],
+"headless": false,
+"id": "h06",
+"customers": [
+{
+"name": "Björn Lorenzen",
+"email": "bjorn_lorenzen@ahlnetz.example",
+"phone": "05558861477",
+"street": "Fährgasse 84",
+"city": "Seeberg",
+"postcode": "4188",
+"since": "2013-04-22",
+"owesCents": 0,
+"mayEmail": true,
+"extra": {
+"Anrede": null,
+"Schuhgröße": "39"
+}
+},
+{
+"name": "Grete Hansen",
+"email": null,
+"phone": "05551887104",
+"street": "Fährgasse 93",
+"city": "Kleinsee",
+"postcode": "5033",
+"since": "2016-10-18",
+"owesCents": 8464,
+"mayEmail": false,
+"extra": {
+"Anrede": "Herr",
+"Schuhgröße": "42"
+}
+},
+{
+"name": "Hauke Tönnies",
+"email": null,
+"phone": "05557056227",
+"street": "Deichweg 96",
+"city": "Kleinsee",
+"postcode": "5033",
+"since": "2022-07-25",
+"owesCents": 0,
+"mayEmail": true,
+"extra": {
+"Anrede": "Herr",
+"Schuhgröße": "42"
+}
+},
+{
+"name": "Günter Claußen",
+"email": "gunter.claussen37@ahlnetz.example",
+"phone": "05555308069",
+"street": "Lindenallee 140",
+"city": "Mühlbach",
+"postcode": "4021",
+"since": "2013-11-14",
+"owesCents": 145321,
+"mayEmail": true,
+"extra": {
+"Anrede": "Frau",
+"Schuhgröße": "38"
+}
+},
+{
+"name": "Mareike Schröder",
+"email": "mareikeschroder@seepost.example",
+"phone": "05557263014",
+"street": "Mühlenstraße 97",
+"city": "Kleinsee",
+"postcode": "5033",
+"since": "2024-01-03",
+"owesCents": 0,
+"mayEmail": false,
+"extra": {
+"Anrede": "Herr",
+"Schuhgröße": "42"
+}
+},
+{
+"name": "Mareike Jessen",
+"email": "mareike_jessen@seepost.example",
+"phone": "05555719172",
+"street": "Lindenallee 6",
+"city": "Kleinsee",
+"postcode": "5033",
+"since": "2023-07-16",
+"owesCents": 0,
+"mayEmail": false,
+"extra": {
+"Anrede": null,
+"Schuhgröße": "39"
+}
+},
+{
+"name": "Heike Bäumler",
+"email": "heike_baumler@seepost.example",
+"phone": "05555555079",
+"street": "Wiesengrund 125b",
+"city": "Seeberg",
+"postcode": "4188",
+"since": "2023-08-11",
+"owesCents": 14920,
+"mayEmail": false,
+"extra": {
+"Anrede": "Frau Dr.",
+"Schuhgröße": "44"
+}
+},
+{
+"name": "Mareike Brodersen",
+"email": null,
+"phone": "05552654451",
+"street": "Seestraße 80",
+"city": "Kleinsee",
+"postcode": "5033",
+"since": "2017-06-15",
+"owesCents": 0,
+"mayEmail": true,
+"extra": {
+"Anrede": "Frau",
+"Schuhgröße": "38"
+}
+},
+{
+"name": "Torben Bäumler",
+"email": "torben.baumler@seepost.example",
+"phone": "05558517795",
+"street": "Wiesengrund 93",
+"city": "Mühlbach",
+"postcode": "4021",
+"since": "2016-03-08",
+"owesCents": 14306,
+"mayEmail": true,
+"extra": {
+"Anrede": null,
+"Schuhgröße": "39"
+}
+},
+{
+"name": "Birte Nissen",
+"email": "birtenissen@seepost.example",
+"phone": "05553303331",
+"street": "Wiesengrund 108",
+"city": "Mühlbach",
+"postcode": "4021",
+"since": "2012-04-09",
+"owesCents": 0,
+"mayEmail": true,
+"extra": {
+"Anrede": "Herr",
+"Schuhgröße": "42"
+}
+},
+{
+"name": "Lüder Claußen",
+"email": "luder.claussen@ahlnetz.example",
+"phone": "05556789899",
+"street": "Seestraße 146",
+"city": "Kleinsee",
+"postcode": "5033",
+"since": "2014-09-23",
+"owesCents": 0,
+"mayEmail": true,
+"extra": {
+"Anrede": "Frau",
+"Schuhgröße": "38"
+}
+},
+{
+"name": "Günter Möller",
+"email": "guntermoller40@seepost.example",
+"phone": "05556357003",
+"street": "Wiesengrund 69",
+"city": "Mühlbach",
+"postcode": "4021",
+"since": "2017-05-02",
+"owesCents": 0,
+"mayEmail": true,
+"extra": {
+"Anrede": "Frau",
+"Schuhgröße": "38"
+}
+},
+{
+"name": "Lüder Petersen",
+"email": "luderpetersen30@ahlnetz.example",
+"phone": "05557133033",
+"street": "Schulstraße 38b",
+"city": "Seeberg",
+"postcode": "4188",
+"since": "2009-10-13",
+"owesCents": 7535,
+"mayEmail": false,
+"extra": {
+"Anrede": "Frau",
+"Schuhgröße": "38"
+}
+},
+{
+"name": "Frauke Petersen",
+"email": "frauke.petersen@ahlnetz.example",
+"phone": "05555548903",
+"street": "Fährgasse 1",
+"city": "Oberahl",
+"postcode": "4163",
+"since": "2012-09-04",
+"owesCents": 0,
+"mayEmail": false,
+"extra": {
+"Anrede": null,
+"Schuhgröße": "39"
+}
+},
+{
+"name": "Antje Rössler",
+"email": null,
+"phone": "05551657575",
+"street": "Mühlenstraße 83",
+"city": "Kleinsee",
+"postcode": "5033",
+"since": "2016-02-06",
+"owesCents": 0,
+"mayEmail": true,
+"extra": {
+"Anrede": null,
+"Schuhgröße": "39"
+}
+},
+{
+"name": "Hauke Rössler",
+"email": null,
+"phone": "05555673052",
+"street": "Fährgasse 80",
+"city": "Seeberg",
+"postcode": "4188",
+"since": "2014-01-20",
+"owesCents": 0,
+"mayEmail": false,
+"extra": {
+"Anrede": "Herr",
+"Schuhgröße": "42"
+}
+},
+{
+"name": "Silke Kühl",
+"email": "silkekuhl@seepost.example",
+"phone": "05556692981",
+"street": "Mühlenstraße 33a",
+"city": "Oberahl",
+"postcode": "4163",
+"since": "2015-04-27",
+"owesCents": 161757,
+"mayEmail": false,
+"extra": {
+"Anrede": null,
+"Schuhgröße": "39"
+}
+},
+{
+"name": "Torben Thießen",
+"email": null,
+"phone": "05556018949",
+"street": "Hafenstraße 75a",
+"city": "Mühlbach",
+"postcode": "4021",
+"since": "2011-06-02",
+"owesCents": 0,
+"mayEmail": null,
+"extra": {
+"Anrede": "Frau",
+"Schuhgröße": "38"
+}
+},
+{
+"name": "Frauke Möller",
+"email": "fraukemoller@ahlnetz.example",
+"phone": "05558181542",
+"street": "Mühlenstraße 106",
+"city": "Kleinsee",
+"postcode": "5033",
+"since": "2022-04-08",
+"owesCents": 0,
+"mayEmail": true,
+"extra": {
+"Anrede": "Frau Dr.",
+"Schuhgröße": "44"
+}
+},
+{
+"name": "Torben Jessen",
+"email": "torben_jessen@ahlnetz.example",
+"phone": "05552183297",
+"street": "Schulstraße 116",
+"city": "Mühlbach",
+"postcode": "4021",
+"since": "2012-03-28",
+"owesCents": 4714,
+"mayEmail": false,
+"extra": {
+"Anrede": "Frau Dr.",
+"Schuhgröße": "44"
+}
+},
+{
+"name": "Birte Grunwald",
+"email": "birte_grunwald94@seepost.example",
+"phone": null,
+"street": "Fährgasse 52",
+"city": "Mühlbach",
+"postcode": "4021",
+"since": null,
+"owesCents": 10789,
+"mayEmail": true,
+"extra": {
+"Anrede": "Frau Dr.",
+"Schuhgröße": "44"
+}
+},
+{
+"name": "Günter Grunwald",
+"email": "gunter_grunwald@ahlnetz.example",
+"phone": "05553263230",
+"street": "Fährgasse 34",
+"city": "Seeberg",
+"postcode": "4188",
+"since": "2024-07-24",
+"owesCents": 0,
+"mayEmail": null,
+"extra": {
+"Anrede": "Frau",
+"Schuhgröße": "38"
+}
+},
+{
+"name": "Grete Tönnies",
+"email": "gretetonnies77@ahlnetz.example",
+"phone": null,
+"street": "Seestraße 156",
+"city": "Mühlbach",
+"postcode": "4021",
+"since": "2014-03-22",
+"owesCents": 16438,
+"mayEmail": false,
+"extra": {
+"Anrede": "Frau",
+"Schuhgröße": "38"
+}
+},
+{
+"name": "Käthe Thießen",
+"email": "kathe.thiessen@ahlnetz.example",
+"phone": "05557775881",
+"street": "Mühlenstraße 155",
+"city": "Kleinsee",
+"postcode": "5033",
+"since": "2019-12-13",
+"owesCents": 0,
+"mayEmail": true,
+"extra": {
+"Anrede": null,
+"Schuhgröße": "39"
+}
+},
+{
+"name": "Grete Petersen",
+"email": "grete.petersen15@ahlnetz.example",
+"phone": "05554948168",
+"street": "Lindenallee 99",
+"city": "Oberahl",
+"postcode": "4163",
+"since": "2010-11-14",
+"owesCents": 0,
+"mayEmail": true,
+"extra": {
+"Anrede": "Frau",
+"Schuhgröße": "38"
+}
+},
+{
+"name": "Anne Petersen",
+"email": "annepetersen10@ahlnetz.example",
+"phone": null,
+"street": "Wiesengrund 130",
+"city": "Kleinsee",
+"postcode": "5033",
+"since": "2011-11-27",
+"owesCents": 0,
+"mayEmail": true,
+"extra": {
+"Anrede": "Frau Dr.",
+"Schuhgröße": "44"
+}
+},
+{
+"name": "Jörg Jessen",
+"email": "jorg_jessen@seepost.example",
+"phone": "05556102887",
+"street": "Mühlenstraße 53",
+"city": "Mühlbach",
+"postcode": "4021",
+"since": "2018-12-15",
+"owesCents": 0,
+"mayEmail": false,
+"extra": {
+"Anrede": "Frau Dr.",
+"Schuhgröße": "44"
+}
+},
+{
+"name": "Elke Voß",
+"email": "elke_voss75@seepost.example",
+"phone": null,
+"street": "Fährgasse 26",
+"city": "Kleinsee",
+"postcode": "5033",
+"since": "2024-06-26",
+"owesCents": 0,
+"mayEmail": null,
+"extra": {
+"Anrede": "Frau Dr.",
+"Schuhgröße": "44"
+}
+},
+{
+"name": "Birte Höft",
+"email": "birtehoft88@seepost.example",
+"phone": "05553476573",
+"street": "Wiesengrund 89",
+"city": "Mühlbach",
+"postcode": "4021",
+"since": "2022-12-03",
+"owesCents": 9934,
+"mayEmail": true,
+"extra": {
+"Anrede": "Frau",
+"Schuhgröße": "38"
+}
+},
+{
+"name": "Birte Petersen",
+"email": "birtepetersen@ahlnetz.example",
+"phone": "05557473100",
+"street": "Wiesengrund 67",
+"city": "Seeberg",
+"postcode": "4188",
+"since": "2013-09-13",
+"owesCents": -8796,
+"mayEmail": false,
+"extra": {
+"Anrede": "Herr",
+"Schuhgröße": "42"
+}
+},
+{
+"name": "Heike Möller",
+"email": "heike.moller@ahlnetz.example",
+"phone": "05553250773",
+"street": "Fährgasse 130",
+"city": "Mühlbach",
+"postcode": "4021",
+"since": "2009-05-25",
+"owesCents": 15836,
+"mayEmail": false,
+"extra": {
+"Anrede": "Frau Dr.",
+"Schuhgröße": "44"
+}
+},
+{
+"name": "Silke Großmann",
+"email": "silkegrossmann63@ahlnetz.example",
+"phone": "05556954131",
+"street": "Wiesengrund 38",
+"city": "Seeberg",
+"postcode": "4188",
+"since": "2021-06-18",
+"owesCents": 0,
+"mayEmail": true,
+"extra": {
+"Anrede": "Frau",
+"Schuhgröße": "38"
+}
+},
+{
+"name": "Björn Jessen",
+"email": "bjorn.jessen@ahlnetz.example",
+"phone": "05555246543",
+"street": "Lindenallee 83",
+"city": "Oberahl",
+"postcode": "4163",
+"since": "2024-06-22",
+"owesCents": 2422,
+"mayEmail": false,
+"extra": {
+"Anrede": null,
+"Schuhgröße": "39"
+}
+},
+{
+"name": "Grete Müller",
+"email": "gretemuller78@seepost.example",
+"phone": "05552469003",
+"street": "Fährgasse 25",
+"city": "Mühlbach",
+"postcode": "4021",
+"since": "2016-06-12",
+"owesCents": 182890,
+"mayEmail": true,
+"extra": {
+"Anrede": null,
+"Schuhgröße": "39"
+}
+},
+{
+"name": "Lüder Schröder",
+"email": "luder.schroder@seepost.example",
+"phone": "05558684105",
+"street": "Fährgasse 83a",
+"city": "Mühlbach",
+"postcode": "4021",
+"since": "2014-10-29",
+"owesCents": -3558,
+"mayEmail": true,
+"extra": {
+"Anrede": "Herr",
+"Schuhgröße": "42"
+}
+},
+{
+"name": "Björn Hansen",
+"email": "bjornhansen70@ahlnetz.example",
+"phone": null,
+"street": "Fährgasse 115",
+"city": "Seeberg",
+"postcode": "4188",
+"since": "2019-07-24",
+"owesCents": 18964,
+"mayEmail": true,
+"extra": {
+"Anrede": "Frau",
+"Schuhgröße": "38"
+}
+},
+{
+"name": "Sören Rössler",
+"email": "soren.rossler@ahlnetz.example",
+"phone": "05551787835",
+"street": "Wiesengrund 46",
+"city": "Oberahl",
+"postcode": "4163",
+"since": "2016-02-09",
+"owesCents": -3317,
+"mayEmail": true,
+"extra": {
+"Anrede": "Frau Dr.",
+"Schuhgröße": "44"
+}
+},
+{
+"name": "Sören Nissen",
+"email": "sorennissen@seepost.example",
+"phone": "05552172724",
+"street": "Fährgasse 25a",
+"city": "Oberahl",
+"postcode": "4163",
+"since": "2025-09-06",
+"owesCents": -7551,
+"mayEmail": false,
+"extra": {
+"Anrede": "Herr",
+"Schuhgröße": "42"
+}
+},
+{
+"name": "Frauke Feddersen",
+"email": "frauke_feddersen12@seepost.example",
+"phone": "05556981848",
+"street": "Hafenstraße 103",
+"city": "Mühlbach",
+"postcode": "4021",
+"since": "2012-10-12",
+"owesCents": 102988,
+"mayEmail": true,
+"extra": {
+"Anrede": "Frau Dr.",
+"Schuhgröße": "44"
+}
+},
+{
+"name": "Elke Lorenzen",
+"email": "elke_lorenzen87@ahlnetz.example",
+"phone": "05558999738",
+"street": "Lindenallee 68",
+"city": "Mühlbach",
+"postcode": "4021",
+"since": "2023-06-20",
+"owesCents": 247447,
+"mayEmail": false,
+"extra": {
+"Anrede": null,
+"Schuhgröße": "39"
+}
+},
+{
+"name": "Ingo Wörner",
+"email": "ingo_worner@seepost.example",
+"phone": "05552362626",
+"street": "Deichweg 84",
+"city": "Oberahl",
+"postcode": "4163",
+"since": "2016-09-29",
+"owesCents": 0,
+"mayEmail": true,
+"extra": {
+"Anrede": "Herr",
+"Schuhgröße": "42"
+}
+},
+{
+"name": "Käthe Müller",
+"email": "kathe.muller13@ahlnetz.example",
+"phone": "05559495720",
+"street": "Mühlenstraße 128",
+"city": "Seeberg",
+"postcode": "4188",
+"since": "2022-05-13",
+"owesCents": -9002,
+"mayEmail": null,
+"extra": {
+"Anrede": "Herr",
+"Schuhgröße": "42"
+}
+},
+{
+"name": "Heike Grunwald",
+"email": "heike_grunwald@seepost.example",
+"phone": "05557426105",
+"street": "Lindenallee 92",
+"city": "Oberahl",
+"postcode": "4163",
+"since": "2014-10-18",
+"owesCents": 0,
+"mayEmail": false,
+"extra": {
+"Anrede": null,
+"Schuhgröße": "39"
+}
+},
+{
+"name": "Frauke Hansen",
+"email": "frauke.hansen@ahlnetz.example",
+"phone": "05551732460",
+"street": "Fährgasse 107",
+"city": "Mühlbach",
+"postcode": "4021",
+"since": "2015-06-25",
+"owesCents": 16400,
+"mayEmail": null,
+"extra": {
+"Anrede": "Frau",
+"Schuhgröße": "38"
+}
+},
+{
+"name": "Käthe Grunwald",
+"email": "kathe_grunwald@seepost.example",
+"phone": "05554672526",
+"street": "Seestraße 108",
+"city": "Kleinsee",
+"postcode": "5033",
+"since": "2022-07-10",
+"owesCents": 0,
+"mayEmail": false,
+"extra": {
+"Anrede": "Frau Dr.",
+"Schuhgröße": "44"
+}
+},
+{
+"name": "Ingo Bäumler",
+"email": "ingobaumler90@seepost.example",
+"phone": "05557706412",
+"street": "Lindenallee 9",
+"city": "Mühlbach",
+"postcode": "4021",
+"since": "2023-05-06",
+"owesCents": 21864,
+"mayEmail": true,
+"extra": {
+"Anrede": "Frau",
+"Schuhgröße": "38"
+}
+},
+{
+"name": "Jörg Kühl",
+"email": "jorg_kuhl4@seepost.example",
+"phone": "05559278971",
+"street": "Lindenallee 151",
+"city": "Mühlbach",
+"postcode": "4021",
+"since": "2023-09-13",
+"owesCents": 0,
+"mayEmail": true,
+"extra": {
+"Anrede": null,
+"Schuhgröße": "39"
+}
+},
+{
+"name": "Uwe Rössler",
+"email": "uwerossler@seepost.example",
+"phone": "05551285559",
+"street": "Mühlenstraße 31",
+"city": "Oberahl",
+"postcode": "4163",
+"since": "2009-04-15",
+"owesCents": 0,
+"mayEmail": true,
+"extra": {
+"Anrede": null,
+"Schuhgröße": "39"
+}
+},
+{
+"name": "Björn Möller",
+"email": "bjorn_moller@ahlnetz.example",
+"phone": "05556139758",
+"street": "Lindenallee 18",
+"city": "Mühlbach",
+"postcode": "4021",
+"since": "2018-11-05",
+"owesCents": 0,
+"mayEmail": true,
+"extra": {
+"Anrede": "Herr",
+"Schuhgröße": "42"
+}
+},
+{
+"name": "Heike Rössler",
+"email": "heikerossler@ahlnetz.example",
+"phone": null,
+"street": "Lindenallee 41",
+"city": "Oberahl",
+"postcode": "4163",
+"since": "2021-06-16",
+"owesCents": 0,
+"mayEmail": false,
+"extra": {
+"Anrede": null,
+"Schuhgröße": "39"
+}
+},
+{
+"name": "Frauke Brodersen",
+"email": "frauke_brodersen@seepost.example",
+"phone": "05553756169",
+"street": "Hafenstraße 39",
+"city": "Kleinsee",
+"postcode": "5033",
+"since": "2022-08-27",
+"owesCents": -7396,
+"mayEmail": null,
+"extra": {
+"Anrede": "Frau Dr.",
+"Schuhgröße": "44"
+}
+},
+{
+"name": "Ingo Schröder",
+"email": "ingoschroder@seepost.example",
+"phone": "05555587300",
+"street": "Fährgasse 141",
+"city": "Kleinsee",
+"postcode": "5033",
+"since": "2009-02-21",
+"owesCents": 15861,
+"mayEmail": false,
+"extra": {
+"Anrede": "Herr",
+"Schuhgröße": "42"
+}
+},
+{
+"name": "Ingo Jessen",
+"email": "ingo_jessen6@ahlnetz.example",
+"phone": "05557900628",
+"street": "Fährgasse 157a",
+"city": "Mühlbach",
+"postcode": "4021",
+"since": "2018-03-17",
+"owesCents": 0,
+"mayEmail": true,
+"extra": {
+"Anrede": "Herr",
+"Schuhgröße": "42"
+}
+},
+{
+"name": "Uwe Wörner",
+"email": "uwe_worner@seepost.example",
+"phone": null,
+"street": "Hafenstraße 79",
+"city": "Oberahl",
+"postcode": "4163",
+"since": null,
+"owesCents": 22784,
+"mayEmail": true,
+"extra": {
+"Anrede": "Frau Dr.",
+"Schuhgröße": "44"
+}
+},
+{
+"name": "Heike Großmann",
+"email": "heikegrossmann@ahlnetz.example",
+"phone": null,
+"street": "Schulstraße 77",
+"city": "Kleinsee",
+"postcode": "5033",
+"since": "2011-02-21",
+"owesCents": 172446,
+"mayEmail": true,
+"extra": {
+"Anrede": "Frau Dr.",
+"Schuhgröße": "44"
+}
+},
+{
+"name": "Uwe Schröder",
+"email": "uwe_schroder@ahlnetz.example",
+"phone": "05559083772",
+"street": "Wiesengrund 4",
+"city": "Oberahl",
+"postcode": "4163",
+"since": "2010-05-24",
+"owesCents": 8316,
+"mayEmail": true,
+"extra": {
+"Anrede": "Herr",
+"Schuhgröße": "42"
+}
+},
+{
+"name": "Heike Feddersen",
+"email": "heike_feddersen33@seepost.example",
+"phone": "05558567561",
+"street": "Fährgasse 151",
+"city": "Oberahl",
+"postcode": "4163",
+"since": "2011-04-17",
+"owesCents": 185787,
+"mayEmail": false,
+"extra": {
+"Anrede": "Frau Dr.",
+"Schuhgröße": "44"
+}
+},
+{
+"name": "Grete Wörner",
+"email": "greteworner@ahlnetz.example",
+"phone": "05552416779",
+"street": "Hafenstraße 115",
+"city": "Seeberg",
+"postcode": "4188",
+"since": "2013-01-23",
+"owesCents": 0,
+"mayEmail": null,
+"extra": {
+"Anrede": "Frau Dr.",
+"Schuhgröße": "44"
+}
+},
+{
+"name": "Elke Tönnies",
+"email": "elke.tonnies44@seepost.example",
+"phone": "05556204727",
+"street": "Hafenstraße 138",
+"city": "Kleinsee",
+"postcode": "5033",
+"since": "2021-10-22",
+"owesCents": 9841,
+"mayEmail": null,
+"extra": {
+"Anrede": "Frau",
+"Schuhgröße": "38"
+}
+},
+{
+"name": "Käthe Brodersen",
+"email": "kathe_brodersen@seepost.example",
+"phone": "05559424066",
+"street": "Fährgasse 118",
+"city": "Oberahl",
+"postcode": "4163",
+"since": "2015-02-04",
+"owesCents": 0,
+"mayEmail": true,
+"extra": {
+"Anrede": null,
+"Schuhgröße": "39"
+}
+},
+{
+"name": "Jörg Nissen",
+"email": "jorg_nissen@ahlnetz.example",
+"phone": "05555812583",
+"street": "Seestraße 43",
+"city": "Mühlbach",
+"postcode": "4021",
+"since": null,
+"owesCents": 0,
+"mayEmail": false,
+"extra": {
+"Anrede": "Frau Dr.",
+"Schuhgröße": "44"
+}
+},
+{
+"name": "Björn Kühl",
+"email": "bjornkuhl58@ahlnetz.example",
+"phone": "05557845699",
+"street": "Schulstraße 142",
+"city": "Kleinsee",
+"postcode": "5033",
+"since": "2023-08-27",
+"owesCents": 0,
+"mayEmail": true,
+"extra": {
+"Anrede": "Frau Dr.",
+"Schuhgröße": "44"
+}
+},
+{
+"name": "Lüder Großmann",
+"email": "luder.grossmann@ahlnetz.example",
+"phone": null,
+"street": "Lindenallee 63",
+"city": "Mühlbach",
+"postcode": "4021",
+"since": "2022-03-07",
+"owesCents": -505,
+"mayEmail": true,
+"extra": {
+"Anrede": null,
+"Schuhgröße": "39"
+}
+},
+{
+"name": "Günter Großmann",
+"email": "gunter_grossmann@seepost.example",
+"phone": "05555626773",
+"street": "Hafenstraße 84",
+"city": "Kleinsee",
+"postcode": "5033",
+"since": "2015-10-10",
+"owesCents": 0,
+"mayEmail": true,
+"extra": {
+"Anrede": "Herr",
+"Schuhgröße": "42"
+}
+},
+{
+"name": "Uwe Lorenzen",
+"email": "uwe_lorenzen@seepost.example",
+"phone": "05552536440",
+"street": "Wiesengrund 132",
+"city": "Kleinsee",
+"postcode": "5033",
+"since": "2021-11-27",
+"owesCents": 299359,
+"mayEmail": false,
+"extra": {
+"Anrede": null,
+"Schuhgröße": "39"
+}
+},
+{
+"name": "Käthe Nissen",
+"email": "kathenissen@ahlnetz.example",
+"phone": "05552852113",
+"street": "Mühlenstraße 64",
+"city": "Oberahl",
+"postcode": "4163",
+"since": "2017-03-12",
+"owesCents": 0,
+"mayEmail": true,
+"extra": {
+"Anrede": "Frau Dr.",
+"Schuhgröße": "44"
+}
+},
+{
+"name": "Günter Bäumler",
+"email": "gunter_baumler@seepost.example",
+"phone": "05552583906",
+"street": "Fährgasse 105b",
+"city": "Oberahl",
+"postcode": "4163",
+"since": "2022-03-19",
+"owesCents": 0,
+"mayEmail": true,
+"extra": {
+"Anrede": "Frau",
+"Schuhgröße": "38"
+}
+},
+{
+"name": "Wiebke Krüger",
+"email": null,
+"phone": "05551473688",
+"street": "Seestraße 70",
+"city": "Seeberg",
+"postcode": "4188",
+"since": "2020-08-28",
+"owesCents": 0,
+"mayEmail": false,
+"extra": {
+"Anrede": "Herr",
+"Schuhgröße": "42"
+}
+},
+{
+"name": "Uwe Grunwald",
+"email": "uwegrunwald@seepost.example",
+"phone": "05557058399",
+"street": "Seestraße 54",
+"city": "Mühlbach",
+"postcode": "4021",
+"since": "2024-02-23",
+"owesCents": 0,
+"mayEmail": false,
+"extra": {
+"Anrede": null,
+"Schuhgröße": "39"
+}
+},
+{
+"name": "Frauke Krüger",
+"email": "fraukekruger@ahlnetz.example",
+"phone": "05557344950",
+"street": "Lindenallee 13",
+"city": "Oberahl",
+"postcode": "4163",
+"since": "2018-05-25",
+"owesCents": 0,
+"mayEmail": null,
+"extra": {
+"Anrede": "Frau",
+"Schuhgröße": "38"
+}
+},
+{
+"name": "Sören Thießen",
+"email": "sorenthiessen44@ahlnetz.example",
+"phone": "05554214101",
+"street": "Schulstraße 2",
+"city": "Oberahl",
+"postcode": "4163",
+"since": "2019-05-16",
+"owesCents": 0,
+"mayEmail": true,
+"extra": {
+"Anrede": "Herr",
+"Schuhgröße": "42"
+}
+},
+{
+"name": "Frauke Müller",
+"email": "frauke.muller@seepost.example",
+"phone": "05557166620",
+"street": "Hafenstraße 146",
+"city": "Kleinsee",
+"postcode": "5033",
+"since": "2018-10-09",
+"owesCents": -7579,
+"mayEmail": null,
+"extra": {
+"Anrede": "Frau Dr.",
+"Schuhgröße": "44"
+}
+},
+{
+"name": "Björn Nissen",
+"email": "bjorn.nissen@ahlnetz.example",
+"phone": "05559750452",
+"street": "Lindenallee 18",
+"city": "Seeberg",
+"postcode": "4188",
+"since": null,
+"owesCents": 0,
+"mayEmail": false,
+"extra": {
+"Anrede": "Frau Dr.",
+"Schuhgröße": "44"
+}
+},
+{
+"name": "Hannelore Claußen",
+"email": "hanneloreclaussen@seepost.example",
+"phone": "05556518489",
+"street": "Schulstraße 128",
+"city": "Kleinsee",
+"postcode": "5033",
+"since": "2010-06-28",
+"owesCents": 0,
+"mayEmail": true,
+"extra": {
+"Anrede": null,
+"Schuhgröße": "39"
+}
+},
+{
+"name": "Antje Bäumler",
+"email": "antje_baumler@seepost.example",
+"phone": "05556043328",
+"street": "Deichweg 26",
+"city": "Kleinsee",
+"postcode": "5033",
+"since": "2024-04-10",
+"owesCents": 0,
+"mayEmail": false,
+"extra": {
+"Anrede": null,
+"Schuhgröße": "39"
+}
+},
+{
+"name": "Silke Rössler",
+"email": "silke_rossler@seepost.example",
+"phone": "05557648672",
+"street": "Deichweg 109",
+"city": "Oberahl",
+"postcode": "4163",
+"since": "2022-04-26",
+"owesCents": 19659,
+"mayEmail": true,
+"extra": {
+"Anrede": "Herr",
+"Schuhgröße": "42"
+}
+},
+{
+"name": "Hannelore Hansen",
+"email": "hannelore_hansen@seepost.example",
+"phone": null,
+"street": "Seestraße 139",
+"city": "Oberahl",
+"postcode": "4163",
+"since": "2013-01-27",
+"owesCents": 0,
+"mayEmail": true,
+"extra": {
+"Anrede": "Frau Dr.",
+"Schuhgröße": "44"
+}
+},
+{
+"name": "Grete Rössler",
+"email": "grete.rossler@seepost.example",
+"phone": "05553947749",
+"street": "Schulstraße 30",
+"city": "Mühlbach",
+"postcode": "4021",
+"since": null,
+"owesCents": 0,
+"mayEmail": true,
+"extra": {
+"Anrede": null,
+"Schuhgröße": "39"
+}
+},
+{
+"name": "Lüder Wörner",
+"email": "luderworner@ahlnetz.example",
+"phone": "05553952342",
+"street": "Wiesengrund 70",
+"city": "Oberahl",
+"postcode": "4163",
+"since": "2009-07-29",
+"owesCents": 0,
+"mayEmail": true,
+"extra": {
+"Anrede": "Herr",
+"Schuhgröße": "42"
+}
+},
+{
+"name": "Käthe Möller",
+"email": "kathe_moller@seepost.example",
+"phone": "05551333000",
+"street": "Lindenallee 54",
+"city": "Kleinsee",
+"postcode": "5033",
+"since": "2024-01-18",
+"owesCents": -7010,
+"mayEmail": true,
+"extra": {
+"Anrede": null,
+"Schuhgröße": "39"
+}
+},
+{
+"name": "Käthe Höft",
+"email": "kathe.hoft8@ahlnetz.example",
+"phone": "05552464051",
+"street": "Seestraße 31",
+"city": "Mühlbach",
+"postcode": "4021",
+"since": "2019-06-14",
+"owesCents": 6366,
+"mayEmail": true,
+"extra": {
+"Anrede": null,
+"Schuhgröße": "39"
+}
+},
+{
+"name": "Jörg Bäumler",
+"email": "jorg.baumler@seepost.example",
+"phone": "05557611248",
+"street": "Schulstraße 115",
+"city": "Oberahl",
+"postcode": "4163",
+"since": "2010-08-21",
+"owesCents": 515,
+"mayEmail": true,
+"extra": {
+"Anrede": "Frau Dr.",
+"Schuhgröße": "44"
+}
+},
+{
+"name": "Björn Thießen",
+"email": "bjorn_thiessen@ahlnetz.example",
+"phone": "05554057820",
+"street": "Fährgasse 160",
+"city": "Oberahl",
+"postcode": "4163",
+"since": "2018-05-22",
+"owesCents": 0,
+"mayEmail": null,
+"extra": {
+"Anrede": "Herr",
+"Schuhgröße": "42"
+}
+},
+{
+"name": "Hannelore Brodersen",
+"email": "hannelore.brodersen86@ahlnetz.example",
+"phone": "05559720838",
+"street": "Seestraße 35",
+"city": "Oberahl",
+"postcode": "4163",
+"since": "2009-06-04",
+"owesCents": 3854,
+"mayEmail": true,
+"extra": {
+"Anrede": null,
+"Schuhgröße": "39"
+}
+},
+{
+"name": "Hannelore Lorenzen",
+"email": "hannelore.lorenzen@seepost.example",
+"phone": "05551754983",
+"street": "Seestraße 10",
+"city": "Seeberg",
+"postcode": "4188",
+"since": "2013-03-02",
+"owesCents": -6110,
+"mayEmail": false,
+"extra": {
+"Anrede": "Frau Dr.",
+"Schuhgröße": "44"
+}
+},
+{
+"name": "Hauke Brodersen",
+"email": "haukebrodersen71@seepost.example",
+"phone": "05556825503",
+"street": "Mühlenstraße 75b",
+"city": "Seeberg",
+"postcode": "4188",
+"since": "2014-08-16",
+"owesCents": 0,
+"mayEmail": true,
+"extra": {
+"Anrede": null,
+"Schuhgröße": "39"
+}
+},
+{
+"name": "Käthe Rössler",
+"email": "katherossler@ahlnetz.example",
+"phone": "05556505097",
+"street": "Mühlenstraße 132",
+"city": "Oberahl",
+"postcode": "4163",
+"since": "2022-09-15",
+"owesCents": 0,
+"mayEmail": true,
+"extra": {
+"Anrede": "Frau",
+"Schuhgröße": "38"
+}
+},
+{
+"name": "Silke Tönnies",
+"email": "silketonnies@ahlnetz.example",
+"phone": "05555077821",
+"street": "Lindenallee 39",
+"city": "Seeberg",
+"postcode": "4188",
+"since": "2010-05-05",
+"owesCents": 1311,
+"mayEmail": true,
+"extra": {
+"Anrede": "Frau",
+"Schuhgröße": "38"
+}
+},
+{
+"name": "Antje Petersen",
+"email": "antje_petersen54@seepost.example",
+"phone": "05555238761",
+"street": "Lindenallee 113",
+"city": "Kleinsee",
+"postcode": "5033",
+"since": "2018-09-27",
+"owesCents": 0,
+"mayEmail": true,
+"extra": {
+"Anrede": "Frau Dr.",
+"Schuhgröße": "44"
+}
+},
+{
+"name": "Grete Großmann",
+"email": "grete.grossmann@ahlnetz.example",
+"phone": null,
+"street": "Mühlenstraße 106",
+"city": "Kleinsee",
+"postcode": "5033",
+"since": "2024-12-27",
+"owesCents": 0,
+"mayEmail": null,
+"extra": {
+"Anrede": "Herr",
+"Schuhgröße": "42"
+}
+},
+{
+"name": "Uwe Hansen",
+"email": "uwe_hansen@ahlnetz.example",
+"phone": "05558885117",
+"street": "Fährgasse 154",
+"city": "Kleinsee",
+"postcode": "5033",
+"since": "2016-01-14",
+"owesCents": 0,
+"mayEmail": true,
+"extra": {
+"Anrede": "Frau Dr.",
+"Schuhgröße": "44"
+}
+},
+{
+"name": "Hauke Voß",
+"email": "hauke.voss@ahlnetz.example",
+"phone": null,
+"street": "Schulstraße 125",
+"city": "Mühlbach",
+"postcode": "4021",
+"since": "2016-10-18",
+"owesCents": 7301,
+"mayEmail": false,
+"extra": {
+"Anrede": "Herr",
+"Schuhgröße": "42"
+}
+},
+{
+"name": "Antje Großmann",
+"email": "antje_grossmann@seepost.example",
+"phone": "05552851764",
+"street": "Seestraße 71",
+"city": "Mühlbach",
+"postcode": "4021",
+"since": "2020-12-24",
+"owesCents": 0,
+"mayEmail": null,
+"extra": {
+"Anrede": "Frau",
+"Schuhgröße": "38"
+}
+},
+{
+"name": "Hauke Wörner",
+"email": null,
+"phone": "05554107580",
+"street": "Schulstraße 57",
+"city": "Oberahl",
+"postcode": "4163",
+"since": "2020-09-13",
+"owesCents": 0,
+"mayEmail": false,
+"extra": {
+"Anrede": "Frau Dr.",
+"Schuhgröße": "44"
+}
+},
+{
+"name": "Frauke Wörner",
+"email": "frauke.worner@ahlnetz.example",
+"phone": "05553009128",
+"street": "Fährgasse 37",
+"city": "Oberahl",
+"postcode": "4163",
+"since": "2015-10-04",
+"owesCents": 0,
+"mayEmail": false,
+"extra": {
+"Anrede": null,
+"Schuhgröße": "39"
+}
+},
+{
+"name": "Hauke Schröder",
+"email": null,
+"phone": "05553854052",
+"street": "Deichweg 61a",
+"city": "Oberahl",
+"postcode": "4163",
+"since": "2020-06-27",
+"owesCents": 0,
+"mayEmail": true,
+"extra": {
+"Anrede": "Frau Dr.",
+"Schuhgröße": "44"
+}
+},
+{
+"name": "Torben Rössler",
+"email": "torben.rossler@seepost.example",
+"phone": "05557305854",
+"street": "Mühlenstraße 132",
+"city": "Seeberg",
+"postcode": "4188",
+"since": "2019-03-06",
+"owesCents": 0,
+"mayEmail": true,
+"extra": {
+"Anrede": "Frau Dr.",
+"Schuhgröße": "44"
+}
+}
+]
+}

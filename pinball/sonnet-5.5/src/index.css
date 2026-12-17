@@ -1,0 +1,38 @@
+@import 'tailwindcss';
+@import '@fontsource/audiowide/400.css';
+@import '@fontsource/orbitron/500.css';
+@import '@fontsource/orbitron/700.css';
+@import '@fontsource/rajdhani/500.css';
+@import '@fontsource/rajdhani/700.css';
+
+@theme {
+  --font-display: 'Audiowide', sans-serif;
+  --font-ui: 'Orbitron', sans-serif;
+  --font-body: 'Rajdhani', sans-serif;
+  --color-abyss: #030b1c;
+  --color-glow: #2ee6ff;
+  --color-coral: #ff3fb4;
+  --color-gold: #ffcf4a;
+}
+
+html,
+body,
+#root {
+  margin: 0;
+  height: 100%;
+  overflow: hidden;
+  background: #020612;
+}
+body {
+  font-family: var(--font-body);
+  color: #dffcff;
+  user-select: none;
+}
+.panel {
+  background: linear-gradient(160deg, rgba(10, 26, 52, 0.82), rgba(5, 10, 26, 0.82));
+  border: 1px solid rgba(46, 230, 255, 0.25);
+  box-shadow:
+    0 0 30px rgba(46, 230, 255, 0.08),
+    inset 0 1px 0 rgba(255, 255, 255, 0.06);
+  backdrop-filter: blur(10px);
+}

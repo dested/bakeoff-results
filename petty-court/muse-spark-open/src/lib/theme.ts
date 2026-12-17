@@ -1,0 +1,32 @@
+export const T = {
+  bg: "#0F0F1A",
+  bg2: "#1A1A30",
+  bg3: "#242440",
+  card: "#1E1E36",
+  card2: "#2A2A4A",
+  gold: "#FFD23F",
+  goldDim: "#C9A227",
+  goldBg: "#2E2810",
+  cream: "#FFF8E7",
+  creamDim: "#E8DDC0",
+  red: "#FF4D5A",
+  redBg: "#2E1518",
+  green: "#3DD68C",
+  greenBg: "#14332A",
+  blue: "#5B8DEF",
+  purple: "#A78BFA",
+  pink: "#FF7EB6",
+  orange: "#FF8C42",
+  teal: "#2EC4B6",
+  text: "#FFF8E7",
+  textDim: "#9A95B0",
+  textFaint: "#6B6780",
+  border: "#2E2E4A",
+  borderGold: "#3A3418",
+  wood: "#8B5E3C",
+} as const;
+
+export const FONTS = {
+  display: "Bebas",
+  body: "System",
+};

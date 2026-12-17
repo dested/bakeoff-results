@@ -1,0 +1,2795 @@
+{
+"file": "Klanten kaashandel.csv",
+"what": "Dutch: street, 4188 AB Town in one cell, € 1.234,50, mrt/mei/okt",
+"rows": 85,
+"waiting": [
+{
+"line": 26,
+"fields": [
+"email"
+],
+"fix": {
+"email": "joost_smit@poldernet.example"
+},
+"n": 1
+},
+{
+"line": 27,
+"fields": [
+"since"
+],
+"fix": {
+"since": "12 aug 2019"
+},
+"n": 1
+}
+],
+"records": [
+{
+"line": 2,
+"rec": {
+"name": "Koen Mulder",
+"email": "koen_mulder@poldernet.example",
+"phone": "05552595728",
+"street": "Havenkade 153",
+"city": "Veenmeer",
+"postcode": "4163 KD",
+"since": null,
+"owesCents": 0,
+"mayEmail": true,
+"extra": {
+"Kaas": "Jong belegen"
+}
+},
+"waits": null
+},
+{
+"line": 3,
+"rec": {
+"name": "Loes Coenen",
+"email": null,
+"phone": "05556271346",
+"street": "Wilgenlaan 116",
+"city": "Rietdorp",
+"postcode": "4021 LP",
+"since": "2019-04-14",
+"owesCents": 1227,
+"mayEmail": true,
+"extra": {
+"Kaas": "Geit"
+}
+},
+"waits": null
+},
+{
+"line": 4,
+"rec": {
+"name": "Joost Mulder",
+"email": "joostmulder@meerpost.example",
+"phone": "05553065186",
+"street": "Kerkstraat 132",
+"city": "Veenmeer",
+"postcode": "4163 KD",
+"since": "2022-07-23",
+"owesCents": 1863,
+"mayEmail": true,
+"extra": {
+"Kaas": "Jong belegen"
+}
+},
+"waits": null
+},
+{
+"line": 5,
+"rec": {
+"name": "Renée Coenen",
+"email": "renee_coenen35@poldernet.example",
+"phone": "05554371229",
+"street": "Veerdijk 141",
+"city": "Oudersluis",
+"postcode": "4188 AB",
+"since": "2024-05-27",
+"owesCents": 0,
+"mayEmail": true,
+"extra": {
+"Kaas": null
+}
+},
+"waits": null
+},
+{
+"line": 6,
+"rec": {
+"name": "Koen Visser",
+"email": "koenvisser@meerpost.example",
+"phone": "05555666249",
+"street": "Havenkade 61",
+"city": "Rietdorp",
+"postcode": "4021 LP",
+"since": "2010-08-20",
+"owesCents": 0,
+"mayEmail": false,
+"extra": {
+"Kaas": "Jong belegen"
+}
+},
+"waits": null
+},
+{
+"line": 7,
+"rec": {
+"name": "Femke de Vries",
+"email": "femke_devries@poldernet.example",
+"phone": "05554298928",
+"street": "Veerdijk 111",
+"city": "Rietdorp",
+"postcode": "4021 LP",
+"since": "2015-07-18",
+"owesCents": -237,
+"mayEmail": false,
+"extra": {
+"Kaas": "Geit"
+}
+},
+"waits": null
+},
+{
+"line": 8,
+"rec": {
+"name": "Noor Smit",
+"email": "noorsmit@poldernet.example",
+"phone": "05559482522",
+"street": "Kerkstraat 123",
+"city": "Oudersluis",
+"postcode": "4188 AB",
+"since": "2018-08-04",
+"owesCents": -1711,
+"mayEmail": false,
+"extra": {
+"Kaas": "Jong belegen"
+}
+},
+"waits": null
+},
+{
+"line": 9,
+"rec": {
+"name": "Bas Coenen",
+"email": "bas_coenen81@poldernet.example",
+"phone": "05556911056",
+"street": "Kerkstraat 17",
+"city": "Oudersluis",
+"postcode": "4188 AB",
+"since": "2022-06-19",
+"owesCents": -7135,
+"mayEmail": false,
+"extra": {
+"Kaas": "Oud"
+}
+},
+"waits": null
+},
+{
+"line": 10,
+"rec": {
+"name": "Zoë Mulder",
+"email": "zoe.mulder@poldernet.example",
+"phone": "05555993385",
+"street": "Wilgenlaan 78",
+"city": "Rietdorp",
+"postcode": "4021 LP",
+"since": "2009-12-28",
+"owesCents": 682,
+"mayEmail": true,
+"extra": {
+"Kaas": null
+}
+},
+"waits": null
+},
+{
+"line": 11,
+"rec": {
+"name": "Renée Hoekstra",
+"email": "reneehoekstra@poldernet.example",
+"phone": "05553432890",
+"street": "Veerdijk 121",
+"city": "Veenmeer",
+"postcode": "4163 KD",
+"since": "2017-07-20",
+"owesCents": 0,
+"mayEmail": true,
+"extra": {
+"Kaas": null
+}
+},
+"waits": null
+},
+{
+"line": 12,
+"rec": {
+"name": "Daniël Visser",
+"email": "daniel_visser@meerpost.example",
+"phone": "05554561451",
+"street": "Wilgenlaan 3",
+"city": "Oudersluis",
+"postcode": "4188 AB",
+"since": "2021-03-20",
+"owesCents": 775,
+"mayEmail": false,
+"extra": {
+"Kaas": null
+}
+},
+"waits": null
+},
+{
+"line": 13,
+"rec": {
+"name": "Koen Kuiper",
+"email": "koenkuiper@poldernet.example",
+"phone": "05554417921",
+"street": "Kerkstraat 12",
+"city": "Rietdorp",
+"postcode": "4021 LP",
+"since": null,
+"owesCents": 0,
+"mayEmail": null,
+"extra": {
+"Kaas": "Geit"
+}
+},
+"waits": null
+},
+{
+"line": 14,
+"rec": {
+"name": "Anneke Coenen",
+"email": "anneke_coenen@meerpost.example",
+"phone": "05552768341",
+"street": "Kerkstraat 137a",
+"city": "Rietdorp",
+"postcode": "4021 LP",
+"since": "2010-11-26",
+"owesCents": 128880,
+"mayEmail": false,
+"extra": {
+"Kaas": null
+}
+},
+"waits": null
+},
+{
+"line": 15,
+"rec": {
+"name": "Bas Postma",
+"email": "bas.postma@poldernet.example",
+"phone": "05553403339",
+"street": "Molenweg 81",
+"city": "Rietdorp",
+"postcode": "4021 LP",
+"since": "2021-10-15",
+"owesCents": 0,
+"mayEmail": true,
+"extra": {
+"Kaas": "Geit"
+}
+},
+"waits": null
+},
+{
+"line": 16,
+"rec": {
+"name": "Sjoerd Hoekstra",
+"email": "sjoerd.hoekstra@meerpost.example",
+"phone": "05551384225",
+"street": "Havenkade 107",
+"city": "Oudersluis",
+"postcode": "4188 AB",
+"since": null,
+"owesCents": 11617,
+"mayEmail": false,
+"extra": {
+"Kaas": "Oud"
+}
+},
+"waits": null
+},
+{
+"line": 17,
+"rec": {
+"name": "Koen Schouten",
+"email": "koenschouten43@meerpost.example",
+"phone": "05552741354",
+"street": "Kerkstraat 91",
+"city": "Veenmeer",
+"postcode": "4163 KD",
+"since": "2013-11-30",
+"owesCents": -3498,
+"mayEmail": null,
+"extra": {
+"Kaas": null
+}
+},
+"waits": null
+},
+{
+"line": 18,
+"rec": {
+"name": "Wouter Mulder",
+"email": "wouter.mulder@poldernet.example",
+"phone": "05559793387",
+"street": "Dorpsstraat 136",
+"city": "Veenmeer",
+"postcode": "4163 KD",
+"since": "2022-02-21",
+"owesCents": 0,
+"mayEmail": null,
+"extra": {
+"Kaas": null
+}
+},
+"waits": null
+},
+{
+"line": 19,
+"rec": {
+"name": "Noor de Vries",
+"email": "noor.devries@meerpost.example",
+"phone": "05557420687",
+"street": "Havenkade 83",
+"city": "Oudersluis",
+"postcode": "4188 AB",
+"since": "2010-03-04",
+"owesCents": 15841,
+"mayEmail": true,
+"extra": {
+"Kaas": "Geit"
+}
+},
+"waits": null
+},
+{
+"line": 20,
+"rec": {
+"name": "Sjoerd Coenen",
+"email": "sjoerdcoenen12@poldernet.example",
+"phone": null,
+"street": "Molenweg 10",
+"city": "Veenmeer",
+"postcode": "4163 KD",
+"since": "2013-04-07",
+"owesCents": 22831,
+"mayEmail": true,
+"extra": {
+"Kaas": "Oud"
+}
+},
+"waits": null
+},
+{
+"line": 21,
+"rec": {
+"name": "Noor Dekker",
+"email": "noordekker@meerpost.example",
+"phone": "05559600096",
+"street": "Molenweg 85",
+"city": "Veenmeer",
+"postcode": "4163 KD",
+"since": "2020-08-18",
+"owesCents": -2386,
+"mayEmail": true,
+"extra": {
+"Kaas": "Oud"
+}
+},
+"waits": null
+},
+{
+"line": 22,
+"rec": {
+"name": "Trijntje Hoekstra",
+"email": "trijntje.hoekstra@poldernet.example",
+"phone": "05553344974",
+"street": "Havenkade 89",
+"city": "Rietdorp",
+"postcode": "4021 LP",
+"since": "2013-02-21",
+"owesCents": 0,
+"mayEmail": true,
+"extra": {
+"Kaas": null
+}
+},
+"waits": null
+},
+{
+"line": 23,
+"rec": {
+"name": "Trijntje Dekker",
+"email": null,
+"phone": "05556687980",
+"street": "Molenweg 136",
+"city": "Rietdorp",
+"postcode": "4021 LP",
+"since": "2012-06-25",
+"owesCents": 0,
+"mayEmail": true,
+"extra": {
+"Kaas": "Oud"
+}
+},
+"waits": null
+},
+{
+"line": 24,
+"rec": {
+"name": "Renée Bakker",
+"email": "renee.bakker@meerpost.example",
+"phone": "05551430783",
+"street": "Dorpsstraat 13",
+"city": "Oudersluis",
+"postcode": "4188 AB",
+"since": "2024-07-02",
+"owesCents": 17880,
+"mayEmail": true,
+"extra": {
+"Kaas": "Jong belegen"
+}
+},
+"waits": null
+},
+{
+"line": 25,
+"rec": {
+"name": "Renée Kuiper",
+"email": "renee.kuiper@poldernet.example",
+"phone": "05557724216",
+"street": "Wilgenlaan 84",
+"city": "Oudersluis",
+"postcode": "4188 AB",
+"since": "2009-12-19",
+"owesCents": 18558,
+"mayEmail": false,
+"extra": {
+"Kaas": "Oud"
+}
+},
+"waits": null
+},
+{
+"line": 26,
+"rec": {
+"name": "Joost Smit",
+"email": "joost_smit@poldernet.example",
+"phone": "05553922954",
+"street": "Havenkade 3",
+"city": "Oudersluis",
+"postcode": "4188 AB",
+"since": "2022-11-11",
+"owesCents": 0,
+"mayEmail": true,
+"extra": {
+"Kaas": "Jong belegen"
+}
+},
+"waits": {
+"line": 26,
+"fields": [
+"email"
+],
+"fix": {
+"email": "joost_smit@poldernet.example"
+},
+"n": 1
+}
+},
+{
+"line": 27,
+"rec": {
+"name": "Femke Smit",
+"email": null,
+"phone": "05556194998",
+"street": "Molenweg 87",
+"city": "Oudersluis",
+"postcode": "4188 AB",
+"since": "2019-08-12",
+"owesCents": 0,
+"mayEmail": null,
+"extra": {
+"Kaas": "Oud"
+}
+},
+"waits": {
+"line": 27,
+"fields": [
+"since"
+],
+"fix": {
+"since": "12 aug 2019"
+},
+"n": 1
+}
+},
+{
+"line": 28,
+"rec": {
+"name": "Geert van den Berg",
+"email": null,
+"phone": "05558952888",
+"street": "Veerdijk 80",
+"city": "Oudersluis",
+"postcode": "4188 AB",
+"since": "2012-11-25",
+"owesCents": 244578,
+"mayEmail": true,
+"extra": {
+"Kaas": "Geit"
+}
+},
+"waits": null
+},
+{
+"line": 29,
+"rec": {
+"name": "Loes Visser",
+"email": null,
+"phone": "05552192829",
+"street": "Veerdijk 48",
+"city": "Rietdorp",
+"postcode": "4021 LP",
+"since": "2018-08-05",
+"owesCents": 0,
+"mayEmail": true,
+"extra": {
+"Kaas": "Jong belegen"
+}
+},
+"waits": null
+},
+{
+"line": 30,
+"rec": {
+"name": "Koen van den Berg",
+"email": "koenvandenberg66@poldernet.example",
+"phone": "05555820920",
+"street": "Wilgenlaan 20",
+"city": "Rietdorp",
+"postcode": "4021 LP",
+"since": "2024-02-25",
+"owesCents": 0,
+"mayEmail": false,
+"extra": {
+"Kaas": null
+}
+},
+"waits": null
+},
+{
+"line": 31,
+"rec": {
+"name": "Anneke Dekker",
+"email": "annekedekker@poldernet.example",
+"phone": "05559106231",
+"street": "Wilgenlaan 38",
+"city": "Rietdorp",
+"postcode": "4021 LP",
+"since": "2011-12-04",
+"owesCents": 0,
+"mayEmail": true,
+"extra": {
+"Kaas": "Geit"
+}
+},
+"waits": null
+},
+{
+"line": 32,
+"rec": {
+"name": "Bas Brouwer",
+"email": "bas_brouwer10@poldernet.example",
+"phone": "05557675790",
+"street": "Veerdijk 155",
+"city": "Veenmeer",
+"postcode": "4163 KD",
+"since": "2024-01-05",
+"owesCents": -5431,
+"mayEmail": true,
+"extra": {
+"Kaas": "Jong belegen"
+}
+},
+"waits": null
+},
+{
+"line": 33,
+"rec": {
+"name": "Bas Van Loon",
+"email": "basvanloon23@meerpost.example",
+"phone": "05556293334",
+"street": "Veerdijk 41",
+"city": "Rietdorp",
+"postcode": "4021 LP",
+"since": "2020-09-20",
+"owesCents": 14188,
+"mayEmail": true,
+"extra": {
+"Kaas": "Geit"
+}
+},
+"waits": null
+},
+{
+"line": 34,
+"rec": {
+"name": "Ilse Schouten",
+"email": "ilse.schouten89@poldernet.example",
+"phone": "05556837435",
+"street": "Molenweg 72",
+"city": "Veenmeer",
+"postcode": "4163 KD",
+"since": "2022-03-24",
+"owesCents": 0,
+"mayEmail": false,
+"extra": {
+"Kaas": "Geit"
+}
+},
+"waits": null
+},
+{
+"line": 35,
+"rec": {
+"name": "Koen Van Loon",
+"email": "koen.vanloon61@poldernet.example",
+"phone": "05552128071",
+"street": "Molenweg 93",
+"city": "Rietdorp",
+"postcode": "4021 LP",
+"since": "2014-09-14",
+"owesCents": 8049,
+"mayEmail": true,
+"extra": {
+"Kaas": null
+}
+},
+"waits": null
+},
+{
+"line": 36,
+"rec": {
+"name": "Trijntje de Vries",
+"email": "trijntje.devries@poldernet.example",
+"phone": null,
+"street": "Wilgenlaan 62",
+"city": "Oudersluis",
+"postcode": "4188 AB",
+"since": "2024-07-06",
+"owesCents": 1014,
+"mayEmail": true,
+"extra": {
+"Kaas": "Oud"
+}
+},
+"waits": null
+},
+{
+"line": 37,
+"rec": {
+"name": "Daniël Kuiper",
+"email": "daniel.kuiper30@meerpost.example",
+"phone": null,
+"street": "Veerdijk 146",
+"city": "Rietdorp",
+"postcode": "4021 LP",
+"since": "2011-04-23",
+"owesCents": 0,
+"mayEmail": null,
+"extra": {
+"Kaas": "Jong belegen"
+}
+},
+"waits": null
+},
+{
+"line": 38,
+"rec": {
+"name": "Geert Postma",
+"email": "geert.postma26@poldernet.example",
+"phone": "05552210986",
+"street": "Kerkstraat 97",
+"city": "Oudersluis",
+"postcode": "4188 AB",
+"since": "2021-07-19",
+"owesCents": -9599,
+"mayEmail": true,
+"extra": {
+"Kaas": null
+}
+},
+"waits": null
+},
+{
+"line": 39,
+"rec": {
+"name": "Bas Bakker",
+"email": "bas_bakker@meerpost.example",
+"phone": "05553762544",
+"street": "Wilgenlaan 61",
+"city": "Veenmeer",
+"postcode": "4163 KD",
+"since": "2018-10-20",
+"owesCents": 0,
+"mayEmail": true,
+"extra": {
+"Kaas": null
+}
+},
+"waits": null
+},
+{
+"line": 40,
+"rec": {
+"name": "Anneke de Vries",
+"email": null,
+"phone": "05559406256",
+"street": "Molenweg 131",
+"city": "Veenmeer",
+"postcode": "4163 KD",
+"since": "2015-11-18",
+"owesCents": 0,
+"mayEmail": false,
+"extra": {
+"Kaas": "Jong belegen"
+}
+},
+"waits": null
+},
+{
+"line": 41,
+"rec": {
+"name": "Maartje Postma",
+"email": "maartje.postma80@poldernet.example",
+"phone": "05551115067",
+"street": "Wilgenlaan 140",
+"city": "Veenmeer",
+"postcode": "4163 KD",
+"since": "2025-06-07",
+"owesCents": 0,
+"mayEmail": true,
+"extra": {
+"Kaas": "Jong belegen"
+}
+},
+"waits": null
+},
+{
+"line": 42,
+"rec": {
+"name": "Koen de Vries",
+"email": "koendevries@poldernet.example",
+"phone": "05551692558",
+"street": "Havenkade 94",
+"city": "Veenmeer",
+"postcode": "4163 KD",
+"since": "2014-06-30",
+"owesCents": -7421,
+"mayEmail": false,
+"extra": {
+"Kaas": "Jong belegen"
+}
+},
+"waits": null
+},
+{
+"line": 43,
+"rec": {
+"name": "Noor Postma",
+"email": "noor_postma76@meerpost.example",
+"phone": "05556512909",
+"street": "Molenweg 105",
+"city": "Rietdorp",
+"postcode": "4021 LP",
+"since": "2025-06-26",
+"owesCents": -3811,
+"mayEmail": true,
+"extra": {
+"Kaas": null
+}
+},
+"waits": null
+},
+{
+"line": 44,
+"rec": {
+"name": "Sjoerd Van Loon",
+"email": null,
+"phone": "05552120691",
+"street": "Dorpsstraat 84",
+"city": "Oudersluis",
+"postcode": "4188 AB",
+"since": "2025-12-16",
+"owesCents": 6700,
+"mayEmail": true,
+"extra": {
+"Kaas": "Geit"
+}
+},
+"waits": null
+},
+{
+"line": 45,
+"rec": {
+"name": "Bas Dekker",
+"email": "bas.dekker90@poldernet.example",
+"phone": "05551606603",
+"street": "Havenkade 102",
+"city": "Veenmeer",
+"postcode": "4163 KD",
+"since": null,
+"owesCents": 9966,
+"mayEmail": true,
+"extra": {
+"Kaas": "Jong belegen"
+}
+},
+"waits": null
+},
+{
+"line": 46,
+"rec": {
+"name": "Noor van den Berg",
+"email": "noorvandenberg@poldernet.example",
+"phone": null,
+"street": "Molenweg 40",
+"city": "Veenmeer",
+"postcode": "4163 KD",
+"since": "2017-01-19",
+"owesCents": 0,
+"mayEmail": false,
+"extra": {
+"Kaas": null
+}
+},
+"waits": null
+},
+{
+"line": 47,
+"rec": {
+"name": "Daniël Smit",
+"email": null,
+"phone": "05558173526",
+"street": "Molenweg 1",
+"city": "Veenmeer",
+"postcode": "4163 KD",
+"since": "2020-02-14",
+"owesCents": 5541,
+"mayEmail": true,
+"extra": {
+"Kaas": "Oud"
+}
+},
+"waits": null
+},
+{
+"line": 48,
+"rec": {
+"name": "Geert Dekker",
+"email": "geertdekker4@meerpost.example",
+"phone": "05554292187",
+"street": "Dorpsstraat 9",
+"city": "Veenmeer",
+"postcode": "4163 KD",
+"since": "2012-07-21",
+"owesCents": 11178,
+"mayEmail": false,
+"extra": {
+"Kaas": "Oud"
+}
+},
+"waits": null
+},
+{
+"line": 49,
+"rec": {
+"name": "Daniël de Vries",
+"email": "danieldevries44@meerpost.example",
+"phone": "05553102557",
+"street": "Havenkade 55",
+"city": "Veenmeer",
+"postcode": "4163 KD",
+"since": "2017-11-27",
+"owesCents": 0,
+"mayEmail": true,
+"extra": {
+"Kaas": "Jong belegen"
+}
+},
+"waits": null
+},
+{
+"line": 50,
+"rec": {
+"name": "Joost van den Berg",
+"email": "joost.vandenberg91@poldernet.example",
+"phone": "05559508430",
+"street": "Wilgenlaan 147",
+"city": "Rietdorp",
+"postcode": "4021 LP",
+"since": "2019-06-26",
+"owesCents": 21969,
+"mayEmail": true,
+"extra": {
+"Kaas": "Geit"
+}
+},
+"waits": null
+},
+{
+"line": 51,
+"rec": {
+"name": "Loes van den Berg",
+"email": "loesvandenberg@poldernet.example",
+"phone": "05551022578",
+"street": "Veerdijk 144",
+"city": "Rietdorp",
+"postcode": "4021 LP",
+"since": "2011-08-26",
+"owesCents": 0,
+"mayEmail": true,
+"extra": {
+"Kaas": "Jong belegen"
+}
+},
+"waits": null
+},
+{
+"line": 52,
+"rec": {
+"name": "Wouter Schouten",
+"email": "wouter.schouten31@poldernet.example",
+"phone": "05554258051",
+"street": "Kerkstraat 117",
+"city": "Oudersluis",
+"postcode": "4188 AB",
+"since": "2009-01-20",
+"owesCents": 0,
+"mayEmail": false,
+"extra": {
+"Kaas": "Oud"
+}
+},
+"waits": null
+},
+{
+"line": 53,
+"rec": {
+"name": "Wouter Visser",
+"email": "wouter_visser@poldernet.example",
+"phone": "05551173275",
+"street": "Havenkade 38",
+"city": "Oudersluis",
+"postcode": "4188 AB",
+"since": "2024-06-17",
+"owesCents": 0,
+"mayEmail": false,
+"extra": {
+"Kaas": "Oud"
+}
+},
+"waits": null
+},
+{
+"line": 54,
+"rec": {
+"name": "Loes Dekker",
+"email": "loes_dekker@poldernet.example",
+"phone": "05552834199",
+"street": "Havenkade 36",
+"city": "Rietdorp",
+"postcode": "4021 LP",
+"since": "2020-07-09",
+"owesCents": 18184,
+"mayEmail": true,
+"extra": {
+"Kaas": "Geit"
+}
+},
+"waits": null
+},
+{
+"line": 55,
+"rec": {
+"name": "Maartje Coenen",
+"email": "maartjecoenen@poldernet.example",
+"phone": "05558739410",
+"street": "Wilgenlaan 35",
+"city": "Oudersluis",
+"postcode": "4188 AB",
+"since": "2016-07-16",
+"owesCents": 0,
+"mayEmail": true,
+"extra": {
+"Kaas": "Jong belegen"
+}
+},
+"waits": null
+},
+{
+"line": 56,
+"rec": {
+"name": "Noor Visser",
+"email": "noorvisser@poldernet.example",
+"phone": "05553445004",
+"street": "Wilgenlaan 96",
+"city": "Rietdorp",
+"postcode": "4021 LP",
+"since": "2022-07-03",
+"owesCents": 0,
+"mayEmail": true,
+"extra": {
+"Kaas": "Geit"
+}
+},
+"waits": null
+},
+{
+"line": 57,
+"rec": {
+"name": "Ilse Dekker",
+"email": "ilse.dekker51@meerpost.example",
+"phone": "05555502003",
+"street": "Dorpsstraat 101",
+"city": "Oudersluis",
+"postcode": "4188 AB",
+"since": "2017-09-10",
+"owesCents": 2454,
+"mayEmail": true,
+"extra": {
+"Kaas": "Jong belegen"
+}
+},
+"waits": null
+},
+{
+"line": 58,
+"rec": {
+"name": "Joost Van Loon",
+"email": "joostvanloon@poldernet.example",
+"phone": "05559538014",
+"street": "Dorpsstraat 46",
+"city": "Rietdorp",
+"postcode": "4021 LP",
+"since": "2025-11-02",
+"owesCents": 0,
+"mayEmail": true,
+"extra": {
+"Kaas": "Jong belegen"
+}
+},
+"waits": null
+},
+{
+"line": 59,
+"rec": {
+"name": "Wouter Brouwer",
+"email": "wouter.brouwer@meerpost.example",
+"phone": "05554337640",
+"street": "Havenkade 52",
+"city": "Oudersluis",
+"postcode": "4188 AB",
+"since": "2013-02-26",
+"owesCents": 18274,
+"mayEmail": true,
+"extra": {
+"Kaas": "Geit"
+}
+},
+"waits": null
+},
+{
+"line": 60,
+"rec": {
+"name": "Loes Brouwer",
+"email": "loesbrouwer@poldernet.example",
+"phone": "05556419551",
+"street": "Kerkstraat 155",
+"city": "Veenmeer",
+"postcode": "4163 KD",
+"since": "2018-08-11",
+"owesCents": 0,
+"mayEmail": false,
+"extra": {
+"Kaas": "Geit"
+}
+},
+"waits": null
+},
+{
+"line": 61,
+"rec": {
+"name": "Bas Kuiper",
+"email": "baskuiper19@poldernet.example",
+"phone": "05558881375",
+"street": "Wilgenlaan 143b",
+"city": "Veenmeer",
+"postcode": "4163 KD",
+"since": "2009-03-23",
+"owesCents": 0,
+"mayEmail": null,
+"extra": {
+"Kaas": null
+}
+},
+"waits": null
+},
+{
+"line": 62,
+"rec": {
+"name": "Koen Hoekstra",
+"email": null,
+"phone": "05553173924",
+"street": "Molenweg 143",
+"city": "Veenmeer",
+"postcode": "4163 KD",
+"since": "2014-05-23",
+"owesCents": -9280,
+"mayEmail": false,
+"extra": {
+"Kaas": "Oud"
+}
+},
+"waits": null
+},
+{
+"line": 63,
+"rec": {
+"name": "Anneke van den Berg",
+"email": "anneke_vandenberg93@poldernet.example",
+"phone": "05551458334",
+"street": "Wilgenlaan 18",
+"city": "Rietdorp",
+"postcode": "4021 LP",
+"since": "2010-05-01",
+"owesCents": 11964,
+"mayEmail": true,
+"extra": {
+"Kaas": null
+}
+},
+"waits": null
+},
+{
+"line": 64,
+"rec": {
+"name": "Koen Brouwer",
+"email": "koen.brouwer@meerpost.example",
+"phone": "05554967251",
+"street": "Wilgenlaan 47",
+"city": "Rietdorp",
+"postcode": "4021 LP",
+"since": "2017-05-11",
+"owesCents": 0,
+"mayEmail": true,
+"extra": {
+"Kaas": "Oud"
+}
+},
+"waits": null
+},
+{
+"line": 65,
+"rec": {
+"name": "Renée Visser",
+"email": "renee_visser@poldernet.example",
+"phone": "05555786352",
+"street": "Veerdijk 8a",
+"city": "Oudersluis",
+"postcode": "4188 AB",
+"since": "2023-04-12",
+"owesCents": 0,
+"mayEmail": false,
+"extra": {
+"Kaas": "Geit"
+}
+},
+"waits": null
+},
+{
+"line": 66,
+"rec": {
+"name": "Noor Van Loon",
+"email": "noorvanloon@meerpost.example",
+"phone": "05553843486",
+"street": "Veerdijk 78",
+"city": "Rietdorp",
+"postcode": "4021 LP",
+"since": "2022-10-17",
+"owesCents": -1094,
+"mayEmail": true,
+"extra": {
+"Kaas": "Oud"
+}
+},
+"waits": null
+},
+{
+"line": 67,
+"rec": {
+"name": "Anneke Kuiper",
+"email": "anneke.kuiper77@poldernet.example",
+"phone": "05553228929",
+"street": "Dorpsstraat 67",
+"city": "Rietdorp",
+"postcode": "4021 LP",
+"since": "2019-08-24",
+"owesCents": 283915,
+"mayEmail": true,
+"extra": {
+"Kaas": "Jong belegen"
+}
+},
+"waits": null
+},
+{
+"line": 68,
+"rec": {
+"name": "Anneke Schouten",
+"email": "anneke.schouten87@meerpost.example",
+"phone": "05559373069",
+"street": "Veerdijk 48",
+"city": "Oudersluis",
+"postcode": "4188 AB",
+"since": "2015-02-25",
+"owesCents": 0,
+"mayEmail": true,
+"extra": {
+"Kaas": null
+}
+},
+"waits": null
+},
+{
+"line": 69,
+"rec": {
+"name": "Femke Hoekstra",
+"email": "femkehoekstra@meerpost.example",
+"phone": "05554177257",
+"street": "Wilgenlaan 56",
+"city": "Rietdorp",
+"postcode": "4021 LP",
+"since": "2023-10-09",
+"owesCents": 10396,
+"mayEmail": null,
+"extra": {
+"Kaas": "Geit"
+}
+},
+"waits": null
+},
+{
+"line": 70,
+"rec": {
+"name": "Ilse Mulder",
+"email": "ilse_mulder39@meerpost.example",
+"phone": "05559454404",
+"street": "Veerdijk 76",
+"city": "Veenmeer",
+"postcode": "4163 KD",
+"since": "2011-10-20",
+"owesCents": 0,
+"mayEmail": true,
+"extra": {
+"Kaas": "Jong belegen"
+}
+},
+"waits": null
+},
+{
+"line": 71,
+"rec": {
+"name": "Daniël Van Loon",
+"email": "daniel.vanloon@meerpost.example",
+"phone": "05551706725",
+"street": "Dorpsstraat 50",
+"city": "Rietdorp",
+"postcode": "4021 LP",
+"since": "2019-06-17",
+"owesCents": 0,
+"mayEmail": true,
+"extra": {
+"Kaas": null
+}
+},
+"waits": null
+},
+{
+"line": 72,
+"rec": {
+"name": "Loes Mulder",
+"email": "loesmulder@meerpost.example",
+"phone": null,
+"street": "Dorpsstraat 135",
+"city": "Veenmeer",
+"postcode": "4163 KD",
+"since": "2025-08-11",
+"owesCents": 0,
+"mayEmail": true,
+"extra": {
+"Kaas": "Jong belegen"
+}
+},
+"waits": null
+},
+{
+"line": 73,
+"rec": {
+"name": "Daniël Bakker",
+"email": "danielbakker@poldernet.example",
+"phone": "05559230086",
+"street": "Molenweg 1",
+"city": "Veenmeer",
+"postcode": "4163 KD",
+"since": "2018-03-03",
+"owesCents": 9561,
+"mayEmail": false,
+"extra": {
+"Kaas": null
+}
+},
+"waits": null
+},
+{
+"line": 74,
+"rec": {
+"name": "Koen Coenen",
+"email": "koen_coenen@meerpost.example",
+"phone": "05554571229",
+"street": "Kerkstraat 91",
+"city": "Oudersluis",
+"postcode": "4188 AB",
+"since": "2010-05-31",
+"owesCents": 898,
+"mayEmail": false,
+"extra": {
+"Kaas": "Jong belegen"
+}
+},
+"waits": null
+},
+{
+"line": 75,
+"rec": {
+"name": "Ilse Bakker",
+"email": "ilsebakker@meerpost.example",
+"phone": "05554333358",
+"street": "Wilgenlaan 21b",
+"city": "Rietdorp",
+"postcode": "4021 LP",
+"since": "2010-06-05",
+"owesCents": 16043,
+"mayEmail": null,
+"extra": {
+"Kaas": null
+}
+},
+"waits": null
+},
+{
+"line": 76,
+"rec": {
+"name": "Trijntje Kuiper",
+"email": "trijntje.kuiper14@poldernet.example",
+"phone": "05552830465",
+"street": "Havenkade 137",
+"city": "Veenmeer",
+"postcode": "4163 KD",
+"since": "2012-07-10",
+"owesCents": 0,
+"mayEmail": false,
+"extra": {
+"Kaas": null
+}
+},
+"waits": null
+},
+{
+"line": 77,
+"rec": {
+"name": "Femke Brouwer",
+"email": "femke.brouwer12@poldernet.example",
+"phone": "05555775086",
+"street": "Wilgenlaan 53",
+"city": "Rietdorp",
+"postcode": "4021 LP",
+"since": "2009-10-05",
+"owesCents": 23390,
+"mayEmail": false,
+"extra": {
+"Kaas": null
+}
+},
+"waits": null
+},
+{
+"line": 78,
+"rec": {
+"name": "Geert Schouten",
+"email": "geert.schouten@poldernet.example",
+"phone": "05559102225",
+"street": "Dorpsstraat 92",
+"city": "Rietdorp",
+"postcode": "4021 LP",
+"since": "2019-10-28",
+"owesCents": 0,
+"mayEmail": false,
+"extra": {
+"Kaas": "Oud"
+}
+},
+"waits": null
+},
+{
+"line": 79,
+"rec": {
+"name": "Femke Mulder",
+"email": "femkemulder61@meerpost.example",
+"phone": null,
+"street": "Havenkade 60",
+"city": "Veenmeer",
+"postcode": "4163 KD",
+"since": "2011-01-05",
+"owesCents": 21158,
+"mayEmail": false,
+"extra": {
+"Kaas": null
+}
+},
+"waits": null
+},
+{
+"line": 80,
+"rec": {
+"name": "Maartje van den Berg",
+"email": "maartje_vandenberg38@meerpost.example",
+"phone": "05552248656",
+"street": "Havenkade 17",
+"city": "Rietdorp",
+"postcode": "4021 LP",
+"since": "2024-11-21",
+"owesCents": 0,
+"mayEmail": true,
+"extra": {
+"Kaas": "Geit"
+}
+},
+"waits": null
+},
+{
+"line": 81,
+"rec": {
+"name": "Noor Kuiper",
+"email": "noor_kuiper@poldernet.example",
+"phone": "05554518087",
+"street": "Kerkstraat 52",
+"city": "Veenmeer",
+"postcode": "4163 KD",
+"since": "2018-03-03",
+"owesCents": 2770,
+"mayEmail": true,
+"extra": {
+"Kaas": null
+}
+},
+"waits": null
+},
+{
+"line": 82,
+"rec": {
+"name": "Geert Visser",
+"email": "geert.visser@poldernet.example",
+"phone": "05557099914",
+"street": "Veerdijk 158",
+"city": "Rietdorp",
+"postcode": "4021 LP",
+"since": "2022-01-08",
+"owesCents": -6919,
+"mayEmail": false,
+"extra": {
+"Kaas": "Jong belegen"
+}
+},
+"waits": null
+},
+{
+"line": 83,
+"rec": {
+"name": "Joost de Vries",
+"email": "joost_devries@poldernet.example",
+"phone": "05557668475",
+"street": "Havenkade 42",
+"city": "Oudersluis",
+"postcode": "4188 AB",
+"since": "2010-01-24",
+"owesCents": 19222,
+"mayEmail": false,
+"extra": {
+"Kaas": "Oud"
+}
+},
+"waits": null
+},
+{
+"line": 84,
+"rec": {
+"name": "Maartje Mulder",
+"email": "maartjemulder@poldernet.example",
+"phone": "05554935262",
+"street": "Wilgenlaan 158",
+"city": "Rietdorp",
+"postcode": "4021 LP",
+"since": "2022-02-13",
+"owesCents": 0,
+"mayEmail": true,
+"extra": {
+"Kaas": "Oud"
+}
+},
+"waits": null
+},
+{
+"line": 85,
+"rec": {
+"name": "Geert Coenen",
+"email": "geertcoenen@poldernet.example",
+"phone": "05554364254",
+"street": "Veerdijk 3",
+"city": "Veenmeer",
+"postcode": "4163 KD",
+"since": "2018-08-19",
+"owesCents": 0,
+"mayEmail": false,
+"extra": {
+"Kaas": null
+}
+},
+"waits": null
+},
+{
+"line": 86,
+"rec": {
+"name": "Femke Coenen",
+"email": "femke.coenen@meerpost.example",
+"phone": "05552144903",
+"street": "Veerdijk 131",
+"city": "Veenmeer",
+"postcode": "4163 KD",
+"since": "2020-12-09",
+"owesCents": 0,
+"mayEmail": true,
+"extra": {
+"Kaas": null
+}
+},
+"waits": null
+}
+],
+"columns": [
+[
+"Naam klant",
+[
+"name"
+]
+],
+[
+"Adres",
+[
+"street",
+"postcode",
+"city"
+]
+],
+[
+"Telefoonnummer",
+[
+"phone"
+]
+],
+[
+"E-mail",
+[
+"email"
+]
+],
+[
+"Klant sinds",
+[
+"since"
+]
+],
+[
+"Openstaand",
+[
+"owesCents"
+]
+],
+[
+"Nieuwsbrief",
+[
+"mayEmail"
+]
+],
+[
+"Kaas",
+[
+"x"
+]
+]
+],
+"headless": false,
+"id": "h08",
+"customers": [
+{
+"name": "Koen Mulder",
+"email": "koen_mulder@poldernet.example",
+"phone": "05552595728",
+"street": "Havenkade 153",
+"city": "Veenmeer",
+"postcode": "4163 KD",
+"since": null,
+"owesCents": 0,
+"mayEmail": true,
+"extra": {
+"Kaas": "Jong belegen"
+}
+},
+{
+"name": "Loes Coenen",
+"email": null,
+"phone": "05556271346",
+"street": "Wilgenlaan 116",
+"city": "Rietdorp",
+"postcode": "4021 LP",
+"since": "2019-04-14",
+"owesCents": 1227,
+"mayEmail": true,
+"extra": {
+"Kaas": "Geit"
+}
+},
+{
+"name": "Joost Mulder",
+"email": "joostmulder@meerpost.example",
+"phone": "05553065186",
+"street": "Kerkstraat 132",
+"city": "Veenmeer",
+"postcode": "4163 KD",
+"since": "2022-07-23",
+"owesCents": 1863,
+"mayEmail": true,
+"extra": {
+"Kaas": "Jong belegen"
+}
+},
+{
+"name": "Renée Coenen",
+"email": "renee_coenen35@poldernet.example",
+"phone": "05554371229",
+"street": "Veerdijk 141",
+"city": "Oudersluis",
+"postcode": "4188 AB",
+"since": "2024-05-27",
+"owesCents": 0,
+"mayEmail": true,
+"extra": {
+"Kaas": null
+}
+},
+{
+"name": "Koen Visser",
+"email": "koenvisser@meerpost.example",
+"phone": "05555666249",
+"street": "Havenkade 61",
+"city": "Rietdorp",
+"postcode": "4021 LP",
+"since": "2010-08-20",
+"owesCents": 0,
+"mayEmail": false,
+"extra": {
+"Kaas": "Jong belegen"
+}
+},
+{
+"name": "Femke de Vries",
+"email": "femke_devries@poldernet.example",
+"phone": "05554298928",
+"street": "Veerdijk 111",
+"city": "Rietdorp",
+"postcode": "4021 LP",
+"since": "2015-07-18",
+"owesCents": -237,
+"mayEmail": false,
+"extra": {
+"Kaas": "Geit"
+}
+},
+{
+"name": "Noor Smit",
+"email": "noorsmit@poldernet.example",
+"phone": "05559482522",
+"street": "Kerkstraat 123",
+"city": "Oudersluis",
+"postcode": "4188 AB",
+"since": "2018-08-04",
+"owesCents": -1711,
+"mayEmail": false,
+"extra": {
+"Kaas": "Jong belegen"
+}
+},
+{
+"name": "Bas Coenen",
+"email": "bas_coenen81@poldernet.example",
+"phone": "05556911056",
+"street": "Kerkstraat 17",
+"city": "Oudersluis",
+"postcode": "4188 AB",
+"since": "2022-06-19",
+"owesCents": -7135,
+"mayEmail": false,
+"extra": {
+"Kaas": "Oud"
+}
+},
+{
+"name": "Zoë Mulder",
+"email": "zoe.mulder@poldernet.example",
+"phone": "05555993385",
+"street": "Wilgenlaan 78",
+"city": "Rietdorp",
+"postcode": "4021 LP",
+"since": "2009-12-28",
+"owesCents": 682,
+"mayEmail": true,
+"extra": {
+"Kaas": null
+}
+},
+{
+"name": "Renée Hoekstra",
+"email": "reneehoekstra@poldernet.example",
+"phone": "05553432890",
+"street": "Veerdijk 121",
+"city": "Veenmeer",
+"postcode": "4163 KD",
+"since": "2017-07-20",
+"owesCents": 0,
+"mayEmail": true,
+"extra": {
+"Kaas": null
+}
+},
+{
+"name": "Daniël Visser",
+"email": "daniel_visser@meerpost.example",
+"phone": "05554561451",
+"street": "Wilgenlaan 3",
+"city": "Oudersluis",
+"postcode": "4188 AB",
+"since": "2021-03-20",
+"owesCents": 775,
+"mayEmail": false,
+"extra": {
+"Kaas": null
+}
+},
+{
+"name": "Koen Kuiper",
+"email": "koenkuiper@poldernet.example",
+"phone": "05554417921",
+"street": "Kerkstraat 12",
+"city": "Rietdorp",
+"postcode": "4021 LP",
+"since": null,
+"owesCents": 0,
+"mayEmail": null,
+"extra": {
+"Kaas": "Geit"
+}
+},
+{
+"name": "Anneke Coenen",
+"email": "anneke_coenen@meerpost.example",
+"phone": "05552768341",
+"street": "Kerkstraat 137a",
+"city": "Rietdorp",
+"postcode": "4021 LP",
+"since": "2010-11-26",
+"owesCents": 128880,
+"mayEmail": false,
+"extra": {
+"Kaas": null
+}
+},
+{
+"name": "Bas Postma",
+"email": "bas.postma@poldernet.example",
+"phone": "05553403339",
+"street": "Molenweg 81",
+"city": "Rietdorp",
+"postcode": "4021 LP",
+"since": "2021-10-15",
+"owesCents": 0,
+"mayEmail": true,
+"extra": {
+"Kaas": "Geit"
+}
+},
+{
+"name": "Sjoerd Hoekstra",
+"email": "sjoerd.hoekstra@meerpost.example",
+"phone": "05551384225",
+"street": "Havenkade 107",
+"city": "Oudersluis",
+"postcode": "4188 AB",
+"since": null,
+"owesCents": 11617,
+"mayEmail": false,
+"extra": {
+"Kaas": "Oud"
+}
+},
+{
+"name": "Koen Schouten",
+"email": "koenschouten43@meerpost.example",
+"phone": "05552741354",
+"street": "Kerkstraat 91",
+"city": "Veenmeer",
+"postcode": "4163 KD",
+"since": "2013-11-30",
+"owesCents": -3498,
+"mayEmail": null,
+"extra": {
+"Kaas": null
+}
+},
+{
+"name": "Wouter Mulder",
+"email": "wouter.mulder@poldernet.example",
+"phone": "05559793387",
+"street": "Dorpsstraat 136",
+"city": "Veenmeer",
+"postcode": "4163 KD",
+"since": "2022-02-21",
+"owesCents": 0,
+"mayEmail": null,
+"extra": {
+"Kaas": null
+}
+},
+{
+"name": "Noor de Vries",
+"email": "noor.devries@meerpost.example",
+"phone": "05557420687",
+"street": "Havenkade 83",
+"city": "Oudersluis",
+"postcode": "4188 AB",
+"since": "2010-03-04",
+"owesCents": 15841,
+"mayEmail": true,
+"extra": {
+"Kaas": "Geit"
+}
+},
+{
+"name": "Sjoerd Coenen",
+"email": "sjoerdcoenen12@poldernet.example",
+"phone": null,
+"street": "Molenweg 10",
+"city": "Veenmeer",
+"postcode": "4163 KD",
+"since": "2013-04-07",
+"owesCents": 22831,
+"mayEmail": true,
+"extra": {
+"Kaas": "Oud"
+}
+},
+{
+"name": "Noor Dekker",
+"email": "noordekker@meerpost.example",
+"phone": "05559600096",
+"street": "Molenweg 85",
+"city": "Veenmeer",
+"postcode": "4163 KD",
+"since": "2020-08-18",
+"owesCents": -2386,
+"mayEmail": true,
+"extra": {
+"Kaas": "Oud"
+}
+},
+{
+"name": "Trijntje Hoekstra",
+"email": "trijntje.hoekstra@poldernet.example",
+"phone": "05553344974",
+"street": "Havenkade 89",
+"city": "Rietdorp",
+"postcode": "4021 LP",
+"since": "2013-02-21",
+"owesCents": 0,
+"mayEmail": true,
+"extra": {
+"Kaas": null
+}
+},
+{
+"name": "Trijntje Dekker",
+"email": null,
+"phone": "05556687980",
+"street": "Molenweg 136",
+"city": "Rietdorp",
+"postcode": "4021 LP",
+"since": "2012-06-25",
+"owesCents": 0,
+"mayEmail": true,
+"extra": {
+"Kaas": "Oud"
+}
+},
+{
+"name": "Renée Bakker",
+"email": "renee.bakker@meerpost.example",
+"phone": "05551430783",
+"street": "Dorpsstraat 13",
+"city": "Oudersluis",
+"postcode": "4188 AB",
+"since": "2024-07-02",
+"owesCents": 17880,
+"mayEmail": true,
+"extra": {
+"Kaas": "Jong belegen"
+}
+},
+{
+"name": "Renée Kuiper",
+"email": "renee.kuiper@poldernet.example",
+"phone": "05557724216",
+"street": "Wilgenlaan 84",
+"city": "Oudersluis",
+"postcode": "4188 AB",
+"since": "2009-12-19",
+"owesCents": 18558,
+"mayEmail": false,
+"extra": {
+"Kaas": "Oud"
+}
+},
+{
+"name": "Geert van den Berg",
+"email": null,
+"phone": "05558952888",
+"street": "Veerdijk 80",
+"city": "Oudersluis",
+"postcode": "4188 AB",
+"since": "2012-11-25",
+"owesCents": 244578,
+"mayEmail": true,
+"extra": {
+"Kaas": "Geit"
+}
+},
+{
+"name": "Loes Visser",
+"email": null,
+"phone": "05552192829",
+"street": "Veerdijk 48",
+"city": "Rietdorp",
+"postcode": "4021 LP",
+"since": "2018-08-05",
+"owesCents": 0,
+"mayEmail": true,
+"extra": {
+"Kaas": "Jong belegen"
+}
+},
+{
+"name": "Koen van den Berg",
+"email": "koenvandenberg66@poldernet.example",
+"phone": "05555820920",
+"street": "Wilgenlaan 20",
+"city": "Rietdorp",
+"postcode": "4021 LP",
+"since": "2024-02-25",
+"owesCents": 0,
+"mayEmail": false,
+"extra": {
+"Kaas": null
+}
+},
+{
+"name": "Anneke Dekker",
+"email": "annekedekker@poldernet.example",
+"phone": "05559106231",
+"street": "Wilgenlaan 38",
+"city": "Rietdorp",
+"postcode": "4021 LP",
+"since": "2011-12-04",
+"owesCents": 0,
+"mayEmail": true,
+"extra": {
+"Kaas": "Geit"
+}
+},
+{
+"name": "Bas Brouwer",
+"email": "bas_brouwer10@poldernet.example",
+"phone": "05557675790",
+"street": "Veerdijk 155",
+"city": "Veenmeer",
+"postcode": "4163 KD",
+"since": "2024-01-05",
+"owesCents": -5431,
+"mayEmail": true,
+"extra": {
+"Kaas": "Jong belegen"
+}
+},
+{
+"name": "Bas Van Loon",
+"email": "basvanloon23@meerpost.example",
+"phone": "05556293334",
+"street": "Veerdijk 41",
+"city": "Rietdorp",
+"postcode": "4021 LP",
+"since": "2020-09-20",
+"owesCents": 14188,
+"mayEmail": true,
+"extra": {
+"Kaas": "Geit"
+}
+},
+{
+"name": "Ilse Schouten",
+"email": "ilse.schouten89@poldernet.example",
+"phone": "05556837435",
+"street": "Molenweg 72",
+"city": "Veenmeer",
+"postcode": "4163 KD",
+"since": "2022-03-24",
+"owesCents": 0,
+"mayEmail": false,
+"extra": {
+"Kaas": "Geit"
+}
+},
+{
+"name": "Koen Van Loon",
+"email": "koen.vanloon61@poldernet.example",
+"phone": "05552128071",
+"street": "Molenweg 93",
+"city": "Rietdorp",
+"postcode": "4021 LP",
+"since": "2014-09-14",
+"owesCents": 8049,
+"mayEmail": true,
+"extra": {
+"Kaas": null
+}
+},
+{
+"name": "Trijntje de Vries",
+"email": "trijntje.devries@poldernet.example",
+"phone": null,
+"street": "Wilgenlaan 62",
+"city": "Oudersluis",
+"postcode": "4188 AB",
+"since": "2024-07-06",
+"owesCents": 1014,
+"mayEmail": true,
+"extra": {
+"Kaas": "Oud"
+}
+},
+{
+"name": "Daniël Kuiper",
+"email": "daniel.kuiper30@meerpost.example",
+"phone": null,
+"street": "Veerdijk 146",
+"city": "Rietdorp",
+"postcode": "4021 LP",
+"since": "2011-04-23",
+"owesCents": 0,
+"mayEmail": null,
+"extra": {
+"Kaas": "Jong belegen"
+}
+},
+{
+"name": "Geert Postma",
+"email": "geert.postma26@poldernet.example",
+"phone": "05552210986",
+"street": "Kerkstraat 97",
+"city": "Oudersluis",
+"postcode": "4188 AB",
+"since": "2021-07-19",
+"owesCents": -9599,
+"mayEmail": true,
+"extra": {
+"Kaas": null
+}
+},
+{
+"name": "Bas Bakker",
+"email": "bas_bakker@meerpost.example",
+"phone": "05553762544",
+"street": "Wilgenlaan 61",
+"city": "Veenmeer",
+"postcode": "4163 KD",
+"since": "2018-10-20",
+"owesCents": 0,
+"mayEmail": true,
+"extra": {
+"Kaas": null
+}
+},
+{
+"name": "Anneke de Vries",
+"email": null,
+"phone": "05559406256",
+"street": "Molenweg 131",
+"city": "Veenmeer",
+"postcode": "4163 KD",
+"since": "2015-11-18",
+"owesCents": 0,
+"mayEmail": false,
+"extra": {
+"Kaas": "Jong belegen"
+}
+},
+{
+"name": "Maartje Postma",
+"email": "maartje.postma80@poldernet.example",
+"phone": "05551115067",
+"street": "Wilgenlaan 140",
+"city": "Veenmeer",
+"postcode": "4163 KD",
+"since": "2025-06-07",
+"owesCents": 0,
+"mayEmail": true,
+"extra": {
+"Kaas": "Jong belegen"
+}
+},
+{
+"name": "Koen de Vries",
+"email": "koendevries@poldernet.example",
+"phone": "05551692558",
+"street": "Havenkade 94",
+"city": "Veenmeer",
+"postcode": "4163 KD",
+"since": "2014-06-30",
+"owesCents": -7421,
+"mayEmail": false,
+"extra": {
+"Kaas": "Jong belegen"
+}
+},
+{
+"name": "Noor Postma",
+"email": "noor_postma76@meerpost.example",
+"phone": "05556512909",
+"street": "Molenweg 105",
+"city": "Rietdorp",
+"postcode": "4021 LP",
+"since": "2025-06-26",
+"owesCents": -3811,
+"mayEmail": true,
+"extra": {
+"Kaas": null
+}
+},
+{
+"name": "Sjoerd Van Loon",
+"email": null,
+"phone": "05552120691",
+"street": "Dorpsstraat 84",
+"city": "Oudersluis",
+"postcode": "4188 AB",
+"since": "2025-12-16",
+"owesCents": 6700,
+"mayEmail": true,
+"extra": {
+"Kaas": "Geit"
+}
+},
+{
+"name": "Bas Dekker",
+"email": "bas.dekker90@poldernet.example",
+"phone": "05551606603",
+"street": "Havenkade 102",
+"city": "Veenmeer",
+"postcode": "4163 KD",
+"since": null,
+"owesCents": 9966,
+"mayEmail": true,
+"extra": {
+"Kaas": "Jong belegen"
+}
+},
+{
+"name": "Noor van den Berg",
+"email": "noorvandenberg@poldernet.example",
+"phone": null,
+"street": "Molenweg 40",
+"city": "Veenmeer",
+"postcode": "4163 KD",
+"since": "2017-01-19",
+"owesCents": 0,
+"mayEmail": false,
+"extra": {
+"Kaas": null
+}
+},
+{
+"name": "Daniël Smit",
+"email": null,
+"phone": "05558173526",
+"street": "Molenweg 1",
+"city": "Veenmeer",
+"postcode": "4163 KD",
+"since": "2020-02-14",
+"owesCents": 5541,
+"mayEmail": true,
+"extra": {
+"Kaas": "Oud"
+}
+},
+{
+"name": "Geert Dekker",
+"email": "geertdekker4@meerpost.example",
+"phone": "05554292187",
+"street": "Dorpsstraat 9",
+"city": "Veenmeer",
+"postcode": "4163 KD",
+"since": "2012-07-21",
+"owesCents": 11178,
+"mayEmail": false,
+"extra": {
+"Kaas": "Oud"
+}
+},
+{
+"name": "Daniël de Vries",
+"email": "danieldevries44@meerpost.example",
+"phone": "05553102557",
+"street": "Havenkade 55",
+"city": "Veenmeer",
+"postcode": "4163 KD",
+"since": "2017-11-27",
+"owesCents": 0,
+"mayEmail": true,
+"extra": {
+"Kaas": "Jong belegen"
+}
+},
+{
+"name": "Joost van den Berg",
+"email": "joost.vandenberg91@poldernet.example",
+"phone": "05559508430",
+"street": "Wilgenlaan 147",
+"city": "Rietdorp",
+"postcode": "4021 LP",
+"since": "2019-06-26",
+"owesCents": 21969,
+"mayEmail": true,
+"extra": {
+"Kaas": "Geit"
+}
+},
+{
+"name": "Loes van den Berg",
+"email": "loesvandenberg@poldernet.example",
+"phone": "05551022578",
+"street": "Veerdijk 144",
+"city": "Rietdorp",
+"postcode": "4021 LP",
+"since": "2011-08-26",
+"owesCents": 0,
+"mayEmail": true,
+"extra": {
+"Kaas": "Jong belegen"
+}
+},
+{
+"name": "Wouter Schouten",
+"email": "wouter.schouten31@poldernet.example",
+"phone": "05554258051",
+"street": "Kerkstraat 117",
+"city": "Oudersluis",
+"postcode": "4188 AB",
+"since": "2009-01-20",
+"owesCents": 0,
+"mayEmail": false,
+"extra": {
+"Kaas": "Oud"
+}
+},
+{
+"name": "Wouter Visser",
+"email": "wouter_visser@poldernet.example",
+"phone": "05551173275",
+"street": "Havenkade 38",
+"city": "Oudersluis",
+"postcode": "4188 AB",
+"since": "2024-06-17",
+"owesCents": 0,
+"mayEmail": false,
+"extra": {
+"Kaas": "Oud"
+}
+},
+{
+"name": "Loes Dekker",
+"email": "loes_dekker@poldernet.example",
+"phone": "05552834199",
+"street": "Havenkade 36",
+"city": "Rietdorp",
+"postcode": "4021 LP",
+"since": "2020-07-09",
+"owesCents": 18184,
+"mayEmail": true,
+"extra": {
+"Kaas": "Geit"
+}
+},
+{
+"name": "Maartje Coenen",
+"email": "maartjecoenen@poldernet.example",
+"phone": "05558739410",
+"street": "Wilgenlaan 35",
+"city": "Oudersluis",
+"postcode": "4188 AB",
+"since": "2016-07-16",
+"owesCents": 0,
+"mayEmail": true,
+"extra": {
+"Kaas": "Jong belegen"
+}
+},
+{
+"name": "Noor Visser",
+"email": "noorvisser@poldernet.example",
+"phone": "05553445004",
+"street": "Wilgenlaan 96",
+"city": "Rietdorp",
+"postcode": "4021 LP",
+"since": "2022-07-03",
+"owesCents": 0,
+"mayEmail": true,
+"extra": {
+"Kaas": "Geit"
+}
+},
+{
+"name": "Ilse Dekker",
+"email": "ilse.dekker51@meerpost.example",
+"phone": "05555502003",
+"street": "Dorpsstraat 101",
+"city": "Oudersluis",
+"postcode": "4188 AB",
+"since": "2017-09-10",
+"owesCents": 2454,
+"mayEmail": true,
+"extra": {
+"Kaas": "Jong belegen"
+}
+},
+{
+"name": "Joost Van Loon",
+"email": "joostvanloon@poldernet.example",
+"phone": "05559538014",
+"street": "Dorpsstraat 46",
+"city": "Rietdorp",
+"postcode": "4021 LP",
+"since": "2025-11-02",
+"owesCents": 0,
+"mayEmail": true,
+"extra": {
+"Kaas": "Jong belegen"
+}
+},
+{
+"name": "Wouter Brouwer",
+"email": "wouter.brouwer@meerpost.example",
+"phone": "05554337640",
+"street": "Havenkade 52",
+"city": "Oudersluis",
+"postcode": "4188 AB",
+"since": "2013-02-26",
+"owesCents": 18274,
+"mayEmail": true,
+"extra": {
+"Kaas": "Geit"
+}
+},
+{
+"name": "Loes Brouwer",
+"email": "loesbrouwer@poldernet.example",
+"phone": "05556419551",
+"street": "Kerkstraat 155",
+"city": "Veenmeer",
+"postcode": "4163 KD",
+"since": "2018-08-11",
+"owesCents": 0,
+"mayEmail": false,
+"extra": {
+"Kaas": "Geit"
+}
+},
+{
+"name": "Bas Kuiper",
+"email": "baskuiper19@poldernet.example",
+"phone": "05558881375",
+"street": "Wilgenlaan 143b",
+"city": "Veenmeer",
+"postcode": "4163 KD",
+"since": "2009-03-23",
+"owesCents": 0,
+"mayEmail": null,
+"extra": {
+"Kaas": null
+}
+},
+{
+"name": "Koen Hoekstra",
+"email": null,
+"phone": "05553173924",
+"street": "Molenweg 143",
+"city": "Veenmeer",
+"postcode": "4163 KD",
+"since": "2014-05-23",
+"owesCents": -9280,
+"mayEmail": false,
+"extra": {
+"Kaas": "Oud"
+}
+},
+{
+"name": "Anneke van den Berg",
+"email": "anneke_vandenberg93@poldernet.example",
+"phone": "05551458334",
+"street": "Wilgenlaan 18",
+"city": "Rietdorp",
+"postcode": "4021 LP",
+"since": "2010-05-01",
+"owesCents": 11964,
+"mayEmail": true,
+"extra": {
+"Kaas": null
+}
+},
+{
+"name": "Koen Brouwer",
+"email": "koen.brouwer@meerpost.example",
+"phone": "05554967251",
+"street": "Wilgenlaan 47",
+"city": "Rietdorp",
+"postcode": "4021 LP",
+"since": "2017-05-11",
+"owesCents": 0,
+"mayEmail": true,
+"extra": {
+"Kaas": "Oud"
+}
+},
+{
+"name": "Renée Visser",
+"email": "renee_visser@poldernet.example",
+"phone": "05555786352",
+"street": "Veerdijk 8a",
+"city": "Oudersluis",
+"postcode": "4188 AB",
+"since": "2023-04-12",
+"owesCents": 0,
+"mayEmail": false,
+"extra": {
+"Kaas": "Geit"
+}
+},
+{
+"name": "Noor Van Loon",
+"email": "noorvanloon@meerpost.example",
+"phone": "05553843486",
+"street": "Veerdijk 78",
+"city": "Rietdorp",
+"postcode": "4021 LP",
+"since": "2022-10-17",
+"owesCents": -1094,
+"mayEmail": true,
+"extra": {
+"Kaas": "Oud"
+}
+},
+{
+"name": "Anneke Kuiper",
+"email": "anneke.kuiper77@poldernet.example",
+"phone": "05553228929",
+"street": "Dorpsstraat 67",
+"city": "Rietdorp",
+"postcode": "4021 LP",
+"since": "2019-08-24",
+"owesCents": 283915,
+"mayEmail": true,
+"extra": {
+"Kaas": "Jong belegen"
+}
+},
+{
+"name": "Anneke Schouten",
+"email": "anneke.schouten87@meerpost.example",
+"phone": "05559373069",
+"street": "Veerdijk 48",
+"city": "Oudersluis",
+"postcode": "4188 AB",
+"since": "2015-02-25",
+"owesCents": 0,
+"mayEmail": true,
+"extra": {
+"Kaas": null
+}
+},
+{
+"name": "Femke Hoekstra",
+"email": "femkehoekstra@meerpost.example",
+"phone": "05554177257",
+"street": "Wilgenlaan 56",
+"city": "Rietdorp",
+"postcode": "4021 LP",
+"since": "2023-10-09",
+"owesCents": 10396,
+"mayEmail": null,
+"extra": {
+"Kaas": "Geit"
+}
+},
+{
+"name": "Ilse Mulder",
+"email": "ilse_mulder39@meerpost.example",
+"phone": "05559454404",
+"street": "Veerdijk 76",
+"city": "Veenmeer",
+"postcode": "4163 KD",
+"since": "2011-10-20",
+"owesCents": 0,
+"mayEmail": true,
+"extra": {
+"Kaas": "Jong belegen"
+}
+},
+{
+"name": "Daniël Van Loon",
+"email": "daniel.vanloon@meerpost.example",
+"phone": "05551706725",
+"street": "Dorpsstraat 50",
+"city": "Rietdorp",
+"postcode": "4021 LP",
+"since": "2019-06-17",
+"owesCents": 0,
+"mayEmail": true,
+"extra": {
+"Kaas": null
+}
+},
+{
+"name": "Loes Mulder",
+"email": "loesmulder@meerpost.example",
+"phone": null,
+"street": "Dorpsstraat 135",
+"city": "Veenmeer",
+"postcode": "4163 KD",
+"since": "2025-08-11",
+"owesCents": 0,
+"mayEmail": true,
+"extra": {
+"Kaas": "Jong belegen"
+}
+},
+{
+"name": "Daniël Bakker",
+"email": "danielbakker@poldernet.example",
+"phone": "05559230086",
+"street": "Molenweg 1",
+"city": "Veenmeer",
+"postcode": "4163 KD",
+"since": "2018-03-03",
+"owesCents": 9561,
+"mayEmail": false,
+"extra": {
+"Kaas": null
+}
+},
+{
+"name": "Koen Coenen",
+"email": "koen_coenen@meerpost.example",
+"phone": "05554571229",
+"street": "Kerkstraat 91",
+"city": "Oudersluis",
+"postcode": "4188 AB",
+"since": "2010-05-31",
+"owesCents": 898,
+"mayEmail": false,
+"extra": {
+"Kaas": "Jong belegen"
+}
+},
+{
+"name": "Ilse Bakker",
+"email": "ilsebakker@meerpost.example",
+"phone": "05554333358",
+"street": "Wilgenlaan 21b",
+"city": "Rietdorp",
+"postcode": "4021 LP",
+"since": "2010-06-05",
+"owesCents": 16043,
+"mayEmail": null,
+"extra": {
+"Kaas": null
+}
+},
+{
+"name": "Trijntje Kuiper",
+"email": "trijntje.kuiper14@poldernet.example",
+"phone": "05552830465",
+"street": "Havenkade 137",
+"city": "Veenmeer",
+"postcode": "4163 KD",
+"since": "2012-07-10",
+"owesCents": 0,
+"mayEmail": false,
+"extra": {
+"Kaas": null
+}
+},
+{
+"name": "Femke Brouwer",
+"email": "femke.brouwer12@poldernet.example",
+"phone": "05555775086",
+"street": "Wilgenlaan 53",
+"city": "Rietdorp",
+"postcode": "4021 LP",
+"since": "2009-10-05",
+"owesCents": 23390,
+"mayEmail": false,
+"extra": {
+"Kaas": null
+}
+},
+{
+"name": "Geert Schouten",
+"email": "geert.schouten@poldernet.example",
+"phone": "05559102225",
+"street": "Dorpsstraat 92",
+"city": "Rietdorp",
+"postcode": "4021 LP",
+"since": "2019-10-28",
+"owesCents": 0,
+"mayEmail": false,
+"extra": {
+"Kaas": "Oud"
+}
+},
+{
+"name": "Femke Mulder",
+"email": "femkemulder61@meerpost.example",
+"phone": null,
+"street": "Havenkade 60",
+"city": "Veenmeer",
+"postcode": "4163 KD",
+"since": "2011-01-05",
+"owesCents": 21158,
+"mayEmail": false,
+"extra": {
+"Kaas": null
+}
+},
+{
+"name": "Maartje van den Berg",
+"email": "maartje_vandenberg38@meerpost.example",
+"phone": "05552248656",
+"street": "Havenkade 17",
+"city": "Rietdorp",
+"postcode": "4021 LP",
+"since": "2024-11-21",
+"owesCents": 0,
+"mayEmail": true,
+"extra": {
+"Kaas": "Geit"
+}
+},
+{
+"name": "Noor Kuiper",
+"email": "noor_kuiper@poldernet.example",
+"phone": "05554518087",
+"street": "Kerkstraat 52",
+"city": "Veenmeer",
+"postcode": "4163 KD",
+"since": "2018-03-03",
+"owesCents": 2770,
+"mayEmail": true,
+"extra": {
+"Kaas": null
+}
+},
+{
+"name": "Geert Visser",
+"email": "geert.visser@poldernet.example",
+"phone": "05557099914",
+"street": "Veerdijk 158",
+"city": "Rietdorp",
+"postcode": "4021 LP",
+"since": "2022-01-08",
+"owesCents": -6919,
+"mayEmail": false,
+"extra": {
+"Kaas": "Jong belegen"
+}
+},
+{
+"name": "Joost de Vries",
+"email": "joost_devries@poldernet.example",
+"phone": "05557668475",
+"street": "Havenkade 42",
+"city": "Oudersluis",
+"postcode": "4188 AB",
+"since": "2010-01-24",
+"owesCents": 19222,
+"mayEmail": false,
+"extra": {
+"Kaas": "Oud"
+}
+},
+{
+"name": "Maartje Mulder",
+"email": "maartjemulder@poldernet.example",
+"phone": "05554935262",
+"street": "Wilgenlaan 158",
+"city": "Rietdorp",
+"postcode": "4021 LP",
+"since": "2022-02-13",
+"owesCents": 0,
+"mayEmail": true,
+"extra": {
+"Kaas": "Oud"
+}
+},
+{
+"name": "Geert Coenen",
+"email": "geertcoenen@poldernet.example",
+"phone": "05554364254",
+"street": "Veerdijk 3",
+"city": "Veenmeer",
+"postcode": "4163 KD",
+"since": "2018-08-19",
+"owesCents": 0,
+"mayEmail": false,
+"extra": {
+"Kaas": null
+}
+},
+{
+"name": "Femke Coenen",
+"email": "femke.coenen@meerpost.example",
+"phone": "05552144903",
+"street": "Veerdijk 131",
+"city": "Veenmeer",
+"postcode": "4163 KD",
+"since": "2020-12-09",
+"owesCents": 0,
+"mayEmail": true,
+"extra": {
+"Kaas": null
+}
+}
+]
+}

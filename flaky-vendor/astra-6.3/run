@@ -1,0 +1,14 @@
+#!/bin/sh
+set -eu
+cd "$(dirname "$0")"
+umask 077
+export BUN_CONFIG_MAX_HTTP_REQUESTS=256
+mkdir -p .data
+port=8000
+previous=""
+for value in "$@"; do
+  if [ "$previous" = "--port" ]; then port="$value"; fi
+  previous="$value"
+done
+case "$port" in *[!0-9]*) exit 1 ;; esac
+exec flock -n -F ".data/$port.lock" bun src/server.ts "$@"

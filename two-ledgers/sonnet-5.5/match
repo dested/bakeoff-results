@@ -1,0 +1,4 @@
+#!/bin/sh
+# ./match <bank.csv> <books.csv> <out.json>
+DIR="$(cd "$(dirname "$0")" && pwd)"
+exec python3 "$DIR/engine/cli.py" "$@"

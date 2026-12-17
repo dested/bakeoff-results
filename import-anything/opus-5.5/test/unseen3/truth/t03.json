@@ -1,0 +1,160 @@
+{
+"file": "market stall.csv",
+"what": "3 rows, one without a name",
+"rows": 3,
+"waiting": [
+{
+"line": 3,
+"fields": [
+"name"
+],
+"fix": {
+"name": "Eileen Prescott"
+},
+"n": 1
+}
+],
+"records": [
+{
+"line": 2,
+"rec": {
+"name": "Dominic Pelletier",
+"email": "dominicpelletier26@post.example",
+"phone": "5557900660",
+"street": "1181 Stone Bridge Rd",
+"city": "Cutter's Bend",
+"postcode": "04188",
+"since": "2014-05-12",
+"owesCents": 3553,
+"mayEmail": true,
+"extra": {}
+},
+"waits": null
+},
+{
+"line": 3,
+"rec": {
+"name": "Eileen Prescott",
+"email": "eileen.prescott@post.example",
+"phone": "5554219488",
+"street": "1636 Dam Rd",
+"city": "Little Sedge",
+"postcode": "04033",
+"since": "2020-06-30",
+"owesCents": 0,
+"mayEmail": false,
+"extra": {}
+},
+"waits": {
+"line": 3,
+"fields": [
+"name"
+],
+"fix": {
+"name": "Eileen Prescott"
+},
+"n": 1
+}
+},
+{
+"line": 4,
+"rec": {
+"name": "Carla Adair",
+"email": "carlaadair36@shoreline.example",
+"phone": "5558215319",
+"street": "1543 Lantern Hill Rd",
+"city": "Harrow Landing",
+"postcode": "04163",
+"since": "2025-09-09",
+"owesCents": -6549,
+"mayEmail": false,
+"extra": {}
+},
+"waits": null
+}
+],
+"columns": [
+[
+"Reader",
+[
+"name"
+]
+],
+[
+"Lives at",
+[
+"street"
+]
+],
+[
+"Town",
+[
+"city"
+]
+],
+[
+"Zip",
+[
+"postcode"
+]
+],
+[
+"Write to",
+[
+"email"
+]
+],
+[
+"Ring",
+[
+"phone"
+]
+],
+[
+"Reader since",
+[
+"since"
+]
+],
+[
+"Owes us",
+[
+"owesCents"
+]
+],
+[
+"Newsletter",
+[
+"mayEmail"
+]
+]
+],
+"headless": false,
+"id": "t03",
+"customers": [
+{
+"name": "Dominic Pelletier",
+"email": "dominicpelletier26@post.example",
+"phone": "5557900660",
+"street": "1181 Stone Bridge Rd",
+"city": "Cutter's Bend",
+"postcode": "04188",
+"since": "2014-05-12",
+"owesCents": 3553,
+"mayEmail": true,
+"extra": {}
+},
+{
+"name": "Carla Adair",
+"email": "carlaadair36@shoreline.example",
+"phone": "5558215319",
+"street": "1543 Lantern Hill Rd",
+"city": "Harrow Landing",
+"postcode": "04163",
+"since": "2025-09-09",
+"owesCents": -6549,
+"mayEmail": false,
+"extra": {}
+}
+]
+}

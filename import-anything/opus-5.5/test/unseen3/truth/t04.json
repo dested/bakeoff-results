@@ -1,0 +1,222 @@
+{
+"file": "Imkerei.csv",
+"what": "5 rows, German, cp1252",
+"rows": 5,
+"waiting": [
+{
+"line": 4,
+"fields": [
+"since"
+],
+"fix": {
+"since": "09.11.2023"
+},
+"n": 1
+}
+],
+"records": [
+{
+"line": 2,
+"rec": {
+"name": "Antje Lorenzen",
+"email": "antjelorenzen@seepost.example",
+"phone": "05558835426",
+"street": "Mühlenstraße 143",
+"city": "Ahlsee",
+"postcode": "27786",
+"since": "2020-12-15",
+"owesCents": 0,
+"mayEmail": true,
+"extra": {}
+},
+"waits": null
+},
+{
+"line": 3,
+"rec": {
+"name": "Antje Tönnies",
+"email": "antje_tonnies@ahlnetz.example",
+"phone": "05551633305",
+"street": "Deichweg 20b",
+"city": "Ahlsee",
+"postcode": "27786",
+"since": "2012-05-06",
+"owesCents": 0,
+"mayEmail": true,
+"extra": {}
+},
+"waits": null
+},
+{
+"line": 4,
+"rec": {
+"name": "Ingo Wörner",
+"email": "ingo_worner@ahlnetz.example",
+"phone": "05553693864",
+"street": "Mühlenstraße 11",
+"city": "Kleinmöhr",
+"postcode": "24910",
+"since": "2023-11-09",
+"owesCents": 14274,
+"mayEmail": false,
+"extra": {}
+},
+"waits": {
+"line": 4,
+"fields": [
+"since"
+],
+"fix": {
+"since": "09.11.2023"
+},
+"n": 1
+}
+},
+{
+"line": 5,
+"rec": {
+"name": "Birte Voß",
+"email": "birtevoss@seepost.example",
+"phone": "05557047113",
+"street": "Wiesengrund 98",
+"city": "Süderbrück",
+"postcode": "22933",
+"since": "2024-12-04",
+"owesCents": 0,
+"mayEmail": false,
+"extra": {}
+},
+"waits": null
+},
+{
+"line": 6,
+"rec": {
+"name": "Birte Höft",
+"email": "birte.hoft@ahlnetz.example",
+"phone": "05557610065",
+"street": "Fährgasse 78",
+"city": "Ahlsee",
+"postcode": "27786",
+"since": "2009-10-29",
+"owesCents": 117423,
+"mayEmail": false,
+"extra": {}
+},
+"waits": null
+}
+],
+"columns": [
+[
+"Nachname",
+[
+"last"
+]
+],
+[
+"Vorname",
+[
+"first"
+]
+],
+[
+"Straße",
+[
+"street"
+]
+],
+[
+"PLZ",
+[
+"postcode"
+]
+],
+[
+"Ort",
+[
+"city"
+]
+],
+[
+"E-Mail",
+[
+"email"
+]
+],
+[
+"Telefon",
+[
+"phone"
+]
+],
+[
+"Kunde seit",
+[
+"since"
+]
+],
+[
+"Offener Betrag",
+[
+"owesCents"
+]
+],
+[
+"Newsletter",
+[
+"mayEmail"
+]
+]
+],
+"headless": false,
+"id": "t04",
+"customers": [
+{
+"name": "Antje Lorenzen",
+"email": "antjelorenzen@seepost.example",
+"phone": "05558835426",
+"street": "Mühlenstraße 143",
+"city": "Ahlsee",
+"postcode": "27786",
+"since": "2020-12-15",
+"owesCents": 0,
+"mayEmail": true,
+"extra": {}
+},
+{
+"name": "Antje Tönnies",
+"email": "antje_tonnies@ahlnetz.example",
+"phone": "05551633305",
+"street": "Deichweg 20b",
+"city": "Ahlsee",
+"postcode": "27786",
+"since": "2012-05-06",
+"owesCents": 0,
+"mayEmail": true,
+"extra": {}
+},
+{
+"name": "Birte Voß",
+"email": "birtevoss@seepost.example",
+"phone": "05557047113",
+"street": "Wiesengrund 98",
+"city": "Süderbrück",
+"postcode": "22933",
+"since": "2024-12-04",
+"owesCents": 0,
+"mayEmail": false,
+"extra": {}
+},
+{
+"name": "Birte Höft",
+"email": "birte.hoft@ahlnetz.example",
+"phone": "05557610065",
+"street": "Fährgasse 78",
+"city": "Ahlsee",
+"postcode": "27786",
+"since": "2009-10-29",
+"owesCents": 117423,
+"mayEmail": false,
+"extra": {}
+}
+]
+}

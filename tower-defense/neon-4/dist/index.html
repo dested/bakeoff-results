@@ -1,0 +1,188 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>VERDIGRIS — The Glasshouse Conservatory</title>
+    <link
+      rel="icon"
+      type="image/svg+xml"
+      href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='16' r='15' fill='%23102420' stroke='%23e5be60' stroke-width='2'/%3E%3Cg fill='%23f7e8bd'%3E%3Cellipse cx='16' cy='8' rx='3' ry='6'/%3E%3Cellipse cx='16' cy='24' rx='3' ry='6'/%3E%3Cellipse cx='8' cy='16' rx='6' ry='3'/%3E%3Cellipse cx='24' cy='16' rx='6' ry='3'/%3E%3C/g%3E%3Ccircle cx='16' cy='16' r='3.5' fill='%23f4c95d'/%3E%3C/svg%3E"
+    />
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <div id="app" class="app-shell">
+      <!-- TOP CONSERVATORY BAR -->
+      <header class="top-bar">
+        <div class="brand-block">
+          <div class="brand-emblem" aria-hidden="true">
+            <svg viewBox="0 0 28 28" width="22" height="22">
+              <g fill="#102420">
+                <ellipse cx="14" cy="6.5" rx="2.6" ry="5" />
+                <ellipse cx="14" cy="21.5" rx="2.6" ry="5" />
+                <ellipse cx="6.5" cy="14" rx="5" ry="2.6" />
+                <ellipse cx="21.5" cy="14" rx="5" ry="2.6" />
+                <ellipse cx="8.7" cy="8.7" rx="2.3" ry="4.4" transform="rotate(-45 8.7 8.7)" />
+                <ellipse cx="19.3" cy="19.3" rx="2.3" ry="4.4" transform="rotate(-45 19.3 19.3)" />
+                <ellipse cx="19.3" cy="8.7" rx="2.3" ry="4.4" transform="rotate(45 19.3 8.7)" />
+                <ellipse cx="8.7" cy="19.3" rx="2.3" ry="4.4" transform="rotate(45 8.7 19.3)" />
+              </g>
+              <circle cx="14" cy="14" r="3.4" fill="#fff6d6" />
+            </svg>
+          </div>
+          <div>
+            <div class="brand-title">VERDIGRIS</div>
+            <div class="brand-sub">GLASSHOUSE CONSERVATORY</div>
+          </div>
+        </div>
+
+        <div class="wave-banner">
+          <div class="wave-pill">
+            <span class="label-tiny">WAVE</span>
+            <strong id="hud-wave">0 / 30</strong>
+          </div>
+          <div class="wave-meta">
+            <div id="hud-wave-title" class="wave-title">Twilight Preparation</div>
+            <div id="hud-wave-sub" class="wave-sub">Place defenses on brass pedestals, then send Wave 1.</div>
+          </div>
+        </div>
+
+        <div id="hud-threat-pill" class="threat-pill hidden">
+          <span class="threat-dot"></span>
+          <span id="hud-threat-text"></span>
+        </div>
+
+        <div class="resource-group">
+          <div class="stat-chip lives-chip" id="hud-lives-chip" title="Nocturne Orchid Petals (Lives)">
+            <svg class="chip-svg" viewBox="0 0 20 20" width="16" height="16" aria-hidden="true">
+              <g fill="#f7e2b2">
+                <ellipse cx="10" cy="4.5" rx="2.2" ry="4" />
+                <ellipse cx="10" cy="15.5" rx="2.2" ry="4" />
+                <ellipse cx="4.5" cy="10" rx="4" ry="2.2" />
+                <ellipse cx="15.5" cy="10" rx="4" ry="2.2" />
+              </g>
+              <circle cx="10" cy="10" r="2.7" fill="#7be3c8" />
+            </svg>
+            <strong id="hud-lives">20</strong>
+            <span class="chip-label">PETALS</span>
+          </div>
+          <div class="stat-chip dew-chip" title="Botanical Dew (Currency)">
+            <svg class="chip-svg" viewBox="0 0 20 20" width="15" height="15" aria-hidden="true">
+              <path d="M10 2 C10 2 4 9.5 4 13.2 A6 6 0 0 0 16 13.2 C16 9.5 10 2 10 2 Z" fill="#f4c95d" />
+              <circle cx="8" cy="12.5" r="1.6" fill="#fff7d6" opacity="0.8" />
+            </svg>
+            <strong id="hud-dew">195</strong>
+            <span class="chip-label">DEW</span>
+          </div>
+        </div>
+
+        <div class="controls-group">
+          <button id="btn-wave" class="btn btn-primary" title="Send Next Wave [W]">
+            <span id="btn-wave-label">▶ Send Wave 1</span> <kbd>W</kbd>
+          </button>
+          <button id="btn-pause" class="btn" title="Pause / Resume [Space]">
+            <span id="btn-pause-label">⏸ Pause</span> <kbd>Space</kbd>
+          </button>
+          <button id="btn-undo" class="btn" disabled title="Undo action within this pause [Z]">
+            ↺ Undo <span id="undo-count" class="badge-mini hidden">0</span> <kbd>Z</kbd>
+          </button>
+          <div class="speed-group" role="group" aria-label="Game speed">
+            <button class="btn btn-speed active" data-speed="1">1×</button>
+            <button class="btn btn-speed" data-speed="2">2×</button>
+            <button class="btn btn-speed" data-speed="3">3×</button>
+          </div>
+          <button id="btn-mute" class="btn btn-icon" title="Mute / Unmute Sound [M]" aria-label="Toggle Sound"></button>
+          <button id="btn-guide" class="btn btn-icon" title="Synergy & Controls Field Guide [?]">?</button>
+        </div>
+      </header>
+
+      <!-- MAIN PLAY AREA -->
+      <main class="workspace">
+        <section class="canvas-stage" id="canvas-stage">
+          <canvas id="game-canvas"></canvas>
+
+          <div id="pause-banner" class="pause-banner hidden">
+            <span>⏸ PAUSED</span>
+            <span class="pause-hint">Build, upgrade, sell, or press <kbd>Z</kbd> to undo before resuming</span>
+          </div>
+
+          <div id="leak-toast-stack" class="leak-toast-stack"></div>
+
+          <!-- ENDGAME DEBRIEF OVERLAY -->
+          <div id="end-modal" class="modal-backdrop hidden">
+            <div class="modal-card">
+              <div id="end-eyebrow" class="modal-eyebrow">CONSERVATORY REPORT</div>
+              <h2 id="end-title" class="modal-title">Victory</h2>
+              <p id="end-summary" class="modal-summary"></p>
+              <div id="end-body" class="modal-body"></div>
+              <div class="modal-actions">
+                <button id="btn-restart" class="btn btn-primary btn-lg">Play Again</button>
+              </div>
+            </div>
+          </div>
+
+          <!-- FIELD GUIDE MODAL -->
+          <div id="guide-modal" class="modal-backdrop hidden">
+            <div class="modal-card modal-guide">
+              <div class="modal-eyebrow">APOTHECARY FIELD GUIDE</div>
+              <h2 class="modal-title">Synergies, Counters &amp; Hotkeys</h2>
+              <div class="guide-grid">
+                <div class="guide-box">
+                  <h3>Four Cross-Tower Reactions</h3>
+                  <ul>
+                    <li><strong class="c-amber">Amber Ignite:</strong> Sundew <em>Resin</em> + Lantern Kiln (or Sun-Glass) detonates explosive fire blasts.</li>
+                    <li><strong class="c-cyan">Galvanic Surge:</strong> Mist <em>Drenched</em> + Voltaic Coil chains +3 extra targets for +55% damage &amp; shatters Prism Shields.</li>
+                    <li><strong class="c-ice">Frost Shatter:</strong> Frost-Dew <em>Crystallize</em> + Glass Needle or Bramble deals +65% burst + % Max-HP shatter.</li>
+                    <li><strong class="c-green">Armor Shred &amp; Bloom:</strong> Bramble Mortar strips 50–100% Armor; Hollow Syringe explodes bugs on death.</li>
+                  </ul>
+                </div>
+                <div class="guide-box">
+                  <h3>Key Enemy Counters</h3>
+                  <ul>
+                    <li><strong>Ironback Scarab (72% Armor):</strong> Bramble Shred, Lantern Kiln, Needle, or Capacitor.</li>
+                    <li><strong>Gossamer Wasp (Fast Air):</strong> Voltaic Coil, Needle, Mist slow, or Briar Cluster.</li>
+                    <li><strong>Veil-Moth (Cloaked Air):</strong> Drench with Mist Atomizer to reveal permanently!</li>
+                    <li><strong>Mole-Grub (Burrower):</strong> Waterlog with Mist or unearth with Burrow-Root Bramble.</li>
+                    <li><strong>Mirror Cicada (Prism Shield):</strong> Voltaic Coil (2.6× vs shields!), Sovereign Mist, or Prism Needle.</li>
+                    <li><strong>Spore-Mender &amp; Matriarch:</strong> Snipe/Shock/Sovereign anti-heal; Ignite or Venom-Bloom suppresses splits.</li>
+                  </ul>
+                </div>
+              </div>
+              <div class="guide-hotkeys">
+                <span><kbd>1</kbd>–<kbd>6</kbd> Select Tower</span>
+                <span><kbd>Space</kbd> Pause &amp; Build</span>
+                <span><kbd>Z</kbd> Undo in Pause</span>
+                <span><kbd>Q</kbd>/<kbd>E</kbd> Upgrade A / B</span>
+                <span><kbd>T</kbd> Target Mode</span>
+                <span><kbd>X</kbd> Sell Tower</span>
+                <span><kbd>W</kbd> Call Wave</span>
+                <span><kbd>F</kbd> Cycle Speed</span>
+                <span><kbd>Esc</kbd> Cancel</span>
+              </div>
+              <div class="modal-actions">
+                <button id="btn-guide-restart" class="btn btn-danger">Restart Run</button>
+                <button id="btn-close-guide" class="btn btn-primary">Return to Conservatory</button>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- RIGHT TACTICAL DRAWER -->
+        <aside class="side-drawer">
+          <div class="drawer-section">
+            <div class="section-header">
+              <span>CONSERVATORY ARSENAL</span>
+              <span class="hint-micro">Keys 1–6 · Plinths +15%</span>
+            </div>
+            <div id="tower-palette" class="tower-palette"></div>
+          </div>
+
+          <div class="drawer-section drawer-inspector" id="inspector-panel"></div>
+        </aside>
+      </main>
+    </div>
+
+    <script type="module" src="./main.js"></script>
+  </body>
+</html>

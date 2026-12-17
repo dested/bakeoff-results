@@ -1,0 +1,989 @@
+{
+ "seed": 1,
+ "strategy": "Choreographed good-player plan: gate thorns + frost corner, acid armor-shred for husks, hive AA for moths, mortar splash, rear thorns before each lord, lantern reveal for burrowers, venom/jelly economy from wave 16, pierce/volley thorn network, deepfreeze CC chain, rear mortar swap at w24. Wins seed 1 with 11/20 lives.",
+ "orders": [
+  {
+   "wave": 1,
+   "action": "build",
+   "tower": "thorn",
+   "x": 108,
+   "y": 388
+  },
+  {
+   "wave": 1,
+   "action": "build",
+   "tower": "thorn",
+   "x": 108,
+   "y": 552
+  },
+  {
+   "wave": 1,
+   "action": "build",
+   "tower": "frost",
+   "x": 262,
+   "y": 300
+  },
+  {
+   "wave": 2,
+   "action": "build",
+   "tower": "acid",
+   "x": 478,
+   "y": 400
+  },
+  {
+   "wave": 4,
+   "action": "upgrade",
+   "tower": "acid",
+   "x": 478,
+   "y": 400,
+   "upgrade": "corrosive"
+  },
+  {
+   "wave": 3,
+   "action": "build",
+   "tower": "hive",
+   "x": 645,
+   "y": 320
+  },
+  {
+   "wave": 5,
+   "action": "build",
+   "tower": "thorn",
+   "x": 478,
+   "y": 560
+  },
+  {
+   "wave": 5,
+   "action": "upgrade",
+   "tower": "thorn",
+   "x": 108,
+   "y": 388,
+   "upgrade": "poison"
+  },
+  {
+   "wave": 6,
+   "action": "build",
+   "tower": "mortar",
+   "x": 985,
+   "y": 300
+  },
+  {
+   "wave": 6,
+   "action": "upgrade",
+   "tower": "thorn",
+   "x": 108,
+   "y": 552,
+   "upgrade": "pierce"
+  },
+  {
+   "wave": 7,
+   "action": "build",
+   "tower": "hive",
+   "x": 820,
+   "y": 585
+  },
+  {
+   "wave": 7,
+   "action": "upgrade",
+   "tower": "hive",
+   "x": 645,
+   "y": 320,
+   "upgrade": "twin"
+  },
+  {
+   "wave": 8,
+   "action": "build",
+   "tower": "arc",
+   "x": 820,
+   "y": 250
+  },
+  {
+   "wave": 8,
+   "action": "upgrade",
+   "tower": "acid",
+   "x": 478,
+   "y": 400,
+   "upgrade": "caustic"
+  },
+  {
+   "wave": 9,
+   "action": "build",
+   "tower": "frost",
+   "x": 645,
+   "y": 480
+  },
+  {
+   "wave": 9,
+   "action": "upgrade",
+   "tower": "mortar",
+   "x": 985,
+   "y": 300,
+   "upgrade": "shrapnel"
+  },
+  {
+   "wave": 10,
+   "action": "build",
+   "tower": "hive",
+   "x": 985,
+   "y": 455
+  },
+  {
+   "wave": 10,
+   "action": "build",
+   "tower": "snare",
+   "x": 645,
+   "y": 620
+  },
+  {
+   "wave": 10,
+   "action": "build",
+   "tower": "thorn",
+   "x": 1330,
+   "y": 672
+  },
+  {
+   "wave": 10,
+   "action": "build",
+   "tower": "thorn",
+   "x": 1520,
+   "y": 480
+  },
+  {
+   "wave": 10,
+   "action": "upgrade",
+   "tower": "frost",
+   "x": 262,
+   "y": 300,
+   "upgrade": "rime"
+  },
+  {
+   "wave": 10,
+   "action": "upgrade",
+   "tower": "mortar",
+   "x": 985,
+   "y": 300,
+   "upgrade": "siege"
+  },
+  {
+   "wave": 11,
+   "action": "build",
+   "tower": "lantern",
+   "x": 1150,
+   "y": 360
+  },
+  {
+   "wave": 11,
+   "action": "build",
+   "tower": "hive",
+   "x": 1125,
+   "y": 255
+  },
+  {
+   "wave": 11,
+   "action": "build",
+   "tower": "snare",
+   "x": 1315,
+   "y": 455
+  },
+  {
+   "wave": 12,
+   "action": "upgrade",
+   "tower": "lantern",
+   "x": 1150,
+   "y": 360,
+   "upgrade": "warding"
+  },
+  {
+   "wave": 12,
+   "action": "build",
+   "tower": "arc",
+   "x": 700,
+   "y": 585
+  },
+  {
+   "wave": 12,
+   "action": "build",
+   "tower": "thorn",
+   "x": 1520,
+   "y": 250
+  },
+  {
+   "wave": 12,
+   "action": "upgrade",
+   "tower": "hive",
+   "x": 1125,
+   "y": 255,
+   "upgrade": "venom"
+  },
+  {
+   "wave": 13,
+   "action": "upgrade",
+   "tower": "arc",
+   "x": 820,
+   "y": 250,
+   "upgrade": "fork"
+  },
+  {
+   "wave": 13,
+   "action": "build",
+   "tower": "thorn",
+   "x": 985,
+   "y": 600
+  },
+  {
+   "wave": 13,
+   "action": "upgrade",
+   "tower": "snare",
+   "x": 1315,
+   "y": 455,
+   "upgrade": "entangle"
+  },
+  {
+   "wave": 13,
+   "action": "build",
+   "tower": "frost",
+   "x": 1150,
+   "y": 510
+  },
+  {
+   "wave": 14,
+   "action": "upgrade",
+   "tower": "snare",
+   "x": 645,
+   "y": 620,
+   "upgrade": "leech"
+  },
+  {
+   "wave": 14,
+   "action": "build",
+   "tower": "frost",
+   "x": 820,
+   "y": 410
+  },
+  {
+   "wave": 14,
+   "action": "upgrade",
+   "tower": "thorn",
+   "x": 985,
+   "y": 600,
+   "upgrade": "poison"
+  },
+  {
+   "wave": 15,
+   "action": "upgrade",
+   "tower": "thorn",
+   "x": 478,
+   "y": 560,
+   "upgrade": "volley"
+  },
+  {
+   "wave": 15,
+   "action": "build",
+   "tower": "thorn",
+   "x": 820,
+   "y": 742
+  },
+  {
+   "wave": 16,
+   "action": "upgrade",
+   "tower": "hive",
+   "x": 645,
+   "y": 320,
+   "upgrade": "jelly"
+  },
+  {
+   "wave": 16,
+   "action": "upgrade",
+   "tower": "mortar",
+   "x": 985,
+   "y": 300,
+   "upgrade": "cluster"
+  },
+  {
+   "wave": 16,
+   "action": "upgrade",
+   "tower": "frost",
+   "x": 820,
+   "y": 410,
+   "upgrade": "whiteout"
+  },
+  {
+   "wave": 17,
+   "action": "upgrade",
+   "tower": "arc",
+   "x": 700,
+   "y": 585,
+   "upgrade": "overcharge"
+  },
+  {
+   "wave": 17,
+   "action": "upgrade",
+   "tower": "thorn",
+   "x": 1330,
+   "y": 672,
+   "upgrade": "poison"
+  },
+  {
+   "wave": 17,
+   "action": "upgrade",
+   "tower": "hive",
+   "x": 820,
+   "y": 585,
+   "upgrade": "jelly"
+  },
+  {
+   "wave": 18,
+   "action": "upgrade",
+   "tower": "hive",
+   "x": 985,
+   "y": 455,
+   "upgrade": "twin"
+  },
+  {
+   "wave": 18,
+   "action": "upgrade",
+   "tower": "thorn",
+   "x": 108,
+   "y": 388,
+   "upgrade": "volley"
+  },
+  {
+   "wave": 18,
+   "action": "build",
+   "tower": "arc",
+   "x": 1415,
+   "y": 505
+  },
+  {
+   "wave": 18,
+   "action": "upgrade",
+   "tower": "hive",
+   "x": 1125,
+   "y": 255,
+   "upgrade": "jelly"
+  },
+  {
+   "wave": 19,
+   "action": "upgrade",
+   "tower": "thorn",
+   "x": 108,
+   "y": 552,
+   "upgrade": "poison"
+  },
+  {
+   "wave": 19,
+   "action": "upgrade",
+   "tower": "thorn",
+   "x": 820,
+   "y": 742,
+   "upgrade": "poison"
+  },
+  {
+   "wave": 19,
+   "action": "upgrade",
+   "tower": "frost",
+   "x": 1150,
+   "y": 510,
+   "upgrade": "whiteout"
+  },
+  {
+   "wave": 19,
+   "action": "upgrade",
+   "tower": "arc",
+   "x": 1415,
+   "y": 505,
+   "upgrade": "static"
+  },
+  {
+   "wave": 19,
+   "action": "build",
+   "tower": "thorn",
+   "x": 435,
+   "y": 292
+  },
+  {
+   "wave": 20,
+   "action": "upgrade",
+   "tower": "frost",
+   "x": 645,
+   "y": 480,
+   "upgrade": "whiteout"
+  },
+  {
+   "wave": 20,
+   "action": "build",
+   "tower": "hive",
+   "x": 1000,
+   "y": 255
+  },
+  {
+   "wave": 20,
+   "action": "build",
+   "tower": "hive",
+   "x": 1125,
+   "y": 92
+  },
+  {
+   "wave": 20,
+   "action": "build",
+   "tower": "arc",
+   "x": 1000,
+   "y": 92
+  },
+  {
+   "wave": 20,
+   "action": "upgrade",
+   "tower": "thorn",
+   "x": 1520,
+   "y": 480,
+   "upgrade": "poison"
+  },
+  {
+   "wave": 20,
+   "action": "upgrade",
+   "tower": "thorn",
+   "x": 1520,
+   "y": 250,
+   "upgrade": "poison"
+  },
+  {
+   "wave": 21,
+   "action": "build",
+   "tower": "hive",
+   "x": 1315,
+   "y": 300
+  },
+  {
+   "wave": 21,
+   "action": "upgrade",
+   "tower": "lantern",
+   "x": 1150,
+   "y": 360,
+   "upgrade": "haste"
+  },
+  {
+   "wave": 21,
+   "action": "upgrade",
+   "tower": "thorn",
+   "x": 1330,
+   "y": 672,
+   "upgrade": "pierce"
+  },
+  {
+   "wave": 21,
+   "action": "build",
+   "tower": "lantern",
+   "x": 300,
+   "y": 292
+  },
+  {
+   "wave": 21,
+   "action": "upgrade",
+   "tower": "arc",
+   "x": 1415,
+   "y": 505,
+   "upgrade": "fork"
+  },
+  {
+   "wave": 21,
+   "action": "upgrade",
+   "tower": "thorn",
+   "x": 435,
+   "y": 292,
+   "upgrade": "poison"
+  },
+  {
+   "wave": 22,
+   "action": "upgrade",
+   "tower": "arc",
+   "x": 820,
+   "y": 250,
+   "upgrade": "static"
+  },
+  {
+   "wave": 22,
+   "action": "upgrade",
+   "tower": "hive",
+   "x": 1315,
+   "y": 300,
+   "upgrade": "twin"
+  },
+  {
+   "wave": 22,
+   "action": "upgrade",
+   "tower": "hive",
+   "x": 820,
+   "y": 585,
+   "upgrade": "twin"
+  },
+  {
+   "wave": 22,
+   "action": "upgrade",
+   "tower": "hive",
+   "x": 820,
+   "y": 585,
+   "upgrade": "venom"
+  },
+  {
+   "wave": 22,
+   "action": "upgrade",
+   "tower": "hive",
+   "x": 645,
+   "y": 320,
+   "upgrade": "venom"
+  },
+  {
+   "wave": 22,
+   "action": "upgrade",
+   "tower": "arc",
+   "x": 700,
+   "y": 585,
+   "upgrade": "fork"
+  },
+  {
+   "wave": 22,
+   "action": "upgrade",
+   "tower": "arc",
+   "x": 700,
+   "y": 585,
+   "upgrade": "static"
+  },
+  {
+   "wave": 23,
+   "action": "build",
+   "tower": "thorn",
+   "x": 700,
+   "y": 742
+  },
+  {
+   "wave": 23,
+   "action": "upgrade",
+   "tower": "thorn",
+   "x": 478,
+   "y": 560,
+   "upgrade": "pierce"
+  },
+  {
+   "wave": 23,
+   "action": "upgrade",
+   "tower": "thorn",
+   "x": 478,
+   "y": 560,
+   "upgrade": "poison"
+  },
+  {
+   "wave": 23,
+   "action": "upgrade",
+   "tower": "thorn",
+   "x": 820,
+   "y": 742,
+   "upgrade": "pierce"
+  },
+  {
+   "wave": 23,
+   "action": "upgrade",
+   "tower": "thorn",
+   "x": 820,
+   "y": 742,
+   "upgrade": "volley"
+  },
+  {
+   "wave": 23,
+   "action": "upgrade",
+   "tower": "frost",
+   "x": 820,
+   "y": 410,
+   "upgrade": "deepfreeze"
+  },
+  {
+   "wave": 23,
+   "action": "upgrade",
+   "tower": "frost",
+   "x": 820,
+   "y": 410,
+   "upgrade": "rime"
+  },
+  {
+   "wave": 24,
+   "action": "upgrade",
+   "tower": "hive",
+   "x": 985,
+   "y": 455,
+   "upgrade": "jelly"
+  },
+  {
+   "wave": 24,
+   "action": "upgrade",
+   "tower": "snare",
+   "x": 1315,
+   "y": 455,
+   "upgrade": "mines"
+  },
+  {
+   "wave": 24,
+   "action": "sell",
+   "tower": "thorn",
+   "x": 1330,
+   "y": 672
+  },
+  {
+   "wave": 24,
+   "action": "build",
+   "tower": "mortar",
+   "x": 1330,
+   "y": 672
+  },
+  {
+   "wave": 24,
+   "action": "upgrade",
+   "tower": "hive",
+   "x": 985,
+   "y": 455,
+   "upgrade": "venom"
+  },
+  {
+   "wave": 24,
+   "action": "upgrade",
+   "tower": "thorn",
+   "x": 985,
+   "y": 600,
+   "upgrade": "volley"
+  },
+  {
+   "wave": 24,
+   "action": "upgrade",
+   "tower": "thorn",
+   "x": 1520,
+   "y": 480,
+   "upgrade": "pierce"
+  },
+  {
+   "wave": 24,
+   "action": "upgrade",
+   "tower": "thorn",
+   "x": 1520,
+   "y": 480,
+   "upgrade": "volley"
+  },
+  {
+   "wave": 24,
+   "action": "upgrade",
+   "tower": "lantern",
+   "x": 1150,
+   "y": 360,
+   "upgrade": "sunwell"
+  },
+  {
+   "wave": 25,
+   "action": "upgrade",
+   "tower": "acid",
+   "x": 478,
+   "y": 400,
+   "upgrade": "sky"
+  },
+  {
+   "wave": 25,
+   "action": "upgrade",
+   "tower": "mortar",
+   "x": 1330,
+   "y": 672,
+   "upgrade": "shrapnel"
+  },
+  {
+   "wave": 25,
+   "action": "upgrade",
+   "tower": "thorn",
+   "x": 1520,
+   "y": 250,
+   "upgrade": "pierce"
+  },
+  {
+   "wave": 25,
+   "action": "upgrade",
+   "tower": "thorn",
+   "x": 1520,
+   "y": 250,
+   "upgrade": "volley"
+  },
+  {
+   "wave": 25,
+   "action": "upgrade",
+   "tower": "hive",
+   "x": 1000,
+   "y": 255,
+   "upgrade": "venom"
+  },
+  {
+   "wave": 25,
+   "action": "upgrade",
+   "tower": "frost",
+   "x": 1150,
+   "y": 510,
+   "upgrade": "deepfreeze"
+  },
+  {
+   "wave": 25,
+   "action": "upgrade",
+   "tower": "frost",
+   "x": 1150,
+   "y": 510,
+   "upgrade": "rime"
+  },
+  {
+   "wave": 25,
+   "action": "upgrade",
+   "tower": "arc",
+   "x": 1415,
+   "y": 505,
+   "upgrade": "overcharge"
+  },
+  {
+   "wave": 26,
+   "action": "upgrade",
+   "tower": "mortar",
+   "x": 1330,
+   "y": 672,
+   "upgrade": "cluster"
+  },
+  {
+   "wave": 26,
+   "action": "upgrade",
+   "tower": "hive",
+   "x": 1125,
+   "y": 92,
+   "upgrade": "venom"
+  },
+  {
+   "wave": 26,
+   "action": "upgrade",
+   "tower": "thorn",
+   "x": 700,
+   "y": 742,
+   "upgrade": "pierce"
+  },
+  {
+   "wave": 26,
+   "action": "upgrade",
+   "tower": "thorn",
+   "x": 700,
+   "y": 742,
+   "upgrade": "poison"
+  },
+  {
+   "wave": 26,
+   "action": "upgrade",
+   "tower": "hive",
+   "x": 1125,
+   "y": 92,
+   "upgrade": "twin"
+  },
+  {
+   "wave": 26,
+   "action": "upgrade",
+   "tower": "frost",
+   "x": 645,
+   "y": 480,
+   "upgrade": "deepfreeze"
+  },
+  {
+   "wave": 26,
+   "action": "upgrade",
+   "tower": "frost",
+   "x": 645,
+   "y": 480,
+   "upgrade": "rime"
+  },
+  {
+   "wave": 26,
+   "action": "upgrade",
+   "tower": "snare",
+   "x": 645,
+   "y": 620,
+   "upgrade": "entangle"
+  },
+  {
+   "wave": 27,
+   "action": "upgrade",
+   "tower": "snare",
+   "x": 645,
+   "y": 620,
+   "upgrade": "mines"
+  },
+  {
+   "wave": 27,
+   "action": "upgrade",
+   "tower": "thorn",
+   "x": 985,
+   "y": 600,
+   "upgrade": "pierce"
+  },
+  {
+   "wave": 27,
+   "action": "upgrade",
+   "tower": "hive",
+   "x": 1000,
+   "y": 255,
+   "upgrade": "twin"
+  },
+  {
+   "wave": 27,
+   "action": "upgrade",
+   "tower": "mortar",
+   "x": 1330,
+   "y": 672,
+   "upgrade": "siege"
+  },
+  {
+   "wave": 27,
+   "action": "upgrade",
+   "tower": "thorn",
+   "x": 108,
+   "y": 388,
+   "upgrade": "pierce"
+  },
+  {
+   "wave": 27,
+   "action": "upgrade",
+   "tower": "thorn",
+   "x": 108,
+   "y": 552,
+   "upgrade": "volley"
+  },
+  {
+   "wave": 27,
+   "action": "upgrade",
+   "tower": "hive",
+   "x": 1000,
+   "y": 255,
+   "upgrade": "jelly"
+  },
+  {
+   "wave": 27,
+   "action": "upgrade",
+   "tower": "arc",
+   "x": 1000,
+   "y": 92,
+   "upgrade": "static"
+  },
+  {
+   "wave": 28,
+   "action": "upgrade",
+   "tower": "hive",
+   "x": 1315,
+   "y": 300,
+   "upgrade": "venom"
+  },
+  {
+   "wave": 28,
+   "action": "upgrade",
+   "tower": "hive",
+   "x": 1315,
+   "y": 300,
+   "upgrade": "jelly"
+  },
+  {
+   "wave": 28,
+   "action": "upgrade",
+   "tower": "arc",
+   "x": 1000,
+   "y": 92,
+   "upgrade": "overcharge"
+  },
+  {
+   "wave": 28,
+   "action": "upgrade",
+   "tower": "lantern",
+   "x": 300,
+   "y": 292,
+   "upgrade": "warding"
+  },
+  {
+   "wave": 28,
+   "action": "upgrade",
+   "tower": "lantern",
+   "x": 300,
+   "y": 292,
+   "upgrade": "haste"
+  },
+  {
+   "wave": 28,
+   "action": "upgrade",
+   "tower": "lantern",
+   "x": 300,
+   "y": 292,
+   "upgrade": "sunwell"
+  },
+  {
+   "wave": 29,
+   "action": "upgrade",
+   "tower": "arc",
+   "x": 1000,
+   "y": 92,
+   "upgrade": "fork"
+  },
+  {
+   "wave": 29,
+   "action": "upgrade",
+   "tower": "thorn",
+   "x": 700,
+   "y": 742,
+   "upgrade": "volley"
+  },
+  {
+   "wave": 29,
+   "action": "upgrade",
+   "tower": "frost",
+   "x": 262,
+   "y": 300,
+   "upgrade": "deepfreeze"
+  },
+  {
+   "wave": 29,
+   "action": "upgrade",
+   "tower": "thorn",
+   "x": 435,
+   "y": 292,
+   "upgrade": "pierce"
+  },
+  {
+   "wave": 29,
+   "action": "upgrade",
+   "tower": "thorn",
+   "x": 435,
+   "y": 292,
+   "upgrade": "volley"
+  },
+  {
+   "wave": 29,
+   "action": "upgrade",
+   "tower": "snare",
+   "x": 1315,
+   "y": 455,
+   "upgrade": "leech"
+  },
+  {
+   "wave": 29,
+   "action": "upgrade",
+   "tower": "hive",
+   "x": 1125,
+   "y": 92,
+   "upgrade": "jelly"
+  },
+  {
+   "wave": 29,
+   "action": "upgrade",
+   "tower": "arc",
+   "x": 820,
+   "y": 250,
+   "upgrade": "overcharge"
+  },
+  {
+   "wave": 30,
+   "action": "upgrade",
+   "tower": "hive",
+   "x": 1125,
+   "y": 255,
+   "upgrade": "twin"
+  }
+ ]
+}

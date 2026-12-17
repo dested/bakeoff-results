@@ -1,0 +1,21 @@
+#!/usr/bin/env bash
+# Builds Cinderreach from a clean checkout: installs deps, bundles server/client/bots.
+set -euo pipefail
+cd "$(dirname "$0")"
+
+export npm_config_audit=false
+export npm_config_fund=false
+
+if [ ! -d node_modules/esbuild ] || [ ! -d node_modules/ws ]; then
+  echo "[build] installing dependencies..."
+  if [ -f package-lock.json ]; then
+    npm ci --no-audit --no-fund || npm install --no-audit --no-fund
+  else
+    npm install --no-audit --no-fund
+  fi
+fi
+
+node build.mjs
+
+mkdir -p data
+echo "[build] done -> dist/server.js, dist/client.js, dist/bots.js"

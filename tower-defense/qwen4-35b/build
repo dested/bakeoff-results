@@ -1,0 +1,21 @@
+#!/usr/bin/env bash
+# SPORELIGHT build: zero runtime dependencies. Syntax-checks the JS, then
+# assembles dist/ (everything the server needs to serve).
+set -euo pipefail
+cd "$(dirname "$0")"
+
+echo "[build] syntax checking..."
+for f in js/*.js tools/*.mjs; do
+  node --check "$f"
+done
+
+# The sim core must be import-safe (no DOM at module top level).
+node -e "await import('./js/sim.js'); await import('./js/data.js'); console.log('[build] sim core imports ok');"
+
+echo "[build] assembling dist/..."
+rm -rf dist
+mkdir -p dist
+cp -r index.html css js dist/
+cp win.json lazy.json dist/ 2>/dev/null || true
+
+echo "[build] done. run: ./run --port <n>"

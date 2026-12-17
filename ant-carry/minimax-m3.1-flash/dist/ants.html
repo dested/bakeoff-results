@@ -1,0 +1,2392 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ants vs. Walls &mdash; a T-shaped load</title>
+<style>
+  :root {
+    --bg: #14110d;
+    --panel: rgba(24, 20, 15, 0.88);
+    --edge: #3b3327;
+    --ink: #e8dfcd;
+    --dim: #a2957c;
+    --hot: #e8a33d;
+    --good: #86c06b;
+  }
+  * { box-sizing: border-box; }
+  html, body {
+    margin: 0; padding: 0; height: 100%; background: var(--bg); color: var(--ink);
+    font: 13px/1.45 ui-monospace, "SF Mono", Menlo, Consolas, monospace;
+    overflow: hidden;
+  }
+  #stage { position: fixed; inset: 0; display: block; }
+  canvas { display: block; width: 100%; height: 100%; }
+  #ui {
+    position: fixed; left: 14px; top: 14px; width: 268px;
+    background: var(--panel); border: 1px solid var(--edge); border-radius: 10px;
+    padding: 12px 13px 11px; backdrop-filter: blur(3px);
+    box-shadow: 0 10px 34px rgba(0,0,0,.5);
+  }
+  #ui.hidden { display: none; }
+  h1 { margin: 0 0 2px; font-size: 14px; letter-spacing: .04em; color: var(--hot); }
+  .sub { margin: 0 0 9px; color: var(--dim); font-size: 11px; }
+  table { width: 100%; border-collapse: collapse; font-size: 12px; }
+  td { padding: 1px 0; }
+  td.k { color: var(--dim); }
+  td.v { text-align: right; }
+  .bar { display: flex; gap: 5px; margin-top: 9px; flex-wrap: wrap; }
+  button {
+    font: inherit; font-size: 11px; color: var(--ink); background: #2b2419;
+    border: 1px solid var(--edge); border-radius: 6px; padding: 4px 8px; cursor: pointer;
+  }
+  button:hover { background: #3a3122; }
+  button.on { background: var(--hot); color: #1b1409; border-color: var(--hot); }
+  #hint { margin-top: 9px; color: var(--dim); font-size: 10.5px; }
+  #film {
+    position: fixed; left: 0; right: 0; bottom: 0; padding: 18px 26px;
+    display: none; pointer-events: none;
+    background: linear-gradient(to top, rgba(0,0,0,.72), rgba(0,0,0,0));
+  }
+  #film.on { display: block; }
+  #film .cap { font-size: 17px; letter-spacing: .02em; }
+  #film .sub2 { color: #cfc3a8; font-size: 12px; margin-top: 3px; }
+  #sound {
+    position: fixed; right: 14px; bottom: 12px; font-size: 11px; color: var(--dim);
+    background: var(--panel); border: 1px solid var(--edge); border-radius: 6px;
+    padding: 4px 9px; display: none;
+  }
+  #sound.on { display: block; }
+  #sound b { color: var(--hot); font-weight: 600; }
+</style>
+</head>
+<body>
+<canvas id="stage"></canvas>
+
+<div id="ui">
+  <h1>ANTS vs. WALLS</h1>
+  <p class="sub">a T-shaped load, two walls, one slit each</p>
+  <table>
+    <tr><td class="k">seed</td><td class="v" id="s-seed">-</td></tr>
+    <tr><td class="k">sim time</td><td class="v" id="s-time">0.0 s</td></tr>
+    <tr><td class="k">slits passed</td><td class="v" id="s-through">0 / 2</td></tr>
+    <tr><td class="k">ants</td><td class="v" id="s-ants">0</td></tr>
+    <tr><td class="k">load</td><td class="v" id="s-load">-</td></tr>
+    <tr><td class="k">status</td><td class="v" id="s-status">hauling</td></tr>
+  </table>
+  <div class="bar">
+    <button id="b-new">new seed</button>
+    <button id="b-pause">pause</button>
+    <button id="b-speed">speed 1x</button>
+    <button id="b-add">+ ant</button>
+    <button id="b-del">- ant</button>
+    <button id="b-intro">introspect</button>
+    <button id="b-sound">sound</button>
+    <button id="b-movie">record 60s</button>
+  </div>
+  <div id="hint">click: add an ant &nbsp; right-click: remove one &nbsp; space: pause</div>
+</div>
+
+<div id="film">
+  <div class="cap" id="film-cap"></div>
+  <div class="sub2" id="film-sub"></div>
+</div>
+
+<div id="sound">sound is muted until you interact &mdash; <b>click anywhere</b></div>
+
+<script>
+(function () {
+'use strict';
+// ---- src/sim/config.js -------------------------------------------
+// All tunable numbers for the simulation live here.
+// Units are "world units"; the room is about 18 x 10 units across.
+// One ant body is about 0.10 units long, so a "few body lengths" is ~0.3-0.8.
+
+const CFG = {
+  dt: 1 / 120,
+
+  room: { minX: -9.0, maxX: 9.0, minY: -5.0, maxY: 5.0 },
+
+  // The two walls, each with exactly one narrow slit.
+  wallA: { x: -2.20, th: 0.44, gapY: 0.20, gapW: 0.80 },
+  wallB: { x: 2.40, th: 0.44, gapY: -1.18, gapW: 0.86 },
+
+  // The nest. The scent field is defined relative to this point.
+  nest: { x: 6.40, y: -2.38 },
+
+  // The load: a T. Crossbar along local +x, stem hanging along local -y.
+  load: { barL: 1.10, barT: 0.15, stemDrop: 0.26, stemW: 0.15 },
+  loadStart: { x: -4.85, y: 1.00, ang: Math.PI / 2 },
+
+  ant: {
+    radius: 0.048,
+    bodyLen: 0.10,
+    vWalk: 1.15,
+    maxTurn: 8.0,          // rad/s
+    force: 0.055,          // max walking force (units of force)
+    mass: 0.02,
+    kWalk: 1.1,
+    kTether: 90,
+    cTether: 9,
+    standoff: 0.075,       // how far off the surface the ant stands
+    senseRadius: 0.80,     // a few body lengths
+    gripReach: 0.16,
+    stuckSpeed: 0.075,     // load speed below which "nothing is happening"
+    stuckTime: 0.80,       // seconds of that before the ant gives up
+    backoffTime: 1.15,
+    surfaceHaul: 0.75,      // how much of a fresh haul runs along the surface
+    surfaceHaulTime: 1.6,   // seconds an ant keeps hauling along the surface
+    replacArcMin: 0.35,
+    replacArcMax: 0.95,
+    wanderTurn: 3.2,
+    gripFatigue: 16.0,     // ants let go and re-grip after this long
+    openPull: 0.9,         // how hard an ant that feels an opening pulls towards it
+    blockDist: 0.17,       // a wall this close pins an ant against the load
+    blockStrength: 0.92,   // how much of its pull a pinned ant loses
+  },
+
+  scent: { lambda: 2.4, turn: 0.60, pull: 0.90 },
+
+  body: { damping: 1.7, angDamping: 3.5, friction: 0.45, restitution: 0.02 },
+
+  defaults: { seed: 1, ants: 26 },
+};
+
+// A fresh copy so callers can mutate freely.
+function cloneCfg(base = CFG) {
+  return JSON.parse(JSON.stringify(base));
+}
+
+// ---- src/sim/rng.js ----------------------------------------------
+// Deterministic, seedable PRNG (mulberry32). Every stochastic decision in the
+// simulation is drawn from one of these so a seed reproduces a run exactly.
+
+function makeRng(seed) {
+  let s = (seed >>> 0) || 1;
+  const f = function () {
+    s = (s + 0x6d2b79f5) >>> 0;
+    let t = s;
+    t = Math.imul(t ^ (t >>> 15), t | 1);
+    t ^= t + Math.imul(t ^ (t >>> 7), t | 61);
+    return ((t ^ (t >>> 14)) >>> 0) / 4294967296;
+  };
+  f.range = (a, b) => a + (b - a) * f();
+  f.int = (a, b) => Math.floor(a + (b - a + 1) * f()) ;
+  f.pick = (arr) => arr[Math.min(arr.length - 1, Math.floor(f() * arr.length))];
+  f.sign = () => (f() < 0.5 ? -1 : 1);
+  f.gauss = () => {
+    let u = 0, v = 0;
+    while (u === 0) u = f();
+    while (v === 0) v = f();
+    return Math.sqrt(-2 * Math.log(u)) * Math.cos(2 * Math.PI * v);
+  };
+  return f;
+}
+
+// ---- src/sim/shapes.js -------------------------------------------
+// Geometry of the T-shaped load and of the walls.
+//
+// The load is described by two convex rectangles (a crossbar and a stem) so
+// collision can use plain OBB-vs-OBB tests. The grip-able outline is a single
+// polygon that traces the T.
+
+
+
+function makeLoadShape(load = CFG.load) {
+  const hb = load.barL / 2;
+  const tb = load.barT / 2;
+  const hs = load.stemW / 2;
+  const drop = load.stemDrop; // distance from the bar centre down to the stem tip
+  const stemTop = -tb;
+  const stemBot = -drop;
+  const stemH = (stemTop - stemBot) / 2;
+  const stemCy = (stemTop + stemBot) / 2;
+
+  const parts = [
+    { cx: 0, cy: 0, hx: hb, hy: tb },
+    { cx: 0, cy: stemCy, hx: hs, hy: stemH },
+  ];
+
+  // Outline, counter-clockwise. n = outward normal of the edge from p[i] to p[i+1].
+  const pts = [
+    [-hs, stemBot],
+    [hs, stemBot],
+    [hs, stemTop],
+    [hb, stemTop],
+    [hb, tb],
+    [-hb, tb],
+    [-hb, stemTop],
+    [-hs, stemTop],
+  ];
+
+  const edges = [];
+  let total = 0;
+  for (let i = 0; i < pts.length; i++) {
+    const a = pts[i];
+    const b = pts[(i + 1) % pts.length];
+    const dx = b[0] - a[0];
+    const dy = b[1] - a[1];
+    const len = Math.hypot(dx, dy) || 1e-9;
+    // For a CCW polygon the outward normal of edge (a->b) is (dy, -dx).
+    edges.push({ a, b, len, nx: dy / len, ny: -dx / len, s0: total });
+    total += len;
+  }
+
+  return { parts, outline: pts, edges, perimeter: total };
+}
+
+// Arc-length parameterised outline of the T, in load-local coordinates.
+class Outline {
+  constructor(shape) {
+    this.edges = shape.edges;
+    this.perimeter = shape.perimeter;
+  }
+
+  // Point and outward normal at arc length s (wrapped).
+  at(s) {
+    const L = this.perimeter;
+    s = ((s % L) + L) % L;
+    for (const e of this.edges) {
+      if (s >= e.s0 && s < e.s0 + e.len) {
+        const t = (s - e.s0) / e.len;
+        return {
+          x: e.a[0] + (e.b[0] - e.a[0]) * t,
+          y: e.a[1] + (e.b[1] - e.a[1]) * t,
+          nx: e.nx,
+          ny: e.ny,
+          tx: (e.b[0] - e.a[0]) / e.len,
+          ty: (e.b[1] - e.a[1]) / e.len,
+          s,
+        };
+      }
+    }
+    const e = this.edges[0];
+    return { x: e.a[0], y: e.a[1], nx: e.nx, ny: e.ny, tx: 1, ty: 0, s: 0 };
+  }
+
+  // Nearest point on the outline to (x, y) in load-local coordinates.
+  nearest(x, y) {
+    let best = null;
+    for (const e of this.edges) {
+      const ex = e.b[0] - e.a[0];
+      const ey = e.b[1] - e.a[1];
+      const l2 = ex * ex + ey * ey;
+      let t = l2 > 0 ? ((x - e.a[0]) * ex + (y - e.a[1]) * ey) / l2 : 0;
+      t = Math.max(0, Math.min(1, t));
+      const px = e.a[0] + ex * t;
+      const py = e.a[1] + ey * t;
+      const d = Math.hypot(x - px, y - py);
+      if (!best || d < best.d) {
+        best = {
+          d,
+          x: px,
+          y: py,
+          nx: e.nx,
+          ny: e.ny,
+          tx: ex / (e.len || 1),
+          ty: ey / (e.len || 1),
+          s: e.s0 + t * e.len,
+        };
+      }
+    }
+    return best;
+  }
+}
+
+// Axis aligned rectangles (the walls) as OBBs.
+function makeWalls(cfg = CFG) {
+  const walls = [];
+  const push = (x0, y0, x1, y1, kind) => {
+    walls.push({
+      cx: (x0 + x1) / 2,
+      cy: (y0 + y1) / 2,
+      hx: Math.abs(x1 - x0) / 2,
+      hy: Math.abs(y1 - y0) / 2,
+      ux: 1,
+      uy: 0,
+      vx: 0,
+      vy: 1,
+      kind,
+    });
+  };
+  const r = cfg.room;
+  const roomWall = 0.6;
+  push(r.minX - roomWall, r.minY - roomWall, r.maxX + roomWall, r.minY, 'room');
+  push(r.minX - roomWall, r.maxY, r.maxX + roomWall, r.maxY + roomWall, 'room');
+  push(r.minX - roomWall, r.minY, r.minX, r.maxY, 'room');
+  push(r.maxX, r.minY, r.maxX + roomWall, r.maxY, 'room');
+
+  for (const [w, name] of [
+    [cfg.wallA, 'A'],
+    [cfg.wallB, 'B'],
+  ]) {
+    const x0 = w.x - w.th / 2;
+    const x1 = w.x + w.th / 2;
+    const g0 = w.gapY - w.gapW / 2;
+    const g1 = w.gapY + w.gapW / 2;
+    push(x0, r.minY - roomWall, x1, g0, name);
+    push(x0, g1, x1, r.maxY + roomWall, name);
+  }
+  return walls;
+}
+
+// ---- src/sim/body.js ---------------------------------------------
+// A tiny 2D rigid body plus an OBB collision solver.
+//
+// The body is the T-shaped load. It has mass and rotational inertia, it
+// collides with the walls exactly (never overlapping them), and the only thing
+// that moves it are the forces the ants apply.
+
+class Body {
+  constructor(parts, density = 1, normalise = true) {
+    const raw = parts.map((p) => ({ ...p }));
+    let m = 0, cx = 0, cy = 0;
+    for (const p of raw) {
+      const area = 4 * p.hx * p.hy;
+      m += area;
+      cx += area * p.cx;
+      cy += area * p.cy;
+    }
+    cx /= m;
+    cy /= m;
+    if (normalise) density = 1 / m;
+    this.com = { x: cx, y: cy };
+    this.parts = raw.map((p) => ({ ...p, cx: p.cx - cx, cy: p.cy - cy }));
+    this.mass = m * density;
+    let I = 0;
+    for (const p of this.parts) {
+      const w = 4 * p.hx * p.hy * density;
+      I += (w * (4 * p.hx * p.hx + 4 * p.hy * p.hy)) / 12;
+      I += w * (p.cx * p.cx + p.cy * p.cy);
+    }
+    this.inertia = I;
+    this.invM = 1 / this.mass;
+    this.invI = 1 / this.inertia;
+    this.x = 0;
+    this.y = 0;
+    this.a = 0;
+    this.vx = 0;
+    this.vy = 0;
+    this.w = 0;
+    this.fx = 0;
+    this.fy = 0;
+    this.torque = 0;
+    this.pvx = 0;
+    this.pvy = 0;
+    this.pw = 0;
+  }
+
+  setPose(x, y, a) {
+    // x, y is where the *shape origin* (bar centre) goes.
+    this.x = x + this.com.x * Math.cos(a) - this.com.y * Math.sin(a);
+    this.y = y + this.com.x * Math.sin(a) + this.com.y * Math.cos(a);
+    this.a = a;
+  }
+
+  toWorld(lx, ly) {
+    const c = Math.cos(this.a);
+    const s = Math.sin(this.a);
+    return { x: this.x + lx * c - ly * s, y: this.y + lx * s + ly * c };
+  }
+
+  toLocal(wx, wy) {
+    const c = Math.cos(this.a);
+    const s = Math.sin(this.a);
+    const dx = wx - this.x;
+    const dy = wy - this.y;
+    return { x: dx * c + dy * s, y: -dx * s + dy * c };
+  }
+
+  velocityAt(lx, ly) {
+    const c = Math.cos(this.a);
+    const s = Math.sin(this.a);
+    const rx = lx * c - ly * s;
+    const ry = lx * s + ly * c;
+    return { x: this.vx - this.w * ry, y: this.vy + this.w * rx };
+  }
+
+  applyForce(fx, fy, lx, ly) {
+    this.fx += fx;
+    this.fy += fy;
+    const c = Math.cos(this.a);
+    const s = Math.sin(this.a);
+    const rx = lx * c - ly * s;
+    const ry = lx * s + ly * c;
+    this.torque += rx * fy - ry * fx;
+  }
+
+  applyImpulse(jx, jy, lx, ly) {
+    this.vx += jx * this.invM;
+    this.vy += jy * this.invM;
+    const c = Math.cos(this.a);
+    const s = Math.sin(this.a);
+    const rx = lx * c - ly * s;
+    const ry = lx * s + ly * c;
+    this.w += (rx * jy - ry * jx) * this.invI;
+  }
+
+  // Impulse applied at a point given in world coordinates, relative to the
+  // centre of mass.
+  applyImpulseAt(jx, jy, rx, ry) {
+    this.vx += jx * this.invM;
+    this.vy += jy * this.invM;
+    this.w += (rx * jy - ry * jx) * this.invI;
+  }
+
+  clearForces() {
+    this.fx = 0;
+    this.fy = 0;
+    this.torque = 0;
+    this.pvx = 0;
+    this.pvy = 0;
+    this.pw = 0;
+  }
+
+  kinetic() {
+    return 0.5 * this.mass * (this.vx * this.vx + this.vy * this.vy) + 0.5 * this.inertia * this.w * this.w;
+  }
+}
+
+// ---- OBB helpers -------------------------------------------------------
+
+function partBox(part, body) {
+  const c = Math.cos(body.a);
+  const s = Math.sin(body.a);
+  return {
+    cx: body.x + part.cx * c - part.cy * s,
+    cy: body.y + part.cx * s + part.cy * c,
+    hx: part.hx,
+    hy: part.hy,
+    ux: c,
+    uy: s,
+    vx: -s,
+    vy: c,
+  };
+}
+
+// Vertices and outward face normals of an oriented box, in order.
+function boxFaces(b) {
+  const ux = b.ux * b.hx;
+  const uy = b.uy * b.hx;
+  const vx = b.vx * b.hy;
+  const vy = b.vy * b.hy;
+  return {
+    v: [
+      { x: b.cx - ux - vx, y: b.cy - uy - vy },
+      { x: b.cx + ux - vx, y: b.cy + uy - vy },
+      { x: b.cx + ux + vx, y: b.cy + uy + vy },
+      { x: b.cx - ux + vx, y: b.cy - uy + vy },
+    ],
+    n: [
+      { x: -b.vx, y: -b.vy },
+      { x: b.ux, y: b.uy },
+      { x: b.vx, y: b.vy },
+      { x: -b.ux, y: -b.uy },
+    ],
+  };
+}
+
+// The face of `a` that is furthest from `b`: for each face of a, the
+// separation of the deepest of b's vertices from that face's plane. If the
+// result is positive the two shapes are apart along that axis.
+function maxSeparation(a, facesA, facesB) {
+  let best = -Infinity;
+  let idx = 0;
+  for (let i = 0; i < 4; i++) {
+    const n = facesA.n[i];
+    const v = facesA.v[i];
+    let sep = Infinity;
+    for (let j = 0; j < 4; j++) {
+      const p = facesB.v[j];
+      const d = (p.x - v.x) * n.x + (p.y - v.y) * n.y;
+      if (d < sep) sep = d;
+    }
+    if (sep > best) {
+      best = sep;
+      idx = i;
+    }
+  }
+  return { sep: best, idx };
+}
+
+function clipSegment(p0, p1, nx, ny, offset, out) {
+  const d0 = p0.x * nx + p0.y * ny - offset;
+  const d1 = p1.x * nx + p1.y * ny - offset;
+  if (d0 <= 0) out.push({ x: p0.x, y: p0.y });
+  if (d1 <= 0) out.push({ x: p1.x, y: p1.y });
+  if (d0 * d1 < 0) {
+    const t = d0 / (d0 - d1);
+    out.push({ x: p0.x + (p1.x - p0.x) * t, y: p0.y + (p1.y - p0.y) * t });
+  }
+}
+
+// Robust box-vs-box contact: reference face clipping. The normal is always
+// taken from the reference face, so corner-on-corner contacts cannot flip
+// direction between solver iterations.
+function collideBoxBox(A, B) {
+  const fa = boxFaces(A);
+  const fb = boxFaces(B);
+  const sepA = maxSeparation(A, fa, fb);
+  if (sepA.sep > 0) return null;
+  const sepB = maxSeparation(B, fb, fa);
+  if (sepB.sep > 0) return null;
+
+  let refF;
+  let incF;
+  let flip;
+  let ri;
+  if (sepB.sep > sepA.sep + 0.001) {
+    refF = fb;
+    incF = fa;
+    flip = true;
+    ri = sepB.idx;
+  } else {
+    refF = fa;
+    incF = fb;
+    flip = false;
+    ri = sepA.idx;
+  }
+  const rn = refF.n[ri];
+
+  // The incident face is the one on the other box most anti-parallel to the
+  // reference normal.
+  let bi = 0;
+  let bd = Infinity;
+  for (let i = 0; i < 4; i++) {
+    const d = incF.n[i].x * rn.x + incF.n[i].y * rn.y;
+    if (d < bd) {
+      bd = d;
+      bi = i;
+    }
+  }
+  let p0 = incF.v[bi];
+  let p1 = incF.v[(bi + 1) % 4];
+
+  // Clip against the reference face's two side planes.
+  const rv0 = refF.v[ri];
+  const rv1 = refF.v[(ri + 1) % 4];
+  let tx = rv1.x - rv0.x;
+  let ty = rv1.y - rv0.y;
+  const tl = Math.hypot(tx, ty) || 1;
+  tx /= tl;
+  ty /= tl;
+
+  let clipped = [];
+  clipSegment(p0, p1, -tx, -ty, -(rv0.x * tx + rv0.y * ty), clipped);
+  if (clipped.length < 2) return null;
+  let clipped2 = [];
+  clipSegment(clipped[0], clipped[1], tx, ty, rv1.x * tx + rv1.y * ty, clipped2);
+  if (clipped2.length < 2) return null;
+
+  // Keep the points that are actually inside the reference face.
+  const points = [];
+  for (const p of clipped2) {
+    const sep = (p.x - rv0.x) * rn.x + (p.y - rv0.y) * rn.y;
+    if (sep <= 0) points.push({ x: p.x, y: p.y, sep });
+  }
+  if (!points.length) return null;
+
+  // Normal points from the wall towards the body.
+  const nx = flip ? rn.x : -rn.x;
+  const ny = flip ? rn.y : -rn.y;
+  let depth = 0;
+  for (const p of points) depth = Math.max(depth, -p.sep);
+  return { nx, ny, points, depth };
+}
+
+function projectBox(box, ax, ay) {
+  const centre = box.cx * ax + box.cy * ay;
+  const ru = box.hx * Math.abs(box.ux * ax + box.uy * ay);
+  const rv = box.hy * Math.abs(box.vx * ax + box.vy * ay);
+  return { min: centre - ru - rv, max: centre + ru + rv };
+}
+
+// Returns {depth, nx, ny} with the normal pointing from b to a (i.e. the
+// direction a box would have to move to get out of b), or null.
+function obbOverlap(a, b) {
+  const axes = [
+    [a.ux, a.uy],
+    [a.vx, a.vy],
+    [b.ux, b.uy],
+    [b.vx, b.vy],
+  ];
+  let best = Infinity;
+  let bnx = 0;
+  let bny = 0;
+  for (const [ax, ay] of axes) {
+    const pa = projectBox(a, ax, ay);
+    const pb = projectBox(b, ax, ay);
+    const o = Math.min(pa.max, pb.max) - Math.max(pa.min, pb.min);
+    if (o <= 0) return null;
+    if (o < best) {
+      best = o;
+      bnx = ax;
+      bny = ay;
+    }
+  }
+  // Point the normal from the wall (b) towards the body (a).
+  const d = (a.cx - b.cx) * bnx + (a.cy - b.cy) * bny;
+  if (d < 0) {
+    bnx = -bnx;
+    bny = -bny;
+  }
+  return { depth: best, nx: bnx, ny: bny };
+}
+
+function supportPoint(box, dx, dy) {
+  const su = box.ux * dx + box.uy * dy;
+  const sv = box.vx * dx + box.vy * dy;
+  const eu = su >= 0 ? box.hx : -box.hx;
+  const ev = sv >= 0 ? box.hy : -box.hy;
+  return {
+    x: box.cx + box.ux * eu + box.vx * ev,
+    y: box.cy + box.uy * eu + box.vy * ev,
+  };
+}
+
+// Resolve the body's contacts with static wall boxes.
+// Velocity impulses handle bouncing and friction; a separate pass resolves
+// penetration by moving the body out along the contact normal (split
+// impulse), so no energy is injected.
+function solveContacts(body, walls, dt, opts) {
+  const { friction = 0.4, restitution = 0.02, slop = 0.004 } = opts || {};
+  let contacts = 0;
+  const boxes = body.parts.map((p) => partBox(p, body));
+
+  for (let iter = 0; iter < 6; iter++) {
+    for (let i = 0; i < boxes.length; i++) {
+      const bx = boxes[i];
+      for (const wall of walls) {
+        const hit = collideBoxBox(bx, wall);
+        if (!hit) continue;
+        contacts++;
+        for (const p of hit.points) {
+          const rx = p.x - body.x;
+          const ry = p.y - body.y;
+          const vpx = body.vx - body.w * ry;
+          const vpy = body.vy + body.w * rx;
+          const vn = vpx * hit.nx + vpy * hit.ny;
+          const rn = rx * hit.ny - ry * hit.nx;
+          const effN = body.invM + body.invI * rn * rn;
+          let jn = 0;
+          if (vn < 0) jn = -(1 + restitution) * vn / effN;
+          if (jn <= 0) continue;
+          body.applyImpulseAt(hit.nx * jn, hit.ny * jn, rx, ry);
+
+          // Coulomb friction along the contact tangent.
+          const tx = -hit.ny;
+          const ty = hit.nx;
+          const rt = rx * ty - ry * tx;
+          const effT = body.invM + body.invI * rt * rt;
+          const vpx2 = body.vx - body.w * ry;
+          const vpy2 = body.vy + body.w * rx;
+          const vt = vpx2 * tx + vpy2 * ty;
+          let jt = -vt / effT;
+          const maxT = friction * jn;
+          if (jt > maxT) jt = maxT;
+          if (jt < -maxT) jt = -maxT;
+          body.applyImpulseAt(tx * jt, ty * jt, rx, ry);
+        }
+      }
+    }
+  }
+
+  // Position pass: push the body out of any wall it is inside. This moves the
+  // body without touching its velocity, so no energy is injected.
+  let total = 0;
+  for (let pass = 0; pass < 4; pass++) {
+    let moved = false;
+    for (let i = 0; i < boxes.length; i++) {
+      const bx = boxes[i];
+      for (const wall of walls) {
+        const hit = collideBoxBox(bx, wall);
+        if (!hit) continue;
+        const pen = hit.depth - slop;
+        if (pen <= 0) continue;
+        const corr = Math.min(pen, 0.02, Math.max(0, 0.05 - total)) * 0.8;
+        if (corr <= 0) continue;
+        body.x += hit.nx * corr;
+        body.y += hit.ny * corr;
+        total += corr;
+        moved = true;
+      }
+    }
+    if (!moved) break;
+    for (let k = 0; k < body.parts.length; k++) boxes[k] = partBox(body.parts[k], body);
+  }
+
+  // A body this size cannot spin at 50 rad/s; clamp so that a bad corner
+  // contact can never run away.
+  const sp = Math.hypot(body.vx, body.vy);
+  if (sp > 6) {
+    body.vx *= 6 / sp;
+    body.vy *= 6 / sp;
+  }
+  if (body.w > 12) body.w = 12;
+  if (body.w < -12) body.w = -12;
+  return contacts;
+}
+
+// ---- src/sim/ants.js ---------------------------------------------
+// The ants.
+//
+// Every ant runs the same small rule set. An ant only ever uses:
+//   * its own state (position, heading, timers, what it is holding)
+//   * what it can sense within a few body lengths (the surface of the load,
+//     a nearby wall, the local scent gradient)
+//   * what it feels through the load where it grips (the pull it is applying
+//     and the motion of the grip point)
+// It never sees the load's overall pose, the map, or where the exit is.
+
+
+
+const ST = {
+  SEARCH: 'search',        // no load in reach, wandering
+  APPROACH: 'approach',    // load sensed, moving towards it
+  GRIP: 'grip',            // holding the load, pulling
+  BACKOFF: 'backoff',      // holding the load but hauling the other way
+  REPOSITION: 'reposition', // let go, crawl along the load to another spot
+};
+
+const COL = {
+  [ST.SEARCH]: '#7fb3e8',
+  [ST.APPROACH]: '#8fd18f',
+  [ST.GRIP]: '#f5b642',
+  [ST.BACKOFF]: '#ef7a45',
+  [ST.REPOSITION]: '#b98ad8',
+};
+
+let NEXT_ID = 1;
+
+class Ant {
+  constructor(world, rng, x, y, hx = 1, hy = 0) {
+    this.id = NEXT_ID++;
+    this.world = world;
+    this.rng = rng;
+    this.x = x;
+    this.y = y;
+    this.vx = 0;
+    this.vy = 0;
+    this.hx = hx;          // heading (body axis) - what you see
+    this.hy = hy;
+    this.dx = hx;          // pull direction - the direction this ant hauls
+    this.dy = hy;          // the load in while it is holding on
+    this.state = ST.SEARCH;
+    this.grip = null;      // { lx, ly, lnx, lny, nx, ny, s }
+    this.stuckT = 0;
+    this.backoffT = 0;
+    this.gripT = 0;
+    this.replacT = 0;
+    this.target = null;    // aim point while repositioning
+    this.pull = 0;         // force currently applied to the load
+    this.jam = 0;          // 1 while this ant believes the load is stuck
+    this.wobble = 0;       // personal deviation from the shared scent line
+    this.agitation = 0;    // grows while nothing moves
+    this.turnNoise = rng.range(0, 6.28);
+    // Every ant has its own patience. If they all gave up at the same
+    // moment the whole colony would let go at once and nothing would ever
+    // move, so the threshold is staggered per ant.
+    this.surfaceT = 0;      // how long this ant keeps hauling along the surface
+    this.stuckLimit = CFG.ant.stuckTime * rng.range(0.65, 1.6);
+    this.backoffFor = CFG.ant.backoffTime * rng.range(0.8, 1.5);
+  }
+
+  get speed() {
+    return Math.hypot(this.vx, this.vy);
+  }
+
+  // Rotate a direction vector toward (tx,ty) with a maximum turn rate.
+  static rotateToward(dx, dy, tx, ty, dt, rate) {
+    const len = Math.hypot(tx, ty);
+    if (len < 1e-9) return [dx, dy];
+    const ux = tx / len;
+    const uy = ty / len;
+    const dot = Math.max(-1, Math.min(1, dx * ux + dy * uy));
+    const cross = dx * uy - dy * ux;
+    let ang = Math.atan2(cross, dot);
+    const max = rate * dt;
+    if (ang > max) ang = max;
+    if (ang < -max) ang = -max;
+    const c = Math.cos(ang);
+    const s = Math.sin(ang);
+    return [dx * c - dy * s, dx * s + dy * c];
+  }
+
+  // Rotate the heading toward a point in the world.
+  steerTo(px, py, dt, rate) {
+    const [nx, ny] = Ant.rotateToward(this.hx, this.hy, px - this.x, py - this.y, dt, rate);
+    this.hx = nx;
+    this.hy = ny;
+  }
+
+  // Rotate the heading toward a direction.
+  steerAlong(dx, dy, dt, rate) {
+    const [nx, ny] = Ant.rotateToward(this.hx, this.hy, dx, dy, dt, rate);
+    this.hx = nx;
+    this.hy = ny;
+  }
+
+  turnBy(ang) {
+    const c = Math.cos(ang);
+    const s = Math.sin(ang);
+    const nhx = this.hx * c - this.hy * s;
+    const nhy = this.hx * s + this.hy * c;
+    this.hx = nhx;
+    this.hy = nhy;
+  }
+
+  release() {
+    this.grip = null;
+    this.stuckT = 0;
+    this.gripT = 0;
+    this.pull = 0;
+    this.jam = 0;
+  }
+}
+
+// ---- src/sim/world.js --------------------------------------------
+// The world: walls, the load, the colony, and the rules the ants run.
+//
+// Rules, in plain words (the full list lives in RULES.md):
+//  1. wander / seek: an ant that senses the load walks to it and grips.
+//  2. grip: an ant holds a point on the load's outline and walks in its
+//     chosen direction; that walk is the only thing that moves the load.
+//  3. intent: while holding, an ant drifts slowly toward the local scent
+//     gradient, so the colony as a whole leans toward the nest.
+//  4. stuck: if the load is not moving while an ant is pulling, the ant
+//     gives up on that hold, backs the load up, then crawls to a different
+//     place on the outline and pulls from there.
+//  5. no map, no plan, no shared memory of any kind.
+
+
+
+
+
+
+
+
+
+const TWO_PI = Math.PI * 2;
+
+class World {
+  constructor(opts = {}) {
+    this.cfg = opts.cfg ? cloneCfg(opts.cfg) : cloneCfg(CFG);
+    this.seed = opts.seed ?? this.cfg.defaults.seed;
+    this.rng = makeRng(this.seed * 2654435761 + 12345);
+    this.time = 0;
+    this.through = 0;
+    this.done = false;
+    this.doneReason = null;
+
+    const c = this.cfg;
+    this.shape = makeLoadShape(c.load);
+    this.outline = new Outline(this.shape);
+    this.body = new Body(this.shape.parts, 1);
+    this.body.setPose(c.loadStart.x, c.loadStart.y, c.loadStart.ang);
+    this.walls = makeWalls(c);
+    this.nest = { ...c.nest };
+
+    // Per wall: has the load's centre passed through the slit yet?
+    this.wallState = [
+      { cfg: c.wallA, x: c.wallA.x, crossed: false, prevX: this.body.x },
+      { cfg: c.wallB, x: c.wallB.x, crossed: false, prevX: this.body.x },
+    ];
+
+    this.ants = [];
+    const n = opts.ants ?? c.defaults.ants;
+    for (let i = 0; i < n; i++) this.spawnAnt();
+    this.seedInitialGrip();
+  }
+
+  // ---------------------------------------------------------------- helpers
+
+  scentAt(x, y) {
+    const d = Math.hypot(x - this.nest.x, y - this.nest.y);
+    return Math.exp(-d / this.cfg.scent.lambda);
+  }
+
+  // Local scent reading: sample the field around the ant and take the rise.
+  scentRead(x, y) {
+    const e = 0.20;
+    const s0 = this.scentAt(x, y);
+    const gx = (this.scentAt(x + e, y) - this.scentAt(x - e, y)) / (2 * e);
+    const gy = (this.scentAt(x, y + e) - this.scentAt(x, y - e)) / (2 * e);
+    const mag = Math.hypot(gx, gy);
+    return { s: s0, gx, gy, mag };
+  }
+
+  // Nearest wall surface to a point (for avoiding walls).
+  nearestWall(x, y) {
+    let best = null;
+    for (const w of this.walls) {
+      const dx = Math.max(w.cx - w.hx - x, 0, x - (w.cx + w.hx));
+      const dy = Math.max(w.cy - w.hy - y, 0, y - (w.cy + w.hy));
+      const d = Math.hypot(dx, dy);
+      if (!best || d < best.d) {
+        let nx = 0, ny = 0;
+        if (d > 1e-6) {
+          nx = dx / d;
+          ny = dy / d;
+        } else {
+          // inside the box: push out along the shallowest axis
+          const px = Math.min(w.cx + w.hx - x, x - (w.cx - w.hx));
+          const py = Math.min(w.cy + w.hy - y, y - (w.cy - w.hy));
+          if (px < py) { nx = x < w.cx ? -1 : 1; ny = 0; }
+          else { nx = 0; ny = y < w.cy ? -1 : 1; }
+        }
+        best = { d, nx, ny };
+      }
+    }
+    return best;
+  }
+
+  // Nearest point on the load's outline, in world coordinates.
+  nearestOutline(x, y) {
+    const local = this.body.toLocal(x, y);
+    const n = this.outline.nearest(local.x, local.y);
+    const c = Math.cos(this.body.a);
+    const s = Math.sin(this.body.a);
+    return {
+      x: this.body.x + n.x * c - n.y * s,
+      y: this.body.y + n.x * s + n.y * c,
+      nx: n.nx * c - n.ny * s,
+      ny: n.nx * s + n.ny * c,
+      tx: n.tx * c - n.ty * s,
+      ty: n.tx * s + n.ty * c,
+      s: n.s,
+      dist: n.d,
+    };
+  }
+
+  spawnAnt(x, y) {
+    const rng = this.rng;
+    if (x === undefined) {
+      // A new ant wanders in from the side the colony came from.
+      const a = rng.range(0, TWO_PI);
+      const r = rng.range(1.6, 3.4);
+      x = this.cfg.loadStart.x - 1.1 + Math.cos(a) * r * 0.7;
+      y = this.cfg.loadStart.y + Math.sin(a) * r;
+      x = Math.max(this.cfg.room.minX + 0.4, Math.min(this.cfg.room.maxX - 0.4, x));
+      y = Math.max(this.cfg.room.minY + 0.4, Math.min(this.cfg.room.maxY - 0.4, y));
+    }
+    const ang = rng.range(0, TWO_PI);
+    const ant = new Ant(this, rng, x, y, Math.cos(ang), Math.sin(ang));
+    this.ants.push(ant);
+    return ant;
+  }
+
+  removeAntNear(x, y, radius = 0.9) {
+    let best = -1;
+    let bd = radius;
+    for (let i = 0; i < this.ants.length; i++) {
+      const d = Math.hypot(this.ants[i].x - x, this.ants[i].y - y);
+      if (d < bd) { bd = d; best = i; }
+    }
+    if (best >= 0) { this.ants.splice(best, 1); return true; }
+    return false;
+  }
+
+  // Put most of the colony straight onto the load so the scene opens with
+  // the colony already at work.
+  seedInitialGrip() {
+    const n = this.ants.length;
+    const gripCount = Math.round(n * 0.72);
+    for (let i = 0; i < gripCount; i++) {
+      const ant = this.ants[i];
+      const s = this.rng.range(0, this.outline.perimeter);
+      const p = this.outline.at(s);
+      const c = Math.cos(this.body.a);
+      const si = Math.sin(this.body.a);
+      const wx = this.body.x + p.x * c - p.y * si;
+      const wy = this.body.y + p.x * si + p.y * c;
+      ant.x = wx + p.nx * this.cfg.ant.standoff;
+      ant.y = wy + p.ny * this.cfg.ant.standoff;
+      ant.vx = 0;
+      ant.vy = 0;
+      // The ants that start on the load are already oriented roughly the way
+      // the local scent runs - any ant can sense that - with a wide spread.
+      const sc = this.scentRead(wx, wy);
+      const base = Math.atan2(sc.gy, sc.gx);
+      const dir = base + this.rng.range(-0.5, 0.5);
+      ant.hx = Math.cos(dir);
+      ant.hy = Math.sin(dir);
+      this.gripAt(ant, s);
+    }
+  }
+
+  gripAt(ant, s) {
+    const p = this.outline.at(s);
+    const c = Math.cos(this.body.a);
+    const si = Math.sin(this.body.a);
+    const nx = p.nx * c - p.ny * si;
+    const ny = p.nx * si + p.ny * c;
+    ant.grip = { lx: p.x, ly: p.y, lnx: p.nx, lny: p.ny, nx, ny, s };
+    ant.state = ST.GRIP;
+    ant.gripT = 0;
+    ant.stuckT = 0;
+    ant.jam = 0;
+    const wx = this.body.x + p.x * c - p.y * si;
+    const wy = this.body.y + p.x * si + p.y * c;
+    ant.x = wx + nx * this.cfg.ant.standoff;
+    ant.y = wy + ny * this.cfg.ant.standoff;
+    ant.vx = this.body.vx;
+    ant.vy = this.body.vy;
+  }
+
+// ------------------------------------------------------------------ rules
+  //
+  // The load is only ever moved by the ants. An ant that is holding on has a
+  // "pull direction": the way it is trying to haul the load. While it holds,
+  // that direction is steered by the local scent, plus a small personal
+  // deviation that wanders. When the load stops moving, an ant stops hauling
+  // forward, backs the load up, lets go, and crawls to another spot on the
+  // outline to try from there.
+
+  thinkAnt(ant, dt) {
+    switch (ant.state) {
+      case ST.SEARCH:
+        this.ruleSearch(ant, dt);
+        break;
+      case ST.APPROACH:
+        this.ruleApproach(ant, dt);
+        break;
+      case ST.GRIP:
+        this.ruleGrip(ant, dt);
+        break;
+      case ST.BACKOFF:
+        this.ruleBackoff(ant, dt);
+        break;
+      case ST.REPOSITION:
+        this.ruleReposition(ant, dt);
+        break;
+    }
+  }
+
+  // Personal deviation from the shared scent line: a slow random walk that
+  // widens when the load is not going anywhere.
+  updateWobble(ant, dt) {
+    const A = this.cfg.ant;
+    ant.wobble += this.rng.gauss() * 0.55 * dt;
+    ant.wobble *= 1 - 0.35 * dt;
+    const limit = 0.30 + 0.5 * ant.agitation;
+    if (ant.wobble > limit) ant.wobble = limit;
+    if (ant.wobble < -limit) ant.wobble = -limit;
+  }
+
+  // Can the ant feel an opening in a wall near it? An ant knows a wall by
+  // walking into it, and it can feel the edge of a hole when it is close
+  // enough. It learns nothing else about the wall - just that there is a way
+  // through here, and which way it lies.
+  sensedOpening(x, y) {
+    const A = this.cfg.ant;
+    for (const ws of this.wallState) {
+      const w = ws.cfg;
+      const half = w.th / 2;
+      const face = x < w.x ? w.x - half : w.x + half;
+      if (Math.abs(x - face) > A.senseRadius) continue;
+      const dy = y - w.gapY;
+      if (Math.abs(dy) > w.gapW / 2 + A.senseRadius * 0.8) continue;
+      return { wall: w, dy, gapY: w.gapY };
+    }
+    return null;
+  }
+
+  // How pinned is this ant by a wall? An ant that is squeezed between the
+  // load and a wall cannot get any purchase: it can only shove, not haul.
+  // The ants that are not pinned keep hauling, and those two facts together
+  // are what let the colony turn a load that has a corner caught.
+  wallBlock(ant) {
+    const A = this.cfg.ant;
+    const w = this.nearestWall(ant.x, ant.y);
+    if (!w) return 0;
+    // dot > 0 means the ant is hauling away from the wall
+    const away = ant.dx * w.nx + ant.dy * w.ny;
+    if (away > 0.05) return 0;
+    const f = (A.blockDist - w.d) / A.blockDist;
+    return f < 0 ? 0 : f > 1 ? 1 : f;
+  }
+
+  // Point the pull direction at the local scent gradient (or away from it
+  // while backing off).
+  steerPull(ant, dt, rate, reverse) {
+    const A = this.cfg.ant;
+    const sc = this.scentRead(ant.x, ant.y);
+    let tx = sc.gx;
+    let ty = sc.gy;
+    if (reverse) {
+      tx = -tx;
+      ty = -ty;
+    }
+    if (Math.hypot(tx, ty) < 1e-9) return;
+    // Add this ant's personal deviation.
+    const base = Math.atan2(ty, tx) + ant.wobble;
+    let bx = Math.cos(base);
+    let by = Math.sin(base);
+    // A wall in the way: the ant cannot push into it, so it slides along
+    // the wall instead of shoving into it.
+    const w = this.nearestWall(ant.x, ant.y);
+    if (w && w.d < A.blockDist) {
+      const into = bx * w.nx + by * w.ny;
+      if (into < 0.3) {
+        const tx = -w.ny;
+        const ty = w.nx;
+        const s = bx * tx + by * ty >= 0 ? 1 : -1;
+        const keep = Math.max(0, into) / 0.3;
+        const px = bx * keep + tx * s * (1 - keep);
+        const py = by * keep + ty * s * (1 - keep);
+        const l = Math.hypot(px, py) || 1;
+        bx = px / l;
+        by = py / l;
+      }
+    }
+    // If this ant can feel an opening, it hauls the load towards it.
+    const open = this.sensedOpening(ant.x, ant.y);
+    if (open && !reverse) {
+      const w = this.cfg.ant.openPull;
+      const side = open.dy > 0 ? -1 : 1;
+      bx += 0;
+      by += side * w;
+    }
+    const [dx, dy] = Ant.rotateToward(ant.dx, ant.dy, bx, by, dt, rate);
+    ant.dx = dx;
+    ant.dy = dy;
+  }
+
+  // Rule 1: wander, keeping away from walls, and lean with the scent.
+  ruleSearch(ant, dt) {
+    const A = this.cfg.ant;
+    ant.turnNoise += this.rng.range(-1, 1) * A.wanderTurn * dt;
+    ant.turnBy(Math.sin(ant.turnNoise) * A.wanderTurn * 0.35 * dt);
+
+    const sc = this.scentRead(ant.x, ant.y);
+    if (sc.mag > 1e-7) {
+      const strength = 0.45 + 0.55 * Math.min(1, sc.mag * 3.0);
+      ant.steerAlong(sc.gx, sc.gy, dt, this.cfg.scent.turn * strength);
+    }
+
+    const w = this.nearestWall(ant.x, ant.y);
+    if (w && w.d < A.senseRadius * 0.9) {
+      ant.steerAlong(w.nx, w.ny, dt, A.maxTurn * 1.4);
+    }
+
+    // Does the load come within reach?
+    const near = this.nearestOutline(ant.x, ant.y);
+    if (near.dist < A.senseRadius) {
+      ant.state = ST.APPROACH;
+    }
+  }
+
+  // Rule 2: walk to the sensed edge of the load and take hold of it.
+  ruleApproach(ant, dt) {
+    const A = this.cfg.ant;
+    const near = this.nearestOutline(ant.x, ant.y);
+    if (near.dist < A.gripReach) {
+      this.gripAt(ant, near.s);
+      // A fresh grip starts with the ant hauling the way it was walking.
+      const l = Math.hypot(ant.hx, ant.hy) || 1;
+      ant.dx = ant.hx / l;
+      ant.dy = ant.hy / l;
+      return;
+    }
+    ant.steerTo(near.x, near.y, dt, A.maxTurn);
+    const w = this.nearestWall(ant.x, ant.y);
+    if (w && w.d < A.senseRadius * 0.6) {
+      ant.steerAlong(w.nx, w.ny, dt, A.maxTurn * 1.5);
+    }
+  }
+
+  // Rule 3: hold on and haul. The haul direction drifts with the scent.
+  ruleGrip(ant, dt) {
+    const A = this.cfg.ant;
+    ant.gripT += dt;
+    this.updateWobble(ant, dt);
+
+    const loadSpeed = Math.hypot(this.body.vx, this.body.vy);
+    const gv = this.body.velocityAt(ant.grip.lx, ant.grip.ly);
+    const along = gv.x * ant.dx + gv.y * ant.dy;
+
+    // "Stuck" = the load is not going anywhere while this ant is hauling.
+    if (loadSpeed < A.stuckSpeed && along < A.vWalk * 0.35) {
+      ant.stuckT += dt;
+      ant.agitation = Math.min(1, ant.agitation + dt * 0.25);
+    } else {
+      ant.stuckT = Math.max(0, ant.stuckT - dt * 1.5);
+      ant.agitation = Math.max(0, ant.agitation - dt * 0.4);
+    }
+    ant.jam = ant.stuckT > ant.stuckLimit ? 1 : 0;
+
+    if (ant.jam) {
+      // Rule 4: back the load up, then try somewhere else.
+      ant.state = ST.BACKOFF;
+      ant.backoffT = 0;
+      return;
+    }
+    if (ant.gripT > A.gripFatigue) {
+      this.startReposition(ant);
+      return;
+    }
+
+    if (ant.surfaceT > 0) {
+      // Fresh hold, new angle of attack: haul along the surface the ant is
+      // standing on. That drags the load sideways round whatever is in the
+      // way instead of straight into it.
+      ant.surfaceT -= dt;
+      this.surfaceHaul(ant, dt);
+    } else {
+      this.steerPull(ant, dt, this.cfg.scent.pull, false);
+    }
+    // The body follows the haul direction, with a little wobble.
+    ant.steerAlong(ant.dx, ant.dy, dt, A.maxTurn * 0.8);
+    ant.turnBy(Math.sin(ant.turnNoise * 1.7 + ant.id) * 0.5 * dt);
+  }
+
+  // Haul along the surface the ant is gripping. The ant feels the surface
+  // under its feet and the line the scent runs, and it hauls the way along
+  // the surface that agrees with the scent.
+  surfaceHaul(ant, dt) {
+    const A = this.cfg.ant;
+    const sc = this.scentRead(ant.x, ant.y);
+    const gl = Math.hypot(sc.gx, sc.gy) || 1;
+    const gx = sc.gx / gl;
+    const gy = sc.gy / gl;
+    // The surface tangent, at the point the ant grips.
+    let tx = -ant.grip.ny;
+    let ty = ant.grip.nx;
+    const dot = tx * gx + ty * gy;
+    if (dot < 0) { tx = -tx; ty = -ty; }
+    const w = A.surfaceHaul;
+    const bx = tx * w + gx * (1 - w);
+    const by = ty * w + gy * (1 - w);
+    const [dx, dy] = Ant.rotateToward(ant.dx, ant.dy, bx, by, dt, A.maxTurn * 0.9);
+    ant.dx = dx;
+    ant.dy = dy;
+  }
+
+  // Rule 4a: holding on but hauling the load the other way.
+  ruleBackoff(ant, dt) {
+    const A = this.cfg.ant;
+    ant.backoffT += dt;
+    ant.gripT += dt;
+    // An ant that has given up on hauling forward turns right around and
+    // hauls the other way, hard, to draw the load back off whatever it is
+    // caught on.
+    this.steerPull(ant, dt, A.maxTurn * 1.4, true);
+    ant.steerAlong(ant.dx, ant.dy, dt, A.maxTurn * 0.8);
+    if (ant.backoffT > ant.backoffFor) {
+      this.startReposition(ant);
+    }
+  }
+
+  // Rule 4b: let go and crawl along the load to a different hold.
+  startReposition(ant) {
+    const A = this.cfg.ant;
+    const g = ant.grip;
+    let dir = 1;
+    if (g) {
+      // Continue around the outline the way the ant was already going.
+      const cross = ant.dx * -g.ny + ant.dy * g.nx;
+      dir = cross >= 0 ? 1 : -1;
+      if (Math.abs(cross) < 0.25) dir = this.rng.sign();
+    } else {
+      dir = this.rng.sign();
+    }
+    const arc = this.rng.range(A.replacArcMin, A.replacArcMax);
+    const base = g ? g.s : this.nearestOutline(ant.x, ant.y).s;
+    const target = this.outline.at(base + dir * arc);
+    ant.release();
+    ant.state = ST.REPOSITION;
+    ant.replacT = 0;
+    ant.target = { s: base + dir * arc, dir, lx: target.x, ly: target.y };
+  }
+
+  // Rule 4c: crawl to the new spot, then take hold again.
+  ruleReposition(ant, dt) {
+    const A = this.cfg.ant;
+    ant.replacT += dt;
+    const c = Math.cos(this.body.a);
+    const si = Math.sin(this.body.a);
+    const tx = this.body.x + ant.target.lx * c - ant.target.ly * si;
+    const ty = this.body.y + ant.target.lx * si + ant.target.ly * c;
+    const d = Math.hypot(tx - ant.x, ty - ant.y);
+    if (d < A.gripReach * 0.9) {
+      const p = this.outline.at(ant.target.s);
+      const tx2 = p.tx * c - p.ty * si;
+      const ty2 = p.tx * si + p.ty * c;
+      this.gripAt(ant, ant.target.s);
+      // Come out of the crawl moving along the surface: that is the direction
+      // the new haul starts in.
+      ant.dx = tx2 * ant.target.dir;
+      ant.dy = ty2 * ant.target.dir;
+      ant.hx = ant.dx;
+      ant.hy = ant.dy;
+      ant.surfaceT = A.surfaceHaulTime;
+      return;
+    }
+    ant.steerTo(tx, ty, dt, A.maxTurn * 1.3);
+    ant.dx = ant.hx;
+    ant.dy = ant.hy;
+    if (ant.replacT > 6.0) {
+      // Could not get there (the load moved away); try again from here.
+      this.startReposition(ant);
+    }
+  }
+
+  applyAntForces(ant, dt) {
+    const A = this.cfg.ant;
+    if (ant.grip) {
+      // Holding on: the ant hauls with its whole effort in its haul direction.
+      // That effort, applied at the point it grips, is the only thing that
+      // moves the load.
+      const pinned = this.wallBlock(ant);
+      const mag = A.force * Math.min(1, ant.gripT * 6 + 0.35) * (1 - A.blockStrength * pinned);
+      ant.pull = mag;
+      this.body.applyForce(ant.dx * mag, ant.dy * mag, ant.grip.lx, ant.grip.ly);
+    } else {
+      // Walking: a velocity servo towards the heading, limited by the
+      // ant's strength.
+      const dvx = A.vWalk * ant.hx - ant.vx;
+      const dvy = A.vWalk * ant.hy - ant.vy;
+      let fx = A.kWalk * dvx;
+      let fy = A.kWalk * dvy;
+      const mag = Math.hypot(fx, fy);
+      if (mag > A.force) {
+        fx = (fx / mag) * A.force;
+        fy = (fy / mag) * A.force;
+      }
+      ant.pull = 0;
+      ant.vx += (fx / A.mass) * dt;
+      ant.vy += (fy / A.mass) * dt;
+    }
+  }
+
+  integrateAnts(dt) {
+    const A = this.cfg.ant;
+    // ants push each other apart a little
+    const n = this.ants.length;
+    for (let i = 0; i < n; i++) {
+      const a = this.ants[i];
+      for (let j = i + 1; j < n; j++) {
+        const b = this.ants[j];
+        const dx = b.x - a.x;
+        const dy = b.y - a.y;
+        const d2 = dx * dx + dy * dy;
+        const min = A.radius * 2.1;
+        if (d2 < min * min && d2 > 1e-9) {
+          const d = Math.sqrt(d2);
+          const push = (min - d) * 0.5;
+          const ux = dx / d;
+          const uy = dy / d;
+          a.x -= ux * push;
+          a.y -= uy * push;
+          b.x += ux * push;
+          b.y += uy * push;
+        }
+      }
+    }
+
+    const body = this.body;
+    for (const ant of this.ants) {
+      if (ant.grip) {
+        // Holding on: the ant travels with the point of the load it grips and
+        // feels exactly that motion through its jaws.
+        const c = Math.cos(body.a);
+        const si = Math.sin(body.a);
+        const nx = ant.grip.lnx * c - ant.grip.lny * si;
+        const ny = ant.grip.lnx * si + ant.grip.lny * c;
+        ant.grip.nx = nx;
+        ant.grip.ny = ny;
+        const gp = body.toWorld(ant.grip.lx, ant.grip.ly);
+        ant.x = gp.x + nx * A.standoff;
+        ant.y = gp.y + ny * A.standoff;
+        const gv = body.velocityAt(ant.grip.lx, ant.grip.ly);
+        ant.vx = gv.x;
+        ant.vy = gv.y;
+      } else {
+        ant.x += ant.vx * dt;
+        ant.y += ant.vy * dt;
+      }
+      // walls are solid for ants too
+      const w = this.nearestWall(ant.x, ant.y);
+      if (w && w.d < A.radius) {
+        ant.x += w.nx * (A.radius - w.d);
+        ant.y += w.ny * (A.radius - w.d);
+        const vn = ant.vx * w.nx + ant.vy * w.ny;
+        if (vn < 0) {
+          ant.vx -= vn * w.nx;
+          ant.vy -= vn * w.ny;
+        }
+      }
+    }
+  }
+
+  step(dt = this.cfg.dt) {
+    const body = this.body;
+    body.clearForces();
+
+    for (const ant of this.ants) {
+      this.thinkAnt(ant, dt);
+      this.applyAntForces(ant, dt);
+    }
+
+    // integrate the load
+    body.vx += (body.fx * body.invM) * dt;
+    body.vy += (body.fy * body.invM) * dt;
+    body.w += body.torque * body.invI * dt;
+    const dmp = 1 / (1 + this.cfg.body.damping * dt);
+    body.vx *= dmp;
+    body.vy *= dmp;
+    const admp = 1 / (1 + this.cfg.body.angDamping * dt);
+    body.w *= admp;
+    body.x += body.vx * dt;
+    body.y += body.vy * dt;
+    body.a += body.w * dt;
+
+    solveContacts(body, this.walls, dt, {
+      friction: this.cfg.body.friction,
+      restitution: this.cfg.body.restitution,
+    });
+
+    this.integrateAnts(dt);
+
+    // progress bookkeeping: a wall counts as cleared once the middle of the
+    // load is past the far face of the wall - which can only happen through
+    // the slit, because the wall itself is solid.
+    for (const ws of this.wallState) {
+      if (!ws.crossed && ws.prevX < ws.cfg.x + ws.cfg.th / 2 && body.x >= ws.cfg.x + ws.cfg.th / 2) {
+        ws.crossed = true;
+        this.through++;
+      }
+      ws.prevX = body.x;
+    }
+    const dn = Math.hypot(body.x - this.nest.x, body.y - this.nest.y);
+    if (!this.done && (this.through >= 2 || dn < 0.9)) {
+      this.done = true;
+      this.doneReason = this.through >= 2 ? 'both' : 'nest';
+    }
+
+    this.time += dt;
+  }
+
+  // Snapshot used by the renderer.
+  snapshot() {
+    return {
+      time: this.time,
+      through: this.through,
+      done: this.done,
+      ants: this.ants,
+      body: this.body,
+    };
+  }
+}
+
+// ---- src/web/render.js -------------------------------------------
+// Canvas renderer for the ant simulation.
+//
+// Everything is drawn in world units and mapped to the canvas with a single
+// scale factor, so the picture stays sharp at any window size.
+
+
+
+const FLOOR = '#241d14';
+const FLOOR_2 = '#15110b';
+const WALL = '#564734';
+const WALL_TOP = '#6d5839';
+const WALL_EDGE = '#241d13';
+const LOAD_FILL = '#d9c69d';
+const LOAD_FILL_2 = '#c2ab80';
+const LOAD_EDGE = '#7b6743';
+const NEST = '#ffb347';
+const NEST_DIM = '#c97a1e';
+
+function createRenderer(canvas, cfg, opts = {}) {
+  const ctx = canvas.getContext('2d', { alpha: false });
+  let W = 0;
+  let H = 0;
+  let dpr = 1;
+  const fixed = opts.fixed || null;
+
+  const cam = { x: 0, y: 0, zoom: 1, tx: 0, ty: 0, tzoom: 1 };
+  let scale = 100;
+  let camReady = false;
+
+  function resize() {
+    if (fixed) {
+      dpr = 1;
+      W = fixed.w;
+      H = fixed.h;
+    } else {
+      dpr = Math.min(2, window.devicePixelRatio || 1);
+      W = Math.max(1, Math.round(canvas.clientWidth * dpr));
+      H = Math.max(1, Math.round(canvas.clientHeight * dpr));
+    }
+    canvas.width = W;
+    canvas.height = H;
+    computeScale();
+    if (!camReady) fitRoom();
+  }
+
+  // How many pixels one world unit is.
+  function computeScale() {
+    const r = cfg.room;
+    const w = r.maxX - r.minX;
+    const h = r.maxY - r.minY;
+    scale = Math.min(W / (w + 0.6), H / (h + 0.6));
+    if (!Number.isFinite(scale) || scale <= 0) scale = 1;
+  }
+
+  // Fit the whole room, leaving a margin.
+  function fitRoom() {
+    computeScale();
+    const r = cfg.room;
+    cam.zoom = 1;
+    cam.x = (r.minX + r.maxX) / 2;
+    cam.y = (r.minY + r.maxY) / 2;
+    cam.tx = cam.x;
+    cam.ty = cam.y;
+    cam.tzoom = 1;
+    camReady = true;
+  }
+
+  function sx(x) { return (x - cam.x) * scale * cam.zoom + W / 2; }
+  function sy(y) { return (y - cam.y) * scale * cam.zoom + H / 2; }
+  function sl(v) { return v * scale * cam.zoom; }
+
+  // The world is drawn with +y up, the canvas has +y down.
+  function pathPoly(pts) {
+    ctx.beginPath();
+    for (let i = 0; i < pts.length; i++) {
+      const p = pts[i];
+      if (i === 0) ctx.moveTo(sx(p.x), sy(p.y));
+      else ctx.lineTo(sx(p.x), sy(p.y));
+    }
+    ctx.closePath();
+  }
+
+  // The floor wash is expensive to paint, so it is painted once into an
+  // offscreen canvas and blitted afterwards.
+  let bg = null;
+  let vig = null;
+  function buildBackgrounds() {
+    bg = document.createElement('canvas');
+    bg.width = W;
+    bg.height = H;
+    const b = bg.getContext('2d');
+    const g = b.createRadialGradient(W / 2, H / 2, 0, W / 2, H / 2, Math.max(W, H) * 0.72);
+    g.addColorStop(0, FLOOR);
+    g.addColorStop(1, FLOOR_2);
+    b.fillStyle = g;
+    b.fillRect(0, 0, W, H);
+
+    vig = document.createElement('canvas');
+    vig.width = W;
+    vig.height = H;
+    const v = vig.getContext('2d');
+    const vg = v.createRadialGradient(W / 2, H / 2, Math.min(W, H) * 0.35, W / 2, H / 2, Math.max(W, H) * 0.78);
+    vg.addColorStop(0, 'rgba(0,0,0,0)');
+    vg.addColorStop(1, 'rgba(0,0,0,0.45)');
+    v.fillStyle = vg;
+    v.fillRect(0, 0, W, H);
+  }
+
+  function drawFloor() {
+    if (!bg || bg.width !== W || bg.height !== H) buildBackgrounds();
+    ctx.drawImage(bg, 0, 0);
+
+    // faint floor grain
+    ctx.save();
+    ctx.strokeStyle = 'rgba(255,225,170,0.035)';
+    ctx.lineWidth = 1;
+    const step = 1;
+    const x0 = Math.floor((cam.x - W / 2 / (scale * cam.zoom)) / step) * step;
+    const x1 = cam.x + W / 2 / (scale * cam.zoom);
+    const y0 = Math.floor((cam.y - H / 2 / (scale * cam.zoom)) / step) * step;
+    const y1 = cam.y + H / 2 / (scale * cam.zoom);
+    if (Number.isFinite(x0) && Number.isFinite(x1) && Number.isFinite(y0) && Number.isFinite(y1)) {
+      ctx.beginPath();
+      for (let x = x0; x <= x1; x += step) {
+        ctx.moveTo(sx(x), 0); ctx.lineTo(sx(x), H);
+      }
+      for (let y = y0; y <= y1; y += step) {
+        ctx.moveTo(0, sy(y)); ctx.lineTo(W, sy(y));
+      }
+      ctx.stroke();
+    }
+    ctx.restore();
+  }
+
+  function drawWalls(world) {
+    for (const w of world.walls) {
+      if (w.kind === 'room') continue;
+      const x0 = sx(w.cx - w.hx);
+      const x1 = sx(w.cx + w.hx);
+      const y0 = sy(w.cy - w.hy);
+      const y1 = sy(w.cy + w.hy);
+      // shadow the wall casts on the floor
+      ctx.fillStyle = 'rgba(0,0,0,0.45)';
+      ctx.fillRect(x1, y0, sl(0.16), y1 - y0);
+      const g = ctx.createLinearGradient(x0, 0, x1, 0);
+      g.addColorStop(0, WALL);
+      g.addColorStop(0.35, WALL_TOP);
+      g.addColorStop(1, '#3b3022');
+      ctx.fillStyle = g;
+      ctx.fillRect(x0, y0, x1 - x0, y1 - y0);
+      // stone speckle
+      ctx.fillStyle = 'rgba(0,0,0,0.18)';
+      const h = (w.cy - w.hy) * 2;
+      for (let i = 0; i < 26; i++) {
+        const yy = sy(w.cy - w.hy + (i * 0.37) % h);
+        const ww = sl(0.03 + ((i * 7) % 5) * 0.012);
+        ctx.fillRect(x0 + sl(0.04) + ((i * 13) % 3) * sl(0.07), yy, ww, sl(0.05));
+      }
+      ctx.strokeStyle = WALL_EDGE;
+      ctx.lineWidth = Math.max(1, sl(0.025));
+      ctx.strokeRect(x0, y0, x1 - x0, y1 - y0);
+    }
+    // Room boundary
+    const r = cfg.room;
+    ctx.strokeStyle = 'rgba(120,95,60,0.5)';
+    ctx.lineWidth = Math.max(1, sl(0.05));
+    ctx.strokeRect(sx(r.minX), sy(r.minY), sl(r.maxX - r.minX), sl(r.maxY - r.minY));
+  }
+
+  function drawGaps(world) {
+    // Mark the slit in each wall so it reads as a way through.
+    for (const ws of world.wallState) {
+      const w = ws.cfg;
+      const g0 = w.gapY - w.gapW / 2;
+      const g1 = w.gapY + w.gapW / 2;
+      const x = w.x;
+      ctx.strokeStyle = 'rgba(255,190,110,0.85)';
+      ctx.lineWidth = Math.max(1.5, sl(0.035));
+      ctx.beginPath();
+      ctx.moveTo(sx(x - w.th / 2), sy(g0));
+      ctx.lineTo(sx(x - w.th / 2), sy(g1));
+      ctx.moveTo(sx(x + w.th / 2), sy(g0));
+      ctx.lineTo(sx(x + w.th / 2), sy(g1));
+      ctx.stroke();
+      // a faint shaft of light through the opening
+      const gg = ctx.createLinearGradient(sx(x - w.th), 0, sx(x + w.th), 0);
+      gg.addColorStop(0, 'rgba(255,190,110,0)');
+      gg.addColorStop(0.5, 'rgba(255,200,130,0.22)');
+      gg.addColorStop(1, 'rgba(255,190,110,0)');
+      ctx.fillStyle = gg;
+      ctx.fillRect(sx(x - w.th / 2), sy(g1), sl(w.th), sl(g0 - g1));
+      // warm light spilling onto the floor on both sides of the slit
+      for (const dir of [-1, 1]) {
+        const lg = ctx.createRadialGradient(sx(x + dir * w.th * 0.5), sy((g0 + g1) / 2), 0,
+          sx(x + dir * w.th * 0.5), sy((g0 + g1) / 2), sl(0.9));
+        lg.addColorStop(0, 'rgba(255,180,90,0.13)');
+        lg.addColorStop(1, 'rgba(255,170,80,0)');
+        ctx.fillStyle = lg;
+        ctx.beginPath();
+        ctx.arc(sx(x + dir * w.th * 0.5), sy((g0 + g1) / 2), sl(0.6), 0, Math.PI * 2);
+        ctx.fill();
+      }
+    }
+  }
+
+  function drawNest(world) {
+    const n = world.nest;
+    const x = sx(n.x);
+    const y = sy(n.y);
+    const r = sl(0.42);
+    const g = ctx.createRadialGradient(x, y, 0, x, y, r * 2.6);
+    g.addColorStop(0, 'rgba(255,179,71,0.55)');
+    g.addColorStop(0.45, 'rgba(255,150,60,0.16)');
+    g.addColorStop(1, 'rgba(255,140,50,0)');
+    ctx.fillStyle = g;
+    ctx.beginPath();
+    ctx.arc(x, y, r * 2.6, 0, Math.PI * 2);
+    ctx.fill();
+    ctx.fillStyle = 'rgba(20,14,8,0.92)';
+    ctx.beginPath();
+    ctx.ellipse(x, y, r * 0.72, r * 0.5, 0, 0, Math.PI * 2);
+    ctx.fill();
+    ctx.strokeStyle = NEST;
+    ctx.lineWidth = Math.max(1, sl(0.03));
+    ctx.stroke();
+  }
+
+  function drawLoad(world) {
+    const b = world.body;
+    ctx.save();
+    ctx.translate(sx(b.x), sy(b.y));
+    ctx.rotate(-b.a);
+    const s = scale * cam.zoom;
+    for (const p of b.parts) {
+      const hw = sl(p.hx);
+      const hh = sl(p.hy);
+      const px = -sl(p.cx);
+      const py = sl(p.cy);
+      const g = ctx.createLinearGradient(0, py - hh, 0, py + hh);
+      g.addColorStop(0, LOAD_FILL);
+      g.addColorStop(1, LOAD_FILL_2);
+      ctx.fillStyle = g;
+      ctx.fillRect(px - hw, py - hh, hw * 2, hh * 2);
+      ctx.strokeStyle = LOAD_EDGE;
+      ctx.lineWidth = Math.max(1, sl(0.018));
+      ctx.strokeRect(px - hw, py - hh, hw * 2, hh * 2);
+    }
+    // grain
+    ctx.strokeStyle = 'rgba(110,90,60,0.35)';
+    ctx.lineWidth = 1;
+    ctx.beginPath();
+    for (const p of b.parts) {
+      const px = -sl(p.cx);
+      const py = sl(p.cy);
+      ctx.moveTo(px - sl(p.hx) + 1, py);
+      ctx.lineTo(px + sl(p.hx) - 1, py);
+    }
+    ctx.stroke();
+    ctx.restore();
+  }
+
+  function drawAnt(ant, t, intro) {
+    const x = sx(ant.x);
+    const y = sy(ant.y);
+    const col = COL[ant.state] || '#ccc';
+    const ang = Math.atan2(-ant.hy, ant.hx);
+    const len = Math.max(3.6, sl(0.105));
+    const wid = Math.max(1.9, sl(0.042));
+
+    if (intro && ant.grip) {
+      // the haul direction: the line this ant is trying to pull along
+      const l = Math.max(4, sl(0.28) * (0.4 + ant.pull / 0.055));
+      ctx.strokeStyle = 'rgba(255,220,140,0.75)';
+      ctx.lineWidth = 1.4;
+      ctx.beginPath();
+      ctx.moveTo(x, y);
+      ctx.lineTo(x + ant.dx * l, y - ant.dy * l);
+      ctx.stroke();
+      // the grip point it is holding
+      const g = ant.world.body.toWorld(ant.grip.lx, ant.grip.ly);
+      ctx.fillStyle = 'rgba(255,240,200,0.9)';
+      ctx.beginPath();
+      ctx.arc(sx(g.x), sy(g.y), Math.max(1.4, sl(0.02)), 0, Math.PI * 2);
+      ctx.fill();
+    }
+
+    // legs
+    ctx.strokeStyle = 'rgba(30,22,14,0.75)';
+    ctx.lineWidth = 1;
+    ctx.beginPath();
+    for (let i = 0; i < 3; i++) {
+      const ph = t * 9 + i * 2.1 + ant.id;
+      const fx = Math.cos(ang + Math.PI / 2) * wid * 1.5;
+      const fy = Math.sin(ang + Math.PI / 2) * wid * 1.5;
+      const bx = Math.cos(ang - Math.PI / 2) * wid * 1.5;
+      const by = Math.sin(ang - Math.PI / 2) * wid * 1.5;
+      const k = Math.sin(ph) * wid * 0.9;
+      ctx.moveTo(x + fx * 0.4, y + fy * 0.4);
+      ctx.lineTo(x + fx * 1.5 + k, y + fy * 1.5);
+      ctx.moveTo(x + bx * 0.4, y + by * 0.4);
+      ctx.lineTo(x + bx * 1.5 - k, y + by * 1.5);
+    }
+    ctx.stroke();
+
+    // a soft halo so a colony of ants reads as a crowd
+    ctx.fillStyle = 'rgba(255,190,90,0.13)';
+    ctx.beginPath();
+    ctx.arc(x, y, len * 1.25, 0, Math.PI * 2);
+    ctx.fill();
+
+    // body
+    ctx.save();
+    ctx.translate(x, y);
+    ctx.rotate(ang);
+    ctx.fillStyle = col;
+    ctx.beginPath();
+    ctx.ellipse(0, 0, len * 0.62, wid * 0.95, 0, 0, Math.PI * 2);
+    ctx.fill();
+    ctx.fillStyle = 'rgba(20,14,8,0.85)';
+    ctx.beginPath();
+    ctx.ellipse(len * 0.34, 0, len * 0.26, wid * 0.8, 0, 0, Math.PI * 2);
+    ctx.fill();
+    ctx.restore();
+  }
+
+  function drawAnts(world, t, intro) {
+    for (const a of world.ants) drawAnt(a, t, intro);
+  }
+
+  function drawScent(world) {
+    // a faint trace of the scent field, so it is obvious the ants are
+    // following something that is not the map
+    ctx.save();
+    ctx.globalAlpha = 0.10;
+    for (let i = 1; i <= 16; i++) {
+      const r = i * 0.55;
+      const d = Math.hypot(world.nest.x, world.nest.y);
+      ctx.strokeStyle = '#ffb347';
+      ctx.lineWidth = 1;
+      ctx.beginPath();
+      ctx.arc(sx(world.nest.x), sy(world.nest.y), sl(r), 0, Math.PI * 2);
+      ctx.stroke();
+    }
+    ctx.restore();
+  }
+
+  function updateCamera(world, dt, film) {
+    if (!film) return;
+    const b = world.body;
+    const tx = b.x * 0.72 + world.nest.x * 0.28;
+    const ty = b.y * 0.72 + world.nest.y * 0.28;
+    const k = 1 - Math.pow(0.001, dt);
+    cam.tx += (tx - cam.tx) * k;
+    cam.ty += (ty - cam.ty) * k;
+    cam.tzoom = 1.5;
+    cam.x += (cam.tx - cam.x) * k;
+    cam.y += (cam.ty - cam.y) * k;
+    cam.zoom += (cam.tzoom - cam.zoom) * k;
+  }
+
+  function draw(world, opts) {
+    const t = opts.time;
+    const intro = opts.introspect;
+    const film = opts.film;
+    drawFloor();
+    if (intro) drawScent(world);
+    drawWalls(world);
+    drawGaps(world);
+    drawNest(world);
+    drawLoad(world);
+    drawAnts(world, t, intro);
+    // vignette
+    if (vig) ctx.drawImage(vig, 0, 0);
+    if (film) {
+      // letterbox bars for the movie
+      const bar = Math.round(H * 0.055);
+      ctx.fillStyle = '#000';
+      ctx.fillRect(0, 0, W, bar);
+      ctx.fillRect(0, H - bar, W, bar);
+    }
+  }
+
+  return {
+    ctx,
+    resize,
+    fitRoom,
+    draw,
+    updateCamera,
+    get scale() { return scale; },
+    get camera() { return cam; },
+    worldToScreen: (x, y) => ({ x: sx(x), y: sy(y) }),
+    screenToWorld: (x, y) => ({
+      x: (x - W / 2) / (scale * cam.zoom) + cam.x,
+      y: -(y - H / 2) / (scale * cam.zoom) + cam.y,
+    }),
+  };
+}
+
+// ---- src/web/audio.js --------------------------------------------
+// Sound for the ant movie.
+//
+// Everything is synthesised: a filtered noise bed for the scramble of feet,
+// a low drone for the room, a strained tone while the load is caught, and
+// short hits when the load gets through a slit.
+
+function createAudio() {
+  let ctx = null;
+  let master = null;
+  let bed = null;
+  let bedGain = null;
+  let bedFilter = null;
+  let drone = null;
+  let droneGain = null;
+  let strain = null;
+  let strainGain = null;
+  let sink = null;
+  let started = false;
+  let muted = false;
+  let unlocked = false;
+
+  function noiseBuffer(seconds = 2) {
+    const n = Math.floor(ctx.sampleRate * seconds);
+    const buf = ctx.createBuffer(1, n, ctx.sampleRate);
+    const d = buf.getChannelData(0);
+    let last = 0;
+    for (let i = 0; i < n; i++) {
+      const white = Math.random() * 2 - 1;
+      last = (last + 0.02 * white) / 1.02;
+      d[i] = last * 3.2;
+    }
+    return buf;
+  }
+
+  function start() {
+    if (started) return;
+    const AC = window.AudioContext || window.webkitAudioContext;
+    if (!AC) return;
+    ctx = new AC();
+    master = ctx.createGain();
+    master.gain.value = muted ? 0 : 0.9;
+    master.connect(ctx.destination);
+    // A tap that a screen recorder can pick up, so the movie has sound.
+    sink = ctx.createMediaStreamDestination();
+    master.connect(sink);
+
+    // foot-f scramble bed
+    bed = ctx.createBufferSource();
+    bed.buffer = noiseBuffer(3);
+    bed.loop = true;
+    bedFilter = ctx.createBiquadFilter();
+    bedFilter.type = 'bandpass';
+    bedFilter.frequency.value = 1400;
+    bedFilter.Q.value = 0.7;
+    bedGain = ctx.createGain();
+    bedGain.gain.value = 0.0;
+    bedGain.gain.value = 0;
+    bed.connect(bedFilter).connect(bedGain).connect(master);
+    bed.start();
+
+    // room drone
+    drone = ctx.createOscillator();
+    drone.type = 'sine';
+    drone.frequency.value = 58;
+    droneGain = ctx.createGain();
+    droneGain.gain.value = 0.05;
+    drone.connect(droneGain).connect(master);
+    drone.start();
+
+    // strain tone, only audible while the load is stuck
+    strain = ctx.createOscillator();
+    strain.type = 'triangle';
+    strain.frequency.value = 190;
+    strainGain = ctx.createGain();
+    strainGain.gain.value = 0;
+    strain.connect(strainGain).connect(master);
+    strain.start();
+
+    started = true;
+  }
+
+  function unlock() {
+    if (!started) start();
+    if (!ctx) return false;
+    if (ctx.state === 'suspended') ctx.resume();
+    unlocked = ctx.state === 'running';
+    return unlocked;
+  }
+
+  function blip(freq, dur, type = 'sine', vol = 0.25, slide = 0) {
+    if (!ctx || muted) return;
+    const t = ctx.currentTime;
+    const o = ctx.createOscillator();
+    const g = ctx.createGain();
+    o.type = type;
+    o.frequency.setValueAtTime(freq, t);
+    if (slide) o.frequency.exponentialRampToValueAtTime(Math.max(30, freq + slide), t + dur);
+    g.gain.setValueAtTime(0.0001, t);
+    g.gain.exponentialRampToValueAtTime(vol, t + 0.012);
+    g.gain.exponentialRampToValueAtTime(0.0001, t + dur);
+    o.connect(g).connect(master);
+    o.start(t);
+    o.stop(t + dur + 0.05);
+  }
+
+  function thud(vol = 0.5) {
+    if (!ctx || muted) return;
+    const t = ctx.currentTime;
+    const o = ctx.createOscillator();
+    const g = ctx.createGain();
+    o.type = 'sine';
+    o.frequency.setValueAtTime(120, t);
+    o.frequency.exponentialRampToValueAtTime(38, t + 0.28);
+    g.gain.setValueAtTime(vol, t);
+    g.gain.exponentialRampToValueAtTime(0.0001, t + 0.4);
+    o.connect(g).connect(master);
+    o.start(t);
+    o.stop(t + 0.45);
+    blip(1600, 0.09, 'square', 0.05, -900);
+  }
+
+  return {
+    get unlocked() { return unlocked; },
+    // A media stream with the same sound, for recording.
+    stream() {
+      if (!started) start();
+      return sink ? sink.stream : null;
+    },
+    get muted() { return muted; },
+    start,
+    unlock,
+    toggleMute() {
+      muted = !muted;
+      if (master) master.gain.value = muted ? 0 : 0.9;
+      return muted;
+    },
+    // Called every frame with the state of the world.
+    update(world, dt) {
+      if (!ctx || !started) return;
+      const t = ctx.currentTime;
+      let moving = 0;
+      for (const a of world.ants) {
+        if (a.grip) moving += Math.min(1, a.pull / 0.055);
+        else moving += Math.min(1, a.speed / 1.2) * 0.45;
+      }
+      const loadSpeed = Math.hypot(world.body.vx, world.body.vy);
+      const strainAmt = world.through < 2 && loadSpeed < 0.12 && moving > 2 ? 1 : 0;
+      bedGain.gain.setTargetAtTime(Math.min(0.34, 0.020 * moving), t, 0.25);
+      bedFilter.frequency.setTargetAtTime(900 + loadSpeed * 900, t, 0.3);
+      strainGain.gain.setTargetAtTime(strainAmt ? 0.075 : 0, t, 0.4);
+      strain.frequency.setTargetAtTime(170 + (1 - strainAmt) * 60, t, 0.5);
+      droneGain.gain.setTargetAtTime(world.done ? 0.14 : 0.075, t, 0.6);
+    },
+    wallPassed() { thud(0.55); },
+    arrived() {
+      thud(0.45);
+      blip(520, 0.5, 'triangle', 0.18, 260);
+      setTimeout(() => blip(780, 0.6, 'triangle', 0.14, 200), 120);
+    },
+    click() { blip(900, 0.05, 'square', 0.06); },
+  };
+}
+
+// ---- src/web/app.js ----------------------------------------------
+// The browser app: runs the simulation, draws it, and wires up the controls.
+//
+// URL parameters
+//   ?seed=<n>     start from that seed
+//   ?speed=max    run as fast as the machine allows (also 0.25 0.5 1 2 4 8)
+//   ?film=1       movie mode: 1920x1080, no panel, captions, sound
+//   ?ants=<n>    colony size
+//
+// The page always exposes window.__ants = { seed, time, through, done }.
+
+
+
+
+
+
+const params = new URLSearchParams(location.search);
+const FILM = params.get('film') === '1';
+const SPEEDS = [0.25, 0.5, 1, 2, 4, 8, 16, 32, 'max'];
+
+const canvas = document.getElementById('stage');
+const ui = document.getElementById('ui');
+const filmBox = document.getElementById('film');
+const filmCap = document.getElementById('film-cap');
+const filmSub = document.getElementById('film-sub');
+const soundHint = document.getElementById('sound');
+
+const renderer = createRenderer(canvas, CFG, { fixed: FILM ? { w: 1920, h: 1080 } : null });
+const audio = createAudio();
+
+let seed = params.has('seed') ? parseInt(params.get('seed'), 10) : (Math.floor(Math.random() * 100000) + 1);
+if (!Number.isFinite(seed)) seed = 1;
+let antCount = params.has('ants') ? Math.max(1, parseInt(params.get('ants'), 10)) : CFG.defaults.ants;
+let speed = SPEEDS.includes(params.get('speed')) ? params.get('speed') : 1;
+if (params.get('speed') === 'max') speed = 'max';
+let paused = false;
+let introspect = false;
+let world = null;
+let finishedAt = null;
+
+function newWorld(s) {
+  seed = s;
+  world = new World({ seed, ants: antCount });
+  finishedAt = null;
+  window.__ants = { seed, time: 0, through: 0, done: false };
+  if (!FILM) renderer.fitRoom();
+}
+
+newWorld(seed);
+
+// ------------------------------------------------------------------ recorder
+//
+// The page can record itself: the canvas is captured as a video stream and
+// the sound engine is tapped into the same file, so the movie that comes out
+// has both picture and sound.
+
+let recorder = null;
+let recChunks = [];
+
+function startRecording(seconds = 60) {
+  if (recorder) return false;
+  if (!canvas.captureStream) return false;
+  const stream = canvas.captureStream(30);
+  const astream = audio.stream();
+  if (astream) for (const track of astream.getAudioTracks()) stream.addTrack(track);
+  let mime = 'video/webm;codecs=vp9,opus';
+  if (!window.MediaRecorder || !MediaRecorder.isTypeSupported(mime)) mime = 'video/webm';
+  if (!window.MediaRecorder) return false;
+  recChunks = [];
+  recorder = new MediaRecorder(stream, { mimeType: mime });
+  recorder.ondataavailable = (e) => { if (e.data && e.data.size) recChunks.push(e.data); };
+  recorder.onstop = () => {
+    const blob = new Blob(recChunks, { type: 'video/webm' });
+    window.__movie = blob;
+    window.__movieUrl = URL.createObjectURL(blob);
+    window.__movieSize = blob.size;
+    recorder = null;
+  };
+  recorder.start(1000);
+  setTimeout(() => { if (recorder) recorder.stop(); }, seconds * 1000);
+  return true;
+}
+
+// ------------------------------------------------------------------ layout
+
+function relayout() {
+  if (FILM) {
+    canvas.style.width = '100%';
+    canvas.style.height = '100%';
+    canvas.style.objectFit = 'contain';
+    canvas.style.background = '#000';
+    renderer.resize();
+  } else {
+    renderer.resize();
+  }
+}
+window.addEventListener('resize', relayout);
+relayout();
+
+if (FILM) {
+  ui.classList.add('hidden');
+  filmBox.classList.add('on');
+  const rec = parseInt(params.get('record') || '0', 10);
+  if (rec > 0) {
+    // give the browser a moment, then record the movie with sound
+    setTimeout(() => startRecording(rec), 400);
+  }
+}
+
+// ------------------------------------------------------------------ the loop
+
+const dt = CFG.dt;
+let acc = 0;
+let last = performance.now();
+let wallSeen = 0;
+let caption = '';
+
+function captionFor(w) {
+  const b = w.body;
+  const sp = Math.hypot(b.vx, b.vy);
+  const A = CFG.wallA;
+  const B = CFG.wallB;
+  if (w.done) return ['The load is home.', 'The colony has carried the T through both walls.'];
+  if (b.x > B.x + 0.4) return ['Through the second slit.', 'The last wall is behind them.'];
+  if (b.x > A.x + 0.4) {
+    if (sp < 0.12) return ['Caught in the second wall.', 'The bar is too long: it must turn before it fits.'];
+    return ['The second slit.', 'Same trick as before - align the bar and push it through.'];
+  }
+  if (b.x > A.x - 1.6) {
+    if (sp < 0.12) return ['Caught at the first wall.', 'The bar will not go through the slit sideways.'];
+    return ['Backing off to try another angle.', 'The ants haul the load away from the wall.'];
+  }
+  return ['The colony hauls the load across the floor.', 'Every ant only knows the smell of the nest.'];
+}
+
+function step() {
+  world.step(dt);
+  if (world.through > wallSeen) {
+    wallSeen = world.through;
+    audio.wallPassed();
+  }
+  if (world.done && finishedAt === null) {
+    finishedAt = world.time;
+    audio.arrived();
+  }
+}
+
+let pending = false;
+let lastFrame = performance.now();
+let useTimer = false;
+
+function schedule() {
+  if (pending) return;
+  pending = true;
+  if (useTimer) {
+    setTimeout(() => { pending = false; frame(performance.now()); }, 16);
+  } else {
+    requestAnimationFrame((t) => { pending = false; frame(t); });
+  }
+}
+
+function frame(now) {
+  const real = Math.min(0.05, (now - last) / 1000);
+  last = now;
+  lastFrame = now;
+
+  if (!paused) {
+    if (speed === 'max') {
+      const t0 = performance.now();
+      let guard = 0;
+      while (performance.now() - t0 < 22 && guard < 400000) {
+        step();
+        guard++;
+      }
+    } else {
+      acc += real * speed;
+      let n = 0;
+      while (acc >= dt && n < 4000) {
+        step();
+        acc -= dt;
+        n++;
+      }
+      if (acc > dt * 4000) acc = 0;
+    }
+  }
+
+  renderer.updateCamera(world, real, FILM);
+  renderer.draw(world, { time: world.time, introspect, film: FILM });
+  audio.update(world, real);
+
+  const a = window.__ants;
+  a.seed = seed;
+  a.time = world.time;
+  a.through = world.through;
+  a.done = world.done;
+
+  if (!FILM) updatePanel();
+  else updateFilm(real);
+
+  schedule();
+}
+
+// Some environments (headless browsers, background tabs) never deliver
+// animation frames. If that happens the page must still run, so watch for a
+// stalled frame loop and fall back to plain timers.
+setInterval(() => {
+  if (performance.now() - lastFrame > 250) {
+    useTimer = true;
+    pending = false;
+    schedule();
+  }
+}, 200);
+
+function updatePanel() {
+  const b = world.body;
+  set('s-seed', String(seed));
+  set('s-time', world.time.toFixed(1) + ' s');
+  set('s-through', world.through + ' / 2');
+  set('s-ants', String(world.ants.length));
+  set('s-load', b.x.toFixed(1) + ', ' + b.y.toFixed(1));
+  let st = 'hauling';
+  const sp = Math.hypot(b.vx, b.vy);
+  if (world.done) st = 'home';
+  else if (sp < 0.08) st = 'stuck';
+  set('s-status', st);
+}
+
+function updateFilm(dtReal) {
+  const c = captionFor(world);
+  if (c[0] !== caption) {
+    caption = c[0];
+    filmCap.textContent = c[0];
+    filmSub.textContent = c[1];
+  }
+  filmSub.dataset.seed = seed;
+}
+
+function set(id, v) {
+  const el = document.getElementById(id);
+  if (el && el.textContent !== v) el.textContent = v;
+}
+
+// ------------------------------------------------------------------ controls
+
+const bNew = document.getElementById('b-new');
+const bPause = document.getElementById('b-pause');
+const bSpeed = document.getElementById('b-speed');
+const bAdd = document.getElementById('b-add');
+const bDel = document.getElementById('b-del');
+const bIntro = document.getElementById('b-intro');
+const bSound = document.getElementById('b-sound');
+const bMovie = document.getElementById('b-movie');
+
+function labelSpeed() {
+  bSpeed.textContent = 'speed ' + (speed === 'max' ? 'max' : speed + 'x');
+  bSpeed.classList.toggle('on', speed === 'max');
+  bPause.classList.toggle('on', paused);
+  bPause.textContent = paused ? 'resume' : 'pause';
+  bIntro.classList.toggle('on', introspect);
+  bSound.classList.toggle('on', !audio.muted);
+}
+
+bNew.onclick = () => {
+  let s = seed;
+  while (s === seed) s = Math.floor(Math.random() * 100000) + 1;
+  newWorld(s);
+  labelSpeed();
+};
+bPause.onclick = () => { paused = !paused; labelSpeed(); };
+bSpeed.onclick = () => {
+  const i = SPEEDS.indexOf(speed);
+  speed = SPEEDS[(i + 1) % SPEEDS.length];
+  labelSpeed();
+};
+bAdd.onclick = () => {
+  const a = Math.random() * Math.PI * 2;
+  world.spawnAnt(world.body.x + Math.cos(a) * 1.2, world.body.y + Math.sin(a) * 1.2);
+};
+bDel.onclick = () => {
+  world.removeAntNear(world.body.x, world.body.y, 6);
+};
+bIntro.onclick = () => { introspect = !introspect; labelSpeed(); };
+bMovie.onclick = () => {
+  audio.unlock();
+  if (recorder) { recorder.stop(); return; }
+  startRecording(60);
+  bMovie.classList.add('on');
+  bMovie.textContent = 'recording';
+};
+bSound.onclick = () => {
+  audio.unlock();
+  audio.toggleMute();
+  labelSpeed();
+};
+labelSpeed();
+
+// pointer: add an ant on left click, take one away on right click
+canvas.addEventListener('contextmenu', (e) => e.preventDefault());
+canvas.addEventListener('pointerdown', (e) => {
+  audio.unlock();
+  if (soundHint.classList.contains('on')) soundHint.classList.remove('on');
+  const r = canvas.getBoundingClientRect();
+  const p = renderer.screenToWorld(
+    (e.clientX - r.left) * (canvas.width / r.width),
+    (e.clientY - r.top) * (canvas.height / r.height),
+  );
+  if (e.button === 2 || e.shiftKey) {
+    world.removeAntNear(p.x, p.y, 0.5);
+  } else {
+    world.spawnAnt(p.x, p.y);
+  }
+});
+
+window.addEventListener('keydown', (e) => {
+  if (e.code === 'Space') { paused = !paused; labelSpeed(); e.preventDefault(); }
+  if (e.key === 'n') bNew.onclick();
+  if (e.key === 'i') bIntro.onclick();
+  if (e.key === 's') bSound.onclick();
+});
+
+// Browsers block audio until the user interacts with the page. Try to get
+// around that politely, and if it fails, say so.
+function tryUnlock() {
+  if (audio.unlock()) soundHint.classList.remove('on');
+}
+window.addEventListener('pointerdown', tryUnlock, { capture: true });
+window.addEventListener('keydown', tryUnlock, { capture: true });
+if (FILM) {
+  setTimeout(() => {
+    if (!audio.unlock()) soundHint.classList.add('on');
+  }, 60);
+  // keep trying for a while: the film is meant to make noise on its own
+  let tries = 0;
+  const iv = setInterval(() => {
+    tries++;
+    if (audio.unlock() || tries > 40) {
+      soundHint.classList.remove('on');
+      clearInterval(iv);
+    }
+  }, 250);
+}
+
+schedule();
+
+})();
+</script>
+</body>
+</html>

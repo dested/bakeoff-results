@@ -1,0 +1,39 @@
+{
+  "expo": {
+    "name": "Harbor & Pine",
+    "slug": "harbor-and-pine",
+    "scheme": "harborpine",
+    "version": "1.0.0",
+    "userInterfaceStyle": "light",
+    "backgroundColor": "#FBF9F3",
+    "web": {
+      "bundler": "metro",
+      "output": "single",
+      "favicon": "./assets/icon.png"
+    },
+    "ios": {
+      "supportsTablet": true,
+      "infoPlist": {
+        "NSLocalNetworkUsageDescription": "Connect to Harbor & Pine on your local network."
+      }
+    },
+    "plugins": [
+      "expo-router",
+      [
+        "expo-image-picker",
+        {
+          "photosPermission": "Choose photos to share with your adjuster.",
+          "cameraPermission": "Take a photo to include in your claim.",
+          "microphonePermission": false
+        }
+      ],
+      [
+        "expo-location",
+        {
+          "locationWhenInUsePermission": "Fill in where the incident happened if you are still there."
+        }
+      ]
+    ],
+    "icon": "./assets/icon.png"
+  }
+}

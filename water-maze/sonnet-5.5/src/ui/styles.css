@@ -1,0 +1,168 @@
+:root {
+  color-scheme: dark;
+  font-family: system-ui, 'Segoe UI', Roboto, sans-serif;
+}
+
+html,
+body,
+#root,
+.app {
+  margin: 0;
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+  background: #05070c;
+}
+
+canvas {
+  display: block;
+  width: 100%;
+  height: 100%;
+  touch-action: none;
+  cursor: crosshair;
+}
+
+.film canvas {
+  cursor: none;
+}
+
+.hud {
+  position: fixed;
+  left: 18px;
+  bottom: 12px;
+  display: flex;
+  align-items: baseline;
+  gap: 18px;
+  padding: 8px 16px;
+  border-radius: 999px;
+  background: rgba(5, 9, 18, 0.62);
+  border: 1px solid rgba(140, 180, 230, 0.14);
+  color: #9fb4d0;
+  font-size: 13px;
+  font-variant-numeric: tabular-nums;
+  pointer-events: none;
+  white-space: nowrap;
+}
+
+.brand {
+  font-weight: 800;
+  letter-spacing: 0.34em;
+  color: #e6f4ff;
+}
+
+.count b {
+  color: #62d4ff;
+  font-size: 17px;
+}
+
+.solved {
+  color: #ffc24a;
+  font-weight: 600;
+}
+
+.perf {
+  opacity: 0.65;
+}
+
+.toggle {
+  position: fixed;
+  top: 12px;
+  right: 14px;
+  width: 34px;
+  height: 34px;
+  z-index: 2;
+}
+
+.panel {
+  position: fixed;
+  top: 54px;
+  right: 14px;
+  width: 232px;
+  padding: 12px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  border-radius: 14px;
+  background: rgba(7, 11, 21, 0.84);
+  border: 1px solid rgba(140, 180, 230, 0.16);
+  backdrop-filter: blur(8px);
+  color: #c3d4ea;
+  font-size: 13px;
+}
+
+.row {
+  display: grid;
+  gap: 8px;
+}
+
+.row.two {
+  grid-template-columns: 1fr 1fr;
+}
+
+button,
+select {
+  font: inherit;
+  color: #dcecff;
+  background: #131c2e;
+  border: 1px solid #27364f;
+  border-radius: 8px;
+  padding: 7px 8px;
+  cursor: pointer;
+}
+
+button:hover,
+select:hover {
+  border-color: #4a78ad;
+}
+
+button.on {
+  background: #0d4466;
+  border-color: #2a9fd6;
+}
+
+label {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  color: #8ea4c2;
+}
+
+label.check {
+  flex-direction: row;
+  align-items: center;
+  gap: 8px;
+  color: #c3d4ea;
+}
+
+em {
+  color: #ffc24a;
+  font-size: 11px;
+  font-style: normal;
+}
+
+kbd {
+  font: 10px ui-monospace, monospace;
+  border: 1px solid #3a4b68;
+  border-radius: 4px;
+  padding: 0 4px;
+  color: #8ea4c2;
+}
+
+.help {
+  margin: 4px 0 0;
+  line-height: 1.5;
+  color: #7f93b1;
+  font-size: 12px;
+}
+
+.loading,
+.error {
+  position: fixed;
+  inset: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  color: #9fc4e8;
+  pointer-events: none;
+}

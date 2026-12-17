@@ -1,0 +1,91 @@
+#!/usr/bin/env node
+// TRENCH build — validates sources and stages a runnable dist/.
+// No network dependencies at runtime; this script only uses the local tree.
+import fs from 'node:fs';
+import path from 'node:path';
+import { execFileSync } from 'node:child_process';
+import { fileURLToPath } from 'node:url';
+
+const root = path.dirname(fileURLToPath(import.meta.url));
+const dist = path.join(root, 'dist');
+
+function fail(msg) {
+  console.error('BUILD FAILED:', msg);
+  process.exit(1);
+}
+
+console.log('TRENCH build');
+
+// 1. required files
+const required = [
+  'index.html',
+  'src/sim.js',
+  'src/render.js',
+  'src/game.js',
+  'src/audio.js',
+  'src/main.js',
+  'win.json',
+  'lazy.json',
+  'README.md',
+];
+for (const f of required) {
+  if (!fs.existsSync(path.join(root, f))) fail(`missing ${f}`);
+}
+console.log('  files present');
+
+// 2. syntax-check every JS source
+const jsFiles = [];
+function walk(dir) {
+  for (const name of fs.readdirSync(dir)) {
+    const p = path.join(dir, name);
+    const st = fs.statSync(p);
+    if (st.isDirectory()) {
+      if (name === 'dist' || name === 'node_modules' || name === '.git') continue;
+      walk(p);
+    } else if (name.endsWith('.js') || name.endsWith('.mjs')) {
+      jsFiles.push(p);
+    }
+  }
+}
+walk(root);
+for (const f of jsFiles) {
+  try {
+    execFileSync(process.execPath, ['--check', f], { stdio: 'pipe' });
+  } catch (e) {
+    fail(`syntax error in ${path.relative(root, f)}\n${e.stderr || e.message}`);
+  }
+}
+console.log(`  ${jsFiles.length} scripts syntax-ok`);
+
+// 3. validate the scripts actually win/lose as claimed
+const { play } = await import(path.join(root, 'src', 'sim.js'));
+const win = JSON.parse(fs.readFileSync(path.join(root, 'win.json'), 'utf8'));
+const lazy = JSON.parse(fs.readFileSync(path.join(root, 'lazy.json'), 'utf8'));
+const winRes = play(win.seed ?? 1, win.orders || []);
+const lazyRes = play(lazy.seed ?? 1, lazy.orders || []);
+console.log(`  win.json  -> won=${winRes.won} wave=${winRes.wave} lives=${winRes.lives}`);
+console.log(`  lazy.json -> won=${lazyRes.won} wave=${lazyRes.wave} lives=${lazyRes.lives}`);
+if (!winRes.won) fail('win.json does not win');
+if (lazyRes.won) fail('lazy.json is not supposed to win');
+
+// 4. determinism check
+const again = play(win.seed ?? 1, win.orders || []);
+if (JSON.stringify(again) !== JSON.stringify(winRes)) fail('simulation is not deterministic');
+console.log('  deterministic replay ok');
+
+// 5. stage dist/ (same content; run serves either)
+fs.rmSync(dist, { recursive: true, force: true });
+fs.mkdirSync(path.join(dist, 'src'), { recursive: true });
+const copy = ['index.html', 'win.json', 'lazy.json'];
+if (fs.existsSync(path.join(root, 'favicon.ico'))) copy.push('favicon.ico');
+for (const f of copy) fs.copyFileSync(path.join(root, f), path.join(dist, f));
+for (const f of fs.readdirSync(path.join(root, 'src'))) {
+  if (f.endsWith('.js')) fs.copyFileSync(path.join(root, 'src', f), path.join(dist, 'src', f));
+}
+fs.writeFileSync(
+  path.join(dist, 'build-info.json'),
+  JSON.stringify({ builtAt: new Date().toISOString(), files: ['index.html', 'src/*', 'win.json', 'lazy.json'] }, null, 2)
+);
+console.log('  staged dist/');
+
+console.log('BUILD OK');

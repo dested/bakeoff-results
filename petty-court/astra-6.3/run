@@ -1,0 +1,5 @@
+#!/bin/sh
+set -eu
+cd "$(dirname "$0")"
+test "${1:-}" = --port || { echo 'Usage: ./run --port <n>'; exit 1; }
+exec python3 -m http.server "$2" --bind 127.0.0.1 --directory dist

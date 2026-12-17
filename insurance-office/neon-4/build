@@ -1,0 +1,17 @@
+#!/usr/bin/env bash
+set -euo pipefail
+
+cd "$(dirname "$0")"
+
+echo "[build] Installing packages with bun..."
+bun install
+
+echo "[build] Building frontend bundle (offline assets + self-hosted fonts)..."
+bun run build:client
+
+echo "[build] Importing seed data into clean SQLite template..."
+mkdir -p data
+bun run server/import-seed.ts --output data/seed_template.db
+cp -f data/seed_template.db data/harbor_pine.db
+
+echo "[build] Done."

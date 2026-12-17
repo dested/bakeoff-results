@@ -1,0 +1,22 @@
+{
+  "name": "ants-two-slits",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "build": "tsc --noEmit && vite build",
+    "seeds": "node tools/seeds.ts",
+    "test": "node tools/check.ts"
+  },
+  "dependencies": {
+    "@fontsource-variable/hanken-grotesk": "^5.3.1",
+    "three": "^0.186.0"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.12",
+    "@types/three": "^0.186.0",
+    "playwright": "^1.66.0",
+    "typescript": "5.9",
+    "vite": "^8.4.4"
+  }
+}

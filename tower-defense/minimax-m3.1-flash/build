@@ -1,0 +1,24 @@
+#!/bin/sh
+# HADAL BREACH - build. There are no external dependencies: the game is plain
+# ES modules, so "building" means validating the sources and running the
+# headless self-test (the script player must win seed 1 with win.json).
+set -e
+cd "$(dirname "$0")"
+
+echo "== hadal breach build =="
+if ! command -v node >/dev/null 2>&1; then
+  echo "node is required" >&2
+  exit 1
+fi
+echo "node $(node --version)"
+
+echo "-- checking sources --"
+for f in src/*.js tools/*.mjs; do
+  node --check "$f"
+  echo "  ok  $f"
+done
+
+echo "-- self test --"
+node tools/selftest.mjs
+
+echo "build ok"

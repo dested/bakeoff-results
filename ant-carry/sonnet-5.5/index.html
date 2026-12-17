@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ants and the T</title>
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<canvas id="view"></canvas>
+
+<div id="hud">
+  <div id="score" class="card">
+    <div class="clockbox"><div id="clock">0:00</div><div class="label" id="clockLabel">ant time</div></div>
+    <div class="slits"><div class="pips"><i id="pip1"></i><i id="pip2"></i></div><div class="label">slits cleared</div></div>
+    <div class="seedbox"><div id="seed">1</div><div class="label">seed</div></div>
+    <div class="ratebox"><div id="rate">1×</div><div class="label">speed</div></div>
+  </div>
+
+  <div id="speeds" class="card controls">
+    <button data-speed="0" title="Pause (space)">❚❚</button>
+    <button data-speed="1" title="Real speed (1)">1×</button>
+    <button data-speed="3" title="(2)">3×</button>
+    <button data-speed="8" title="(3)">8×</button>
+    <button data-speed="24" title="(4)">24×</button>
+    <button data-speed="max" title="As fast as this machine can (5)">max</button>
+  </div>
+
+  <div id="tools" class="card controls">
+    <div class="group">
+      <button data-tool="add" class="on" title="Click or drag on the floor">Drop ants</button>
+      <button data-tool="remove" title="Or right-drag with any tool">Remove ants</button>
+      <button data-tool="inspect" title="Click an ant to see what it knows">Inspect an ant</button>
+    </div>
+    <label class="colony">colony <input id="colony" type="range" min="0" max="300" step="1" value="100"><b id="count">100</b></label>
+    <div class="group">
+      <button id="again" title="Same seed from the start (R)">Replay</button>
+      <button id="next" title="A new seed (N)">New seed</button>
+    </div>
+    <div class="group">
+      <button id="inside" title="(I)">Look inside</button>
+      <button id="follow" title="(F)">Follow</button>
+      <button id="sound" class="on" title="(M)">Sound</button>
+    </div>
+  </div>
+
+  <div id="panel" class="card" hidden>
+    <div class="counts">
+      <div><i class="dot pull"></i><b id="nPull">0</b> pulling</div>
+      <div><i class="dot lift"></i><b id="nLift">0</b> lifting</div>
+      <div><i class="dot search"></i><b id="nSearch">0</b> searching</div>
+    </div>
+    <div class="meter"><span>pulling together</span><div><i id="agree"></i></div></div>
+    <div class="legend">
+      <div><i class="key arrow pull"></i>wants to go there, and pulls</div>
+      <div><i class="key arrow lift"></i>wants to go there, can only lift</div>
+      <div><i class="key ring gold"></i>new arrival, trusting its nose</div>
+      <div><i class="key ring pink"></i>losing patience</div>
+      <div><i class="key arrow white"></i>all pulls added up</div>
+      <div><i class="key ring white"></i>friction it must beat</div>
+    </div>
+  </div>
+
+  <div id="inspector" class="card" hidden></div>
+  <div id="toast" class="card" hidden></div>
+  <div id="soundhint" hidden>click anywhere for sound</div>
+</div>
+
+<script type="module" src="src/view/main.js"></script>
+</body>
+</html>

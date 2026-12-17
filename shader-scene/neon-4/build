@@ -1,0 +1,17 @@
+#!/usr/bin/env bash
+set -euo pipefail
+cd "$(dirname "$0")"
+
+for f in index.html app.js audio.js scene.glsl server.mjs run; do
+  if [[ ! -f "$f" ]]; then
+    echo "Missing required file: $f" >&2
+    exit 1
+  fi
+done
+
+node --check server.mjs
+node --check app.js
+node --check audio.js
+chmod +x run
+
+echo "Build complete (zero-dependency WebGL2 single-shader app verified)."

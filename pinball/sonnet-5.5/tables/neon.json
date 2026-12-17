@@ -1,0 +1,248 @@
+{
+  "id": "neon",
+  "name": "NEON OVERDRIVE",
+  "tagline": "Outrun the sunrise",
+  "description": "A third flipper, a skyway over downtown, four traffic bumpers, a firewall you have to smash and a subway that swallows balls for the blackout multiball.",
+  "theme": {
+    "motif": "neon",
+    "bg": "#0b0220",
+    "bg2": "#2b0850",
+    "primary": "#ff2bd6",
+    "secondary": "#22f3ff",
+    "accent": "#ffe156",
+    "text": "#ffe9fb",
+    "music": "neon",
+    "seed": 84
+  },
+  "size": { "width": 520, "height": 1100 },
+  "outline": [
+    [0, 1100], [0, 260], [9, 193], [35, 130], [76, 76], [130, 35], [193, 9], [260, 0],
+    [327, 9], [390, 35], [444, 76], [485, 130], [511, 193], [520, 260], [520, 1100]
+  ],
+  "drainY": 1062,
+  "plunger": { "at": [499.5, 1030] },
+  "flippers": [
+    { "id": "left", "side": "left", "pivot": [152, 955], "length": 74, "color": "#ff2bd6" },
+    { "id": "right", "side": "right", "pivot": [326, 955], "length": 74, "color": "#ff2bd6" },
+    { "id": "upper", "side": "right", "button": "right", "pivot": [446, 590], "length": 64, "rest": 126, "up": 182, "color": "#22f3ff" }
+  ],
+  "elements": [
+    { "type": "wall", "points": [[478, 1100], [478, 318]], "thickness": 3 },
+    { "type": "wall", "points": [[478, 1047], [520, 1047]], "thickness": 3, "style": "hidden" },
+    { "type": "gate", "id": "shooterGate", "a": [478, 318], "b": [520, 270], "allow": [-0.75, -0.66] },
+    { "type": "gate", "id": "topGate", "a": [232, 4], "b": [232, 40], "allow": [1, 0] },
+
+    { "type": "wall", "points": [[50, 525], [50, 262], [58, 205], [80, 155], [106, 120], [134, 97]], "thickness": 3, "color": "#22f3ff" },
+    { "type": "wall", "points": [[428, 500], [428, 312], [420, 236], [396, 170], [364, 128], [350, 112]], "thickness": 3, "color": "#22f3ff" },
+    { "type": "post", "at": [50, 528], "r": 6 },
+    { "type": "post", "at": [428, 503], "r": 6 },
+    { "type": "post", "at": [134, 97], "r": 5 },
+
+    { "type": "wall", "points": [[156, 130], [156, 184]], "thickness": 4, "style": "plastic", "color": "#ff2bd6" },
+    { "type": "wall", "points": [[200, 126], [200, 184]], "thickness": 4, "style": "plastic", "color": "#ff2bd6" },
+    { "type": "wall", "points": [[244, 126], [244, 184]], "thickness": 4, "style": "plastic", "color": "#ff2bd6" },
+    { "type": "wall", "points": [[288, 126], [288, 184]], "thickness": 4, "style": "plastic", "color": "#ff2bd6" },
+    { "type": "wall", "points": [[332, 130], [332, 184]], "thickness": 4, "style": "plastic", "color": "#ff2bd6" },
+    { "type": "wall", "points": [[332, 130], [350, 112]], "thickness": 4, "style": "plastic", "color": "#ff2bd6" },
+    { "type": "rollover", "id": "laneN", "at": [178, 156], "group": "neon", "color": "#ff2bd6" },
+    { "type": "rollover", "id": "laneE", "at": [222, 156], "group": "neon", "color": "#ffe156" },
+    { "type": "rollover", "id": "laneO", "at": [266, 156], "group": "neon", "color": "#22f3ff" },
+    { "type": "rollover", "id": "laneN2", "at": [310, 156], "group": "neon", "color": "#8dff6a" },
+
+    { "type": "bumper", "id": "popN", "at": [300, 250], "r": 26, "color": "#ff2bd6" },
+    { "type": "bumper", "id": "popW", "at": [236, 306], "r": 26, "color": "#22f3ff" },
+    { "type": "bumper", "id": "popE", "at": [364, 306], "r": 26, "color": "#ffe156" },
+    { "type": "bumper", "id": "popS", "at": [300, 362], "r": 26, "color": "#8dff6a" },
+
+    { "type": "post", "at": [108, 290], "r": 8, "color": "#ffe156" },
+
+    { "type": "drop", "id": "wall1", "bank": "firewall", "at": [228, 468], "angle": -16, "width": 27, "color": "#ff7a1a" },
+    { "type": "drop", "id": "wall2", "bank": "firewall", "at": [257.8, 459.5], "angle": -16, "width": 27, "color": "#ff7a1a" },
+    { "type": "drop", "id": "wall3", "bank": "firewall", "at": [287.6, 450.9], "angle": -16, "width": 27, "color": "#ff7a1a" },
+
+    { "type": "target", "id": "vip1", "bank": "vip", "at": [57, 440], "angle": 90, "width": 26, "color": "#ffe156" },
+    { "type": "target", "id": "vip2", "bank": "vip", "at": [57, 471], "angle": 90, "width": 26, "color": "#ffe156" },
+    { "type": "target", "id": "vip3", "bank": "vip", "at": [57, 502], "angle": 90, "width": 26, "color": "#ffe156" },
+
+    { "type": "saucer", "id": "subway", "at": [80, 562], "r": 18, "eject": { "angle": 24, "speed": 800 }, "hold": 1.2, "color": "#22f3ff" },
+
+    { "type": "spinner", "id": "turbo", "at": [244, 552], "angle": 0, "width": 44, "score": 700, "color": "#ffe156" },
+    { "type": "sensor", "id": "loopL", "a": [2, 470], "b": [48, 470] },
+    { "type": "sensor", "id": "loopR", "a": [430, 420], "b": [476, 420] },
+
+    { "type": "wall", "points": [[478, 552], [452, 582]], "thickness": 3, "color": "#22f3ff" },
+
+    { "type": "sling", "id": "slingL", "points": [[93, 790], [137, 884], [93, 858]], "color": "#22f3ff" },
+    { "type": "sling", "id": "slingR", "points": [[385, 790], [341, 884], [385, 858]], "color": "#22f3ff" },
+
+    { "type": "wall", "points": [[44, 778], [44, 868], [55, 889], [141, 937]], "thickness": 3, "color": "#ff2bd6" },
+    { "type": "wall", "points": [[434, 778], [434, 868], [423, 889], [337, 937]], "thickness": 3, "color": "#ff2bd6" },
+    { "type": "post", "at": [44, 776], "r": 6 },
+    { "type": "post", "at": [434, 776], "r": 6 },
+    { "type": "kickback", "id": "nitro", "at": [22, 962], "r": 20, "angle": -90, "speed": 1900 },
+
+    { "type": "wall", "points": [[0, 588], [36, 656], [36, 682], [0, 736]], "thickness": 4, "style": "rubber" },
+    { "type": "wall", "points": [[478, 660], [444, 712], [444, 728], [478, 772]], "thickness": 4, "style": "rubber" }
+  ],
+  "ramps": [
+    {
+      "id": "skyway",
+      "name": "Skyway",
+      "width": 50,
+      "color": "#ff2bd6",
+      "wireFrom": 0.45,
+      "score": 20000,
+      "path": [
+        [196, 582, 0], [182, 515, 14], [148, 448, 30], [120, 375, 46], [120, 285, 60], [141, 248, 66], [162, 227, 69],
+        [186, 215, 66], [250, 205, 61], [340, 215, 55], [405, 265, 49], [430, 360, 43], [452, 450, 37], [460, 560, 30],
+        [456, 660, 23], [440, 735, 17], [414, 808, 9], [409, 856, 2]
+      ]
+    },
+    {
+      "id": "express",
+      "name": "Express",
+      "width": 50,
+      "color": "#22f3ff",
+      "wireFrom": 0.5,
+      "score": 18000,
+      "path": [
+        [292, 612, 0], [301, 561, 20], [325, 498, 34], [352, 440, 40], [380, 412, 42], [420, 400, 42],
+        [450, 425, 38], [458, 470, 30], [458, 515, 20], [456, 550, 10]
+      ]
+    }
+  ],
+  "lamps": [
+    { "id": "arrowSkyway", "at": [214, 640], "shape": "arrow", "size": 24, "angle": -102, "color": "#ff2bd6", "label": "SKYWAY" },
+    { "id": "arrowExpress", "at": [282, 662], "shape": "arrow", "size": 24, "angle": -80, "color": "#22f3ff", "label": "EXPRESS" },
+    { "id": "arrowLoop", "at": [62, 658], "shape": "arrow", "size": 18, "angle": -104, "color": "#ffe156", "label": "LOOP" },
+    { "id": "arrowSubway", "at": [118, 594], "shape": "arrow", "size": 21, "angle": -135, "color": "#22f3ff", "label": "SUBWAY" },
+    { "id": "lockLamp", "at": [66, 612], "shape": "rect", "size": 14, "color": "#22f3ff", "label": "LOCK" },
+    { "id": "arrowFirewall", "at": [260, 512], "shape": "triangle", "size": 17, "angle": -90, "color": "#ff7a1a", "label": "FIREWALL" },
+    { "id": "arrowVip", "at": [96, 472], "shape": "arrow", "size": 17, "angle": 180, "color": "#ffe156", "label": "VIP" },
+
+    { "id": "dNeon", "at": [197, 725], "shape": "circle", "size": 17, "color": "#ff2bd6", "label": "NEON" },
+    { "id": "dFirewall", "at": [281, 725], "shape": "circle", "size": 17, "color": "#ff7a1a", "label": "FIREWALL" },
+    { "id": "dVip", "at": [177, 772], "shape": "circle", "size": 17, "color": "#ffe156", "label": "VIP" },
+    { "id": "dSkyway", "at": [301, 772], "shape": "circle", "size": 17, "color": "#8dff6a", "label": "SKYWAY" },
+    { "id": "dExpress", "at": [239, 798], "shape": "circle", "size": 17, "color": "#22f3ff", "label": "EXPRESS" },
+    { "id": "sunrise", "at": [239, 750], "shape": "star", "size": 26, "color": "#ffffff", "label": "" },
+    { "id": "rushLamp", "at": [300, 306], "shape": "circle", "size": 12, "color": "#ff7a1a", "label": "" },
+    { "id": "overdriveLamp", "at": [239, 842], "shape": "rect", "size": 13, "color": "#ff3355", "label": "" },
+
+    { "id": "x2", "at": [197, 855], "shape": "diamond", "size": 11, "color": "#ffe156", "label": "2X" },
+    { "id": "x3", "at": [218, 865], "shape": "diamond", "size": 11, "color": "#ffe156", "label": "3X" },
+    { "id": "x4", "at": [239, 869], "shape": "diamond", "size": 11, "color": "#ffe156", "label": "4X" },
+    { "id": "x5", "at": [260, 865], "shape": "diamond", "size": 11, "color": "#ffe156", "label": "5X" },
+    { "id": "x6", "at": [281, 855], "shape": "diamond", "size": 11, "color": "#ffe156", "label": "6X" },
+    { "id": "kickLamp", "at": [22, 1010], "shape": "triangle", "size": 13, "angle": -90, "color": "#8dff6a" },
+    { "id": "shootAgain", "at": [239, 1030], "shape": "circle", "size": 13, "color": "#ff2bd6", "label": "SAVE" }
+  ],
+  "art": [
+    { "type": "line", "points": [[0, 905], [478, 905]], "stroke": "#ff2bd6", "width": 1.2, "alpha": 0.35, "glow": 6 },
+    { "type": "line", "points": [[239, 905], [-60, 1062]], "stroke": "#8a2bff", "width": 1, "alpha": 0.45 },
+    { "type": "line", "points": [[239, 905], [100, 1062]], "stroke": "#8a2bff", "width": 1, "alpha": 0.45 },
+    { "type": "line", "points": [[239, 905], [239, 1062]], "stroke": "#8a2bff", "width": 1, "alpha": 0.45 },
+    { "type": "line", "points": [[239, 905], [378, 1062]], "stroke": "#8a2bff", "width": 1, "alpha": 0.45 },
+    { "type": "line", "points": [[239, 905], [538, 1062]], "stroke": "#8a2bff", "width": 1, "alpha": 0.45 },
+    { "type": "line", "points": [[0, 935], [478, 935]], "stroke": "#8a2bff", "width": 0.8, "alpha": 0.35 },
+    { "type": "line", "points": [[0, 980], [478, 980]], "stroke": "#8a2bff", "width": 0.8, "alpha": 0.35 },
+
+    { "type": "circle", "at": [239, 757], "r": 84, "stroke": "#ffe156", "width": 2, "glow": 12, "alpha": 0.7 },
+    { "type": "circle", "at": [239, 757], "r": 96, "stroke": "#ff2bd6", "width": 1, "alpha": 0.55 },
+    { "type": "line", "points": [[150, 778], [328, 778]], "stroke": "#ff7a1a", "width": 2, "alpha": 0.35 },
+    { "type": "line", "points": [[158, 796], [320, 796]], "stroke": "#ff2bd6", "width": 3, "alpha": 0.3 },
+    { "type": "line", "points": [[172, 814], [306, 814]], "stroke": "#8a2bff", "width": 4, "alpha": 0.3 },
+
+    { "type": "path", "d": "M 64 700 L 64 660 L 78 660 L 78 688 L 90 688 L 90 640 L 108 640 L 108 676 L 122 676 L 122 700", "stroke": "#22f3ff", "width": 1.5, "glow": 8, "alpha": 0.6 },
+    { "type": "path", "d": "M 356 700 L 356 668 L 370 668 L 370 646 L 388 646 L 388 684 L 400 684 L 400 656 L 414 656 L 414 700", "stroke": "#ff2bd6", "width": 1.5, "glow": 8, "alpha": 0.6 },
+
+    { "type": "circle", "at": [300, 306], "r": 98, "stroke": "#ff2bd6", "width": 1.5, "alpha": 0.45, "glow": 8 },
+    { "type": "text", "at": [300, 418], "text": "DOWNTOWN", "size": 14, "fill": "#ffe9fb", "spacing": 5, "alpha": 0.8 },
+    { "type": "circle", "at": [80, 562], "r": 30, "stroke": "#22f3ff", "width": 2, "glow": 12 },
+
+    { "type": "text", "at": [244, 584], "text": "TURBO", "size": 12, "fill": "#ffe156", "spacing": 3, "glow": 6 },
+    { "type": "text", "at": [239, 898], "text": "OVERDRIVE", "size": 30, "fill": "#ffe9fb", "glow": 18, "spacing": 5, "font": "display" },
+    { "type": "text", "at": [178, 118], "text": "N", "size": 18, "fill": "#ff2bd6", "glow": 9 },
+    { "type": "text", "at": [222, 118], "text": "E", "size": 18, "fill": "#ffe156", "glow": 9 },
+    { "type": "text", "at": [266, 118], "text": "O", "size": 18, "fill": "#22f3ff", "glow": 9 },
+    { "type": "text", "at": [310, 118], "text": "N", "size": 18, "fill": "#8dff6a", "glow": 9 }
+  ],
+  "toys": [
+    { "kind": "planet", "at": [260, -40], "z": 22, "scale": 1.15, "color": "#ff7a1a", "color2": "#ff2bd6", "spin": 0.15 },
+    { "kind": "ring", "at": [300, 250], "z": 44, "scale": 0.8, "color": "#ff2bd6", "spin": 1.4, "linkedTo": "popN" },
+    { "kind": "ring", "at": [236, 306], "z": 44, "scale": 0.8, "color": "#22f3ff", "spin": -1.4, "linkedTo": "popW" },
+    { "kind": "ring", "at": [364, 306], "z": 44, "scale": 0.8, "color": "#ffe156", "spin": 1.4, "linkedTo": "popE" },
+    { "kind": "ring", "at": [300, 362], "z": 44, "scale": 0.8, "color": "#8dff6a", "spin": -1.4, "linkedTo": "popS" },
+    { "kind": "orb", "at": [80, 562], "z": 34, "scale": 0.7, "color": "#22f3ff", "bob": 4, "linkedTo": "subway" },
+    { "kind": "rocket", "at": [40, 44], "z": 0, "scale": 1.0, "color": "#ffe156", "color2": "#ff2bd6", "bob": 3 },
+    { "kind": "tower", "at": [20, 74], "z": 0, "scale": 1.2, "color": "#22f3ff" },
+    { "kind": "tower", "at": [462, 30], "z": 0, "scale": 1.3, "color": "#ff2bd6" },
+    { "kind": "tower", "at": [502, 84], "z": 0, "scale": 1.0, "color": "#8a2bff" },
+    { "kind": "tower", "at": [62, 26], "z": 0, "scale": 0.8, "color": "#8a2bff" }
+  ],
+  "physics": { "plungerMin": 1220, "plungerMax": 1750 },
+  "game": {
+    "balls": 3,
+    "ballSave": 12,
+    "bonusPerSwitch": 600,
+    "multiplierGroup": "neon",
+    "skillShot": { "group": "neon", "score": 50000 },
+    "orbits": [{ "id": "loop", "a": "loopL", "b": "loopR", "score": 15000 }],
+    "extraBallAt": 20000000,
+    "goals": [
+      { "label": "Districts", "var": "city", "target": 5 },
+      { "label": "Subway locks", "var": "locks", "target": 1 },
+      { "label": "Rush hour", "var": "traffic", "target": 30 }
+    ]
+  },
+  "rules": [
+    { "on": "ballStart", "do": [{ "blink": "arrowSkyway" }, { "blink": "arrowExpress" }, { "blink": "arrowFirewall" }, { "blink": "arrowVip" }, { "light": "arrowLoop" }] },
+    { "on": "ballStart", "if": { "var": "started", "lte": 0 }, "do": [{ "set": "started", "to": 1 }, { "light": "lockLamp" }, { "blink": "arrowSubway" }, { "kickback": true }, { "light": "kickLamp" }, { "msg": "NEON OVERDRIVE", "sub": "ride the subway" }] },
+    { "on": "drain", "do": [{ "off": "kickLamp" }, { "off": "rushLamp" }, { "off": "overdriveLamp" }, { "off": "sunrise" }] },
+    { "on": "kickback", "do": [{ "off": "kickLamp" }, { "msg": "NITRO" }] },
+
+    { "on": "bumper", "do": [{ "add": "traffic" }] },
+    { "on": "var:traffic", "if": { "var": "traffic", "gte": 30 }, "do": [{ "set": "traffic", "to": 0 }, { "mode": "rush", "seconds": 20, "msg": "RUSH HOUR" }, { "blink": "rushLamp" }, { "show": "sweep" }] },
+    { "on": "bumper", "if": { "mode": "rush" }, "do": [{ "score": 4000 }] },
+    { "on": "modeEnd:rush", "do": [{ "off": "rushLamp" }] },
+
+    { "on": "spinner", "every": 10, "do": [{ "score": 10000 }, { "show": "flash" }] },
+
+    { "on": "group:neon", "do": [{ "score": 25000 }, { "kickback": true }, { "light": "kickLamp" }, { "msg": "NEON LIT", "sub": "kickback ready" }, { "show": "sweep" }] },
+    { "on": "group:neon", "if": { "unlit": "dNeon" }, "do": [{ "light": "dNeon" }, { "add": "city" }] },
+
+    { "on": "bank:firewall", "do": [{ "score": 25000 }, { "show": "sweep" }] },
+    { "on": "bank:firewall", "if": { "multiball": false }, "do": [{ "light": "lockLamp" }, { "blink": "arrowSubway" }, { "msg": "FIREWALL BREACHED", "sub": "subway lock is lit" }] },
+    { "on": "bank:firewall", "if": { "unlit": "dFirewall" }, "do": [{ "light": "dFirewall" }, { "add": "city" }] },
+
+    { "on": "ramp:express", "if": { "multiball": false }, "do": [{ "light": "lockLamp" }, { "blink": "arrowSubway" }] },
+    { "on": "bank:vip", "if": { "multiball": false }, "do": [{ "light": "lockLamp" }, { "blink": "arrowSubway" }] },
+    { "on": "bank:vip", "do": [{ "score": 25000 }, { "kickback": true }, { "light": "kickLamp" }, { "ballSave": 10 }, { "msg": "VIP PASS", "sub": "kickback and ball save" }, { "show": "flash" }] },
+    { "on": "bank:vip", "if": { "unlit": "dVip" }, "do": [{ "light": "dVip" }, { "add": "city" }] },
+
+    { "on": "saucer:subway", "if": [{ "multiball": false }, { "lit": "lockLamp" }, { "var": "locks", "lte": 0 }], "do": [{ "set": "locks", "to": 1 }, { "off": "lockLamp" }, { "off": "arrowSubway" }, { "lock": true }, { "msg": "BALL LOCKED", "sub": "breach the firewall to relight" }, { "show": "storm" }, { "ballSave": 8 }] },
+    { "on": "saucer:subway", "if": [{ "multiball": false }, { "lit": "lockLamp" }, { "var": "locks", "gte": 1 }], "do": [{ "set": "locks", "to": 0 }, { "off": "lockLamp" }, { "off": "arrowSubway" }, { "multiball": 3 }, { "ballSave": 8 }, { "msg": "BLACKOUT", "sub": "jackpots on both ramps" }] },
+    { "on": "saucer:subway", "if": [{ "multiball": false }, { "unlit": "lockLamp" }], "do": [{ "score": 15000 }, { "msg": "SUBWAY", "sub": "breach the firewall to lock" }] },
+    { "on": "saucer:subway", "if": { "multiball": true }, "do": [{ "jackpot": 150000, "grow": 50000 }] },
+
+    { "on": "ramp", "if": { "multiball": true }, "do": [{ "jackpot": 100000, "grow": 25000 }] },
+    { "on": "ramp:skyway", "do": [{ "add": "skyway" }, { "show": "flash" }] },
+    { "on": "var:skyway", "if": [{ "var": "skyway", "gte": 2 }, { "unlit": "dSkyway" }], "do": [{ "light": "dSkyway" }, { "add": "city" }, { "msg": "SKYWAY CLEARED" }] },
+    { "on": "ramp:skyway", "every": 2, "do": [{ "mode": "overdrive", "seconds": 25, "msg": "OVERDRIVE" }, { "blink": "overdriveLamp" }, { "show": "storm" }] },
+    { "on": "ramp:express", "do": [{ "add": "express" }, { "show": "flash" }] },
+    { "on": "var:express", "if": [{ "var": "express", "gte": 2 }, { "unlit": "dExpress" }], "do": [{ "light": "dExpress" }, { "add": "city" }, { "msg": "EXPRESS CLEARED" }] },
+
+    { "on": "ramp", "if": { "mode": "overdrive" }, "do": [{ "score": 100000 }] },
+    { "on": "bumper", "if": { "mode": "overdrive" }, "do": [{ "score": 5000 }] },
+    { "on": "spinner", "if": { "mode": "overdrive" }, "do": [{ "score": 2500 }] },
+    { "on": "modeEnd:overdrive", "do": [{ "off": "overdriveLamp" }] },
+
+    { "on": "orbit:loop", "do": [{ "add": "laps" }, { "msg": "CITY LAP" }] },
+    { "on": "orbit:loop", "if": { "multiball": false }, "do": [{ "light": "lockLamp" }, { "blink": "arrowSubway" }, { "msg": "LOCK IS LIT", "sub": "ride the subway" }] },
+
+    { "on": "var:city", "if": { "var": "city", "gte": 5 }, "do": [{ "set": "city", "to": 0 }, { "off": "dNeon" }, { "off": "dFirewall" }, { "off": "dVip" }, { "off": "dSkyway" }, { "off": "dExpress" }, { "set": "skyway", "to": 0 }, { "set": "express", "to": 0 }, { "blink": "sunrise" }, { "mode": "outrun", "seconds": 40, "msg": "OUTRUN THE SUNRISE" }, { "multiball": 4 }, { "ballSave": 15 }, { "score": 500000 }] },
+    { "on": "ramp", "if": { "mode": "outrun" }, "do": [{ "score": 150000 }] },
+    { "on": "bumper", "if": { "mode": "outrun" }, "do": [{ "score": 10000 }] },
+    { "on": "modeEnd:outrun", "do": [{ "off": "sunrise" }] }
+  ]
+}

@@ -1,0 +1,294 @@
+{
+  "company": {
+    "name": "Harbor & Pine",
+    "legal": "Harbor & Pine Mutual Insurance Co.",
+    "since": 1987,
+    "phone": "(800) 555-0114",
+    "emergency": "(800) 555-0114",
+    "address": "3 Marina Walk, Cedar Lake",
+    "hours": "Mon–Sat, 7am–9pm"
+  },
+  "customer": {
+    "id": "cust-ruth",
+    "name": "Ruth Callahan",
+    "firstName": "Ruth",
+    "memberSince": "2011",
+    "phone": "(555) 210-8834",
+    "email": "ruth@cedarlake.example",
+    "address": "14 Birch Point Road, Cedar Lake"
+  },
+  "adjuster": {
+    "name": "Dana Whitfield",
+    "initials": "DW",
+    "title": "Senior claims adjuster",
+    "office": "Cedar Lake office",
+    "phone": "(800) 555-0114 ext. 2",
+    "hours": "Mon–Sat, 7am–9pm",
+    "blurb": "Adjusting claims on this lake since 2009. She answers her own phone."
+  },
+  "policies": {
+    "home": {
+      "id": "HP-H-44120-03",
+      "type": "Home",
+      "label": "Home policy",
+      "subject": "14 Birch Point Road",
+      "detail": "3 bed, 1.5 bath · built 1962 · 1,840 sq ft",
+      "dwelling": 412000,
+      "contents": 180000,
+      "deductible": 1000,
+      "effective": "2026-03-01",
+      "expires": "2027-03-01"
+    },
+    "auto": {
+      "id": "HP-A-88231-07",
+      "type": "Auto",
+      "label": "Auto policy",
+      "subject": "2019 Subaru Outback Premium",
+      "detail": "VIN 4S3BWAL67K3002841 · licensed in Cedar Lake",
+      "liability": "100/300/50",
+      "deductibleCollision": 500,
+      "deductibleComprehensive": 250,
+      "effective": "2026-03-01",
+      "expires": "2027-03-01"
+    },
+    "boat": {
+      "id": "HP-B-10977-01",
+      "type": "Boat",
+      "label": "Boat policy",
+      "subject": "2016 Lund 1702 Fish-Rite",
+      "detail": "17 ft · hull ID LN170244116 · agreed value $28,500",
+      "deductible": 750,
+      "effective": "2026-04-15",
+      "expires": "2027-04-15"
+    }
+  },
+  "coverage": {
+    "home": {
+      "payYourself": "You pay the first $1,000 of a covered loss. If the damage is under $1,000, it's usually not worth filing — you'd pay most of it yourself anyway.",
+      "covered": [
+        "Fire, smoke, and lightning",
+        "Wind and hail — including a tree or branch through the roof",
+        "Theft, inside or out — a police report number speeds it up",
+        "A pipe that bursts suddenly, or a water heater that lets go",
+        "Frozen pipes that burst in a cold snap",
+        "If the house isn't livable: hotel and meals while it's repaired"
+      ],
+      "notCovered": [
+        "Flood — water rising from the lake, or heavy rain pooling on the ground. That needs a separate flood policy, and yours doesn't include it. Near the lake, it's worth one phone call: (800) 555-0114.",
+        "Sewer and drain backup — unless you added the endorsement. Not sure? Ask, we'll check your actual policy.",
+        "Slow wear — a roof at the end of its life, a leak you've lived with for years",
+        "Earth movement — quake, landslide, mudflow"
+      ],
+      "note": "Water is the number-one surprise at the lake. If water is coming in and you don't know why, call before you mop it up — one phone call usually settles whether it's covered."
+    },
+    "auto": {
+      "payYourself": "Collision: you pay the first $500 — that's the one for hitting something, including an animal. Comprehensive: you pay the first $250 — theft, weather, vandalism, glass.",
+      "covered": [
+        "Hitting an animal — deer, moose, a loose goat. Covered, even if it's your first one",
+        "Hitting a tree, a fence, a pole, or another car",
+        "Theft, vandalism, hail, or fire — even parked in the marina lot",
+        "If you hurt someone or their property: liability pays their side",
+        "A rental car while yours is in the shop (up to $30/day, $900 max)",
+        "Towing after a covered accident"
+      ],
+      "notCovered": [
+        "Mechanical failure and wear — a tired transmission, worn brakes, a dead battery. That's a mechanic, not a claim",
+        "Driving for a delivery or rideshare app without the rideshare endorsement",
+        "Racing, or damage on purpose"
+      ],
+      "note": "If you hit an animal and the car still drives, file anyway — the repair is often more than it looks. If anyone is hurt, call 911 first, then us."
+    },
+    "boat": {
+      "payYourself": "You pay the first $750. If it's a total loss, you get the agreed value — $28,500 — not a book-value argument.",
+      "covered": [
+        "Hitting a log, a rock, or something under the surface — the most common claim on this lake",
+        "Theft of the boat or the motor",
+        "Fire and lightning",
+        "If you hurt a swimmer or damage another boat: liability pays their side",
+        "Towing and emergency haul-out if you're stuck out there"
+      ],
+      "notCovered": [
+        "Fishing gear and personal things over $250",
+        "Wear — a tired impeller, old trailer bearings",
+        "Running it after it took water — if you hit something and keep motoring, the damage that follows isn't covered. Stop the engine, call us",
+        "Racing, or towing spectators at speed"
+      ],
+      "note": "Season ends with the first ice. Haul-out and shrink-wrap are on you, but a covered loss in storage is still covered — just tell us the boat is in storage."
+    }
+  },
+  "quickAnswers": [
+    {
+      "id": "pipes",
+      "q": "My pipes burst / water came through the ceiling",
+      "verdict": "depends",
+      "short": "A sudden burst or a frozen pipe: yes. Lake water rising: no.",
+      "detail": "A pipe that bursts suddenly, or freezes and splits: covered — you pay the first $1,000. Water rising from the lake or pooling rain: that's flood, and your policy doesn't include it. If you can't tell which it is, call us before you throw anything away.",
+      "claim": "water"
+    },
+    {
+      "id": "deer",
+      "q": "I hit a deer or another animal",
+      "verdict": "yes",
+      "short": "Covered. You pay the first $500.",
+      "detail": "Animal collisions are covered under your auto collision coverage — you pay the first $500. If the car won't drive, we'll arrange the tow. If anyone is hurt, call 911 first, then us.",
+      "claim": "animal"
+    },
+    {
+      "id": "boatlog",
+      "q": "My boat hit a log or something under the surface",
+      "verdict": "yes",
+      "short": "Covered. You pay the first $750.",
+      "detail": "Hitting a log, a rock, or something submerged is the most common boat claim on this lake — it's covered, $750 first. If water came in below the deck, don't start the engine until it's been looked at.",
+      "claim": "boat"
+    },
+    {
+      "id": "theft",
+      "q": "Someone broke in / things were stolen",
+      "verdict": "yes",
+      "short": "Covered. You pay the first $1,000.",
+      "detail": "Theft is covered — you pay the first $1,000. A police report number speeds the claim up. If you're safe, call the non-emergency line first, then us.",
+      "claim": "theft"
+    },
+    {
+      "id": "tree",
+      "q": "A tree fell on the house in a storm",
+      "verdict": "yes",
+      "short": "Covered. You pay the first $1,000.",
+      "detail": "Wind, ice, or a storm that puts a tree or branch through the roof: covered, $1,000 first. If the power is out, call the lake co-op before the tree crew — and don't climb up there yourself.",
+      "claim": "storm"
+    },
+    {
+      "id": "breakdown",
+      "q": "The car just broke down (no crash)",
+      "verdict": "no",
+      "short": "Not covered — that's a mechanic, not an accident.",
+      "detail": "Wear-and-tear failures — transmission, engine, battery — aren't accidents, so they aren't claims. We can point you to honest mechanics on the lake. If it broke down because you hit something, that's a different story — that's covered.",
+      "claim": null
+    },
+    {
+      "id": "friend",
+      "q": "A friend borrowed my car and dinged it",
+      "verdict": "depends",
+      "short": "Usually covered — you pay the first $500.",
+      "detail": "If they had a valid license and don't live with you, your collision coverage usually follows the car — $500 first. Tell us who was driving; it matters for the claim.",
+      "claim": "crash"
+    },
+    {
+      "id": "flood",
+      "q": "Lake water / flood is coming into the house",
+      "verdict": "no",
+      "short": "Not covered by this policy.",
+      "detail": "Water rising from the ground up — the lake, or heavy rain pooling — is flood, and it needs a separate flood policy. Yours doesn't include one. We can quote you; near the lake, it's worth it. If you can, move things to higher ground now.",
+      "claim": null
+    },
+    {
+      "id": "roofrain",
+      "q": "Rain is coming through the roof",
+      "verdict": "depends",
+      "short": "Depends on how the water got in.",
+      "detail": "Wind lifted the shingles and rain came in through the gap: covered. A slow leak from an old roof or an ice dam: usually not. Send photos and we'll give you a straight answer now, not a surprise later.",
+      "claim": "storm"
+    },
+    {
+      "id": "glass",
+      "q": "A rock cracked the windshield",
+      "verdict": "yes",
+      "short": "Covered. You pay the first $250.",
+      "detail": "Windshield damage is comprehensive — $250 first. Small chips are often repaired for free; the glass place on Marine Drive will tell you straight.",
+      "claim": null
+    },
+    {
+      "id": "phone",
+      "q": "My phone was stolen or cracked",
+      "verdict": "no",
+      "short": "Not on your Harbor & Pine policies.",
+      "detail": "Phones aren't covered by your home, auto, or boat policies. Phone insurance is separate — ask us and we'll be honest about whether it's worth it for your phone.",
+      "claim": null
+    },
+    {
+      "id": "dock",
+      "q": "Ice damaged my dock or boat lift",
+      "verdict": "depends",
+      "short": "Depends — your boat policy covers the boat, not the dock.",
+      "detail": "Dock and lift coverage is separate, and many lakeowners carry it. If your dock took ice damage, tell us and we'll check what you have — and who else might pay.",
+      "claim": null
+    }
+  ],
+  "bill": {
+    "id": "bill-2026-12",
+    "period": "December 2026",
+    "amount": 214.6,
+    "previousAmount": 191.2,
+    "dueInDays": 6,
+    "autopay": false,
+    "changes": [
+      { "label": "Boat trailer added to the boat policy", "amount": 11.2 },
+      { "label": "Marina dock rebuilt after the 2025 ice storm raised area coverage costs", "amount": 12.2 }
+    ],
+    "note": "This is the first bill at the new rate. We'd rather explain it now than surprise you at the kitchen table.",
+    "methods": [
+      { "id": "credit4412", "kind": "card", "label": "Visa ending 4412", "sub": "Default" },
+      { "id": "debit8821", "kind": "card", "label": "Debit ending 8821", "sub": "Cedar Lake Bank" },
+      { "id": "bank0231", "kind": "bank", "label": "Bank transfer", "sub": "Cedar Lake Bank ••0231" }
+    ],
+    "history": [
+      { "id": "pay-nov", "label": "November 2026", "amount": 191.2, "paidOn": "2026-11-22", "method": "Visa ending 4412" },
+      { "id": "pay-oct", "label": "October 2026", "amount": 191.2, "paidOn": "2026-10-21", "method": "Visa ending 4412" },
+      { "id": "pay-sep", "label": "September 2026", "amount": 191.2, "paidOn": "2026-09-22", "method": "Visa ending 4412" }
+    ]
+  },
+  "claims": [
+    {
+      "id": "seed-pipe-2471",
+      "ref": "HP-2471",
+      "category": "water",
+      "what": "Water damage — house",
+      "detail": "The pipe under the kitchen sink burst Tuesday morning. Water came up through the cabinet and into the basement.",
+      "where": "14 Birch Point Road",
+      "whenOffsetDays": 9,
+      "safety": "safe",
+      "people": ["Just me"],
+      "photos": [],
+      "status": "waiting_you",
+      "waitingOn": {
+        "what": "2 photos",
+        "detail": "Dana needs 2 photos — the water meter and the inside of the sink cabinet — so the plumber's visit can be approved."
+      },
+      "messages": [
+        { "from": "adjuster", "text": "Ruth, I'm Dana Whitfield, your adjuster. Sorry about the morning you've had. Let's get the water stopped and the plumber approved.", "offsetHours": -210 },
+        { "from": "customer", "text": "Thank you. The water is off now. The basement has about an inch.", "offsetHours": -200 },
+        { "from": "adjuster", "text": "Got it. To approve the plumber and the dry-out crew, I need 2 photos: the water meter and the inside of the sink cabinet. You can send them right here in the app.", "offsetHours": -50 }
+      ]
+    },
+    {
+      "id": "seed-deer-1988",
+      "ref": "HP-1988",
+      "category": "animal",
+      "what": "Car hit an animal",
+      "detail": "Deer crossed Cedar Lake Road at dusk. Front end and headlight.",
+      "where": "Cedar Lake Road",
+      "whenOffsetDays": 420,
+      "safety": "safe",
+      "people": ["Just me"],
+      "photos": [],
+      "status": "closed",
+      "amountPaid": 1842.16,
+      "closedOffsetDays": 400,
+      "messages": [
+        { "from": "adjuster", "text": "Glad you're okay. The shop on Marine Drive has the car. We'll settle the headlight and the bumper straight away.", "offsetHours": -9600 },
+        { "from": "customer", "text": "The repair quote came in higher than I expected.", "offsetHours": -9500 },
+        { "from": "adjuster", "text": "We paid the full quote from the shop, minus your $500 — $1,842.16, deposited. Glad you're okay.", "offsetHours": -9400 }
+      ]
+    }
+  ],
+  "adjusterReplies": {
+    "animal": "Ruth, this is Dana at Harbor & Pine. Nobody hurt is what matters. I've got your claim — I'll call you within the hour about the tow and the shop.",
+    "water": "Ruth, this is Dana at Harbor & Pine. I've got your claim. Shut off the water at the meter if you haven't, and I'll call you within the hour about the plumber.",
+    "crash": "Ruth, this is Dana at Harbor & Pine. I've got your claim. If the car is safe to move, get it out of the road; if not, I'll arrange the tow. Calling you within the hour.",
+    "storm": "Ruth, this is Dana at Harbor & Pine. I've got your claim. Stay clear of any downed lines, and I'll call you within the hour.",
+    "theft": "Ruth, this is Dana at Harbor & Pine. I've got your claim. If you haven't yet, a police report number speeds this up. Calling you within the hour.",
+    "boat": "Ruth, this is Dana at Harbor & Pine. I've got your claim. If the boat took water below, don't start the engine — I'll call you within the hour.",
+    "fire": "Ruth, this is Dana at Harbor & Pine. I'm so sorry. If the house isn't safe, stay outside and I'll call you within the hour about temporary housing.",
+    "other": "Ruth, this is Dana at Harbor & Pine. I've got your claim — I'll read it through and call you within the hour."
+  }
+}

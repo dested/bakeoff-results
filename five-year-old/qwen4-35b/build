@@ -1,0 +1,20 @@
+#!/usr/bin/env bash
+set -euo pipefail
+cd "$(dirname "$0")"
+
+echo "==> syntax checking javascript"
+for f in src/js/*.js server.js; do
+  node --check "$f"
+done
+
+echo "==> checking html shell"
+test -f src/index.html
+test -f src/css/style.css
+
+echo "==> assembling dist/"
+rm -rf dist
+mkdir -p dist
+cp -r src/. dist/
+
+echo "==> done"
+ls -la dist

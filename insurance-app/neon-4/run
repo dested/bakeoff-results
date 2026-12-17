@@ -1,0 +1,11 @@
+#!/usr/bin/env bash
+set -euo pipefail
+
+cd "$(dirname "$0")"
+
+if [ ! -f dist/index.html ]; then
+  echo "Error: dist/index.html not found. Run ./build first." >&2
+  exit 1
+fi
+
+exec node server/index.mjs "$@"

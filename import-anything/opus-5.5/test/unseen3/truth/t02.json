@@ -1,0 +1,106 @@
+{
+"file": "two more.csv",
+"what": "2 rows, no headings",
+"rows": 2,
+"waiting": [],
+"records": [
+{
+"line": 1,
+"rec": {
+"name": "Marcy Prescott",
+"email": "marcy_prescott@post.example",
+"phone": "5554857270",
+"street": "1985 Pike Hollow Rd",
+"city": "Marl Bay",
+"postcode": "04219",
+"since": null,
+"owesCents": null,
+"mayEmail": null,
+"extra": {}
+},
+"waits": null
+},
+{
+"line": 2,
+"rec": {
+"name": "Carmen Pritchard",
+"email": "carmen.pritchard@lakemail.example",
+"phone": "5554978699",
+"street": "74 Whistler Ln",
+"city": "Marl Bay",
+"postcode": "04219",
+"since": null,
+"owesCents": null,
+"mayEmail": null,
+"extra": {}
+},
+"waits": null
+}
+],
+"columns": [
+[
+"Column 1",
+[
+"name"
+]
+],
+[
+"Column 2",
+[
+"email"
+]
+],
+[
+"Column 3",
+[
+"phone"
+]
+],
+[
+"Column 4",
+[
+"street"
+]
+],
+[
+"Column 5",
+[
+"city"
+]
+],
+[
+"Column 6",
+[
+"postcode"
+]
+]
+],
+"headless": true,
+"id": "t02",
+"customers": [
+{
+"name": "Marcy Prescott",
+"email": "marcy_prescott@post.example",
+"phone": "5554857270",
+"street": "1985 Pike Hollow Rd",
+"city": "Marl Bay",
+"postcode": "04219",
+"since": null,
+"owesCents": null,
+"mayEmail": null,
+"extra": {}
+},
+{
+"name": "Carmen Pritchard",
+"email": "carmen.pritchard@lakemail.example",
+"phone": "5554978699",
+"street": "74 Whistler Ln",
+"city": "Marl Bay",
+"postcode": "04219",
+"since": null,
+"owesCents": null,
+"mayEmail": null,
+"extra": {}
+}
+]
+}

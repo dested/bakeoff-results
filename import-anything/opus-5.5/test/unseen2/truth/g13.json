@@ -1,0 +1,178 @@
+{
+"file": "raffle.csv",
+"what": "5 rows, name and email only, one row with only a name",
+"rows": 5,
+"waiting": [
+{
+"line": 5,
+"fields": [
+"email",
+"phone"
+],
+"fix": {
+"email": "elaine_gundersen@orrinnet.example",
+"phone": "5554579288"
+},
+"n": 1
+}
+],
+"records": [
+{
+"line": 2,
+"rec": {
+"name": "Charlotte Lockhart",
+"email": "charlotte_lockhart@lakemail.example",
+"phone": null,
+"street": null,
+"city": null,
+"postcode": null,
+"since": null,
+"owesCents": null,
+"mayEmail": null,
+"extra": {}
+},
+"waits": null
+},
+{
+"line": 3,
+"rec": {
+"name": "Pete Ouellette",
+"email": "pete_ouellette58@shoreline.example",
+"phone": null,
+"street": null,
+"city": null,
+"postcode": null,
+"since": null,
+"owesCents": null,
+"mayEmail": null,
+"extra": {}
+},
+"waits": null
+},
+{
+"line": 4,
+"rec": {
+"name": "Pablo Sandoval",
+"email": "pablosandoval@shoreline.example",
+"phone": null,
+"street": null,
+"city": null,
+"postcode": null,
+"since": null,
+"owesCents": null,
+"mayEmail": null,
+"extra": {}
+},
+"waits": null
+},
+{
+"line": 5,
+"rec": {
+"name": "Elaine Gundersen",
+"email": "elaine_gundersen@orrinnet.example",
+"phone": null,
+"street": null,
+"city": null,
+"postcode": null,
+"since": null,
+"owesCents": null,
+"mayEmail": null,
+"extra": {}
+},
+"waits": {
+"line": 5,
+"fields": [
+"email",
+"phone"
+],
+"fix": {
+"email": "elaine_gundersen@orrinnet.example",
+"phone": "5554579288"
+},
+"n": 1
+}
+},
+{
+"line": 6,
+"rec": {
+"name": "Derek Van Dyke",
+"email": "derek.vandyke41@lakemail.example",
+"phone": null,
+"street": null,
+"city": null,
+"postcode": null,
+"since": null,
+"owesCents": null,
+"mayEmail": null,
+"extra": {}
+},
+"waits": null
+}
+],
+"columns": [
+[
+"Name",
+[
+"name"
+]
+],
+[
+"Email",
+[
+"email"
+]
+]
+],
+"headless": false,
+"id": "g13",
+"customers": [
+{
+"name": "Charlotte Lockhart",
+"email": "charlotte_lockhart@lakemail.example",
+"phone": null,
+"street": null,
+"city": null,
+"postcode": null,
+"since": null,
+"owesCents": null,
+"mayEmail": null,
+"extra": {}
+},
+{
+"name": "Pete Ouellette",
+"email": "pete_ouellette58@shoreline.example",
+"phone": null,
+"street": null,
+"city": null,
+"postcode": null,
+"since": null,
+"owesCents": null,
+"mayEmail": null,
+"extra": {}
+},
+{
+"name": "Pablo Sandoval",
+"email": "pablosandoval@shoreline.example",
+"phone": null,
+"street": null,
+"city": null,
+"postcode": null,
+"since": null,
+"owesCents": null,
+"mayEmail": null,
+"extra": {}
+},
+{
+"name": "Derek Van Dyke",
+"email": "derek.vandyke41@lakemail.example",
+"phone": null,
+"street": null,
+"city": null,
+"postcode": null,
+"since": null,
+"owesCents": null,
+"mayEmail": null,
+"extra": {}
+}
+]
+}

@@ -1,0 +1,21 @@
+#!/usr/bin/env bash
+set -euo pipefail
+
+cd "$(dirname "$0")"
+
+echo "==> Petty: installing dependencies"
+if command -v bun >/dev/null 2>&1; then
+  if [ -f bun.lock ] || [ -f bun.lockb ]; then
+    bun install
+  else
+    npm install
+  fi
+else
+  npm install
+fi
+
+echo "==> Exporting web build"
+rm -rf dist
+npx expo export --platform web
+
+echo "==> Build complete. Run ./run --port <n> to serve it."

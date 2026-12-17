@@ -1,0 +1,7 @@
+#!/usr/bin/env bash
+set -euo pipefail
+cd "$(dirname "$0")"
+# Vanilla HTML/JS/CSS app: no compile step, no external dependencies.
+test -f index.html || { echo "build: index.html missing" >&2; exit 1; }
+test -f sim.js || { echo "build: sim.js missing" >&2; exit 1; }
+echo "build: ok (static site, nothing to compile)"

@@ -1,0 +1,127 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Pinwheel — Saturday desk</title>
+<link rel="icon" href="/kite.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/style.css">
+</head>
+<body class="theme-admin">
+<header class="topbar">
+  <div class="brand">
+    <img class="brand-kite" src="/kite.svg" alt="">
+    <div>
+      <div class="brand-name">Pinwheel</div>
+      <div class="brand-sub">Saturday desk</div>
+    </div>
+  </div>
+  <div class="topbar-right">
+    <div id="vendor-pill" class="vendor-pill starting"><span class="dot"></span><span id="vendor-pill-text">checking Tollgate…</span></div>
+    <div id="clock" class="clock">--:--:--</div>
+  </div>
+</header>
+
+<main class="desk">
+  <section class="row row-top">
+    <div id="vendor-card" class="card vendor-card">
+      <div class="vendor-state">
+        <div class="vendor-orb"><div class="ring"></div><div class="core" id="vendor-core"></div></div>
+        <div>
+          <div class="vendor-headline" id="vendor-headline">Checking Tollgate…</div>
+          <div class="vendor-sub" id="vendor-sub">waiting for the first call</div>
+        </div>
+      </div>
+      <div class="vendor-meta">
+        <div><span class="k">Last answer</span><span class="v" id="vm-last">—</span></div>
+        <div><span class="k">Calls / min</span><span class="v" id="vm-calls">—</span></div>
+        <div><span class="k">Failing</span><span class="v" id="vm-fail">—</span></div>
+        <div><span class="k">Avg time</span><span class="v" id="vm-avg">—</span></div>
+      </div>
+    </div>
+    <div class="stats" id="stats">
+      <button class="stat" data-filter="working">
+        <span class="label">Waiting</span>
+        <span class="value" id="st-working">0</span>
+        <span class="sub" id="st-working-sub">nothing waiting</span>
+        <span class="bar" id="st-working-bar"></span>
+      </button>
+      <button class="stat" data-filter="doubt">
+        <span class="label">Money in doubt</span>
+        <span class="value money" id="st-doubt">$0.00</span>
+        <span class="sub" id="st-doubt-sub">0 orders</span>
+        <span class="bar" id="st-doubt-bar"></span>
+      </button>
+      <button class="stat" data-filter="paid">
+        <span class="label">Paid</span>
+        <span class="value" id="st-paid">0</span>
+        <span class="sub" id="st-paid-sub">—</span>
+      </button>
+      <button class="stat" data-filter="failed">
+        <span class="label">Declined</span>
+        <span class="value" id="st-failed">0</span>
+        <span class="sub" id="st-failed-sub">—</span>
+      </button>
+      <button class="stat" data-filter="needsPerson">
+        <span class="label">Needs a person</span>
+        <span class="value" id="st-person">0</span>
+        <span class="sub" id="st-person-sub">all clear</span>
+      </button>
+    </div>
+  </section>
+
+  <section class="row row-main">
+    <div class="card orders-card">
+      <div class="orders-head">
+        <h2>Orders</h2>
+        <span class="count" id="orders-count"></span>
+        <span id="filter-chip" class="chip hidden"><span id="filter-label"></span><span class="x">✕</span></span>
+      </div>
+      <div class="table-wrap" id="table-wrap">
+        <table class="orders">
+          <thead>
+            <tr>
+              <th>Order</th><th>Customer</th><th>Item</th><th style="text-align:right">Amount</th>
+              <th>Status</th><th>Age</th><th>What the customer sees</th>
+            </tr>
+          </thead>
+          <tbody id="orders-body"></tbody>
+        </table>
+      </div>
+    </div>
+    <div class="side">
+      <div class="card">
+        <h2>Put right</h2>
+        <div class="putright-grid">
+          <div class="putright-item" data-filter="duplicate"><div class="pv" id="pr-dup">0</div><div class="pl">double charges refunded</div></div>
+          <div class="putright-item" data-filter="false"><div class="pv" id="pr-false">0</div><div class="pl">false declines corrected</div></div>
+          <div class="putright-item"><div class="pv" id="pr-money">$0</div><div class="pl">refunded to customers</div></div>
+          <div class="putright-item" data-filter="refundsPending"><div class="pv" id="pr-pending">0</div><div class="pl">refunds in flight</div></div>
+        </div>
+      </div>
+      <div class="card">
+        <h2>Needs a person</h2>
+        <div class="incident-list" id="incidents"></div>
+      </div>
+      <div class="card feed-card">
+        <h2>Live</h2>
+        <ul id="feed"></ul>
+      </div>
+    </div>
+  </section>
+</main>
+
+<aside id="detail" class="detail enter hidden" aria-hidden="true">
+  <div class="detail-head">
+    <div>
+      <div class="did" id="detail-id">—</div>
+      <h3 id="detail-title">Order</h3>
+    </div>
+    <button class="detail-close" id="detail-close" title="Close">✕</button>
+  </div>
+  <div class="detail-body" id="detail-body"></div>
+</aside>
+
+<script src="/admin.js"></script>
+</body>
+</html>

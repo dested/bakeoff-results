@@ -1,0 +1,211 @@
+{
+  "id": "hadal",
+  "name": "HADAL ZONE",
+  "tagline": "Nothing down here has ever seen the sun.",
+  "maker": "Tilt Foundry",
+  "year": "2026",
+  "order": 1,
+  "balls": 3,
+  "theme": {
+    "colors": {
+      "base": "#03222c",
+      "primary": "#12b5aa",
+      "secondary": "#ff6a2d",
+      "accent": "#ffd27a",
+      "plastic": "#1bc4b8",
+      "rubber": "#1b1d20",
+      "metal": "brass",
+      "gi": "#ffc07a",
+      "cabinet": "#06222c",
+      "flipper": "#f3efe0",
+      "flipperRubber": "#ff5a24"
+    },
+    "font": {
+      "title": "Big Shoulders Display",
+      "label": "Barlow Condensed"
+    },
+    "art": {
+      "playfield": "hadal.svg",
+      "backglass": "hadal-backglass.svg",
+      "cabinet": "hadal-cabinet.svg",
+      "text": [
+        {
+          "text": "HADAL ZONE",
+          "at": [
+            238,
+            582
+          ],
+          "size": 34,
+          "color": "#ffe6b0",
+          "outline": "#04141c",
+          "spacing": 3
+        },
+        {
+          "text": "SMOKERS",
+          "at": [
+            238,
+            276
+          ],
+          "size": 13,
+          "color": "#ffd27a",
+          "spacing": 3
+        },
+        {
+          "text": "THE HATCH",
+          "at": [
+            239,
+            395
+          ],
+          "size": 11,
+          "color": "#ffd27a",
+          "spacing": 1.5
+        },
+        {
+          "text": "DESCEND",
+          "at": [
+            24,
+            500
+          ],
+          "size": 11,
+          "color": "#ffd27a",
+          "rotate": -90,
+          "spacing": 2
+        },
+        {
+          "text": "DESCEND",
+          "at": [
+            453,
+            500
+          ],
+          "size": 11,
+          "color": "#ffd27a",
+          "rotate": -90,
+          "spacing": 2
+        }
+      ]
+    },
+    "display": {
+      "style": "dmd",
+      "color": "#ffb347",
+      "color2": "#ff6a2d"
+    },
+    "sound": {
+      "kit": "modern",
+      "music": "@hadal"
+    },
+    "room": {
+      "color": "#12b5aa",
+      "color2": "#ff6a2d"
+    }
+  },
+  "elements": [
+    {"type": "wall", "id": "guideL", "path": [[48, 478], [48, 225]], "material": "metal"},
+    {"type": "wall", "arc": {"at": [225, 225], "r": 177, "from": 270, "to": 318}, "material": "metal"},
+    {"type": "wall", "id": "guideR", "path": [[428, 478], [428, 225]], "material": "metal"},
+    {"type": "wall", "arc": {"at": [278, 225], "r": 150, "from": 35, "to": 90}, "material": "metal"},
+    {"type": "wall", "id": "reef", "closed": true, "material": "rubber", "path": [[51, 284], [329, 346], [329, 455], [300, 455], [284, 428], [284, 352, 14], [194, 352, 14], [194, 428], [178, 455], [149, 455], [149, 394], [103, 394], [103, 455], [51, 455]]},
+    {"type": "wall", "path": [[166, 78], [166, 112]], "material": "metal", "thickness": 5},
+    {"type": "wall", "path": [[214, 78], [214, 112]], "material": "metal", "thickness": 5},
+    {"type": "wall", "path": [[262, 78], [262, 112]], "material": "metal", "thickness": 5},
+    {"type": "wall", "path": [[310, 78], [310, 112]], "material": "metal", "thickness": 5},
+    {"type": "gate", "a": [158, 13], "b": [166, 76], "heading": 90},
+    {"type": "rollover", "id": "laneS", "at": [190, 96]},
+    {"type": "rollover", "id": "laneU", "at": [238, 96]},
+    {"type": "rollover", "id": "laneB", "at": [286, 96]},
+    {"type": "bumper", "id": "vent1", "at": [180, 172], "label": "I", "color": "#ff6a2d"},
+    {"type": "bumper", "id": "vent2", "at": [296, 172], "label": "II", "color": "#ff6a2d"},
+    {"type": "bumper", "id": "vent3", "at": [238, 214], "label": "III", "color": "#ff6a2d"},
+    {"type": "ramp", "id": "leftRamp", "path": [[126, 478, 0], [126, 318, 66], [126, 250, 66, 46], [416, 250, 64, 46], [416, 700, 33]], "width": 40, "mouth": 46, "made": 0.4, "color": "#36e6d4"},
+    {"type": "ramp", "id": "rightRamp", "path": [[352, 478, 0], [352, 352, 33], [352, 300, 34, 48], [60, 300, 33, 48], [60, 700, 32]], "width": 40, "mouth": 46, "made": 0.35, "style": "wire"},
+    {"type": "drops", "id": "hatch", "at": [239, 418], "facing": 180, "count": 3, "resetAfter": -1, "color": "#ff6a3d", "labels": "III"},
+    {"type": "kicker", "id": "maw", "at": [239, 374], "eject": {"heading": 187, "speed": 900}, "color": "#ff6a3d"},
+    {"type": "target", "id": "lure1", "at": [77, 461], "facing": 180, "width": 38, "color": "#e0a52a"},
+    {"type": "target", "id": "lure2", "at": [164, 461], "facing": 180, "width": 26, "color": "#e0a52a"},
+    {"type": "target", "id": "lure3", "at": [314, 461], "facing": 180, "width": 26, "color": "#e0a52a"},
+    {"type": "spinner", "id": "spinL", "at": [24, 440], "heading": 0, "label": "DIVE"},
+    {"type": "rollover", "id": "orbitL", "at": [24, 330], "heading": 0},
+    {"type": "rollover", "id": "orbitR", "at": [452, 330], "heading": 0},
+    {"type": "magnet", "id": "kraken", "at": [239, 520], "r": 60},
+    {"type": "light", "id": "a_orbL", "at": [58, 520], "shape": "arrow", "heading": 342, "size": 10, "color": "#35ffe6"},
+    {"type": "light", "id": "a_rampL", "at": [126, 512], "shape": "arrow", "heading": 0, "size": 13, "color": "#ffc24a"},
+    {"type": "light", "id": "jp_L", "at": [126, 548], "shape": "diamond", "size": 10, "color": "#ff2f4a", "caption": "JACKPOT"},
+    {"type": "light", "id": "a_maw", "at": [239, 470], "shape": "arrow", "heading": 0, "size": 15, "color": "#ff6a2d"},
+    {"type": "light", "id": "l_lock", "at": [239, 442], "shape": "rect", "size": 10, "color": "#ff2f4a", "label": "LOCK"},
+    {"type": "light", "id": "l_super", "at": [239, 520], "shape": "star", "size": 21, "color": "#fff3d0", "label": "S"},
+    {"type": "light", "id": "a_rampR", "at": [352, 512], "shape": "arrow", "heading": 0, "size": 13, "color": "#ffc24a"},
+    {"type": "light", "id": "jp_R", "at": [352, 548], "shape": "diamond", "size": 10, "color": "#ff2f4a", "caption": "JACKPOT"},
+    {"type": "light", "id": "a_orbR", "at": [420, 520], "shape": "arrow", "heading": 18, "size": 10, "color": "#35ffe6"},
+    {"type": "light", "id": "l_lure1", "at": [77, 490], "size": 8, "color": "#ffc24a", "label": "L"},
+    {"type": "light", "id": "l_lure2", "at": [164, 490], "size": 8, "color": "#ffc24a", "label": "U"},
+    {"type": "light", "id": "l_lure3", "at": [314, 490], "size": 8, "color": "#ffc24a", "label": "R"},
+    {"type": "light", "id": "l_s", "at": [190, 128], "size": 8, "color": "#35ffe6", "label": "S"},
+    {"type": "light", "id": "l_u", "at": [238, 128], "size": 8, "color": "#35ffe6", "label": "U"},
+    {"type": "light", "id": "l_b", "at": [286, 128], "size": 8, "color": "#35ffe6", "label": "B"},
+    {"type": "light", "id": "z1", "at": [238, 646], "shape": "bar", "size": 15, "color": "#8ff7ff", "label": "1000"},
+    {"type": "light", "id": "z2", "at": [238, 668], "shape": "bar", "size": 17, "color": "#35ffe6", "label": "4000"},
+    {"type": "light", "id": "z3", "at": [238, 691], "shape": "bar", "size": 19, "color": "#2fa8ff", "label": "6000"},
+    {"type": "light", "id": "z4", "at": [238, 715], "shape": "bar", "size": 21, "color": "#7a6bff", "label": "8000"},
+    {"type": "light", "id": "z5", "at": [238, 741], "shape": "bar", "size": 24, "color": "#ff3d6a", "label": "10935"},
+    {"type": "light", "id": "x2", "at": [176, 612], "size": 9, "color": "#ffc24a", "label": "2X"},
+    {"type": "light", "id": "x3", "at": [204, 601], "size": 9, "color": "#ffc24a", "label": "3X"},
+    {"type": "light", "id": "x4", "at": [272, 601], "size": 9, "color": "#ffc24a", "label": "4X"},
+    {"type": "light", "id": "x5", "at": [300, 612], "size": 9, "color": "#ffc24a", "label": "5X"},
+    {"type": "light", "id": "c_L", "at": [60, 800], "shape": "triangle", "size": 9, "color": "#35ffe6", "heading": 0},
+    {"type": "light", "id": "c_R", "at": [416, 800], "shape": "triangle", "size": 9, "color": "#35ffe6", "heading": 0},
+    {"type": "light", "id": "shootAgain", "at": [238, 862], "shape": "rect", "size": 13, "color": "#ffc24a", "label": "DIVE ON"},
+    {"type": "flasher", "id": "f1", "at": [34, 34], "z": 36, "size": 15, "color": "#35ffe6"},
+    {"type": "flasher", "id": "f2", "at": [486, 34], "z": 36, "size": 15, "color": "#35ffe6"},
+    {"type": "flasher", "id": "f3", "at": [172, 372], "z": 30, "size": 11, "color": "#ff6a2d"},
+    {"type": "flasher", "id": "f4", "at": [306, 384], "z": 30, "size": 11, "color": "#ff6a2d"},
+    {"type": "prop", "id": "krakenToy", "at": [238, 26, 52], "idle": "breathe", "react": "lunge", "parts": [{"shape": "sphere", "r": 30, "at": [0, 0, 10], "scale": [1.15, 0.85, 0.95], "color": "#8f1c44", "rough": 0.25, "glow": 0.12, "glowColor": "#ff3d5a"}, {"shape": "sphere", "r": 10.5, "at": [-16, 20, 9], "color": "#ffb02a", "rough": 0.1, "glow": 2.2, "glowColor": "#ff9a1a"}, {"shape": "sphere", "r": 10.5, "at": [16, 20, 9], "color": "#ffb02a", "rough": 0.1, "glow": 2.2, "glowColor": "#ff9a1a"}, {"shape": "box", "size": [13, 3, 3.4], "at": [-16, 30, 9], "color": "#0a0206"}, {"shape": "box", "size": [13, 3, 3.4], "at": [16, 30, 9], "color": "#0a0206"}, {"shape": "tube", "points": [[-30, 22, 21], [-16, 27, 20], [-5, 27, 16]], "r": 3.4, "r2": 3, "color": "#5a1034", "rough": 0.4}, {"shape": "tube", "points": [[30, 22, 21], [16, 27, 20], [5, 27, 16]], "r": 3.4, "r2": 3, "color": "#5a1034", "rough": 0.4}, {"shape": "tube", "points": [[-24, 4, -2], [-70, 4, 14], [-120, 40, 10], [-160, 100, 16], [-186, 170, 4], [-168, 214, 18], [-150, 196, 26]], "r": 11, "r2": 2, "color": "#8f1c44", "rough": 0.28, "writhe": 10, "glow": 0.1, "glowColor": "#ff3d5a"}, {"shape": "tube", "points": [[24, 4, -2], [70, 4, 14], [120, 40, 10], [160, 100, 16], [190, 170, 4], [174, 214, 18], [152, 196, 26]], "r": 11, "r2": 2, "color": "#8f1c44", "rough": 0.28, "writhe": 10, "glow": 0.1, "glowColor": "#ff3d5a"}, {"shape": "tube", "points": [[-14, 12, -6], [-46, 30, 18], [-74, 50, 22], [-92, 86, 12], [-84, 112, 20]], "r": 8, "r2": 1.6, "color": "#8f1c44", "rough": 0.28, "writhe": 9, "glow": 0.1, "glowColor": "#ff3d5a"}, {"shape": "tube", "points": [[14, 12, -6], [46, 30, 18], [74, 50, 22], [92, 86, 12], [84, 112, 20]], "r": 8, "r2": 1.6, "color": "#8f1c44", "rough": 0.28, "writhe": 9, "glow": 0.1, "glowColor": "#ff3d5a"}]}
+  ],
+  "rules": {
+    "vars": {"depth": 0, "zone": 0, "locks": 0, "hatchOpen": 0, "jackpot": 50000, "jps": 0, "superLit": 0, "lureValue": 25000, "vents": 0, "loop": 0, "combo": 0},
+    "perBall": ["combo", "loop"],
+    "sets": {"SUB": {"members": ["laneS", "laneU", "laneB"], "lights": ["l_s", "l_u", "l_b"], "laneChange": true}, "LURE": {"members": ["lure1", "lure2", "lure3"], "lights": ["l_lure1", "l_lure2", "l_lure3"]}},
+    "ballSave": 12,
+    "bonus": "depth * 5",
+    "goals": [
+      {"if": "superLit", "text": "Super jackpot in the maw"},
+      {"if": "multiball", "text": "Ramps: jackpot {jackpot}"},
+      {"if": "timer.angler > 0", "text": "Anglerfish! Ramps {lureValue}", "progress": "timer.angler / 20"},
+      {"if": "hatchOpen", "text": "Shoot the maw: lock {locks + 1}"},
+      {"if": "down.hatch > 0", "text": "Break the hatch", "progress": "down.hatch / 3"},
+      {"text": "Dive: {depth} m", "progress": "depth / 10935"}
+    ],
+    "on": [
+      {"on": "game.start", "do": [{"light": ["a_rampL", "a_rampR"], "to": "blink"}, {"light": ["a_orbL", "a_orbR"], "to": "on"}, {"light": "a_maw", "to": "pulse"}, {"say": "DIVE DIVE DIVE", "sub": "10,935 M TO GO", "secs": 2.2}]},
+      {"on": "ball.start", "do": [{"light": ["x2", "x3", "x4", "x5"], "to": "off"}]},
+      {"on": "ball.launch", "do": [{"timer": "plunge", "secs": 4}, {"sound": "rampEnter"}]},
+      {"on": "dive", "do": [{"if": "zone == 0 && depth >= 1000", "do": [{"set": {"zone": 1}}, {"light": "z1"}, {"say": "MIDNIGHT ZONE", "sub": "1,000 M", "secs": 2}, {"event": "deeper"}]}, {"if": "zone == 1 && depth >= 4000", "do": [{"set": {"zone": 2}}, {"light": "z2"}, {"say": "THE ABYSS", "sub": "4,000 M", "secs": 2}, {"event": "deeper"}]}, {"if": "zone == 2 && depth >= 6000", "do": [{"set": {"zone": 3}}, {"light": "z3"}, {"say": "HADAL ZONE", "sub": "6,000 M", "secs": 2}, {"event": "deeper"}]}, {"if": "zone == 3 && depth >= 8000", "do": [{"set": {"zone": 4}}, {"light": "z4"}, {"say": "THE TRENCH", "sub": "8,000 M", "secs": 2}, {"event": "deeper"}]}, {"if": "zone == 4 && depth >= 10935", "do": [{"set": {"zone": 5}}, {"light": ["z1", "z2", "z3", "z4", "z5"], "to": "pulse"}, {"say": "CHALLENGER DEEP", "sub": "1,000,000", "big": true, "secs": 3}, {"score": 1000000}, {"event": "deeper"}, {"multiball": 4, "save": 15}]}]},
+      {"on": "deeper", "do": [{"score": "25000 * zone"}, {"sound": "modeStart"}, {"show": "sweep"}, {"flash": ["f1", "f2"], "times": 4}]},
+      {"on": ["leftRamp", "rightRamp"], "do": [{"event": "ramp"}]},
+      {"on": "leftRamp", "do": [{"light": "a_rampL", "to": "fast", "for": 1}]},
+      {"on": "rightRamp", "do": [{"light": "a_rampR", "to": "fast", "for": 1}]},
+      {"on": "ramp", "do": [{"add": {"depth": "400 + 50 * zone", "combo": 1}}, {"timer": "comboT", "secs": 5}, {"if": "multiball", "do": [{"score": "jackpot"}, {"add": {"jps": 1, "jackpot": 10000}}, {"say": "JACKPOT", "sub": "{jackpot - 10000}", "big": true, "secs": 1.6}, {"sound": "jackpot"}, {"flash": "all", "times": 3}, {"show": "strobe"}, {"if": "jps >= 3 && !superLit", "do": [{"set": {"superLit": 1}}, {"light": "l_super", "to": "fast"}, {"light": "a_maw", "to": "fast"}, {"say": "SUPER JACKPOT LIT", "sub": "SHOOT THE MAW", "secs": 1.8}]}], "else": [{"if": "timer.angler > 0", "do": [{"score": "lureValue"}, {"say": "LURED", "sub": "{lureValue}", "secs": 1.4}, {"add": {"lureValue": 15000}}, {"sound": "skillShot"}, {"flash": ["f3", "f4"], "times": 3}], "else": [{"score": "10000 * min(combo, 5)"}, {"if": "combo > 1", "do": [{"say": "{combo}-WAY COMBO", "sub": "{10000 * min(combo, 5)}", "secs": 1.2}, {"sound": "comboUp"}], "else": [{"say": "DEPTH {depth} M", "secs": 1.2}, {"sound": "rampMade"}]}]}]}, {"event": "dive"}]},
+      {"on": "comboT.end", "do": [{"set": {"combo": 0}}]},
+      {"on": ["leftInlane", "rightInlane"], "do": [{"score": 1000}]},
+      {"on": "leftInlane", "do": [{"light": "c_L", "for": 3}]},
+      {"on": "rightInlane", "do": [{"light": "c_R", "for": 3}]},
+      {"on": "orbitL", "if": "timer.plunge <= 0", "do": [{"if": "timer.fromR > 0", "do": [{"stop": "fromR"}, {"event": "orbit"}], "else": [{"timer": "fromL", "secs": 2.5}]}]},
+      {"on": "orbitR", "if": "timer.plunge <= 0", "do": [{"if": "timer.fromL > 0", "do": [{"stop": "fromL"}, {"event": "orbit"}], "else": [{"timer": "fromR", "secs": 2.5}]}]},
+      {"on": "orbit", "do": [{"score": 15000}, {"add": {"depth": 300, "combo": 1}}, {"timer": "comboT", "secs": 5}, {"sound": "comboUp"}, {"light": ["a_orbL", "a_orbR"], "to": "fast", "for": 1.2}, {"say": "FULL CIRCLE", "sub": "15,000", "secs": 1.2}, {"event": "dive"}]},
+      {"on": "spinL", "do": [{"score": 250}, {"add": {"depth": 5}}]},
+      {"on": ["vent1", "vent2", "vent3"], "do": [{"score": "200 + 50 * zone"}, {"add": {"vents": 1, "depth": 10}}, {"if": "vents % 25 == 0", "do": [{"score": 20000}, {"say": "BLACK SMOKER", "sub": "20,000", "secs": 1.4}, {"flash": ["f1", "f2"], "times": 3}, {"sound": "complete"}]}, {"event": "dive"}]},
+      {"on": ["leftSling", "rightSling"], "do": [{"score": 50}]},
+      {"on": "SUB", "do": [{"score": 500}, {"sound": "light"}]},
+      {"on": "SUB.complete", "do": [{"score": 5000}, {"set": {"bonusX": "min(5, bonusX + 1)"}}, {"say": "BONUS {bonusX}X", "secs": 1.2}, {"sound": "complete"}, {"if": "bonusX >= 2", "do": [{"light": "x2"}]}, {"if": "bonusX >= 3", "do": [{"light": "x3"}]}, {"if": "bonusX >= 4", "do": [{"light": "x4"}]}, {"if": "bonusX >= 5", "do": [{"light": "x5"}]}]},
+      {"on": ["lure1", "lure2", "lure3"], "do": [{"score": 2000}, {"add": {"depth": 50}}, {"event": "dive"}]},
+      {"on": "LURE", "do": [{"sound": "light"}]},
+      {"on": "LURE.complete", "if": "!multiball", "do": [{"timer": "angler", "secs": 20}, {"set": {"lureValue": 25000}}, {"say": "ANGLERFISH", "sub": "FOLLOW THE LIGHT", "big": true, "secs": 2}, {"sound": "modeStart"}, {"music": "mode"}, {"show": "pulse"}, {"light": ["jp_L", "jp_R"], "to": "fast"}, {"prop": "krakenToy"}], "else": [{"score": 10000}]},
+      {"on": "angler.end", "if": "!multiball", "do": [{"light": ["jp_L", "jp_R"], "to": "off"}, {"music": "main"}, {"sound": "modeEnd"}]},
+      {"on": "hatch", "do": [{"score": 1500}, {"sound": "target"}]},
+      {"on": "hatch.complete", "if": "!multiball", "do": [{"score": 5000}, {"set": {"hatchOpen": 1}}, {"light": "l_lock", "to": "fast"}, {"light": "a_maw", "to": "fast"}, {"say": "HATCH OPEN", "sub": "SHOOT THE MAW", "secs": 1.6}, {"sound": "complete"}, {"flash": ["f3", "f4"], "times": 3}]},
+      {"on": "maw", "do": [{"if": "superLit && multiball", "do": [{"score": "jackpot * 4"}, {"say": "SUPER JACKPOT", "sub": "{jackpot * 4}", "big": true, "secs": 2.6}, {"sound": "superJackpot"}, {"flash": "all", "times": 8}, {"show": "swirl"}, {"prop": "krakenToy"}, {"shake": 1}, {"set": {"superLit": 0, "jps": 0}}, {"light": "l_super", "to": "off"}, {"light": "a_maw", "to": "pulse"}], "else": [{"if": "hatchOpen && !multiball", "do": [{"add": {"locks": 1}}, {"set": {"hatchOpen": 0}}, {"light": "l_lock", "to": "off"}, {"light": "a_maw", "to": "pulse"}, {"if": "locks >= 2", "do": [{"event": "kraken"}], "else": [{"say": "SOMETHING MOVED", "sub": "LOCK {locks} OF 2", "secs": 2}, {"sound": "lock"}, {"score": 10000}, {"prop": "krakenToy"}]}], "else": [{"score": 5000}, {"add": {"depth": 100}}, {"say": "PRESSURE", "sub": "5,000", "secs": 1.1}, {"event": "dive"}]}]}]},
+      {"on": "maw.out", "if": "!multiball && hatchOpen == 0", "do": [{"reset": "hatch"}]},
+      {"on": "kraken", "do": [{"set": {"locks": 0, "jps": 0, "superLit": 0, "jackpot": "50000 + 10000 * zone"}}, {"say": "RELEASE THE KRAKEN", "sub": "3-BALL MULTIBALL", "big": true, "secs": 3}, {"sound": "multiball"}, {"flash": "all", "times": 8}, {"show": "strobe"}, {"prop": "krakenToy"}, {"shake": 1.4}, {"multiball": 3, "save": 14}, {"stop": "angler"}, {"light": ["jp_L", "jp_R"], "to": "fast"}]},
+      {"on": "multiball.end", "do": [{"light": ["jp_L", "jp_R", "l_super"], "to": "off"}, {"light": "a_maw", "to": "pulse"}, {"set": {"superLit": 0, "hatchOpen": 0}}, {"reset": "hatch"}, {"say": "IT SINKS BACK DOWN", "secs": 1.6}]},
+      {"on": "ball.saved", "do": [{"sound": "ballSaved"}]}
+    ]
+  }
+}

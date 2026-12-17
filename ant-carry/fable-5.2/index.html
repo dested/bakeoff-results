@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ants, a T and two slits</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%231c2b3c'/%3E%3Cpath d='M6 8h6v6h14v5H12v6H6z' fill='%23f3a41b'/%3E%3C/svg%3E">
+</head>
+<body>
+<canvas id="view" tabindex="0" aria-label="The room, seen from above"></canvas>
+
+<p id="sorry" hidden>This page draws with WebGL2, which this browser has switched off. Turn on hardware acceleration and reload.</p>
+
+<section id="status" aria-live="off">
+  <div class="clock"><span id="time">0:00</span><span id="rate"></span></div>
+  <svg id="map" viewBox="0 0 132 22" width="132" height="22" aria-hidden="true">
+    <path class="rail" d="M2 11H130"/>
+    <path class="slit" id="slit1" d="M50 2v5M50 15v5"/><path class="slit" id="slit2" d="M78 2v5M78 15v5"/>
+    <path id="bead" d="M-5 -5h3v3.4h7v3.2h-7v3.4h-3z"/>
+  </svg>
+  <div id="line">Neither slit cleared yet</div>
+  <dl id="roles">
+    <div><dt class="pull">Pulling</dt><dd id="nPull">0</dd></div>
+    <div><dt class="lift">Lifting</dt><dd id="nLift">0</dd></div>
+    <div><dt class="search">Searching</dt><dd id="nSearch">0</dd></div>
+  </dl>
+  <ul id="key" hidden>
+    <li>Small arrows: where each ant wants to go</li>
+    <li>White arrow: all their pulls added up</li>
+    <li>White rings: walls pushing back</li>
+    <li>Green rings: the scent of the nest</li>
+  </ul>
+</section>
+
+<section id="ant" hidden>
+  <header><h2 id="antName">Ant</h2><button id="antClose" type="button" aria-label="Stop watching this ant">Close</button></header>
+  <p id="antDoes"></p>
+  <svg viewBox="-60 -60 120 120" width="120" height="120" aria-hidden="true">
+    <circle r="54" class="dial"/><path id="antBody" d="M26 0a7 6 0 1 1-14 0 7 6 0 1 1 14 0M12 0a10 5 0 1 1-20 0 10 5 0 1 1 20 0M-8 0a13 8 0 1 1-26 0 13 8 0 1 1 26 0"/>
+    <path id="antFelt" d="M0 0H1"/><path id="antWant" d="M0 0H1"/>
+  </svg>
+  <div class="key"><span class="want">wants to go</span><span class="felt">feels itself moving</span></div>
+  <div class="level">Sure <span><b id="antNerve"></b></span></div>
+  <div class="level">Doubt <span><b id="antDoubt"></b></span></div>
+</section>
+
+<section id="bar" aria-label="Controls">
+  <div class="group">
+    <button id="play" type="button">Pause</button>
+    <div class="seg" id="speeds" role="group" aria-label="Speed">
+      <button type="button" data-speed="1">1×</button><button type="button" data-speed="5">5×</button><button type="button" data-speed="20">20×</button><button type="button" data-speed="60">60×</button><button type="button" data-speed="max">Max</button>
+    </div>
+  </div>
+  <div class="group">
+    <div class="seg" id="tools" role="group" aria-label="What the mouse does">
+      <button type="button" data-tool="look">Look</button><button type="button" data-tool="add">Drop in ants</button><button type="button" data-tool="remove">Remove ants</button>
+    </div>
+    <label class="slider" for="count">Ants <output id="countOut">180</output><input id="count" type="range" min="0" max="500" step="5" value="180"></label>
+  </div>
+  <div class="group">
+    <button id="inside" type="button" aria-pressed="false">Show what they want</button>
+    <button id="trail" type="button" aria-pressed="false">Show the path</button>
+    <div class="seg" id="shots" role="group" aria-label="Camera">
+      <button type="button" data-shot="room">Room</button><button type="button" data-shot="follow">Load</button><button type="button" data-shot="close">Ants</button>
+    </div>
+  </div>
+  <div class="group">
+    <label class="seed" for="seed">Seed <input id="seed" type="text" inputmode="numeric" value="1" autocomplete="off"></label>
+    <button id="restart" type="button">Restart</button>
+    <button id="fresh" type="button">New seed</button>
+    <button id="sound" type="button" aria-pressed="true">Sound</button>
+  </div>
+</section>
+<script type="module" src="/src/main.ts"></script>
+</body>
+</html>

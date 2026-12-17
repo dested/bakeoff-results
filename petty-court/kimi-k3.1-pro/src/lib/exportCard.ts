@@ -1,0 +1,34 @@
+import { CourtCase, caseTitle, verdictTally } from '../state/CourtState';
+import { person } from '../data/court';
+
+const esc = (s: string) => s.replace(/[&<>"']/g, ch => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&apos;' }[ch] || ch));
+function lines(text: string, max: number, limit = 3) {
+  const words = text.split(' '); const out: string[] = []; let line = '';
+  for (const word of words) { if ((line + ' ' + word).trim().length > max && line) { out.push(line); line = word; } else line = `${line} ${word}`.trim(); if (out.length === limit - 1) break; }
+  if (line && out.length < limit) out.push(line + (out.length === limit - 1 && words.join(' ').length > out.join(' ').length ? '…' : ''));
+  return out;
+}
+function textLines(text: string, x: number, y: number, max: number, size: number, gap: number, style = '') {
+  return lines(text, max).map((line, i) => `<text x="${x}" y="${y + i * gap}" text-anchor="middle" font-size="${size}" fill="#111C2E" style="${style}">${esc(line)}</text>`).join('');
+}
+function face(id: string, x: number, y: number) {
+  const p = person(id); return `<g><circle cx="${x}" cy="${y}" r="80" fill="${p.color}" stroke="#111C2E" stroke-width="5"/><path d="M${x-77} ${y+80}q10-70 77-70t77 70" fill="#111C2E"/><ellipse cx="${x}" cy="${y-5}" rx="43" ry="51" fill="${p.face.skin}"/><path d="M${x-43} ${y-12}q-8-65 46-55 57-4 40 62-26-20-38-43-18 30-48 36" fill="${p.face.hair}"/><circle cx="${x-16}" cy="${y}" r="4" fill="#111C2E"/><circle cx="${x+16}" cy="${y}" r="4" fill="#111C2E"/><path d="M${x-12} ${y+24}q12 12 25 0" fill="none" stroke="${p.ink}" stroke-width="4" stroke-linecap="round"/>${p.face.glasses ? `<rect x="${x-35}" y="${y-12}" width="31" height="25" rx="8" fill="none" stroke="#111C2E" stroke-width="4"/><rect x="${x+4}" y="${y-12}" width="31" height="25" rx="8" fill="none" stroke="#111C2E" stroke-width="4"/>` : ''}<text x="${x}" y="${y+120}" text-anchor="middle" font-family="Arial,sans-serif" font-weight="900" font-size="25" letter-spacing="2" fill="#111C2E">${esc(p.name.toUpperCase())}</text></g>`;
+}
+
+export function verdictSvg(c: CourtCase) {
+  const served = c.status === 'served'; const guilty = c.verdict === 'guilty'; const tally = verdictTally(c);
+  const stamp = served ? 'SERVED' : guilty ? 'GUILTY' : 'NOT GUILTY'; const color = served || !guilty ? '#237A57' : '#FF6B4A';
+  return `<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="1350" viewBox="0 0 1080 1350"><rect width="1080" height="1350" fill="#111C2E"/><circle cx="1010" cy="120" r="100" fill="#D8F06A"/><circle cx="40" cy="1210" r="150" fill="#FF6B4A"/><rect x="65" y="55" width="950" height="1240" rx="48" fill="#FFFDF7" stroke="#111C2E" stroke-width="6"/><rect x="105" y="100" width="75" height="75" rx="22" fill="#D8F06A" stroke="#111C2E" stroke-width="4"/><path d="M142 113v48m-23-36h46m-36 0-18 29h36l-18-29m26 0-18 29h36l-18-29m-27 48h24" fill="none" stroke="#111C2E" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/><text x="200" y="135" font-family="Arial,sans-serif" font-weight="900" font-size="39" letter-spacing="4" fill="#111C2E">PETTY COURT</text><text x="202" y="162" font-family="Arial,sans-serif" font-weight="700" font-size="16" letter-spacing="3" fill="#6D7380">SMALL CRIMES. BIG JUSTICE.</text><text x="940" y="145" text-anchor="end" font-family="Arial,sans-serif" font-weight="700" font-size="23" fill="#111C2E">${esc(c.number)}</text><path d="M105 205H975" stroke="#111C2E" stroke-width="4"/>${face(c.plaintiffId, 335, 335)}${face(c.defendantId, 745, 335)}<text x="540" y="353" text-anchor="middle" font-family="Georgia,serif" font-weight="900" font-size="52" fill="#FF6B4A">V.</text>${textLines(caseTitle(c), 540, 520, 34, 47, 54, 'font-family:Georgia,serif;font-weight:700')}<g transform="rotate(-5 540 720)"><rect x="240" y="650" width="600" height="135" rx="18" fill="none" stroke="${color}" stroke-width="12"/><text x="540" y="750" text-anchor="middle" font-family="Arial,sans-serif" font-weight="900" font-size="98" letter-spacing="6" fill="${color}">${stamp}</text></g><text x="540" y="840" text-anchor="middle" font-family="Arial,sans-serif" font-weight="900" font-size="23" letter-spacing="3" fill="#111C2E">${served ? `${c.sentence?.tasks.length || 3} / ${c.sentence?.tasks.length || 3} TERMS COMPLETE` : `${tally.guilty} GUILTY  ·  ${tally.innocent} NOT GUILTY`}</text><path d="M150 895H930" stroke="#D9D1C2" stroke-width="3"/><text x="540" y="940" text-anchor="middle" font-family="Arial,sans-serif" font-weight="700" font-size="18" letter-spacing="3" fill="#D94D32">${served ? 'RIDICULOUS SENTENCE COMPLETED' : c.sentence ? 'THE RIDICULOUS SENTENCE' : 'THE COURT FINDS'}</text>${textLines(c.sentence?.title || 'Reasonable doubt. Unreasonable group chat.', 540, 1000, 35, 44, 50, 'font-family:Georgia,serif;font-weight:700')}<text x="540" y="1115" text-anchor="middle" font-family="Georgia,serif" font-style="italic" font-size="28" fill="#6D7380">${served ? 'Grudge downgraded to an anecdote.' : 'Justice, but make it unnecessarily theatrical.'}</text><path d="M105 1175H975" stroke="#111C2E" stroke-width="3"/><text x="130" y="1225" font-family="Georgia,serif" font-style="italic" font-size="31" fill="#111C2E">The Hon. Tiny Gavel</text><text x="132" y="1254" font-family="Arial,sans-serif" font-weight="700" font-size="13" letter-spacing="2" fill="#6D7380">PETTY, NOT CRUEL · SHARED BY YOU</text>${[0,1,2,3,4,5,6,7,8,9,10,11,12,13].map(i => `<rect x="${750+i*13}" y="1205" width="${i%3+3}" height="52" fill="#111C2E"/>`).join('')}</svg>`;
+}
+
+export async function exportVerdictWeb(c: CourtCase) {
+  const svg = verdictSvg(c); const blob = new Blob([svg], { type: 'image/svg+xml' }); const url = URL.createObjectURL(blob);
+  try {
+    const image = new Image(); await new Promise<void>((resolve, reject) => { image.onload = () => resolve(); image.onerror = () => reject(new Error('Could not draw card')); image.src = url; });
+    const canvas = document.createElement('canvas'); canvas.width = 1080; canvas.height = 1350; const context = canvas.getContext('2d'); if (!context) throw new Error('No canvas'); context.drawImage(image, 0, 0);
+    const png = await new Promise<Blob>((resolve, reject) => canvas.toBlob(b => b ? resolve(b) : reject(new Error('Could not stamp card')), 'image/png'));
+    const file = new File([png], `petty-court-${c.number.replace(/[^0-9]/g, '')}.png`, { type: 'image/png' });
+    if (typeof navigator.share === 'function' && navigator.canShare?.({ files: [file] })) { await navigator.share({ files: [file], title: 'Petty Court verdict' }); return; }
+    const pngUrl = URL.createObjectURL(png); const a = document.createElement('a'); a.href = pngUrl; a.download = file.name; document.body.appendChild(a); a.click(); a.remove(); setTimeout(() => URL.revokeObjectURL(pngUrl), 1000);
+  } finally { URL.revokeObjectURL(url); }
+}

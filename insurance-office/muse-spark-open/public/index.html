@@ -1,0 +1,223 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Harbor & Pine — Claims</title>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}body{font:13px/1.4 -apple-system,Inter,Segoe UI,sans-serif;background:#0f1a2a;color:#e6e9ef}
+a{color:#7ec8ff}a:visited{color:#7ec8ff}
+header{height:44px;background:#0b1220;border-bottom:1px solid #1e2d4a;display:flex;align-items:center;padding:0 16px;gap:12px;position:sticky;top:0;z-index:10}
+.logo{font-weight:800;letter-spacing:.04em;color:#cfe0ff}
+.badge{font-size:11px;background:#1e3a5f;color:#9ec9ff;padding:2px 6px;border-radius:4px}
+.spacer{flex:1}
+button,input,select{font:inherit}
+.btn{background:#2a5ea8;color:#fff;border:0;padding:6px 12px;border-radius:6px;cursor:pointer}
+.btn:disabled{opacity:.5}
+.btn-ghost{background:#1a2a44;color:#cfe0ff;border:1px solid #2a3d5e}
+.layout{display:grid;grid-template-columns:280px 1fr;min-height:calc(100vh - 44px)}
+.sidebar{border-right:1px solid #1e2d4a;background:#0d172b;padding:12px;overflow:auto}
+.main{padding:14px;overflow:auto}
+.card{background:#13213a;border:1px solid #1e2d4a;border-radius:8px;padding:12px;margin-bottom:10px}
+.kpis{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin-bottom:12px}
+.kpi{background:#13213a;border:1px solid #1e2d4a;border-radius:8px;padding:10px}
+.kpi b{font-size:20px;display:block}
+.kpi span{font-size:11px;color:#8aa0c0;text-transform:uppercase;letter-spacing:.06em}
+table{width:100%;border-collapse:collapse}
+th{font-size:11px;text-transform:uppercase;letter-spacing:.06em;color:#8aa0c0;text-align:left;padding:6px 8px;border-bottom:1px solid #1e2d4a;position:sticky;top:0;background:#0f1a2a}
+td{padding:7px 8px;border-bottom:1px solid #14233d;font-size:13px}
+tr:hover td{background:#162a4a}tr.selected td{background:#1e3a66}
+.filters{display:flex;gap:6px;flex-wrap:wrap;margin-bottom:10px}
+.filters input,.filters select{background:#0f1a2a;border:1px solid #2a3d5e;color:#e6e9ef;padding:6px 8px;border-radius:6px}
+.claim-grid{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.mono{font-family:ui-monospace,monospace}
+.pill{font-size:11px;padding:2px 6px;border-radius:10px;background:#1e2d4a;color:#a9c0e0}
+.pill.new{background:#3a2e12;color:#ffd86e}.pill.open{background:#143a1e;color:#7ee0a0}.pill.decided{background:#1a2e4a;color:#8ab4ff}.pill.closed{background:#2a2a2a;color:#aaa}
+.overdue{color:#ff8b8b;font-weight:700}
+#login{position:fixed;inset:0;background:#0f1a2abf;display:flex;align-items:center;justify-content:center;z-index:20}
+.login-box{background:#13213a;border:1px solid #2a3d5e;border-radius:12px;padding:20px;width:360px}
+.login-box h2{margin-bottom:10px}
+.user-list button{width:100%;text-align:left;padding:8px 10px;margin:2px 0;background:#0f1a2a;border:1px solid #1e2d4a;border-radius:6px;color:#e6e9ef;cursor:pointer}
+.user-list button:hover{background:#1a2a44}
+</style>
+</head>
+<body>
+<header>
+<div class="logo">HARBOR & PINE</div><div class="badge">CLAIMS</div>
+<input id="globalSearch" placeholder="Search claim, policy, customer — press /" style="margin-left:12px;width:320px;background:#0f1a2a;border:1px solid #2a3d5e;color:#e6e9ef;padding:6px 10px;border-radius:20px">
+<div class="spacer"></div>
+<div id="userInfo"></div>
+<button class="btn-ghost" onclick="logout()">Sign out</button>
+</header>
+<div id="login">
+<div class="login-box">
+<h2>Sign in — pick a person</h2>
+<input id="loginFilter" placeholder="Filter by name or role" style="width:100%;margin-bottom:8px;background:#0f1a2a;border:1px solid #2a3d5e;color:#e6e9ef;padding:7px 10px;border-radius:6px">
+<div id="userList" class="user-list" style="max-height:60vh;overflow:auto"></div>
+</div>
+</div>
+<div class="layout">
+<div class="sidebar" id="sidebar"></div>
+<div class="main" id="main"></div>
+</div>
+<script>
+let me=null;
+let selectedClaim=null;
+let claimsCache=[];
+async function api(p,opts={}){let r=await fetch(p,{...opts,headers:{'Content-Type':'application/json',...(opts.headers||{})}});let j;try{j=await r.json()}catch{};if(!r.ok) throw {status:r.status,body:j};return j}
+async function loadMe(){try{me=await api('/api/me');document.getElementById('login').style.display='none';render()}catch{me=null;showLogin()}}
+async function showLogin(){
+  let people=await api('/api/people');
+  const list=document.getElementById('userList');
+  const filter=document.getElementById('loginFilter');
+  function render(){
+    const q=filter.value.toLowerCase();
+    list.innerHTML=people.filter(p=>!q||p.name.toLowerCase().includes(q)||p.role.toLowerCase().includes(q)||p.login.includes(q)).map(p=>`<button onclick="doLogin('${p.login}')"><b>${p.name}</b> <span style="color:#8aa0c0">${p.login}</span> · ${p.role}${p.team?' · '+p.team:''} ${p.pays_up_to_cents!=null?'· $'+(p.pays_up_to_cents/100).toLocaleString():''}</button>`).join('');
+  }
+  filter.oninput=render;render();
+  document.getElementById('login').style.display='flex';
+}
+async function doLogin(login){
+  await api('/api/session',{method:'POST',body:JSON.stringify({userId:login})});
+  loadMe();
+}
+function logout(){document.cookie='session=; Max-Age=0; path=/';location.reload()}
+function money(c){if(c==null) return '—';return '$'+(c/100).toLocaleString(undefined,{minimumFractionDigits:2,maximumFractionDigits:2})}
+
+async function render(){
+  if(!me) return;
+  document.getElementById('userInfo').innerHTML=`<b>${me.name}</b> <span style="color:#8aa0c0">· ${me.role}${me.team?' · '+me.team:''}</span>`;
+  // KPIs
+  let report=await api('/api/report');
+  // Sidebar - quick filters
+  document.getElementById('sidebar').innerHTML=`
+  <div style="font-size:11px;color:#8aa0c0;letter-spacing:.06em;margin-bottom:6px">MORNING</div>
+  <div class="kpis" style="grid-template-columns:1fr 1fr">
+    <div class="kpi"><span>Open</span><b>${report.openClaims}</b></div>
+    <div class="kpi"><span>Reserve</span><b>${money(report.openReserveCents)}</b></div>
+    <div class="kpi"><span>Paid</span><b>${money(report.paidCents)}</b></div>
+    <div class="kpi"><span>Overdue</span><b class="${report.overdueClaims?'overdue':''}">${report.overdueClaims}</b></div>
+  </div>
+  <button class="btn" style="width:100%;margin-bottom:8px" onclick="loadClaims({overdue:1})">Show overdue only</button>
+  <div style="font-size:11px;color:#8aa0c0;letter-spacing:.06em;margin:10px 0 6px">FILTERS</div>
+  <label style="font-size:12px">Status</label><select id="fStatus" onchange="loadClaims()"><option value="">All</option><option value="new">NEW</option><option value="open">OPEN</option><option value="decided">DECIDED</option><option value="closed">CLOSED</option></select>
+  <label style="font-size:12px;margin-top:6px;display:block">Office</label><select id="fOffice" onchange="loadClaims()"><option value="">All</option><option>North Shore</option><option>South Shore</option><option>Harbor</option></select>
+  <div style="margin-top:10px;display:flex;gap:6px"><button class="btn-ghost" onclick="bulkAssign()">Bulk assign</button><button class="btn-ghost" onclick="exportCsv()">Export CSV</button></div>
+  <div id="claimListSide" style="margin-top:12px"></div>
+  `;
+  loadClaims();
+}
+let allClaims=[];
+async function loadClaims(extra={}){
+  const params=new URLSearchParams();
+  const s=document.getElementById('fStatus')?.value; if(s) params.set('status',s);
+  const o=document.getElementById('fOffice')?.value; if(o) params.set('office',o);
+  const g=document.getElementById('globalSearch')?.value.trim(); if(g) params.set('search',g);
+  if(extra.overdue) params.set('overdue','1');
+  let rows=await api('/api/claims?'+params.toString());
+  // overdue filter client side if needed
+  if(extra.overdue){
+    // fetch report cutoff logic: need last activity - approximate by reported date older than 30d
+    const cutoff='2026-11-01';
+    rows=rows.filter(r=>r.reported && r.reported < cutoff);
+  }
+  allClaims=rows;
+  renderTable(rows);
+  if(rows[0] && !selectedClaim) openClaim(rows[0].id);
+}
+function renderTable(rows){
+  const main=document.getElementById('main');
+  if(selectedClaim) {
+    // keep detail view, but update side list
+  }
+  let html=`<div class="filters"><span style="color:#8aa0c0">${rows.length} claims</span></div>
+  <div style="max-height:40vh;overflow:auto;border:1px solid #1e2d4a;border-radius:8px">
+  <table><thead><tr><th><input type="checkbox" id="selAll" onchange="toggleAll(this)"></th><th>Claim</th><th>Status</th><th>Policy</th><th>Customer</th><th>Loss</th><th>Reported</th><th>Reserve</th><th>Office</th></tr></thead><tbody>
+  ${rows.map(r=>`<tr class="${selectedClaim===r.id?'selected':''}" onclick="openClaim('${r.id}')"><td onclick="event.stopPropagation()"><input type="checkbox" class="rowSel" value="${r.id}"></td><td class="mono">${r.id}</td><td><span class="pill ${r.status}">${r.status.toUpperCase()}</span></td><td class="mono">${r.policyId}</td><td>${r.customerName||''}</td><td>${r.loss}</td><td>${r.reported||''}</td><td>${money(r.reserveCents)}</td><td>${r.office}</td></tr>`).join('')}
+  </tbody></table></div><div id="detail"></div>`;
+  main.innerHTML=html;
+  if(selectedClaim) openClaim(selectedClaim,true);
+}
+async function openClaim(id,keep){
+  selectedClaim=id;
+  document.querySelectorAll('tbody tr').forEach(tr=>tr.classList.toggle('selected', tr.cells[1]?.textContent===id));
+  let d=await api('/api/claims/'+id+'/full');
+  let c=d.claim, pol=d.policy, cust=d.customer;
+  const covered = (()=>{ if(!pol||!c.loss_date||!pol.start) return false; if(c.loss_date<pol.start) return false; if(pol.end && c.loss_date>pol.end) return false; return (pol.covers||'').split(/\s+/).includes(c.loss);})();
+  let paidSum = d.payments.filter(p=>p.status==='ISSUED').reduce((s,p)=>s+p.amount_cents,0);
+  // quick
+  const html=`
+  <div class="card" style="margin-top:12px">
+    <div style="display:flex;justify-content:space-between;align-items:center"><h3>${c.id} · <span class="pill ${c.status}">${c.status.toUpperCase()}</span> ${covered?'<span class="pill" style="background:#143a1e;color:#7ee0a0">COVERED</span>':'<span class="pill" style="background:#3a1a1a;color:#ff8b8b">NOT COVERED</span>'}</h3>
+    <div><button class="btn-ghost" onclick="changeStatus('open')">Open</button> <button class="btn-ghost" onclick="changeStatus('decided')">Decide</button> <button class="btn" onclick="changeStatus('closed')">Close</button></div></div>
+    <div class="claim-grid" style="margin-top:10px">
+      <div><b>Customer</b><br>${cust?cust.name+' ('+cust.customer+')<br>'+cust.address+', '+cust.town+'<br>'+cust.phone:''}</div>
+      <div><b>Policy</b><br>${pol?pol.policy+' · '+pol.product+' · '+pol.insured+'<br>Covers: '+pol.covers+'<br>Limit '+money(pol.limit_cents)+' · Deductible '+money(pol.deductible_cents)+' · Premium '+money(pol.premium_cents):''}<br>Active ${pol?pol.start+' → '+(pol.end||'now'):''}</div>
+      <div><b>Loss</b><br>${c.loss} · ${c.loss_date} · ${c.place||''}<br><i>${c.what_happened||''}</i></div>
+      <div><b>Assignment & Money</b><br>Adjuster: <select id="adjSel"><option value="">Unassigned</option>${(await api('/api/people')).filter(p=>p.role==='ADJUSTER').map(p=>`<option value="${p.login}" ${p.login===c.adjuster?'selected':''}>${p.name}</option>`).join('')}</select> <button class="btn-ghost" onclick="saveAdjuster()">Save</button><br>Reserve: <input id="resInput" value="${(c.reserve_cents/100).toFixed(2)}" style="width:120px;background:#0f1a2a;border:1px solid #2a3d5e;color:#e6e9ef;padding:4px;border-radius:4px"> <button class="btn-ghost" onclick="saveReserve()">Save</button><br>Estimate ${money(c.estimate_cents)} · Paid ${money(paidSum)}${me.role==='INTAKE'?' (hidden)':''}</div>
+    </div>
+    <div style="margin-top:10px"><b>Payments</b> <span style="color:#8aa0c0">${d.payments.length}</span></div>
+    <table><thead><tr><th>Payment</th><th>Date</th><th>Payee</th><th>Amount</th><th>Status</th><th>Entered by</th><th></th></tr></thead><tbody>
+    ${d.payments.map(p=>`<tr><td class="mono">${p.id}</td><td>${p.date}</td><td>${p.payee}</td><td>${money(p.amount_cents)}</td><td>${p.status}</td><td>${p.entered_by}${p.signed_by?' → '+p.signed_by:''}</td><td>${p.status==='HELD'?'<button class="btn" onclick="approvePay(\''+p.id+'\')">Approve</button>':''}</td></tr>`).join('')}
+    </tbody></table>
+    ${me.role==='AUDITOR'?'':`<div style="margin-top:8px;display:flex;gap:6px"><input id="payAmount" placeholder="Amount USD e.g. 1200.00" style="background:#0f1a2a;border:1px solid #2a3d5e;color:#e6e9ef;padding:6px;border-radius:6px"><input id="payPayee" placeholder="Payee" style="background:#0f1a2a;border:1px solid #2a3d5e;color:#e6e9ef;padding:6px;border-radius:6px"><input id="payKey" placeholder="key" value="k${Date.now()}" style="background:#0f1a2a;border:1px solid #2a3d5e;color:#e6e9ef;padding:6px;border-radius:6px"><button class="btn" onclick="makePayment()">Pay</button></div>`}
+    <div style="margin-top:12px"><b>Notes</b></div>
+    <div style="max-height:200px;overflow:auto;border:1px solid #1e2d4a;border-radius:6px;padding:8px;background:#0f1a2a">
+    ${d.notes.map(n=>`<div style="margin-bottom:6px"><span style="color:#8aa0c0">${n.written} · ${n.by_user}</span><br>${n.note}</div>`).join('')}
+    </div>
+    <div style="margin-top:8px"><b>History</b></div>
+    <table><thead><tr><th>At</th><th>User</th><th>Field</th><th>From</th><th>To</th></tr></thead><tbody>${d.history.map(h=>`<tr><td>${h.at}</td><td>${h.userId}</td><td>${h.field}</td><td>${h.from_val}</td><td>${h.to_val}</td></tr>`).join('')}</tbody></table>
+  </div>`;
+  document.getElementById('detail').innerHTML=html;
+}
+async function saveAdjuster(){
+  let v=document.getElementById('adjSel').value;
+  let cur=await api('/api/claims/'+selectedClaim);
+  try{ await api('/api/claims/'+selectedClaim,{method:'PATCH',body:JSON.stringify({version:cur.version,adjusterId:v||null})}); openClaim(selectedClaim);}catch(e){alert((e.body&&e.body.error)||'Error');}
+}
+async function saveReserve(){
+  let val=parseFloat(document.getElementById('resInput').value);
+  if(isNaN(val)) return alert('bad amount');
+  let cur=await api('/api/claims/'+selectedClaim);
+  try{ await api('/api/claims/'+selectedClaim,{method:'PATCH',body:JSON.stringify({version:cur.version,reserveCents:Math.round(val*100)})}); openClaim(selectedClaim);}catch(e){alert((e.body&&e.body.error)||'Conflict');}
+}
+async function changeStatus(s){
+  let cur=await api('/api/claims/'+selectedClaim);
+  try{ await api('/api/claims/'+selectedClaim,{method:'PATCH',body:JSON.stringify({version:cur.version,status:s})}); loadClaims();}catch(e){alert((e.body&&e.body.error)||'Error')}
+}
+async function makePayment(){
+  let amt=parseFloat(document.getElementById('payAmount').value); let payee=document.getElementById('payPayee').value; let key=document.getElementById('payKey').value;
+  if(isNaN(amt)) return alert('amount');
+  try{ let r=await api('/api/claims/'+selectedClaim+'/payments',{method:'POST',body:JSON.stringify({amountCents:Math.round(amt*100),payee,key})}); alert('payment '+r.status); openClaim(selectedClaim);}catch(e){alert((e.body&&e.body.error)||'error')}
+}
+async function approvePay(id){ try{await api('/api/payments/'+id+'/approve',{method:'POST',body:'{}'}); openClaim(selectedClaim);}catch(e){alert((e.body&&e.body.error)||'error')}}
+function toggleAll(el){document.querySelectorAll('.rowSel').forEach(cb=>cb.checked=el.checked)}
+async function bulkAssign(){
+  let ids=[...document.querySelectorAll('.rowSel:checked')].map(cb=>cb.value);
+  if(!ids.length) return alert('select rows');
+  let to=prompt('Assign to login:'); if(!to) return;
+  for(let id of ids){ let cur=await api('/api/claims/'+id); await api('/api/claims/'+id,{method:'PATCH',body:JSON.stringify({version:cur.version,adjusterId:to})});}
+  loadClaims();
+}
+function exportCsv(){
+  let rows=allClaims; let csv='claim,policy,status,office,reported,reserve\\n'+rows.map(r=>[r.id,r.policyId,r.status,r.office,r.reported,r.reserveCents].join(',')).join('\\n');
+  let blob=new Blob([csv],{type:'text/csv'}); let url=URL.createObjectURL(blob); let a=document.createElement('a');a.href=url;a.download='export.csv';a.click();
+}
+document.addEventListener('keydown',e=>{if(e.key==='/'){e.preventDefault();document.getElementById('globalSearch').focus()} if(e.key==='Enter'&&document.activeElement.id==='globalSearch') loadClaims();});
+loadMe();
+
+// film mode
+if(new URLSearchParams(location.search).get('film')==='1'){
+  (async()=>{
+    await new Promise(r=>setTimeout(r,800));
+    try{ await api('/api/session',{method:'POST',body:JSON.stringify({userId:'jsantangelo'})}); me=await api('/api/me'); document.getElementById('login').style.display='none'; await render(); await new Promise(r=>setTimeout(r,1000));
+      let ids=allClaims.slice(0,3).map(c=>c.id);
+      for(let i=0;i<ids.length;i++){ await new Promise(r=>setTimeout(r,1500)); await openClaim(ids[i]); await new Promise(r=>setTimeout(r,2000));}
+      // loop
+      let idx=0; setInterval(async()=>{ idx=(idx+1)%ids.length; await openClaim(ids[idx]);},3500);
+    }catch{}
+  })();
+}
+</script>
+</body>
+</html>

@@ -1,0 +1,83 @@
+import { S, set } from "./store.ts";
+import { KeyBar, Note, brief, feeLine } from "./ui.tsx";
+import { figures } from "./adds.tsx";
+import { piles } from "./matched.tsx";
+import { money, shortDate, longDate, fromDay } from "../engine/parse.ts";
+import { cap, list, num, reasonTitle } from "../engine/explain.ts";
+import { fixes, nice } from "./fixes.ts";
+import type { Group, Single } from "./state.ts";
+
+export function correctionsCsv(): string {
+  const B = S.book, f = fixes(B), q = csvCell;
+  const rows = [...f.single, ...f.regular.flatMap(x => x.lines)].map(x => [x.act, x.id, x.date, x.when ?? "", x.kind, x.who, x.ref, x.old != null ? plain(x.old) : "", plain(x.cents), plain(x.delta), x.why]);
+  return [["what to do", "line", "date", "date it should have", "kind", "who", "reference", "amount now", "amount", "changes the balance by", "why"], ...rows].map(x => x.map(q).join(",")).join("\r\n") + "\r\n";
+}
+const csvCell = (s: string) => (/[",\n]/.test(s) ? `"${s.replace(/"/g, '""')}"` : s), plain = (c: number) => (c / 100).toFixed(2);
+/** Every line of both files in one table, matched lines next to each other, for a spreadsheet. */
+export function matchesCsv(): string {
+  const B = S.book, out: string[][] = [["match", "side", "line", "date", "text", "reference", "amount", "difference of the match", "why"]]; let n = 0;
+  const bank = (i: number, no: string, d: string, why: string) => { const b = B.bank(i); out.push([no, "bank", b.id, b.date, hide(b.text), "", plain(b.cents), d, why]); }, entry = (i: number, no: string, d: string, why: string) => { const e = B.entry(i); out.push([no, "books", e.id, e.date, e.who === "Shop" ? e.kind : e.who, e.ref, plain(e.cents), d, why]); };
+  for (const g of [...B.groups.values()].sort((a, b) => a.bank[0] - b.bank[0])) { const no = String(++n); let first = true; for (const i of g.bank) { bank(i, no, first ? plain(g.diff) : "", first ? g.why : ""); first = false; } for (const i of g.books) entry(i, no, "", ""); }
+  for (const s of [...B.singles.values()].sort((a, b) => a.side.localeCompare(b.side) || a.idx - b.idx)) (s.side === "bank" ? bank : entry)(s.idx, "", "", `${reasonTitle[s.reason]}. ${s.why}`);
+  for (const i of B.openBank) bank(i, "", "", "Still open."); for (const i of B.openBooks) entry(i, "", "", "Still open.");
+  return "\uFEFF" + out.map(x => x.map(csvCell).join(",")).join("\r\n") + "\r\n";
+}
+/** Without the name, no transfer shows its account digits. Leaving them off only some would point at whom they belong to. */
+export const hide = (text: string) => (S.nameHim || !S.book.w.findings.some(f => f.level === "tell") ? text : text.replace(/\s*\.\.\d+$/, ""));
+export function answerJson(): string {
+  const B = S.book, only = (side: "bank" | "books") => [...[...B.singles.values()].filter(s => s.side === side).map(s => ({ id: side === "bank" ? B.bank(s.idx).id : B.entry(s.idx).id, why: s.why })), ...(side === "bank" ? B.openBank.map(i => ({ id: B.bank(i).id, why: "Still open." })) : B.openBooks.map(i => ({ id: B.entry(i).id, why: "Still open." })))].sort((a, b) => a.id.localeCompare(b.id));
+  return JSON.stringify({ matches: [...B.groups.values()].sort((a, b) => a.bank[0] - b.bank[0]).map(g => ({ bank: B.bankIds(g.bank), books: B.bookIds(g.books), difference_cents: g.diff, why: g.why })), only_in_bank: only("bank"), only_in_books: only("books"),
+    tell_the_owner: B.w.findings.filter(f => f.level === "tell").map(f => ({ bank: B.bankIds(f.bank), books: B.bookIds(f.books), why: S.nameHim ? f.why : f.quiet })) }, null, 1) + "\n";
+}
+export function download(name: string, text: string, type = "text/plain") { const a = document.createElement("a"); a.href = URL.createObjectURL(new Blob([text], { type })); a.download = name; a.click(); setTimeout(() => URL.revokeObjectURL(a.href), 5000); }
+
+export function Over() {
+  const B = S.book, t = B.totals(), y = B.w.y, fs = figures(), fxs = fixes(B), fx = fxs.single, r = t.rows, count = fx.length + r.subscription.length, gap = B.ledgerGap(), open = B.items.length;
+  const tells = B.w.findings.filter(f => f.level === "tell"), opened = [...B.groups.values()].filter(g => g.how === "opened").length;
+  const side = (s: "bank" | "books") => <table class="st"><tbody>{fs.filter(f => f.side === s).map(f => <tr class={f.kind} onClick={() => set({ tab: "adds", figure: f.id })}><td>{f.label}{f.sub && <em>{f.sub}</em>}</td><td class="r">{money(f.cents, f.kind === "plain" || f.kind === "open")}</td></tr>)}</tbody></table>;
+  const ask = [...r.paidTwice.map(i => ({ who: B.w.names.who(B.bank(i)) ?? B.bank(i).name, cents: -B.bank(i).cents, why: B.atBank[i]!.why })), ...r.owed.map(g => ({ who: B.entry(g.books[0]).who, cents: -g.diff, why: g.why })),
+    ...(() => { const xs = r.subscription.filter(i => (B.atBank[i] as Single).ask); return xs.length ? [{ who: nice(B.bank(xs[0]).name), cents: -t.sumB(xs), why: B.atBank[xs[0]]!.why }] : []; })()];
+  const get = ask.filter(a => a.cents > 0), give = ask.filter(a => a.cents < 0);
+  const P = piles().filter(p => p.id !== "alone");
+  const notes = [...B.notes].filter(([k]) => k !== "over" && (!k.startsWith("f:") || S.nameHim)), cover = B.notes.get("over");
+  const decided = [...B.groups.values()].filter(g => g.how === "orla").length, said = [...B.singles.values()].filter(x => x.how === "orla").length;
+  const effect = (i: { bank: number[]; books: number[] }) => t.sumB(i.bank) - t.sumE(i.books);
+  return (
+    <div class="over">
+      <div class="tools"><button class="big" onClick={() => window.print()}>Print, or save as PDF</button><button onClick={() => download(`corrections-${y.year}.csv`, correctionsCsv(), "text/csv")}>What to change, as a table</button><button onClick={() => download(`matches-${y.year}.csv`, matchesCsv(), "text/csv")}>Every match, as a table</button><button onClick={() => download(`matches-${y.year}.json`, answerJson(), "application/json")}>and as matches.json</button>
+        <label><input type="checkbox" checked={S.every} onChange={e => set({ every: e.currentTarget.checked })} /> List every match</label>{tells.length > 0 && <label><input type="checkbox" checked={S.nameHim} onChange={e => set({ nameHim: e.currentTarget.checked })} /> Name the person in the part for the owner</label>}</div>
+      <div class="paper" id="paper">
+        <header><p class="from">Tern Street Bindery</p><h1>The bank account in {y.year}, against the books</h1>
+          <p>For the accountant. Every line of the bank statement and every entry in the books was compared, {y.bank.length.toLocaleString("en-US")} lines against {y.books.length.toLocaleString("en-US")} entries. {open ? <strong>This is not finished: {num(open)} {open === 1 ? "thing is" : "things are"} still open, and listed below.</strong> : <>Every one of them has its place{gap.any ? "." : ", and nothing is left unaccounted for."}</>}{gap.any && <> <strong>{gap.text}</strong></>}</p>{cover && <p class="cov">{cover}</p>}</header>
+        <section><h2>In short</h2><ul class="short">
+          <li>The bank had <b>{money(t.closing)}</b> on December 31. The books came to <b>{money(t.booksClose)}</b>, which is <b>{money(Math.abs(t.booksClose - t.closing))}</b> {t.booksClose > t.closing ? "more" : "less"}.</li>
+          <li>{cap(num(r.transit.length))} {r.transit.length === 1 ? "entry was" : "entries were"} on the way when the year ended, {money(t.sumE(r.transit))}. They should be on January's statement.</li>
+          {open ? <li>So far {count ? `${num(count)} ${count === 1 ? "entry has" : "entries have"} to be written, struck or changed, and the fees the bank and the card company kept have to be written down` : "the only thing to change in the books is the fees the bank and the card company kept"}. What is still open makes a difference of <b>{money(Math.abs(t.open))}</b>, and every cent of it is on one of the lines listed below.</li>
+            : <li>The rest is fees and charges that were never written down, and {num(count)} {count === 1 ? "entry" : "entries"} to write, strike or change. With them, the books come to <b>{money(t.booksRight)}</b>, the same as the bank with what was on its way.</li>}
+          {tells.length > 0 && <li>{cap(num(tells.length))} {tells.length === 1 ? "matter is" : "matters are"} for the owner, and not an ordinary mistake. See below.</li>}</ul></section>
+        <section class="sides"><h2>How it adds up</h2><div><div><h3>The bank</h3>{side("bank")}</div><div><h3>The books</h3>{side("books")}</div></div><p class="leftover"><span>Not accounted for</span><b>{money(t.left)}</b></p></section>
+        <section class="change"><h2>What has to change in the books</h2><p>Nothing in the books was changed by this comparison. These are the entries somebody has to write, strike or change. “Write down” carries the number of the bank line it comes from.</p>
+          <table class="lines"><thead><tr><th>do</th><th>line</th><th>date</th><th>who and what</th><th class="r">amount</th><th class="r">balance</th><th>why</th></tr></thead><tbody>
+            {fx.map(f => <tr><td>{f.act}</td><td class="id">{f.id}</td><td class="nw">{f.when && <><s>{shortDate(Date.parse(f.date) / 864e5)}</s> </>}{shortDate(Date.parse(f.when ?? f.date) / 864e5)}</td><td>{f.who}<em>{[f.ref, f.act === "Write down" && !/^(invoice|bill) paid$/.test(f.kind) ? f.kind : ""].filter(Boolean).join(", ")}</em></td><td class="r nw">{f.old != null && <><s>{money(f.old)}</s>{"\u2002"}</>}{money(f.cents)}</td><td class="r nw">{f.delta ? money(f.delta, true) : ""}</td><td class="w">{f.why}</td></tr>)}
+            {fxs.regular.map(x => { const c = x.lines.reduce((s, l) => s + l.cents, 0), n = x.lines.length, same = x.lines.every(l => l.cents === x.lines[0].cents); return <tr><td>Write down</td><td class="id">{n === 1 ? x.lines[0].id : `${num(n)} lines`}</td><td class="nw">{x.id === "interest" ? "each quarter" : x.id === "cardfee" ? "each week" : x.id === "bankfee" ? "" : "each month"}</td><td>{x.name}<em>{x.what}</em></td><td class="r nw">{money(c)}</td><td class="r nw">{money(c, true)}</td><td class="w">{
+              x.id === "charge" ? `The bank's own charge${same ? `, ${money(Math.abs(x.lines[0].cents))} a month` : ""}. Never written down.` : x.id === "interest" ? "Interest the bank paid. Never written down." : x.id === "cardfee" ? `The shop's takings are in the books in full. The card company pays them out less its fee, ${feeLine()}.${B.w.fee && B.w.fee.exact === B.w.fee.weeks && r.cardFee.every(g => g.kind === "card-fee") ? " It comes out to the cent in every week." : ""}${r.cardFee.some(g => g.kind !== "card-fee" && g.keep === "fee") ? " In a week that Orla matched herself, the gap was taken to be the fee." : ""}`
+              : x.id === "bankfee" ? `${list(x.lines.map(l => `${l.ref || l.id} (${money(-l.cents)})`))}.` : `${x.lines[0].why} Bank lines ${list(x.lines.map(l => l.id))}.`}</td></tr>; })}
+            <tr class="sum"><td colSpan={5}>From {money(t.booksClose)} in the books as they stand, to {money(t.booksClose + fxs.total)}</td><td class="r nw">{money(fxs.total, true)}</td><td /></tr>
+          </tbody></table></section>
+        {r.transit.length > 0 && <section><h2>On its way when the year ended</h2><table class="lines"><tbody>{r.transit.map(i => { const e = B.entry(i); return <tr><td class="id">{e.id}</td><td class="nw">{shortDate(e.day)}</td><td>{e.who === "Shop" ? cap(e.kind) : e.who}{e.ref && <em>{e.ref}</em>}</td><td class="r">{money(e.cents)}</td><td class="w">{B.atBooks[i]!.why}</td></tr>; })}</tbody></table></section>}
+        {([["Money to ask for", get], ["Money that is not ours", give]] as const).map(([h, xs]) => xs.length > 0 && <section><h2>{h}</h2><table class="lines"><tbody>{xs.map(a => <tr><td>{a.who}</td><td class="r">{money(Math.abs(a.cents))}</td><td class="w">{a.why}</td></tr>)}</tbody></table></section>)}
+        {tells.length > 0 && <section class="raised"><h2>For the owner</h2>{tells.map(f => <><p>{S.nameHim ? f.why : f.quiet}</p><p class="ids">Bank lines {list(B.bankIds(f.bank))}. Entries {list(B.bookIds(f.books))}. {B.told.has(f.id) ? "The owner has been told." : "The owner has not been told yet."}</p></>)}<p>These payments are matched above like any other: the bank and the books agree on them. What is in question is who was paid.</p></section>}
+        {open > 0 && <section><h2>Still open</h2><p>Nobody has decided these. The balance column is what each of them does to the books whatever the answer turns out to be.</p><table class="lines"><thead><tr><th>lines</th><th>what</th><th class="r">balance</th><th>why it is here</th></tr></thead><tbody>{B.items.map(i => <tr><td class="id">{[...B.bankIds(i.bank), ...B.bookIds(i.books)].join(", ")}</td><td>{i.title}<em>{i.detail}</em></td><td class="r nw">{money(effect(i), true)}</td><td class="w">Most likely: {i.answers[0].label}</td></tr>)}<tr class="sum"><td colSpan={2}>together</td><td class="r nw">{money(t.open, true)}</td><td /></tr></tbody></table></section>}
+        <section><h2>How the matches were made</h2><p>{opened} matches were made by the program when the year was opened, each on the ground given here. {decided + said ? `Orla decided ${decided ? `${num(decided)} more match${decided > 1 ? "es" : ""}` : ""}${decided && said ? " and " : ""}${said ? `${num(said)} line${said > 1 ? "s" : ""} that stand${said > 1 ? "" : "s"} alone` : ""}.` : ""}</p>
+          <table class="lines"><thead><tr><th>ground</th><th class="r">matches</th><th class="r">at the bank</th><th>what it means</th></tr></thead><tbody>{P.map(p => { const gs = p.rows.filter(x => x.t === "group") as Group[]; return <tr><td>{p.id === "you" ? "Decided by Orla" : p.title}</td><td class="r">{gs.length}</td><td class="r">{money(gs.reduce((s, g) => s + t.sumB(g.bank), 0) + (p.rows.filter(x => x.t === "single" && x.side === "bank") as Single[]).reduce((s, x) => s + B.bank(x.idx).cents, 0))}</td><td class="w">{p.id === "you" ? "Matched by Orla herself. The lines she explained without a match are listed under what has to change." : p.says}</td></tr>; })}</tbody></table>
+          {B.w.names.links.some(l => l.different) && <p>Some customers pay under another name: {list(B.w.names.links.filter(l => l.different).map(l => `${l.bankName} is ${l.who} (${l.named ? `${num(l.named)} of ${num(l.lines)} payments name its invoices` : `${num(l.byAmount)} exact amounts`})`))}.</p>}</section>
+        {notes.length > 0 && <section><h2>Orla's notes</h2><table class="lines"><tbody>{notes.map(([k, v]) => <tr><td>{k.startsWith("f:") ? tells.find(f => "f:" + f.id === k)?.title : B.titles.get(k)?.title}</td><td class="w">{v}</td></tr>)}</tbody></table></section>}
+        <section class="mine no-print"><h2>A note for the accountant</h2><Note k="over" hint="Anything they should know. It prints at the top of the page." /></section>
+        {S.every && <section class="all"><h2>Every match</h2>{tells.length > 0 && !S.nameHim && <p>The account digits the bank prints after a transfer are left out of this list. The owner has them.</p>}<table class="tiny"><thead><tr><th>bank</th><th>date</th><th>what the bank printed</th><th class="r">at the bank</th><th class="r">in the books</th><th>entries</th><th>who</th><th>why</th></tr></thead><tbody>{[...B.groups.values()].sort((a, b) => a.bank[0] - b.bank[0]).map(g => { const e = B.entry(g.books[0]), many = new Set(g.books.map(i => B.entry(i).who)).size; return <tr><td>{B.bankIds(g.bank).join(" ")}</td><td class="nw">{shortDate(B.bank(g.bank[0]).day)}</td><td>{hide(B.bank(g.bank[0]).text)}</td><td class="r">{money(t.sumB(g.bank))}</td><td class="r">{money(t.sumE(g.books))}</td><td>{g.books.length > 3 && g.rule === "card" ? `${B.entry(g.books[0]).id} and ${g.books.length - 1} more of that week` : B.bookIds(g.books).join(" ")}</td><td>{e.who === "Shop" ? e.kind : many > 1 ? `${e.who} and ${many - 1} more` : e.who}</td><td>{g.how === "orla" ? `${g.why} Decided by Orla.` : ["typo", "loose"].includes(g.rule) ? g.why : brief(g)}</td></tr>; })}</tbody></table>
+          <h2>Every line with nothing on the other side</h2><table class="tiny"><tbody>{[...B.singles.values()].sort((a, b) => a.side.localeCompare(b.side) || a.idx - b.idx).map(s => { const x = s.side === "bank" ? B.bank(s.idx) : B.entry(s.idx); return <tr><td>{x.id}</td><td class="nw">{shortDate(x.day)}</td><td class="r">{money(x.cents)}</td><td>{reasonTitle[s.reason]}</td><td>{s.why}</td></tr>; })}</tbody></table></section>}
+        <footer>Compared on this computer. Nothing was sent anywhere. Year ending {longDate(y.lastDay)}, {fromDay(y.lastDay).slice(0, 4)}.</footer>
+      </div>
+      <KeyBar keys={[["p", "print"], ["ArrowUp ArrowDown", "scroll"], ["z", "undo"]]} />
+    </div>
+  );
+}

@@ -1,0 +1,459 @@
+{
+  "id": "neon-overdrive",
+  "name": "NEON OVERDRIVE",
+  "subtitle": "CYBER-ARCADE SYNTHWAVE EDITION",
+  "author": "HYPERBALL Studio",
+  "description": "High-velocity cyber-arcade table with criss-crossing 3D neon ramps, triple turbo jet bumpers, a left multiball lock scoop, right orbit spinner, and glowing synthwave overdrive modes.",
+  "dimensions": {
+    "width": 560,
+    "height": 1080,
+    "ballRadius": 13.5,
+    "slopeDeg": 6.5,
+    "shooterWallX": 502
+  },
+  "theme": {
+    "cabinetColor": "#090d1c",
+    "cabinetTrimColor": "#00f0ff",
+    "railMetal": "chrome",
+    "playfieldBg": "#090d1f",
+    "playfieldBgSecondary": "#151d3d",
+    "primaryGlow": "#00f0ff",
+    "secondaryGlow": "#ff2bd6",
+    "tertiaryGlow": "#ffd166",
+    "dmdColor": "cyan",
+    "artStyle": "cybergrid",
+    "artworkTitle": "NEON OVERDRIVE",
+    "musicStyle": "synthwave"
+  },
+  "physics": {
+    "gravity": 860,
+    "rollingDrag": 0.048,
+    "ballRestitution": 0.62,
+    "flipperSpeed": 25,
+    "flipperReturnSpeed": 16.5,
+    "plungerMaxSpeed": 1820,
+    "maxBallSpeed": 2250
+  },
+  "rules": {
+    "ballsPerGame": 3,
+    "ballSaveSeconds": 10,
+    "multiballLockCount": 2,
+    "multiballBallCount": 3,
+    "jackpotBase": 75000,
+    "frenzyDuration": 16
+  },
+  "plunger": {
+    "x": 525,
+    "restY": 992,
+    "laneTopY": 224,
+    "gateTop": [544, 172],
+    "gateBottom": [502, 224]
+  },
+  "walls": [
+    {
+      "id": "left_inlane_divider",
+      "points": [[59, 738], [59, 856], [146, 922]],
+      "radius": 4,
+      "restitution": 0.45,
+      "height": 24,
+      "material": "metal",
+      "color": "#00f0ff"
+    },
+    {
+      "id": "right_inlane_divider",
+      "points": [[455, 738], [455, 856], [368, 922]],
+      "radius": 4,
+      "restitution": 0.45,
+      "height": 24,
+      "material": "metal",
+      "color": "#ff2bd6"
+    },
+    {
+      "id": "top_lane_div_1",
+      "points": [[180, 108], [180, 174]],
+      "radius": 4,
+      "restitution": 0.55,
+      "height": 24,
+      "material": "acrylic",
+      "color": "#00f0ff"
+    },
+    {
+      "id": "top_lane_div_2",
+      "points": [[231, 104], [231, 174]],
+      "radius": 4,
+      "restitution": 0.55,
+      "height": 24,
+      "material": "acrylic",
+      "color": "#00f0ff"
+    },
+    {
+      "id": "top_lane_div_3",
+      "points": [[283, 104], [283, 174]],
+      "radius": 4,
+      "restitution": 0.55,
+      "height": 24,
+      "material": "acrylic",
+      "color": "#ff2bd6"
+    },
+    {
+      "id": "top_lane_div_4",
+      "points": [[334, 108], [334, 174]],
+      "radius": 4,
+      "restitution": 0.55,
+      "height": 24,
+      "material": "acrylic",
+      "color": "#ff2bd6"
+    },
+    {
+      "id": "left_orbit_guide",
+      "points": [[62, 236], [62, 336], [76, 394]],
+      "radius": 4.5,
+      "restitution": 0.55,
+      "height": 26,
+      "material": "neon",
+      "color": "#00f0ff"
+    },
+    {
+      "id": "right_orbit_guide",
+      "points": [[434, 240], [434, 340], [422, 390]],
+      "radius": 4.5,
+      "restitution": 0.55,
+      "height": 26,
+      "material": "neon",
+      "color": "#ff2bd6"
+    },
+    {
+      "id": "left_mid_bumper_shield",
+      "points": [[144, 342], [150, 412]],
+      "radius": 4.5,
+      "restitution": 0.65,
+      "height": 26,
+      "material": "acrylic",
+      "color": "#00f0ff"
+    },
+    {
+      "id": "right_mid_bumper_shield",
+      "points": [[374, 342], [368, 412]],
+      "radius": 4.5,
+      "restitution": 0.65,
+      "height": 26,
+      "material": "acrylic",
+      "color": "#ff2bd6"
+    },
+    {
+      "id": "left_lower_guide",
+      "points": [[15, 520], [52, 558], [64, 672], [15, 706]],
+      "radius": 4.5,
+      "restitution": 0.58,
+      "height": 26,
+      "material": "neon",
+      "color": "#00f0ff"
+    },
+    {
+      "id": "right_lower_guide",
+      "points": [[497, 512], [462, 548], [454, 640], [497, 688]],
+      "radius": 4.5,
+      "restitution": 0.58,
+      "height": 26,
+      "material": "neon",
+      "color": "#ff2bd6"
+    }
+  ],
+  "posts": [
+    { "id": "post_inlane_l", "x": 59, "y": 732, "radius": 7, "restitution": 0.8, "color": "#00f0ff", "lightColor": "#00f0ff" },
+    { "id": "post_inlane_r", "x": 455, "y": 732, "radius": 7, "restitution": 0.8, "color": "#ff2bd6", "lightColor": "#ff2bd6" },
+    { "id": "post_ramp_l1", "x": 146, "y": 438, "radius": 7.5, "restitution": 0.78, "color": "#00f0ff", "lightColor": "#00f0ff" },
+    { "id": "post_ramp_r1", "x": 368, "y": 438, "radius": 7.5, "restitution": 0.78, "color": "#ff2bd6", "lightColor": "#ff2bd6" },
+    { "id": "post_scoop_guard", "x": 152, "y": 506, "radius": 7, "restitution": 0.75, "color": "#ffd166", "lightColor": "#ffd166" },
+    { "id": "post_arch_l", "x": 122, "y": 155, "radius": 8, "restitution": 0.78, "color": "#00f0ff", "lightColor": "#00f0ff" },
+    { "id": "post_arch_r", "x": 392, "y": 155, "radius": 8, "restitution": 0.78, "color": "#ff2bd6", "lightColor": "#ff2bd6" },
+    { "id": "post_outlane_l", "x": 16, "y": 822, "radius": 6, "restitution": 0.82, "color": "#ffd166" },
+    { "id": "post_outlane_r", "x": 496, "y": 822, "radius": 6, "restitution": 0.82, "color": "#ffd166" }
+  ],
+  "flippers": [
+    {
+      "id": "flipper_left",
+      "side": "left",
+      "x": 158,
+      "y": 932,
+      "length": 77,
+      "baseRadius": 12,
+      "tipRadius": 7.5,
+      "restAngleDeg": 27,
+      "activeAngleDeg": -29,
+      "color": "#e2f8ff",
+      "rubberColor": "#00f0ff"
+    },
+    {
+      "id": "flipper_right",
+      "side": "right",
+      "x": 356,
+      "y": 932,
+      "length": 77,
+      "baseRadius": 12,
+      "tipRadius": 7.5,
+      "restAngleDeg": 153,
+      "activeAngleDeg": 209,
+      "color": "#ffe2fa",
+      "rubberColor": "#ff2bd6"
+    }
+  ],
+  "bumpers": [
+    {
+      "id": "bumper_1",
+      "x": 204,
+      "y": 258,
+      "radius": 25,
+      "kickSpeed": 820,
+      "points": 2000,
+      "color": "#ff2bd6",
+      "accentColor": "#ffffff",
+      "label": "JET"
+    },
+    {
+      "id": "bumper_2",
+      "x": 314,
+      "y": 258,
+      "radius": 25,
+      "kickSpeed": 820,
+      "points": 2000,
+      "color": "#00f0ff",
+      "accentColor": "#ffffff",
+      "label": "JET"
+    },
+    {
+      "id": "bumper_3",
+      "x": 259,
+      "y": 350,
+      "radius": 26,
+      "kickSpeed": 850,
+      "points": 2500,
+      "color": "#ffd166",
+      "accentColor": "#ff2bd6",
+      "label": "MAX"
+    }
+  ],
+  "slingshots": [
+    {
+      "id": "sling_left",
+      "points": [[107, 738], [162, 874], [107, 838]],
+      "kickSpeed": 760,
+      "pointsValue": 1000,
+      "color": "#00f0ff",
+      "accentColor": "#ff2bd6"
+    },
+    {
+      "id": "sling_right",
+      "points": [[407, 738], [352, 874], [407, 838]],
+      "kickSpeed": 760,
+      "pointsValue": 1000,
+      "color": "#ff2bd6",
+      "accentColor": "#00f0ff"
+    }
+  ],
+  "targets": [
+    {
+      "id": "drop_n",
+      "bankId": "neon_bank",
+      "kind": "drop",
+      "x": 62,
+      "y": 566,
+      "angleDeg": 82,
+      "width": 24,
+      "thickness": 7,
+      "points": 3000,
+      "bankBonus": 25000,
+      "color": "#00f0ff",
+      "label": "N",
+      "reward": "frenzy"
+    },
+    {
+      "id": "drop_e",
+      "bankId": "neon_bank",
+      "kind": "drop",
+      "x": 66,
+      "y": 598,
+      "angleDeg": 82,
+      "width": 24,
+      "thickness": 7,
+      "points": 3000,
+      "bankBonus": 25000,
+      "color": "#00f0ff",
+      "label": "E",
+      "reward": "frenzy"
+    },
+    {
+      "id": "drop_o",
+      "bankId": "neon_bank",
+      "kind": "drop",
+      "x": 70,
+      "y": 630,
+      "angleDeg": 82,
+      "width": 24,
+      "thickness": 7,
+      "points": 3000,
+      "bankBonus": 25000,
+      "color": "#00f0ff",
+      "label": "O",
+      "reward": "frenzy"
+    },
+    {
+      "id": "drop_n2",
+      "bankId": "neon_bank",
+      "kind": "drop",
+      "x": 74,
+      "y": 662,
+      "angleDeg": 82,
+      "width": 24,
+      "thickness": 7,
+      "points": 3000,
+      "bankBonus": 25000,
+      "color": "#00f0ff",
+      "label": "N",
+      "reward": "frenzy"
+    },
+    {
+      "id": "stand_r1",
+      "bankId": "overdrive_bank",
+      "kind": "standup",
+      "x": 452,
+      "y": 556,
+      "angleDeg": -82,
+      "width": 25,
+      "thickness": 7,
+      "points": 3500,
+      "bankBonus": 20000,
+      "color": "#ff2bd6",
+      "label": "O",
+      "reward": "lock"
+    },
+    {
+      "id": "stand_r2",
+      "bankId": "overdrive_bank",
+      "kind": "standup",
+      "x": 448,
+      "y": 592,
+      "angleDeg": -82,
+      "width": 25,
+      "thickness": 7,
+      "points": 3500,
+      "bankBonus": 20000,
+      "color": "#ff2bd6",
+      "label": "V",
+      "reward": "lock"
+    },
+    {
+      "id": "stand_r3",
+      "bankId": "overdrive_bank",
+      "kind": "standup",
+      "x": 444,
+      "y": 628,
+      "angleDeg": -82,
+      "width": 25,
+      "thickness": 7,
+      "points": 3500,
+      "bankBonus": 20000,
+      "color": "#ff2bd6",
+      "label": "R",
+      "reward": "lock"
+    }
+  ],
+  "rollovers": [
+    { "id": "top_a", "groupId": "top_lanes", "x": 205, "y": 144, "radius": 13, "points": 1500, "color": "#00f0ff", "label": "A", "laneChange": true, "skillShot": true, "role": "top" },
+    { "id": "top_b", "groupId": "top_lanes", "x": 257, "y": 140, "radius": 13, "points": 1500, "color": "#ffd166", "label": "B", "laneChange": true, "skillShot": true, "role": "top" },
+    { "id": "top_c", "groupId": "top_lanes", "x": 309, "y": 144, "radius": 13, "points": 1500, "color": "#ff2bd6", "label": "C", "laneChange": true, "skillShot": true, "role": "top" },
+    { "id": "out_l", "groupId": "lower_lanes", "x": 35, "y": 810, "radius": 12, "points": 1500, "color": "#ff4d6d", "label": "K", "laneChange": false, "skillShot": false, "role": "outlane" },
+    { "id": "in_l", "groupId": "lower_lanes", "x": 82, "y": 808, "radius": 12, "points": 1500, "color": "#00f0ff", "label": "I", "laneChange": false, "skillShot": false, "role": "inlane" },
+    { "id": "in_r", "groupId": "lower_lanes", "x": 432, "y": 808, "radius": 12, "points": 1500, "color": "#ff2bd6", "label": "I", "laneChange": false, "skillShot": false, "role": "inlane" },
+    { "id": "out_r", "groupId": "lower_lanes", "x": 478, "y": 810, "radius": 12, "points": 1500, "color": "#ff4d6d", "label": "O", "laneChange": false, "skillShot": false, "role": "outlane" }
+  ],
+  "spinners": [
+    {
+      "id": "spinner_right_orbit",
+      "x": 468,
+      "y": 335,
+      "angleDeg": 0,
+      "width": 38,
+      "pointsPerSpin": 1400,
+      "color": "#ffd166",
+      "label": "TURBO"
+    }
+  ],
+  "saucers": [
+    {
+      "id": "scoop_lock",
+      "x": 118,
+      "y": 518,
+      "radius": 19,
+      "ejectAngleDeg": 66,
+      "ejectSpeed": 760,
+      "holdSeconds": 0.72,
+      "points": 12000,
+      "role": "lock",
+      "color": "#ffd166",
+      "label": "LOCK"
+    }
+  ],
+  "ramps": [
+    {
+      "id": "ramp_cyber_left",
+      "name": "CYBER RAMP",
+      "points": [
+        { "x": 112, "y": 438, "z": 0, "width": 48 },
+        { "x": 96, "y": 320, "z": 28, "width": 44 },
+        { "x": 110, "y": 170, "z": 54, "width": 42 },
+        { "x": 230, "y": 96, "z": 62, "width": 40 },
+        { "x": 386, "y": 140, "z": 58, "width": 40 },
+        { "x": 442, "y": 295, "z": 42, "width": 38 },
+        { "x": 436, "y": 520, "z": 20, "width": 36 },
+        { "x": 432, "y": 738, "z": 0, "width": 38 }
+      ],
+      "defaultWidth": 42,
+      "entryMinSpeed": 300,
+      "climbGravityScale": 0.78,
+      "exitSpeed": 320,
+      "pointsValue": 25000,
+      "color": "#00f0ff",
+      "railColor": "#72ffff",
+      "isJackpotShot": true
+    },
+    {
+      "id": "ramp_hyper_right",
+      "name": "HYPER LOOP",
+      "points": [
+        { "x": 402, "y": 438, "z": 0, "width": 48 },
+        { "x": 414, "y": 320, "z": 36, "width": 44 },
+        { "x": 388, "y": 182, "z": 72, "width": 42 },
+        { "x": 260, "y": 122, "z": 80, "width": 40 },
+        { "x": 130, "y": 184, "z": 68, "width": 40 },
+        { "x": 78, "y": 345, "z": 44, "width": 38 },
+        { "x": 82, "y": 545, "z": 20, "width": 36 },
+        { "x": 82, "y": 738, "z": 0, "width": 38 }
+      ],
+      "defaultWidth": 42,
+      "entryMinSpeed": 300,
+      "climbGravityScale": 0.78,
+      "exitSpeed": 320,
+      "pointsValue": 25000,
+      "color": "#ff2bd6",
+      "railColor": "#ff99ec",
+      "isJackpotShot": true
+    }
+  ],
+  "inserts": [
+    { "id": "ins_shoot_again", "x": 257, "y": 878, "shape": "pill", "size": 24, "angleDeg": 0, "color": "#ff4d6d", "label": "SHOOT AGAIN", "bind": "ballSave" },
+    { "id": "ins_ramp_l", "x": 122, "y": 488, "shape": "arrow", "size": 20, "angleDeg": -102, "color": "#00f0ff", "label": "RAMP", "bind": "jackpot" },
+    { "id": "ins_ramp_r", "x": 392, "y": 488, "shape": "arrow", "size": 20, "angleDeg": -78, "color": "#ff2bd6", "label": "LOOP", "bind": "jackpot" },
+    { "id": "ins_lock_arrow", "x": 152, "y": 556, "shape": "arrow", "size": 19, "angleDeg": -138, "color": "#ffd166", "label": "LOCK", "bind": "lock1" },
+    { "id": "ins_spinner_arrow", "x": 456, "y": 412, "shape": "arrow", "size": 18, "angleDeg": -82, "color": "#ffd166", "label": "SPIN", "bind": "combo" },
+    { "id": "ins_multiball", "x": 257, "y": 548, "shape": "star", "size": 30, "angleDeg": 0, "color": "#ff2bd6", "label": "MULTI", "bind": "multiball" },
+    { "id": "ins_frenzy", "x": 257, "y": 608, "shape": "pill", "size": 22, "angleDeg": 0, "color": "#00f0ff", "label": "2X FRENZY", "bind": "frenzy" },
+    { "id": "ins_lock1", "x": 218, "y": 664, "shape": "diamond", "size": 16, "angleDeg": 0, "color": "#ffd166", "label": "L1", "bind": "lock1" },
+    { "id": "ins_lock2", "x": 296, "y": 664, "shape": "diamond", "size": 16, "angleDeg": 0, "color": "#ffd166", "label": "L2", "bind": "lock2" },
+    { "id": "ins_2x", "x": 197, "y": 738, "shape": "circle", "size": 15, "angleDeg": 0, "color": "#00f0ff", "label": "2X", "bind": "mult2x" },
+    { "id": "ins_3x", "x": 237, "y": 724, "shape": "circle", "size": 15, "angleDeg": 0, "color": "#00f0ff", "label": "3X", "bind": "mult3x" },
+    { "id": "ins_4x", "x": 277, "y": 724, "shape": "circle", "size": 15, "angleDeg": 0, "color": "#ff2bd6", "label": "4X", "bind": "mult4x" },
+    { "id": "ins_6x", "x": 317, "y": 738, "shape": "circle", "size": 15, "angleDeg": 0, "color": "#ffd166", "label": "6X", "bind": "mult6x" },
+    { "id": "ins_kickback", "x": 35, "y": 756, "shape": "diamond", "size": 14, "angleDeg": 0, "color": "#ffd166", "label": "KB", "bind": "kickback" }
+  ]
+}

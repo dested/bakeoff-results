@@ -1,0 +1,6 @@
+#!/usr/bin/env bash
+set -euo pipefail
+cd "$(dirname "$0")"
+npm ci --no-audit --no-fund
+npx expo export --platform web --output-dir dist
+printf '\nPetty Court exported to dist/. Serve it with ./run --port 3000\n'

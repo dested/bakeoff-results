@@ -1,0 +1,222 @@
+{
+  "id": "rodeo",
+  "name": "EIGHT SECONDS",
+  "tagline": "Hang on till the bell.",
+  "maker": "Tilt Foundry",
+  "year": "1964",
+  "order": 3,
+  "balls": 3,
+  "slope": 6.2,
+  "physics": {
+    "kickPower": 0.95
+  },
+  "theme": {
+    "colors": {
+      "base": "#8f2016",
+      "primary": "#1f9e97",
+      "secondary": "#b3261c",
+      "accent": "#f6e7c4",
+      "plastic": "#f2e2bd",
+      "rubber": "#f3ecdc",
+      "metal": "chrome",
+      "gi": "#ffd9a0",
+      "cabinet": "#b3261c",
+      "flipper": "#f8f1df",
+      "flipperRubber": "#b3261c"
+    },
+    "font": {
+      "title": "Rye",
+      "label": "Bowlby One SC"
+    },
+    "art": {
+      "wood": true,
+      "playfield": "rodeo.svg",
+      "plastics": "rodeo-plastics.svg",
+      "text": [
+        {
+          "text": "EIGHT SECONDS",
+          "at": [
+            238,
+            745
+          ],
+          "size": 25,
+          "color": "#f8ebcb",
+          "outline": "#2a140a",
+          "arc": -1170,
+          "spacing": 1
+        },
+        {
+          "text": "BUMPERS PAY",
+          "at": [
+            113,
+            480
+          ],
+          "size": 9,
+          "color": "#f8ebcb",
+          "font": "Bowlby One SC",
+          "rotate": -20,
+          "spacing": 0.8
+        },
+        {
+          "text": "LIGHT BARRELS",
+          "at": [
+            363,
+            480
+          ],
+          "size": 8.4,
+          "color": "#f8ebcb",
+          "font": "Bowlby One SC",
+          "rotate": 20,
+          "spacing": 0.5
+        }
+      ],
+      "backglass": "rodeo-backglass.svg",
+      "cabinet": "rodeo-cabinet.svg"
+    },
+    "display": {
+      "style": "reels"
+    },
+    "sound": {
+      "kit": "electromech",
+      "music": "@rodeo"
+    },
+    "room": {
+      "color": "#f2b25a",
+      "color2": "#1f9e97"
+    }
+  },
+  "bottom": {
+    "deflectors": false,
+    "slings": false,
+    "outlane": 42,
+    "inlane": 36,
+    "spread": 196
+  },
+  "elements": [
+    {"type": "wall", "path": [[128, 84], [128, 118]], "material": "wood", "thickness": 6, "color": "#1f9e97"},
+    {"type": "wall", "path": [[172, 84], [172, 118]], "material": "wood", "thickness": 6, "color": "#b3261c"},
+    {"type": "wall", "path": [[216, 84], [216, 118]], "material": "wood", "thickness": 6, "color": "#1f9e97"},
+    {"type": "wall", "path": [[260, 84], [260, 118]], "material": "wood", "thickness": 6, "color": "#b3261c"},
+    {"type": "wall", "path": [[304, 84], [304, 118]], "material": "wood", "thickness": 6, "color": "#1f9e97"},
+    {"type": "wall", "path": [[348, 84], [348, 118]], "material": "wood", "thickness": 6, "color": "#b3261c"},
+    {"type": "gate", "id": "topGate", "a": [117, 28], "b": [126, 82], "heading": 90},
+    {"type": "rollover", "id": "lane1", "at": [150, 104]},
+    {"type": "rollover", "id": "lane2", "at": [194, 104]},
+    {"type": "rollover", "id": "lane3", "at": [238, 104]},
+    {"type": "rollover", "id": "lane4", "at": [282, 104]},
+    {"type": "rollover", "id": "lane5", "at": [326, 104]},
+    {"type": "bumper", "id": "pop1", "at": [130, 198], "color": "#b3261c", "label": "10", "kick": 1350},
+    {"type": "bumper", "id": "pop2", "at": [238, 184], "color": "#1f9e97", "label": "10", "kick": 1350},
+    {"type": "bumper", "id": "pop3", "at": [346, 198], "color": "#b3261c", "label": "10", "kick": 1350},
+    {"type": "bumper", "id": "pop4", "at": [184, 272], "color": "#b3261c", "label": "10", "kick": 1350},
+    {"type": "bumper", "id": "pop5", "at": [292, 272], "color": "#b3261c", "label": "10", "kick": 1350},
+    {"type": "kicker", "id": "barrelL", "at": [28, 262], "eject": {"heading": 84, "speed": 1050, "jitter": 7}, "hold": 0.8, "maxSpeed": 4000, "color": "#f2b92e"},
+    {"type": "kicker", "id": "barrelR", "at": [448, 262], "eject": {"heading": 276, "speed": 1050, "jitter": 7}, "hold": 0.8, "maxSpeed": 4000, "color": "#f2b92e"},
+    {"type": "kicker", "id": "chute", "at": [238, 352], "r": 17, "eject": {"heading": 0, "speed": 1700, "jitter": 9}, "hold": 1.1, "maxSpeed": 4500, "color": "#b3261c"},
+    {"type": "post", "id": "gateL", "at": [204, 376], "r": 8, "color": "#b3261c"},
+    {"type": "post", "id": "gateR", "at": [272, 376], "r": 8, "color": "#b3261c"},
+    {"type": "wall", "id": "corralL", "closed": true, "material": "rubber", "path": [[53, 348, 6], [96, 318, 10], [162, 372, 6], [158, 395, 5], [49, 435, 5]]},
+    {"type": "wall", "id": "corralR", "closed": true, "material": "rubber", "path": [[423, 348, 6], [380, 318, 10], [314, 372, 6], [318, 395, 5], [427, 435, 5]]},
+    {"type": "drops", "id": "bulls", "at": [105, 424], "facing": 160, "count": 4, "width": 24, "gap": 4, "color": "#b3261c", "labels": "★★★★", "resetAfter": -1},
+    {"type": "target", "id": "can1", "at": [336.2, 411.3], "facing": 200, "width": 28, "color": "#f2b92e", "label": "1"},
+    {"type": "target", "id": "can2", "at": [371.0, 424.0], "facing": 200, "width": 28, "color": "#f2b92e", "label": "2"},
+    {"type": "target", "id": "can3", "at": [405.8, 436.7], "facing": 200, "width": 28, "color": "#f2b92e", "label": "3"},
+    {"type": "rollover", "id": "alleyL", "at": [23, 392], "heading": 0},
+    {"type": "rollover", "id": "alleyR", "at": [453, 392], "heading": 0},
+    {"type": "wall", "id": "railL", "closed": true, "material": "rubber", "path": [[-1, 506], [21, 566, 16], [21, 644, 10], [-1, 670]]},
+    {"type": "wall", "id": "railR", "closed": true, "material": "rubber", "path": [[477, 506], [455, 566, 16], [455, 644, 10], [477, 670]]},
+    {"type": "target", "id": "shoeL", "at": [24, 606], "facing": 92, "width": 36, "color": "#1f9e97", "label": "U"},
+    {"type": "target", "id": "shoeR", "at": [452, 606], "facing": 268, "width": 36, "color": "#1f9e97", "label": "U"},
+    {"type": "rollover", "id": "spur1", "at": [80, 518], "style": "star", "r": 13},
+    {"type": "rollover", "id": "spur2", "at": [396, 518], "style": "star", "r": 13},
+    {"type": "flasher", "id": "lampL", "at": [32, 40], "z": 36, "size": 13, "color": "#ffc14d"},
+    {"type": "flasher", "id": "lampR", "at": [488, 40], "z": 36, "size": 13, "color": "#ffc14d"},
+    {"type": "prop", "id": "grandstand", "at": [260, 5, 36], "parts": [{"shape": "plate", "points": [[-258, 0], [258, 0], [258, 52], [120, 52], [90, 60], [-90, 60], [-120, 52], [-258, 52]], "svg": "rodeo-stands.svg", "color": "#27a79d", "glow": 0.45}]},
+    {"type": "prop", "id": "bronc", "at": [260, 17, 40], "react": "jump", "parts": [{"shape": "plate", "points": [[0.0, 60.0], [4.0, 55.2], [9.3, 58.5], [11.6, 52.7], [17.6, 54.3], [18.0, 48.0], [24.3, 47.6], [22.7, 41.6], [28.5, 39.3], [25.2, 34.0], [30.0, 30.0], [25.2, 26.0], [28.5, 20.7], [22.7, 18.4], [24.3, 12.4], [18.0, 12.0], [17.6, 5.7], [11.6, 7.3], [9.3, 1.5], [4.0, 4.8], [0.0, 0.0], [-4.0, 4.8], [-9.3, 1.5], [-11.6, 7.3], [-17.6, 5.7], [-18.0, 12.0], [-24.3, 12.4], [-22.7, 18.4], [-28.5, 20.7], [-25.2, 26.0], [-30.0, 30.0], [-25.2, 34.0], [-28.5, 39.3], [-22.7, 41.6], [-24.3, 47.6], [-18.0, 48.0], [-17.6, 54.3], [-11.6, 52.7], [-9.3, 58.5], [-4.0, 55.2]], "svg": "rodeo-bronc.svg", "color": "#f6bd35", "glow": 0.5}]},
+    {"type": "sling", "id": "leftSling", "a": [87, 739], "b": [136, 844], "back": [87, 813], "kick": 1300},
+    {"type": "sling", "id": "rightSling", "a": [389, 739], "b": [340, 844], "back": [389, 813], "kick": 1300},
+    {"type": "light", "id": "l_barL", "at": [24, 322], "shape": "star", "size": 9, "color": "#ffbb2e"},
+    {"type": "light", "id": "l_lane1", "at": [150, 52], "shape": "circle", "size": 10, "color": "#ff4a35", "label": "R"},
+    {"type": "light", "id": "l_lane2", "at": [194, 52], "shape": "circle", "size": 10, "color": "#3fe0d2", "label": "O"},
+    {"type": "light", "id": "l_lane3", "at": [238, 52], "shape": "circle", "size": 10, "color": "#ff4a35", "label": "D"},
+    {"type": "light", "id": "l_lane4", "at": [282, 52], "shape": "circle", "size": 10, "color": "#3fe0d2", "label": "E"},
+    {"type": "light", "id": "l_lane5", "at": [326, 52], "shape": "circle", "size": 10, "color": "#ff4a35", "label": "O"},
+    {"type": "light", "id": "v1", "at": [81, 466], "shape": "circle", "size": 9.5, "color": "#ff4a35", "label": "100"},
+    {"type": "light", "id": "v2", "at": [116, 453.5], "shape": "circle", "size": 9.5, "color": "#ff4a35", "label": "200"},
+    {"type": "light", "id": "l_barR", "at": [452, 322], "shape": "star", "size": 9, "color": "#ffbb2e"},
+    {"type": "light", "id": "v3", "at": [151, 441], "shape": "circle", "size": 9.5, "color": "#ff4a35", "label": "300"},
+    {"type": "light", "id": "l_can1", "at": [325, 441], "shape": "circle", "size": 9.5, "color": "#3fe0d2", "label": "1"},
+    {"type": "light", "id": "l_can2", "at": [360, 453.5], "shape": "circle", "size": 9.5, "color": "#3fe0d2", "label": "2"},
+    {"type": "light", "id": "l_can3", "at": [395, 466], "shape": "circle", "size": 9.5, "color": "#3fe0d2", "label": "3"},
+    {"type": "light", "id": "s1", "at": [287.0, 473.7], "shape": "circle", "size": 10.5, "color": "#ffbb2e", "label": "1"},
+    {"type": "light", "id": "s2", "at": [356.3, 543.0], "shape": "circle", "size": 10.5, "color": "#ffbb2e", "label": "2"},
+    {"type": "light", "id": "s3", "at": [356.3, 641.0], "shape": "circle", "size": 10.5, "color": "#ffbb2e", "label": "3"},
+    {"type": "light", "id": "a_alleyL", "at": [24, 434], "shape": "arrow", "heading": 0, "size": 9, "color": "#3fe0d2"},
+    {"type": "light", "id": "s4", "at": [287.0, 710.3], "shape": "circle", "size": 10.5, "color": "#ffbb2e", "label": "4"},
+    {"type": "light", "id": "s5", "at": [189.0, 710.3], "shape": "circle", "size": 10.5, "color": "#ffbb2e", "label": "5"},
+    {"type": "light", "id": "s6", "at": [119.7, 641.0], "shape": "circle", "size": 10.5, "color": "#ffbb2e", "label": "6"},
+    {"type": "light", "id": "s7", "at": [119.7, 543.0], "shape": "circle", "size": 10.5, "color": "#ffbb2e", "label": "7"},
+    {"type": "light", "id": "s8", "at": [189.0, 473.7], "shape": "circle", "size": 10.5, "color": "#ffbb2e", "label": "8"},
+    {"type": "light", "id": "b1", "at": [188.5, 764], "shape": "circle", "size": 10.5, "color": "#ffa92e", "label": "100"},
+    {"type": "light", "id": "b2", "at": [221.5, 764], "shape": "circle", "size": 10.5, "color": "#ffa92e", "label": "200"},
+    {"type": "light", "id": "a_alleyR", "at": [452, 434], "shape": "arrow", "heading": 0, "size": 9, "color": "#3fe0d2"},
+    {"type": "light", "id": "b3", "at": [254.5, 764], "shape": "circle", "size": 10.5, "color": "#ffa92e", "label": "300"},
+    {"type": "light", "id": "b4", "at": [287.5, 764], "shape": "circle", "size": 10.5, "color": "#ffa92e", "label": "400"},
+    {"type": "light", "id": "b5", "at": [205.0, 791], "shape": "circle", "size": 10.5, "color": "#ffa92e", "label": "500"},
+    {"type": "light", "id": "b6", "at": [238.0, 791], "shape": "circle", "size": 10.5, "color": "#ffa92e", "label": "600"},
+    {"type": "light", "id": "b7", "at": [271.0, 791], "shape": "circle", "size": 10.5, "color": "#ffa92e", "label": "700"},
+    {"type": "light", "id": "b8", "at": [221.5, 818], "shape": "circle", "size": 10.5, "color": "#ffa92e", "label": "800"},
+    {"type": "light", "id": "b9", "at": [254.5, 818], "shape": "circle", "size": 10.5, "color": "#ffa92e", "label": "900"},
+    {"type": "light", "id": "a_chute", "at": [238, 408], "shape": "arrow", "heading": 0, "size": 13, "color": "#ff4a35"},
+    {"type": "light", "id": "b10", "at": [238, 847], "shape": "circle", "size": 13, "color": "#ff4a35", "label": "1000"},
+    {"type": "light", "id": "x2", "at": [151, 772], "shape": "star", "size": 12, "color": "#3fe0d2", "label": "2X"},
+    {"type": "light", "id": "x3", "at": [325, 772], "shape": "star", "size": 12, "color": "#3fe0d2", "label": "3X"},
+    {"type": "light", "id": "shootAgain", "at": [238, 884], "shape": "rect", "size": 12, "color": "#ffbb2e", "label": "AGAIN"},
+    {"type": "light", "id": "ride1", "at": [147.5, 501.5], "shape": "star", "size": 11, "color": "#ffa92e"},
+    {"type": "light", "id": "ride2", "at": [238.0, 464.0], "shape": "star", "size": 11, "color": "#ffa92e"},
+    {"type": "light", "id": "ride3", "at": [328.5, 501.5], "shape": "star", "size": 11, "color": "#ffa92e"}
+  ],
+  "rules": {
+    "vars": {"rung": 0, "riding": 0, "sec": 0, "rides": 0, "level": 1, "gate": 1},
+    "perBall": ["rung", "riding", "sec", "gate"],
+    "sets": {"RODEO": {"members": ["lane1", "lane2", "lane3", "lane4", "lane5"], "lights": ["l_lane1", "l_lane2", "l_lane3", "l_lane4", "l_lane5"]}, "CANS": {"members": ["can1", "can2", "can3"], "lights": ["l_can1", "l_can2", "l_can3"]}, "SHOES": {"members": ["shoeL", "shoeR"]}},
+    "ballSave": 5,
+    "bonus": "rung * 100",
+    "goals": [
+      {"if": "riding", "text": "Hang on! {8 - sec} seconds to go", "progress": "sec / 8"},
+      {"if": "rides == 2", "text": "Ride one more bronc: free ball"},
+      {"if": "lit.l_barL || lit.l_barR", "text": "Side alleys: barrels pay 500"},
+      {"if": "gate", "text": "Center hole: ride 8 seconds", "progress": "rides / 3"},
+      {"text": "Hit any target to open the chute"}
+    ],
+    "on": [
+      {"on": "game.start", "do": [{"light": "v1"}, {"light": "a_chute", "to": "pulse"}, {"light": ["a_alleyL", "a_alleyR"], "to": "on"}]},
+      {"on": "ball.start", "do": [{"light": ["s1", "s2", "s3", "s4", "s5", "s6", "s7", "s8", "b1", "b2", "b3", "b4", "b5", "b6", "b7", "b8", "b9", "b10", "x2", "x3"], "to": "off"}, {"light": "a_chute", "to": "pulse"}]},
+      {"on": "advance", "if": "rung < 10", "do": [{"add": {"rung": 1}}, {"if": "rung == 1", "do": [{"light": "b1"}]}, {"if": "rung == 2", "do": [{"light": "b2"}]}, {"if": "rung == 3", "do": [{"light": "b3"}]}, {"if": "rung == 4", "do": [{"light": "b4"}]}, {"if": "rung == 5", "do": [{"light": "b5"}]}, {"if": "rung == 6", "do": [{"light": "b6"}]}, {"if": "rung == 7", "do": [{"light": "b7"}]}, {"if": "rung == 8", "do": [{"light": "b8"}]}, {"if": "rung == 9", "do": [{"light": "b9"}]}, {"if": "rung == 10", "do": [{"light": "b10"}]}]},
+      {"on": ["pop1", "pop2", "pop3", "pop4", "pop5"], "do": [{"score": "riding ? 100 * level : 10"}]},
+      {"on": "chute", "if": "riding || !gate", "do": [{"score": 100}, {"if": "!riding", "do": [{"event": "advance"}, {"say": "ROPE A TARGET TO OPEN THE CHUTE", "secs": 1.6}]}], "else": [{"score": 100}, {"event": "advance"}, {"light": ["s1", "s2", "s3", "s4", "s5", "s6", "s7", "s8"], "to": "fast", "for": 1}, {"say": "RIDE 'EM, COWBOY", "secs": 1.6}, {"sound": "lock"}]},
+      {"on": "chute.out", "if": "!riding && gate", "do": [{"set": {"riding": 1, "sec": 0, "gate": 0}}, {"timer": "tick", "secs": 1}, {"light": ["s1", "s2", "s3", "s4", "s5", "s6", "s7", "s8"], "to": "off"}, {"light": "a_chute", "to": "off"}, {"music": "mode"}, {"show": "pulse"}, {"prop": "bronc"}]},
+      {"on": "tick.end", "if": "riding", "do": [{"add": {"sec": 1}}, {"event": "advanceRide"}, {"if": "sec >= 8", "do": [{"event": "whistle"}], "else": [{"timer": "tick", "secs": 1}, {"prop": "bronc"}, {"sound": "light"}]}]},
+      {"on": "advanceRide", "do": [{"if": "sec == 1", "do": [{"light": "s1"}]}, {"if": "sec == 2", "do": [{"light": "s2"}]}, {"if": "sec == 3", "do": [{"light": "s3"}]}, {"if": "sec == 4", "do": [{"light": "s4"}]}, {"if": "sec == 5", "do": [{"light": "s5"}]}, {"if": "sec == 6", "do": [{"light": "s6"}]}, {"if": "sec == 7", "do": [{"light": "s7"}]}, {"if": "sec == 8", "do": [{"light": "s8"}]}]},
+      {"on": "whistle", "do": [{"set": {"riding": 0}}, {"add": {"rides": 1}}, {"score": 1000}, {"event": "advance"}, {"event": "advance"}, {"music": "main"}, {"light": ["s1", "s2", "s3", "s4", "s5", "s6", "s7", "s8"], "to": "off"}, {"light": ["s1", "s2", "s3", "s4", "s5", "s6", "s7", "s8"], "to": "fast", "for": 2.5}, {"light": "ride1"}, {"if": "rides >= 2", "do": [{"light": "ride2"}]}, {"prop": "bronc"}, {"flash": "all", "times": 4}, {"if": "rides >= 3", "do": [{"event": "champion"}], "else": [{"say": "EIGHT SECONDS!", "sub": "1,000", "big": true, "secs": 2.4}, {"sound": "jackpot"}, {"show": "sweep"}]}]},
+      {"on": "champion", "do": [{"set": {"rides": 0}}, {"score": 5000}, {"light": ["ride1", "ride2", "ride3"], "to": "off"}, {"light": ["ride1", "ride2", "ride3"], "to": "fast", "for": 4}, {"ballsave": 999}, {"say": "CHAMPION COWBOY - SHOOT AGAIN", "sub": "5,000", "big": true, "secs": 3.2}, {"sound": "superJackpot"}, {"show": "swirl"}, {"shake": 0.6}]},
+      {"on": "ball.drain", "do": [{"stop": "tick"}, {"if": "riding", "do": [{"set": {"riding": 0}}, {"music": "main"}, {"say": "BUCKED OFF AT {sec}", "secs": 2}]}]},
+      {"on": "ball.saved", "do": [{"sound": "ballSaved"}]},
+      {"on": ["lane1", "lane2", "lane3", "lane4", "lane5"], "do": [{"score": 50}, {"event": "advance"}]},
+      {"on": "RODEO.complete", "do": [{"score": 500}, {"set": {"bonusX": "min(3, bonusX + 1)"}}, {"light": "x2"}, {"if": "bonusX >= 3", "do": [{"light": "x3"}, {"say": "TRIPLE BONUS", "secs": 1.8}], "else": [{"say": "DOUBLE BONUS", "secs": 1.8}]}, {"sound": "skillShot"}, {"show": "sweep"}]},
+      {"on": "bulls", "do": [{"score": 50}]},
+      {"on": "bulls.complete", "do": [{"score": 300}, {"event": "advance"}, {"set": {"level": "min(3, level + 1)"}}, {"light": "v2"}, {"if": "level >= 3", "do": [{"light": "v3"}]}, {"say": "RIDING BUMPERS PAY {level * 100}", "secs": 1.8}, {"sound": "complete"}]},
+      {"on": ["bulls", "can1", "can2", "can3", "shoeL", "shoeR"], "if": "!gate && !riding", "do": [{"set": {"gate": 1}}, {"light": "a_chute", "to": "pulse"}, {"sound": "light"}, {"say": "CHUTE IS OPEN", "secs": 1.4}]},
+      {"on": ["can1", "can2", "can3"], "do": [{"score": 50}]},
+      {"on": "CANS.complete", "do": [{"score": 300}, {"event": "advance"}, {"light": ["l_barL", "l_barR"], "to": "blink"}, {"light": ["a_alleyL", "a_alleyR"], "to": "blink"}, {"say": "BARRELS PAY 500", "secs": 1.8}, {"sound": "complete"}]},
+      {"on": "barrelL", "if": "lit.l_barL", "do": [{"score": 500}, {"event": "advance"}, {"light": "l_barL", "to": "off"}, {"light": "a_alleyL", "to": "on"}, {"say": "BARREL RACER", "sub": "500", "secs": 1.4}, {"sound": "comboUp"}], "else": [{"score": 100}, {"event": "advance"}]},
+      {"on": "barrelR", "if": "lit.l_barR", "do": [{"score": 500}, {"event": "advance"}, {"light": "l_barR", "to": "off"}, {"light": "a_alleyR", "to": "on"}, {"say": "BARREL RACER", "sub": "500", "secs": 1.4}, {"sound": "comboUp"}], "else": [{"score": 100}, {"event": "advance"}]},
+      {"on": ["shoeL", "shoeR"], "do": [{"score": 50}]},
+      {"on": "SHOES.complete", "do": [{"score": 200}, {"event": "advance"}, {"event": "advance"}, {"event": "advance"}, {"say": "LUCKY HORSESHOES", "sub": "3 BONUS ADVANCES", "secs": 1.6}, {"sound": "complete"}]},
+      {"on": ["alleyL", "alleyR", "leftInlane", "rightInlane"], "do": [{"score": 50}]},
+      {"on": ["spur1", "spur2"], "do": [{"score": 10}, {"event": "advance"}]},
+      {"on": ["leftOutlane", "rightOutlane"], "do": [{"score": 100}]},
+      {"on": ["leftSling", "rightSling"], "do": [{"score": 10}]}
+    ]
+  }
+}

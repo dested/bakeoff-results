@@ -1,0 +1,45 @@
+#!/usr/bin/env bash
+# Serve Harbor & Pine Claims Desk.
+#   ./run --port <n> [--host 127.0.0.1]
+# Each start resets data/portal.db from data/seed_template.db, so the portal
+# always opens on the seeded morning of 2026-12-02. Keeps running until stopped.
+set -euo pipefail
+cd "$(dirname "$0")"
+
+PORT=""
+EXTRA=()
+while [ $# -gt 0 ]; do
+  case "$1" in
+    --port)
+      if [ $# -lt 2 ]; then echo "run: --port needs a number" >&2; exit 2; fi
+      PORT="$2"; shift 2 ;;
+    --port=*) PORT="${1#*=}"; shift ;;
+    -h|--help) echo "usage: ./run --port <n> [--host 127.0.0.1]"; exit 0 ;;
+    *) EXTRA+=("$1"); shift ;;
+  esac
+done
+
+if [ -z "$PORT" ]; then
+  echo "usage: ./run --port <n> [--host 127.0.0.1]" >&2
+  exit 2
+fi
+case "$PORT" in
+  *[!0-9]*) echo "run: --port must be a whole number" >&2; exit 2 ;;
+esac
+if [ "$PORT" -lt 1 ] || [ "$PORT" -gt 65535 ]; then
+  echo "run: --port must be between 1 and 65535" >&2
+  exit 2
+fi
+
+if ! command -v python3 >/dev/null 2>&1; then
+  echo "run: python3 is required" >&2
+  exit 1
+fi
+
+if [ ! -s data/seed_template.db ]; then
+  echo "run: data/seed_template.db missing, building it from the seed extract..."
+  python3 seed_import.py
+fi
+
+rm -f data/portal.db-journal data/portal.db-wal data/portal.db-shm
+exec python3 server.py --port "$PORT" ${EXTRA[@]+"${EXTRA[@]}"}

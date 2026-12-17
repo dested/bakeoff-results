@@ -1,0 +1,13 @@
+#!/usr/bin/env bash
+# Build the Court of Petty Crimes app and export it for the web.
+# Run once from a clean checkout with internet access for package registries.
+set -e
+cd "$(dirname "$0")"
+
+echo "[build] installing dependencies"
+npm install --no-audit --no-fund --legacy-peer-deps
+
+echo "[build] exporting for web"
+npx expo export --platform web
+
+echo "[build] done: dist/ is ready"

@@ -1,0 +1,2 @@
+// node tools/find-spec.mjs carousel  -> seeds and times where a thing first turns up
+import { World } from '../src/world.js'; const want = process.argv[2]; let n = 0; for (let s = 0; s < 400 && n < (+process.argv[3] || 3); s++) { const w = new World(s); w.ensure(+process.argv[4] || 260); const r = w.rows.find((r) => r.spec && (Object.values(r.spec).includes(want) || (r.look && r.look[want] && r.plates[0].kind !== 'launch'))); if (r) { n++; console.log('seed', s, 't', r.t.toFixed(1), 'beat', r.beat, w.blocks[r.block].id, JSON.stringify(r.spec)); } }

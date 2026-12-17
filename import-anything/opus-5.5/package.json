@@ -1,0 +1,14 @@
+{
+  "name": "foxglove-customers",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": { "build": "node web/build.mjs", "test": "node test/unit.ts" },
+  "devDependencies": {
+    "@fontsource-variable/bricolage-grotesque": "5.2.10",
+    "@fontsource-variable/figtree": "5.2.10",
+    "@fontsource-variable/martian-mono": "5.2.7",
+    "esbuild": "0.25.12",
+    "preact": "10.27.2"
+  }
+}

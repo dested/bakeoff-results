@@ -1,0 +1,115 @@
+#!/usr/bin/env node
+/**
+ * DOCKET — local server for the exported web build.
+ *
+ *   ./run --port 8080
+ *
+ * Serves ./dist at http://127.0.0.1:<port>/ and keeps running until stopped.
+ * No network access is required (or used) once the build exists.
+ */
+import http from 'node:http';
+import fs from 'node:fs';
+import path from 'node:path';
+import { fileURLToPath } from 'node:url';
+
+const here = path.dirname(fileURLToPath(import.meta.url));
+const DIST = path.join(here, 'dist');
+
+const args = process.argv.slice(2);
+let port = 8080;
+for (let i = 0; i < args.length; i++) {
+  const a = args[i];
+  if (a === '--port' || a === '-p') port = Number(args[++i]);
+  else if (a.startsWith('--port=')) port = Number(a.split('=')[1]);
+}
+if (!Number.isFinite(port) || port <= 0) port = 8080;
+
+if (!fs.existsSync(path.join(DIST, 'index.html'))) {
+  console.error('\n  No export found in ./dist');
+  console.error('  Run ./build first.\n');
+  process.exit(1);
+}
+
+const MIME = {
+  '.html': 'text/html; charset=utf-8',
+  '.js': 'text/javascript; charset=utf-8',
+  '.mjs': 'text/javascript; charset=utf-8',
+  '.css': 'text/css; charset=utf-8',
+  '.json': 'application/json; charset=utf-8',
+  '.map': 'application/json; charset=utf-8',
+  '.png': 'image/png',
+  '.jpg': 'image/jpeg',
+  '.jpeg': 'image/jpeg',
+  '.gif': 'image/gif',
+  '.webp': 'image/webp',
+  '.svg': 'image/svg+xml',
+  '.ico': 'image/x-icon',
+  '.wav': 'audio/wav',
+  '.mp3': 'audio/mpeg',
+  '.m4a': 'audio/mp4',
+  '.ttf': 'font/ttf',
+  '.otf': 'font/otf',
+  '.woff': 'font/woff',
+  '.woff2': 'font/woff2',
+  '.txt': 'text/plain; charset=utf-8',
+  '.webmanifest': 'application/manifest+json',
+};
+
+function send(res, status, body, type, extra = {}) {
+  res.writeHead(status, {
+    'Content-Type': type,
+    'Content-Length': Buffer.byteLength(body),
+    'Cache-Control': 'no-store, max-age=0',
+    'Access-Control-Allow-Origin': '*',
+    ...extra,
+  });
+  res.end(body);
+}
+
+const server = http.createServer((req, res) => {
+  let urlPath = decodeURIComponent((req.url || '/').split('?')[0].split('#')[0]);
+  if (urlPath.endsWith('/')) urlPath += 'index.html';
+
+  const target = path.join(DIST, path.normalize(urlPath));
+  if (!target.startsWith(DIST)) {
+    send(res, 403, 'Forbidden', 'text/plain; charset=utf-8');
+    return;
+  }
+
+  fs.stat(target, (err, stat) => {
+    if (!err && stat.isFile()) {
+      const ext = path.extname(target).toLowerCase();
+      const type = MIME[ext] || 'application/octet-stream';
+      res.writeHead(200, {
+        'Content-Type': type,
+        'Content-Length': stat.size,
+        'Cache-Control': 'no-store, max-age=0',
+        'Access-Control-Allow-Origin': '*',
+        'Accept-Ranges': 'bytes',
+      });
+      fs.createReadStream(target).pipe(res);
+      return;
+    }
+    // Single page app: everything else resolves to the shell.
+    const shell = path.join(DIST, 'index.html');
+    fs.readFile(shell, (e2, buf) => {
+      if (e2) {
+        send(res, 404, 'Not found', 'text/plain; charset=utf-8');
+        return;
+      }
+      send(res, 200, buf, MIME['.html']);
+    });
+  });
+});
+
+server.listen(port, '127.0.0.1', () => {
+  console.log(`\n  DOCKET is in session at  http://127.0.0.1:${port}/`);
+  console.log(`  the film lives at          http://127.0.0.1:${port}/?film=1\n`);
+});
+
+for (const sig of ['SIGINT', 'SIGTERM']) {
+  process.on(sig, () => {
+    server.close(() => process.exit(0));
+    setTimeout(() => process.exit(0), 200).unref();
+  });
+}

@@ -1,0 +1,44 @@
+{
+  "name": "pinball-foundry",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "typecheck": "tsc --noEmit",
+    "check": "node scripts/check.mjs",
+    "physics": "PINBALL_SCRIPT=physics.ts node scripts/check.mjs"
+  },
+  "dependencies": {
+    "@fontsource/alfa-slab-one": "^5.3.1",
+    "@fontsource/audiowide": "^5.3.1",
+    "@fontsource/barlow-condensed": "^5.3.1",
+    "@fontsource/chango": "^5.3.1",
+    "@fontsource/creepster": "^5.3.1",
+    "@fontsource/jersey-10": "^5.3.1",
+    "@fontsource/jersey-15": "^5.3.1",
+    "@fontsource/limelight": "^5.3.1",
+    "@fontsource/monoton": "^5.3.1",
+    "@fontsource/righteous": "^5.3.1",
+    "@fontsource/rye": "^5.3.1",
+    "@fontsource/shrikhand": "^5.3.1",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "three": "^0.187.0",
+    "zustand": "^5.1.0"
+  },
+  "devDependencies": {
+    "@fontsource/bungee": "^5.3.1",
+    "@tailwindcss/vite": "^4.3.5",
+    "@types/node": "^26.6.12",
+    "@types/react": "^19.3.4",
+    "@types/react-dom": "^19.3.0",
+    "@types/three": "^0.187.0",
+    "@vitejs/plugin-react": "^6.3.1",
+    "esbuild": "^0.28.2",
+    "tailwindcss": "^4.3.5",
+    "typescript": "^7.0.2",
+    "vite": "^8.4.4"
+  }
+}

@@ -1,0 +1,1 @@
+Nell takes in alterations at the dining table, and tonight her youngest customer is asleep down the hall. It’s half past two and she’s down to the last star on the fox cape her daughter drew for the school play. She’s so tired she can barely thread the needle and so eager to see her little girl’s face in the morning that she’s gone to take a peek now.

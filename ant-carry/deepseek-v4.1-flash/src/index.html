@@ -1,0 +1,116 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ants carry a T</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 64 64%22%3E%3Crect width=%2264%22 height=%2264%22 rx=%2214%22 fill=%22%230a1c26%22/%3E%3Cpath d=%22M10 14h44v11H10zM26 25h12v29H26z%22 fill=%22%23e9b062%22/%3E%3C/svg%3E">
+<link rel="stylesheet" href="./style.css">
+</head>
+<body>
+<canvas id="stage" aria-label="Ant colony carrying a T-shaped load through two slits"></canvas>
+
+<div id="ui">
+  <header class="brand">
+    <div class="brand-mark" aria-hidden="true">
+      <svg viewBox="0 0 64 64" width="46" height="46">
+        <path d="M10 14h44v11H10z M26 25h12v29H26z" fill="#e9b062" stroke="#6d4117" stroke-width="2.5" stroke-linejoin="round"/>
+        <circle cx="13" cy="19" r="3" fill="#ffb23a"/>
+        <circle cx="51" cy="30" r="2.6" fill="#7fdcff"/>
+        <circle cx="22" cy="48" r="2.6" fill="#ffb23a"/>
+      </svg>
+    </div>
+    <div>
+      <h1>Ants carry a T</h1>
+      <p>A colony, two walls, two slits.<br>No ant holds the plan.</p>
+    </div>
+  </header>
+
+  <aside class="col left">
+    <section class="card legend">
+      <h2>What you are seeing</h2>
+      <div class="legend-row"><span class="dot pull"></span><div><b>Pulling</b><small>gripping the load, heaving toward open ground &amp; scent</small></div></div>
+      <div class="legend-row"><span class="dot search"></span><div><b>Searching</b><small>between grips, crawling the rim to a new spot or roaming the floor nearby</small></div></div>
+      <div class="legend-row"><span class="dot backoff"></span><div><b>Backing off</b><small>stalled, so it heaves the other way for a moment</small></div></div>
+      <div class="legend-row arrowrow"><span class="mini-arrow"></span><div><b>Arrows</b><small>the direction each ant currently wants the load to go</small></div></div>
+    </section>
+
+    <section class="card roles">
+      <h2>Inside the crowd</h2>
+      <div class="role-line"><span class="dot pull"></span><span class="role-name">Pulling</span><span class="role-num" id="cntPull">0</span></div>
+      <div class="bar"><i id="barPull" class="pull"></i></div>
+      <div class="role-line"><span class="dot search"></span><span class="role-name">Searching</span><span class="role-num" id="cntSearch">0</span></div>
+      <div class="bar"><i id="barSearch" class="search"></i></div>
+      <div class="role-line"><span class="dot backoff"></span><span class="role-name">Backing off</span><span class="role-num" id="cntBack">0</span></div>
+      <div class="bar"><i id="barBack" class="backoff"></i></div>
+    </section>
+
+    <section class="card hint">
+      <h2>Try this</h2>
+      <ul>
+        <li><b>Click</b> the floor to drop in an ant. <b>Right-click</b> or <b>Shift-click</b> an ant to remove it.</li>
+        <li>Switch on <b>Analyze</b> to see sensing, free-path rays, forces and wall contacts.</li>
+        <li>Watch a jam: ants that feel no progress let go, walk the rim, or back the load out and try again.</li>
+      </ul>
+      <div class="keys"><kbd>Space</kbd> pause <kbd>R</kbd> restart <kbd>N</kbd> new seed <kbd>X</kbd> analyze</div>
+    </section>
+  </aside>
+
+  <aside class="col right">
+    <section class="card controls">
+      <h2>Run the experiment</h2>
+      <div class="ctl-row">
+        <label class="ctl-label">Speed</label>
+        <div class="seg" id="speedSeg">
+          <button data-speed="1" class="on">1×</button>
+          <button data-speed="4">4×</button>
+          <button data-speed="20">20×</button>
+          <button data-speed="max">MAX</button>
+        </div>
+        <button id="pauseBtn" class="pill" title="Pause (Space)">Pause</button>
+      </div>
+      <div class="ctl-row ants-row">
+        <label class="ctl-label" for="antSlider">Ants</label>
+        <input type="range" id="antSlider" min="4" max="72" step="1" value="28">
+        <output id="antOut">28</output>
+      </div>
+      <div class="ctl-row seed-row">
+        <label class="ctl-label" for="seedInput">Seed</label>
+        <input type="number" id="seedInput" value="7" min="0" max="999999">
+        <button id="restartBtn" class="pill" title="Restart this seed (R)">Restart</button>
+        <button id="newSeedBtn" class="pill accent" title="New seed (N)">New seed</button>
+      </div>
+      <div class="ctl-row toggles">
+        <label class="toggle"><input type="checkbox" id="analyzeChk"><span></span>Analyze</label>
+        <label class="toggle" title="Show the scent field (visual only — the ants always sense it)"><input type="checkbox" id="scentChk" checked><span></span>Scent</label>
+        <label class="toggle"><input type="checkbox" id="soundChk" checked><span></span>Sound</label>
+      </div>
+    </section>
+
+    <section class="card telemetry">
+      <h2>Telemetry</h2>
+      <div class="tele-grid">
+        <div><small>Sim time</small><b id="telTime">0.0 s</b></div>
+        <div><small>Load speed</small><b id="telSpeed">0.00 m/s</b></div>
+        <div><small>Net pull</small><b id="telForce">0.0 N</b></div>
+        <div><small>Wall contacts</small><b id="telContacts">0</b></div>
+      </div>
+      <div class="progress-row">
+        <div class="slit-pip" id="pip1"><i></i><span>Slit 1</span></div>
+        <div class="slit-pip" id="pip2"><i></i><span>Slit 2</span></div>
+        <div class="state-chip" id="stateChip">MOVING</div>
+      </div>
+    </section>
+
+    <section class="card logcard">
+      <h2>Moments</h2>
+      <ol id="logList"></ol>
+    </section>
+  </aside>
+
+  <div id="soundHint">Sound needs a click in this browser — click anywhere.</div>
+</div>
+
+<script type="module" src="./app.mjs"></script>
+</body>
+</html>

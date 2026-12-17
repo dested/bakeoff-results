@@ -1,0 +1,12 @@
+#!/usr/bin/env bash
+set -euo pipefail
+
+cd "$(dirname "$0")"
+rm -rf dist
+mkdir -p dist
+
+# Bundle all TypeScript into a single self-contained offline ES module
+bun build src/main.ts --outfile dist/main.js --target browser --minify
+cp public/index.html dist/index.html
+
+echo "Build complete: dist/ ($(du -sh dist | cut -f1))"

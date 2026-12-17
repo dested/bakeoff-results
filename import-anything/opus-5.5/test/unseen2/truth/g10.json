@@ -1,0 +1,2970 @@
+{
+"file": "Cykelværkstedet kunder.csv",
+"what": "Danish bike shop: 8-digit phones, 4-digit zips, 1.234,50 kr.",
+"rows": 90,
+"waiting": [
+{
+"line": 41,
+"fields": [
+"email"
+],
+"fix": {
+"email": "mette.krogh@havnenet.example"
+},
+"n": 1
+},
+{
+"line": 57,
+"fields": [
+"email"
+],
+"fix": {
+"email": "jorgen.lund@brevpost.example"
+},
+"n": 1
+},
+{
+"line": 67,
+"fields": [
+"since"
+],
+"fix": {
+"since": "21-01-2019"
+},
+"n": 1
+}
+],
+"records": [
+{
+"line": 2,
+"rec": {
+"name": "Gitte Lund",
+"email": "gitte.lund@havnenet.example",
+"phone": null,
+"street": "Kirkestræde 146",
+"city": "Sønderhavn",
+"postcode": "6091",
+"since": "2013-06-12",
+"owesCents": 0,
+"mayEmail": null,
+"extra": {
+"Cykel": "Racer"
+}
+},
+"waits": null
+},
+{
+"line": 3,
+"rec": {
+"name": "Bjørn Kjær",
+"email": "bjorn.kjaer@havnenet.example",
+"phone": "55501449",
+"street": "Havnegade 102",
+"city": "Lilleå",
+"postcode": "8870",
+"since": "2012-01-11",
+"owesCents": 0,
+"mayEmail": true,
+"extra": {
+"Cykel": "Racer"
+}
+},
+"waits": null
+},
+{
+"line": 4,
+"rec": {
+"name": "Henrik Holm",
+"email": "henrik.holm@havnenet.example",
+"phone": "55507924",
+"street": "Åvænget 144",
+"city": "Sønderhavn",
+"postcode": "6091",
+"since": "2018-04-06",
+"owesCents": 0,
+"mayEmail": true,
+"extra": {
+"Cykel": "Ladcykel"
+}
+},
+"waits": null
+},
+{
+"line": 5,
+"rec": {
+"name": "Ølund Holm",
+"email": null,
+"phone": "55508700",
+"street": "Åvænget 24",
+"city": "Sønderhavn",
+"postcode": "6091",
+"since": "2025-01-10",
+"owesCents": 0,
+"mayEmail": true,
+"extra": {
+"Cykel": "Christiania"
+}
+},
+"waits": null
+},
+{
+"line": 6,
+"rec": {
+"name": "Henrik Thygesen",
+"email": "henrik.thygesen@brevpost.example",
+"phone": "55504776",
+"street": "Møllevej 139",
+"city": "Ørbæk",
+"postcode": "5853",
+"since": "2022-11-09",
+"owesCents": 1709,
+"mayEmail": true,
+"extra": {
+"Cykel": "Christiania"
+}
+},
+"waits": null
+},
+{
+"line": 7,
+"rec": {
+"name": "Gitte Østergaard",
+"email": "gitte.ostergaard@brevpost.example",
+"phone": null,
+"street": "Åvænget 35",
+"city": "Lilleå",
+"postcode": "8870",
+"since": "2024-02-13",
+"owesCents": 0,
+"mayEmail": false,
+"extra": {
+"Cykel": null
+}
+},
+"waits": null
+},
+{
+"line": 8,
+"rec": {
+"name": "Gitte Kjær",
+"email": "gitte.kjaer@havnenet.example",
+"phone": "55505644",
+"street": "Søndergade 14",
+"city": "Sønderhavn",
+"postcode": "6091",
+"since": "2016-12-27",
+"owesCents": 0,
+"mayEmail": true,
+"extra": {
+"Cykel": "Christiania"
+}
+},
+"waits": null
+},
+{
+"line": 9,
+"rec": {
+"name": "Lærke Nygård",
+"email": "laerke.nygaard@havnenet.example",
+"phone": "55506089",
+"street": "Søndergade 130a",
+"city": "Ørbæk",
+"postcode": "5853",
+"since": "2013-08-10",
+"owesCents": 11125,
+"mayEmail": true,
+"extra": {
+"Cykel": "Ladcykel"
+}
+},
+"waits": null
+},
+{
+"line": 10,
+"rec": {
+"name": "Lærke Østergaard",
+"email": "laerke.ostergaard@havnenet.example",
+"phone": "55504944",
+"street": "Havnegade 158",
+"city": "Ørbæk",
+"postcode": "5853",
+"since": "2020-06-13",
+"owesCents": 22114,
+"mayEmail": false,
+"extra": {
+"Cykel": "Racer"
+}
+},
+"waits": null
+},
+{
+"line": 11,
+"rec": {
+"name": "Birthe Lund",
+"email": "birthe.lund@havnenet.example",
+"phone": "55503867",
+"street": "Åvænget 125",
+"city": "Lilleå",
+"postcode": "8870",
+"since": "2011-07-23",
+"owesCents": 0,
+"mayEmail": true,
+"extra": {
+"Cykel": null
+}
+},
+"waits": null
+},
+{
+"line": 12,
+"rec": {
+"name": "Pia Kjær",
+"email": "pia.kjaer@brevpost.example",
+"phone": "55506132",
+"street": "Møllevej 91",
+"city": "Lilleå",
+"postcode": "8870",
+"since": "2024-11-14",
+"owesCents": 7823,
+"mayEmail": true,
+"extra": {
+"Cykel": "Racer"
+}
+},
+"waits": null
+},
+{
+"line": 13,
+"rec": {
+"name": "Anders Krogh",
+"email": "anders.krogh@havnenet.example",
+"phone": null,
+"street": "Kirkestræde 25b",
+"city": "Ørbæk",
+"postcode": "5853",
+"since": "2010-09-12",
+"owesCents": 0,
+"mayEmail": true,
+"extra": {
+"Cykel": "Racer"
+}
+},
+"waits": null
+},
+{
+"line": 14,
+"rec": {
+"name": "Lærke Holm",
+"email": "laerke.holm@brevpost.example",
+"phone": "55506150",
+"street": "Kirkestræde 158",
+"city": "Ørbæk",
+"postcode": "5853",
+"since": "2015-08-10",
+"owesCents": 0,
+"mayEmail": true,
+"extra": {
+"Cykel": "Ladcykel"
+}
+},
+"waits": null
+},
+{
+"line": 15,
+"rec": {
+"name": "Mette Østergaard",
+"email": "mette.ostergaard@brevpost.example",
+"phone": "55509885",
+"street": "Kirkestræde 5",
+"city": "Ørbæk",
+"postcode": "5853",
+"since": "2021-02-19",
+"owesCents": 1048,
+"mayEmail": false,
+"extra": {
+"Cykel": "Racer"
+}
+},
+"waits": null
+},
+{
+"line": 16,
+"rec": {
+"name": "Birthe Bækgaard",
+"email": "birthe.baekgaard@havnenet.example",
+"phone": "55507934",
+"street": "Søndergade 33",
+"city": "Lilleå",
+"postcode": "8870",
+"since": "2010-01-28",
+"owesCents": -4591,
+"mayEmail": true,
+"extra": {
+"Cykel": "Racer"
+}
+},
+"waits": null
+},
+{
+"line": 17,
+"rec": {
+"name": "Birthe Dam",
+"email": "birthe.dam@brevpost.example",
+"phone": "55504653",
+"street": "Havnegade 89",
+"city": "Lilleå",
+"postcode": "8870",
+"since": "2011-01-22",
+"owesCents": 0,
+"mayEmail": false,
+"extra": {
+"Cykel": "Ladcykel"
+}
+},
+"waits": null
+},
+{
+"line": 18,
+"rec": {
+"name": "Mette Lund",
+"email": "mette.lund@havnenet.example",
+"phone": "55505661",
+"street": "Møllevej 117",
+"city": "Sønderhavn",
+"postcode": "6091",
+"since": null,
+"owesCents": 0,
+"mayEmail": true,
+"extra": {
+"Cykel": "Christiania"
+}
+},
+"waits": null
+},
+{
+"line": 19,
+"rec": {
+"name": "Ølund Krogh",
+"email": "olund.krogh@brevpost.example",
+"phone": "55506088",
+"street": "Møllevej 33",
+"city": "Lilleå",
+"postcode": "8870",
+"since": "2019-08-26",
+"owesCents": 12400,
+"mayEmail": false,
+"extra": {
+"Cykel": "Ladcykel"
+}
+},
+"waits": null
+},
+{
+"line": 20,
+"rec": {
+"name": "Niels Sørensen",
+"email": "niels.sorensen@havnenet.example",
+"phone": "55504475",
+"street": "Møllevej 26",
+"city": "Sønderhavn",
+"postcode": "6091",
+"since": null,
+"owesCents": 17137,
+"mayEmail": true,
+"extra": {
+"Cykel": null
+}
+},
+"waits": null
+},
+{
+"line": 21,
+"rec": {
+"name": "Kirsten Østergaard",
+"email": null,
+"phone": "55503790",
+"street": "Havnegade 63",
+"city": "Sønderhavn",
+"postcode": "6091",
+"since": "2012-09-22",
+"owesCents": 0,
+"mayEmail": false,
+"extra": {
+"Cykel": "Christiania"
+}
+},
+"waits": null
+},
+{
+"line": 22,
+"rec": {
+"name": "Ølund Dam",
+"email": null,
+"phone": "55504858",
+"street": "Søndergade 112",
+"city": "Ørbæk",
+"postcode": "5853",
+"since": "2023-09-06",
+"owesCents": 254928,
+"mayEmail": true,
+"extra": {
+"Cykel": "Christiania"
+}
+},
+"waits": null
+},
+{
+"line": 23,
+"rec": {
+"name": "Ølund Madsen",
+"email": "olund.madsen@havnenet.example",
+"phone": null,
+"street": "Åvænget 121b",
+"city": "Sønderhavn",
+"postcode": "6091",
+"since": "2025-03-24",
+"owesCents": -7554,
+"mayEmail": true,
+"extra": {
+"Cykel": null
+}
+},
+"waits": null
+},
+{
+"line": 24,
+"rec": {
+"name": "Birthe Kjær",
+"email": "birthe.kjaer@havnenet.example",
+"phone": "55502612",
+"street": "Møllevej 101",
+"city": "Sønderhavn",
+"postcode": "6091",
+"since": "2009-09-07",
+"owesCents": 4782,
+"mayEmail": null,
+"extra": {
+"Cykel": "Racer"
+}
+},
+"waits": null
+},
+{
+"line": 25,
+"rec": {
+"name": "Anders Lund",
+"email": "anders.lund@brevpost.example",
+"phone": null,
+"street": "Møllevej 19",
+"city": "Ørbæk",
+"postcode": "5853",
+"since": null,
+"owesCents": 0,
+"mayEmail": null,
+"extra": {
+"Cykel": "Ladcykel"
+}
+},
+"waits": null
+},
+{
+"line": 26,
+"rec": {
+"name": "Birthe Østergaard",
+"email": "birthe.ostergaard@havnenet.example",
+"phone": "55509164",
+"street": "Kirkestræde 35",
+"city": "Ørbæk",
+"postcode": "5853",
+"since": "2016-07-14",
+"owesCents": 0,
+"mayEmail": null,
+"extra": {
+"Cykel": "Christiania"
+}
+},
+"waits": null
+},
+{
+"line": 27,
+"rec": {
+"name": "Kirsten Holm",
+"email": "kirsten.holm@brevpost.example",
+"phone": "55502896",
+"street": "Søndergade 39",
+"city": "Ørbæk",
+"postcode": "5853",
+"since": "2021-07-25",
+"owesCents": 0,
+"mayEmail": false,
+"extra": {
+"Cykel": "Racer"
+}
+},
+"waits": null
+},
+{
+"line": 28,
+"rec": {
+"name": "Jørgen Nygård",
+"email": "jorgen.nygaard@havnenet.example",
+"phone": "55502383",
+"street": "Møllevej 12",
+"city": "Lilleå",
+"postcode": "8870",
+"since": "2012-10-24",
+"owesCents": 265,
+"mayEmail": false,
+"extra": {
+"Cykel": "Racer"
+}
+},
+"waits": null
+},
+{
+"line": 29,
+"rec": {
+"name": "Jørgen Madsen",
+"email": "jorgen.madsen@havnenet.example",
+"phone": "55507123",
+"street": "Søndergade 61",
+"city": "Ørbæk",
+"postcode": "5853",
+"since": "2023-01-08",
+"owesCents": 0,
+"mayEmail": true,
+"extra": {
+"Cykel": "Ladcykel"
+}
+},
+"waits": null
+},
+{
+"line": 30,
+"rec": {
+"name": "Søren Dam",
+"email": "soren.dam@havnenet.example",
+"phone": "55501485",
+"street": "Åvænget 109",
+"city": "Sønderhavn",
+"postcode": "6091",
+"since": "2018-03-04",
+"owesCents": 0,
+"mayEmail": false,
+"extra": {
+"Cykel": null
+}
+},
+"waits": null
+},
+{
+"line": 31,
+"rec": {
+"name": "Pia Østergaard",
+"email": "pia.ostergaard@brevpost.example",
+"phone": "55501981",
+"street": "Møllevej 30",
+"city": "Sønderhavn",
+"postcode": "6091",
+"since": "2016-08-05",
+"owesCents": 0,
+"mayEmail": true,
+"extra": {
+"Cykel": "Racer"
+}
+},
+"waits": null
+},
+{
+"line": 32,
+"rec": {
+"name": "Pia Bækgaard",
+"email": "pia.baekgaard@brevpost.example",
+"phone": "55503446",
+"street": "Kirkestræde 115",
+"city": "Sønderhavn",
+"postcode": "6091",
+"since": "2017-05-21",
+"owesCents": 21221,
+"mayEmail": true,
+"extra": {
+"Cykel": "Racer"
+}
+},
+"waits": null
+},
+{
+"line": 33,
+"rec": {
+"name": "Bjørn Lund",
+"email": "bjorn.lund@brevpost.example",
+"phone": "55507962",
+"street": "Møllevej 159",
+"city": "Sønderhavn",
+"postcode": "6091",
+"since": "2010-06-28",
+"owesCents": 0,
+"mayEmail": true,
+"extra": {
+"Cykel": "Christiania"
+}
+},
+"waits": null
+},
+{
+"line": 34,
+"rec": {
+"name": "Lærke Dam",
+"email": null,
+"phone": "55509342",
+"street": "Søndergade 118",
+"city": "Sønderhavn",
+"postcode": "6091",
+"since": "2019-11-21",
+"owesCents": 266871,
+"mayEmail": true,
+"extra": {
+"Cykel": "Ladcykel"
+}
+},
+"waits": null
+},
+{
+"line": 35,
+"rec": {
+"name": "Pia Bøgh",
+"email": "pia.bogh@brevpost.example",
+"phone": "55508902",
+"street": "Åvænget 123",
+"city": "Ørbæk",
+"postcode": "5853",
+"since": "2014-01-14",
+"owesCents": 10666,
+"mayEmail": true,
+"extra": {
+"Cykel": null
+}
+},
+"waits": null
+},
+{
+"line": 36,
+"rec": {
+"name": "Bjørn Bøgh",
+"email": null,
+"phone": "55502240",
+"street": "Åvænget 41",
+"city": "Lilleå",
+"postcode": "8870",
+"since": "2022-04-02",
+"owesCents": 6672,
+"mayEmail": true,
+"extra": {
+"Cykel": "Christiania"
+}
+},
+"waits": null
+},
+{
+"line": 37,
+"rec": {
+"name": "Ølund Sørensen",
+"email": "olund.sorensen@havnenet.example",
+"phone": "55501608",
+"street": "Kirkestræde 72",
+"city": "Lilleå",
+"postcode": "8870",
+"since": "2018-08-29",
+"owesCents": 3619,
+"mayEmail": false,
+"extra": {
+"Cykel": "Christiania"
+}
+},
+"waits": null
+},
+{
+"line": 38,
+"rec": {
+"name": "Henrik Dam",
+"email": "henrik.dam@havnenet.example",
+"phone": "55509153",
+"street": "Kirkestræde 10",
+"city": "Ørbæk",
+"postcode": "5853",
+"since": "2025-02-06",
+"owesCents": 18260,
+"mayEmail": false,
+"extra": {
+"Cykel": "Racer"
+}
+},
+"waits": null
+},
+{
+"line": 39,
+"rec": {
+"name": "Bjørn Sørensen",
+"email": "bjorn.sorensen@havnenet.example",
+"phone": "55509631",
+"street": "Åvænget 7",
+"city": "Ørbæk",
+"postcode": "5853",
+"since": "2018-10-25",
+"owesCents": 148728,
+"mayEmail": false,
+"extra": {
+"Cykel": "Christiania"
+}
+},
+"waits": null
+},
+{
+"line": 40,
+"rec": {
+"name": "Bjørn Dam",
+"email": "bjorn.dam@havnenet.example",
+"phone": "55504540",
+"street": "Åvænget 45",
+"city": "Lilleå",
+"postcode": "8870",
+"since": "2017-04-04",
+"owesCents": 11906,
+"mayEmail": true,
+"extra": {
+"Cykel": "Racer"
+}
+},
+"waits": null
+},
+{
+"line": 41,
+"rec": {
+"name": "Mette Krogh",
+"email": "mette.krogh@havnenet.example",
+"phone": "55507715",
+"street": "Havnegade 65",
+"city": "Ørbæk",
+"postcode": "5853",
+"since": "2018-12-01",
+"owesCents": 296358,
+"mayEmail": true,
+"extra": {
+"Cykel": "Christiania"
+}
+},
+"waits": {
+"line": 41,
+"fields": [
+"email"
+],
+"fix": {
+"email": "mette.krogh@havnenet.example"
+},
+"n": 1
+}
+},
+{
+"line": 42,
+"rec": {
+"name": "Niels Østergaard",
+"email": "niels.ostergaard@havnenet.example",
+"phone": "55506062",
+"street": "Åvænget 70",
+"city": "Ørbæk",
+"postcode": "5853",
+"since": "2013-05-29",
+"owesCents": 0,
+"mayEmail": true,
+"extra": {
+"Cykel": null
+}
+},
+"waits": null
+},
+{
+"line": 43,
+"rec": {
+"name": "Anders Bækgaard",
+"email": "anders.baekgaard@brevpost.example",
+"phone": "55504540",
+"street": "Åvænget 27",
+"city": "Ørbæk",
+"postcode": "5853",
+"since": "2018-05-20",
+"owesCents": 122811,
+"mayEmail": null,
+"extra": {
+"Cykel": "Christiania"
+}
+},
+"waits": null
+},
+{
+"line": 44,
+"rec": {
+"name": "Søren Holm",
+"email": "soren.holm@havnenet.example",
+"phone": "55503336",
+"street": "Havnegade 65",
+"city": "Sønderhavn",
+"postcode": "6091",
+"since": "2021-04-24",
+"owesCents": 21185,
+"mayEmail": false,
+"extra": {
+"Cykel": "Christiania"
+}
+},
+"waits": null
+},
+{
+"line": 45,
+"rec": {
+"name": "Niels Kjær",
+"email": "niels.kjaer@havnenet.example",
+"phone": "55506901",
+"street": "Havnegade 126",
+"city": "Ørbæk",
+"postcode": "5853",
+"since": "2024-03-06",
+"owesCents": 0,
+"mayEmail": false,
+"extra": {
+"Cykel": null
+}
+},
+"waits": null
+},
+{
+"line": 46,
+"rec": {
+"name": "Pia Lund",
+"email": "pia.lund@brevpost.example",
+"phone": "55501117",
+"street": "Åvænget 111",
+"city": "Ørbæk",
+"postcode": "5853",
+"since": null,
+"owesCents": 0,
+"mayEmail": true,
+"extra": {
+"Cykel": "Racer"
+}
+},
+"waits": null
+},
+{
+"line": 47,
+"rec": {
+"name": "Henrik Bækgaard",
+"email": "henrik.baekgaard@havnenet.example",
+"phone": "55505384",
+"street": "Kirkestræde 125",
+"city": "Lilleå",
+"postcode": "8870",
+"since": "2016-06-10",
+"owesCents": 0,
+"mayEmail": false,
+"extra": {
+"Cykel": "Christiania"
+}
+},
+"waits": null
+},
+{
+"line": 48,
+"rec": {
+"name": "Mette Madsen",
+"email": null,
+"phone": "55509766",
+"street": "Åvænget 57",
+"city": "Lilleå",
+"postcode": "8870",
+"since": "2016-05-20",
+"owesCents": 17423,
+"mayEmail": false,
+"extra": {
+"Cykel": "Christiania"
+}
+},
+"waits": null
+},
+{
+"line": 49,
+"rec": {
+"name": "Anders Sørensen",
+"email": "anders.sorensen@havnenet.example",
+"phone": "55509709",
+"street": "Kirkestræde 25",
+"city": "Sønderhavn",
+"postcode": "6091",
+"since": "2014-12-08",
+"owesCents": 0,
+"mayEmail": true,
+"extra": {
+"Cykel": "Ladcykel"
+}
+},
+"waits": null
+},
+{
+"line": 50,
+"rec": {
+"name": "Åse Østergaard",
+"email": "aase.ostergaard@brevpost.example",
+"phone": "55508638",
+"street": "Møllevej 154",
+"city": "Sønderhavn",
+"postcode": "6091",
+"since": "2011-10-04",
+"owesCents": 0,
+"mayEmail": false,
+"extra": {
+"Cykel": null
+}
+},
+"waits": null
+},
+{
+"line": 51,
+"rec": {
+"name": "Niels Madsen",
+"email": "niels.madsen@havnenet.example",
+"phone": "55502312",
+"street": "Søndergade 38",
+"city": "Ørbæk",
+"postcode": "5853",
+"since": null,
+"owesCents": 0,
+"mayEmail": true,
+"extra": {
+"Cykel": null
+}
+},
+"waits": null
+},
+{
+"line": 52,
+"rec": {
+"name": "Jørgen Bøgh",
+"email": "jorgen.bogh@brevpost.example",
+"phone": "55506005",
+"street": "Møllevej 156",
+"city": "Sønderhavn",
+"postcode": "6091",
+"since": "2017-11-11",
+"owesCents": 0,
+"mayEmail": true,
+"extra": {
+"Cykel": null
+}
+},
+"waits": null
+},
+{
+"line": 53,
+"rec": {
+"name": "Kirsten Dam",
+"email": "kirsten.dam@havnenet.example",
+"phone": null,
+"street": "Søndergade 126",
+"city": "Lilleå",
+"postcode": "8870",
+"since": "2015-04-04",
+"owesCents": 16526,
+"mayEmail": false,
+"extra": {
+"Cykel": "Racer"
+}
+},
+"waits": null
+},
+{
+"line": 54,
+"rec": {
+"name": "Birthe Holm",
+"email": "birthe.holm@havnenet.example",
+"phone": "55507636",
+"street": "Åvænget 20",
+"city": "Sønderhavn",
+"postcode": "6091",
+"since": "2025-01-30",
+"owesCents": 12163,
+"mayEmail": null,
+"extra": {
+"Cykel": "Christiania"
+}
+},
+"waits": null
+},
+{
+"line": 55,
+"rec": {
+"name": "Niels Krogh",
+"email": null,
+"phone": "55509379",
+"street": "Møllevej 149b",
+"city": "Lilleå",
+"postcode": "8870",
+"since": "2023-02-23",
+"owesCents": -2499,
+"mayEmail": false,
+"extra": {
+"Cykel": null
+}
+},
+"waits": null
+},
+{
+"line": 56,
+"rec": {
+"name": "Søren Madsen",
+"email": "soren.madsen@brevpost.example",
+"phone": "55503980",
+"street": "Havnegade 35",
+"city": "Sønderhavn",
+"postcode": "6091",
+"since": "2009-02-06",
+"owesCents": -5303,
+"mayEmail": false,
+"extra": {
+"Cykel": "Racer"
+}
+},
+"waits": null
+},
+{
+"line": 57,
+"rec": {
+"name": "Jørgen Lund",
+"email": "jorgen.lund@brevpost.example",
+"phone": "55507631",
+"street": "Kirkestræde 95",
+"city": "Lilleå",
+"postcode": "8870",
+"since": "2011-10-05",
+"owesCents": 7555,
+"mayEmail": true,
+"extra": {
+"Cykel": "Racer"
+}
+},
+"waits": {
+"line": 57,
+"fields": [
+"email"
+],
+"fix": {
+"email": "jorgen.lund@brevpost.example"
+},
+"n": 1
+}
+},
+{
+"line": 58,
+"rec": {
+"name": "Lærke Madsen",
+"email": "laerke.madsen@brevpost.example",
+"phone": "55505189",
+"street": "Havnegade 79",
+"city": "Sønderhavn",
+"postcode": "6091",
+"since": "2023-03-05",
+"owesCents": 0,
+"mayEmail": false,
+"extra": {
+"Cykel": "Ladcykel"
+}
+},
+"waits": null
+},
+{
+"line": 59,
+"rec": {
+"name": "Kirsten Madsen",
+"email": "kirsten.madsen@havnenet.example",
+"phone": "55509627",
+"street": "Kirkestræde 106",
+"city": "Ørbæk",
+"postcode": "5853",
+"since": "2021-03-28",
+"owesCents": 13313,
+"mayEmail": true,
+"extra": {
+"Cykel": "Racer"
+}
+},
+"waits": null
+},
+{
+"line": 60,
+"rec": {
+"name": "Jørgen Bækgaard",
+"email": "jorgen.baekgaard@havnenet.example",
+"phone": "55504711",
+"street": "Møllevej 86b",
+"city": "Sønderhavn",
+"postcode": "6091",
+"since": null,
+"owesCents": 0,
+"mayEmail": true,
+"extra": {
+"Cykel": null
+}
+},
+"waits": null
+},
+{
+"line": 61,
+"rec": {
+"name": "Jørgen Thygesen",
+"email": null,
+"phone": "55503568",
+"street": "Møllevej 81b",
+"city": "Sønderhavn",
+"postcode": "6091",
+"since": "2025-05-17",
+"owesCents": 0,
+"mayEmail": false,
+"extra": {
+"Cykel": "Ladcykel"
+}
+},
+"waits": null
+},
+{
+"line": 62,
+"rec": {
+"name": "Niels Bækgaard",
+"email": "niels.baekgaard@brevpost.example",
+"phone": "55504035",
+"street": "Havnegade 105",
+"city": "Sønderhavn",
+"postcode": "6091",
+"since": "2017-01-12",
+"owesCents": 19655,
+"mayEmail": false,
+"extra": {
+"Cykel": "Ladcykel"
+}
+},
+"waits": null
+},
+{
+"line": 63,
+"rec": {
+"name": "Kirsten Bøgh",
+"email": "kirsten.bogh@brevpost.example",
+"phone": "55508368",
+"street": "Åvænget 10",
+"city": "Lilleå",
+"postcode": "8870",
+"since": "2019-01-05",
+"owesCents": 0,
+"mayEmail": true,
+"extra": {
+"Cykel": null
+}
+},
+"waits": null
+},
+{
+"line": 64,
+"rec": {
+"name": "Åse Krogh",
+"email": "aase.krogh@brevpost.example",
+"phone": "55508503",
+"street": "Søndergade 136b",
+"city": "Ørbæk",
+"postcode": "5853",
+"since": "2014-06-06",
+"owesCents": 12754,
+"mayEmail": null,
+"extra": {
+"Cykel": "Racer"
+}
+},
+"waits": null
+},
+{
+"line": 65,
+"rec": {
+"name": "Niels Nygård",
+"email": "niels.nygaard@havnenet.example",
+"phone": null,
+"street": "Havnegade 112",
+"city": "Sønderhavn",
+"postcode": "6091",
+"since": "2021-05-11",
+"owesCents": 0,
+"mayEmail": null,
+"extra": {
+"Cykel": "Racer"
+}
+},
+"waits": null
+},
+{
+"line": 66,
+"rec": {
+"name": "Pia Nygård",
+"email": null,
+"phone": "55505839",
+"street": "Søndergade 66",
+"city": "Sønderhavn",
+"postcode": "6091",
+"since": "2019-11-29",
+"owesCents": 309269,
+"mayEmail": true,
+"extra": {
+"Cykel": "Racer"
+}
+},
+"waits": null
+},
+{
+"line": 67,
+"rec": {
+"name": "Lærke Krogh",
+"email": "laerke.krogh@havnenet.example",
+"phone": "55508791",
+"street": "Kirkestræde 56",
+"city": "Ørbæk",
+"postcode": "5853",
+"since": "2019-01-21",
+"owesCents": 10735,
+"mayEmail": true,
+"extra": {
+"Cykel": "Christiania"
+}
+},
+"waits": {
+"line": 67,
+"fields": [
+"since"
+],
+"fix": {
+"since": "21-01-2019"
+},
+"n": 1
+}
+},
+{
+"line": 68,
+"rec": {
+"name": "Mette Bøgh",
+"email": "mette.bogh@havnenet.example",
+"phone": "55503817",
+"street": "Kirkestræde 120",
+"city": "Lilleå",
+"postcode": "8870",
+"since": "2009-04-28",
+"owesCents": 0,
+"mayEmail": true,
+"extra": {
+"Cykel": "Ladcykel"
+}
+},
+"waits": null
+},
+{
+"line": 69,
+"rec": {
+"name": "Pia Dam",
+"email": "pia.dam@havnenet.example",
+"phone": "55506442",
+"street": "Havnegade 13",
+"city": "Lilleå",
+"postcode": "8870",
+"since": "2012-02-26",
+"owesCents": 14189,
+"mayEmail": null,
+"extra": {
+"Cykel": "Christiania"
+}
+},
+"waits": null
+},
+{
+"line": 70,
+"rec": {
+"name": "Birthe Madsen",
+"email": null,
+"phone": "55507850",
+"street": "Søndergade 31",
+"city": "Sønderhavn",
+"postcode": "6091",
+"since": "2015-10-25",
+"owesCents": 203,
+"mayEmail": true,
+"extra": {
+"Cykel": "Racer"
+}
+},
+"waits": null
+},
+{
+"line": 71,
+"rec": {
+"name": "Åse Madsen",
+"email": "aase.madsen@brevpost.example",
+"phone": "55503049",
+"street": "Kirkestræde 52",
+"city": "Sønderhavn",
+"postcode": "6091",
+"since": "2012-10-26",
+"owesCents": -5786,
+"mayEmail": true,
+"extra": {
+"Cykel": "Christiania"
+}
+},
+"waits": null
+},
+{
+"line": 72,
+"rec": {
+"name": "Pia Krogh",
+"email": "pia.krogh@havnenet.example",
+"phone": "55502697",
+"street": "Havnegade 59",
+"city": "Ørbæk",
+"postcode": "5853",
+"since": "2021-07-06",
+"owesCents": 12466,
+"mayEmail": true,
+"extra": {
+"Cykel": "Ladcykel"
+}
+},
+"waits": null
+},
+{
+"line": 73,
+"rec": {
+"name": "Niels Lund",
+"email": "niels.lund@havnenet.example",
+"phone": null,
+"street": "Møllevej 125",
+"city": "Lilleå",
+"postcode": "8870",
+"since": "2015-12-16",
+"owesCents": 0,
+"mayEmail": true,
+"extra": {
+"Cykel": "Christiania"
+}
+},
+"waits": null
+},
+{
+"line": 74,
+"rec": {
+"name": "Anders Madsen",
+"email": "anders.madsen@brevpost.example",
+"phone": "55505396",
+"street": "Åvænget 103b",
+"city": "Ørbæk",
+"postcode": "5853",
+"since": "2011-07-12",
+"owesCents": 0,
+"mayEmail": false,
+"extra": {
+"Cykel": "Christiania"
+}
+},
+"waits": null
+},
+{
+"line": 75,
+"rec": {
+"name": "Niels Holm",
+"email": "niels.holm@havnenet.example",
+"phone": null,
+"street": "Søndergade 67",
+"city": "Sønderhavn",
+"postcode": "6091",
+"since": "2013-01-22",
+"owesCents": -7808,
+"mayEmail": false,
+"extra": {
+"Cykel": "Racer"
+}
+},
+"waits": null
+},
+{
+"line": 76,
+"rec": {
+"name": "Bjørn Thygesen",
+"email": "bjorn.thygesen@brevpost.example",
+"phone": null,
+"street": "Havnegade 5",
+"city": "Ørbæk",
+"postcode": "5853",
+"since": "2025-05-21",
+"owesCents": 0,
+"mayEmail": false,
+"extra": {
+"Cykel": "Racer"
+}
+},
+"waits": null
+},
+{
+"line": 77,
+"rec": {
+"name": "Gitte Thygesen",
+"email": "gitte.thygesen@havnenet.example",
+"phone": "55503348",
+"street": "Åvænget 85b",
+"city": "Lilleå",
+"postcode": "8870",
+"since": "2014-03-18",
+"owesCents": 0,
+"mayEmail": false,
+"extra": {
+"Cykel": "Ladcykel"
+}
+},
+"waits": null
+},
+{
+"line": 78,
+"rec": {
+"name": "Henrik Sørensen",
+"email": "henrik.sorensen@brevpost.example",
+"phone": "55507067",
+"street": "Åvænget 123",
+"city": "Lilleå",
+"postcode": "8870",
+"since": "2013-12-10",
+"owesCents": 0,
+"mayEmail": true,
+"extra": {
+"Cykel": null
+}
+},
+"waits": null
+},
+{
+"line": 79,
+"rec": {
+"name": "Gitte Madsen",
+"email": "gitte.madsen@brevpost.example",
+"phone": "55502367",
+"street": "Havnegade 156",
+"city": "Lilleå",
+"postcode": "8870",
+"since": "2014-05-10",
+"owesCents": 16724,
+"mayEmail": false,
+"extra": {
+"Cykel": "Ladcykel"
+}
+},
+"waits": null
+},
+{
+"line": 80,
+"rec": {
+"name": "Birthe Bøgh",
+"email": "birthe.bogh@brevpost.example",
+"phone": null,
+"street": "Kirkestræde 1",
+"city": "Lilleå",
+"postcode": "8870",
+"since": "2011-03-01",
+"owesCents": 10802,
+"mayEmail": false,
+"extra": {
+"Cykel": "Christiania"
+}
+},
+"waits": null
+},
+{
+"line": 81,
+"rec": {
+"name": "Niels Dam",
+"email": "niels.dam@havnenet.example",
+"phone": "55507147",
+"street": "Søndergade 124",
+"city": "Sønderhavn",
+"postcode": "6091",
+"since": "2019-05-07",
+"owesCents": 0,
+"mayEmail": false,
+"extra": {
+"Cykel": "Racer"
+}
+},
+"waits": null
+},
+{
+"line": 82,
+"rec": {
+"name": "Mette Nygård",
+"email": "mette.nygaard@havnenet.example",
+"phone": "55506593",
+"street": "Møllevej 134a",
+"city": "Lilleå",
+"postcode": "8870",
+"since": "2023-12-11",
+"owesCents": 5517,
+"mayEmail": false,
+"extra": {
+"Cykel": "Ladcykel"
+}
+},
+"waits": null
+},
+{
+"line": 83,
+"rec": {
+"name": "Anders Nygård",
+"email": "anders.nygaard@havnenet.example",
+"phone": "55503347",
+"street": "Kirkestræde 75",
+"city": "Sønderhavn",
+"postcode": "6091",
+"since": "2011-03-18",
+"owesCents": 227648,
+"mayEmail": false,
+"extra": {
+"Cykel": "Ladcykel"
+}
+},
+"waits": null
+},
+{
+"line": 84,
+"rec": {
+"name": "Gitte Nygård",
+"email": "gitte.nygaard@havnenet.example",
+"phone": "55508129",
+"street": "Møllevej 70",
+"city": "Sønderhavn",
+"postcode": "6091",
+"since": "2013-08-02",
+"owesCents": 2569,
+"mayEmail": true,
+"extra": {
+"Cykel": null
+}
+},
+"waits": null
+},
+{
+"line": 85,
+"rec": {
+"name": "Henrik Krogh",
+"email": null,
+"phone": "55504367",
+"street": "Søndergade 16",
+"city": "Lilleå",
+"postcode": "8870",
+"since": "2021-03-30",
+"owesCents": 125421,
+"mayEmail": true,
+"extra": {
+"Cykel": null
+}
+},
+"waits": null
+},
+{
+"line": 86,
+"rec": {
+"name": "Ølund Kjær",
+"email": "olund.kjaer@havnenet.example",
+"phone": "55503531",
+"street": "Møllevej 94",
+"city": "Sønderhavn",
+"postcode": "6091",
+"since": "2014-04-24",
+"owesCents": 0,
+"mayEmail": true,
+"extra": {
+"Cykel": "Racer"
+}
+},
+"waits": null
+},
+{
+"line": 87,
+"rec": {
+"name": "Ølund Nygård",
+"email": "olund.nygaard@brevpost.example",
+"phone": null,
+"street": "Havnegade 92",
+"city": "Lilleå",
+"postcode": "8870",
+"since": "2011-09-28",
+"owesCents": 9933,
+"mayEmail": true,
+"extra": {
+"Cykel": "Racer"
+}
+},
+"waits": null
+},
+{
+"line": 88,
+"rec": {
+"name": "Birthe Nygård",
+"email": "birthe.nygaard@brevpost.example",
+"phone": "55505567",
+"street": "Åvænget 144",
+"city": "Lilleå",
+"postcode": "8870",
+"since": "2019-01-26",
+"owesCents": 177224,
+"mayEmail": null,
+"extra": {
+"Cykel": null
+}
+},
+"waits": null
+},
+{
+"line": 89,
+"rec": {
+"name": "Pia Sørensen",
+"email": "pia.sorensen@havnenet.example",
+"phone": "55503568",
+"street": "Åvænget 25",
+"city": "Lilleå",
+"postcode": "8870",
+"since": null,
+"owesCents": 0,
+"mayEmail": false,
+"extra": {
+"Cykel": "Christiania"
+}
+},
+"waits": null
+},
+{
+"line": 90,
+"rec": {
+"name": "Bjørn Holm",
+"email": "bjorn.holm@havnenet.example",
+"phone": "55509377",
+"street": "Havnegade 50",
+"city": "Sønderhavn",
+"postcode": "6091",
+"since": "2009-11-20",
+"owesCents": 0,
+"mayEmail": true,
+"extra": {
+"Cykel": "Racer"
+}
+},
+"waits": null
+},
+{
+"line": 91,
+"rec": {
+"name": "Lærke Lund",
+"email": "laerke.lund@brevpost.example",
+"phone": "55501712",
+"street": "Havnegade 29",
+"city": "Ørbæk",
+"postcode": "5853",
+"since": "2015-12-26",
+"owesCents": 2559,
+"mayEmail": true,
+"extra": {
+"Cykel": null
+}
+},
+"waits": null
+}
+],
+"columns": [
+[
+"Navn",
+[
+"name"
+]
+],
+[
+"Vej",
+[
+"street"
+]
+],
+[
+"Postnr.",
+[
+"postcode"
+]
+],
+[
+"By",
+[
+"city"
+]
+],
+[
+"E-mail",
+[
+"email"
+]
+],
+[
+"Mobil",
+[
+"phone"
+]
+],
+[
+"Kunde siden",
+[
+"since"
+]
+],
+[
+"Skylder",
+[
+"owesCents"
+]
+],
+[
+"Nyhedsbrev",
+[
+"mayEmail"
+]
+],
+[
+"Cykel",
+[
+"x"
+]
+]
+],
+"headless": false,
+"id": "g10",
+"customers": [
+{
+"name": "Gitte Lund",
+"email": "gitte.lund@havnenet.example",
+"phone": null,
+"street": "Kirkestræde 146",
+"city": "Sønderhavn",
+"postcode": "6091",
+"since": "2013-06-12",
+"owesCents": 0,
+"mayEmail": null,
+"extra": {
+"Cykel": "Racer"
+}
+},
+{
+"name": "Bjørn Kjær",
+"email": "bjorn.kjaer@havnenet.example",
+"phone": "55501449",
+"street": "Havnegade 102",
+"city": "Lilleå",
+"postcode": "8870",
+"since": "2012-01-11",
+"owesCents": 0,
+"mayEmail": true,
+"extra": {
+"Cykel": "Racer"
+}
+},
+{
+"name": "Henrik Holm",
+"email": "henrik.holm@havnenet.example",
+"phone": "55507924",
+"street": "Åvænget 144",
+"city": "Sønderhavn",
+"postcode": "6091",
+"since": "2018-04-06",
+"owesCents": 0,
+"mayEmail": true,
+"extra": {
+"Cykel": "Ladcykel"
+}
+},
+{
+"name": "Ølund Holm",
+"email": null,
+"phone": "55508700",
+"street": "Åvænget 24",
+"city": "Sønderhavn",
+"postcode": "6091",
+"since": "2025-01-10",
+"owesCents": 0,
+"mayEmail": true,
+"extra": {
+"Cykel": "Christiania"
+}
+},
+{
+"name": "Henrik Thygesen",
+"email": "henrik.thygesen@brevpost.example",
+"phone": "55504776",
+"street": "Møllevej 139",
+"city": "Ørbæk",
+"postcode": "5853",
+"since": "2022-11-09",
+"owesCents": 1709,
+"mayEmail": true,
+"extra": {
+"Cykel": "Christiania"
+}
+},
+{
+"name": "Gitte Østergaard",
+"email": "gitte.ostergaard@brevpost.example",
+"phone": null,
+"street": "Åvænget 35",
+"city": "Lilleå",
+"postcode": "8870",
+"since": "2024-02-13",
+"owesCents": 0,
+"mayEmail": false,
+"extra": {
+"Cykel": null
+}
+},
+{
+"name": "Gitte Kjær",
+"email": "gitte.kjaer@havnenet.example",
+"phone": "55505644",
+"street": "Søndergade 14",
+"city": "Sønderhavn",
+"postcode": "6091",
+"since": "2016-12-27",
+"owesCents": 0,
+"mayEmail": true,
+"extra": {
+"Cykel": "Christiania"
+}
+},
+{
+"name": "Lærke Nygård",
+"email": "laerke.nygaard@havnenet.example",
+"phone": "55506089",
+"street": "Søndergade 130a",
+"city": "Ørbæk",
+"postcode": "5853",
+"since": "2013-08-10",
+"owesCents": 11125,
+"mayEmail": true,
+"extra": {
+"Cykel": "Ladcykel"
+}
+},
+{
+"name": "Lærke Østergaard",
+"email": "laerke.ostergaard@havnenet.example",
+"phone": "55504944",
+"street": "Havnegade 158",
+"city": "Ørbæk",
+"postcode": "5853",
+"since": "2020-06-13",
+"owesCents": 22114,
+"mayEmail": false,
+"extra": {
+"Cykel": "Racer"
+}
+},
+{
+"name": "Birthe Lund",
+"email": "birthe.lund@havnenet.example",
+"phone": "55503867",
+"street": "Åvænget 125",
+"city": "Lilleå",
+"postcode": "8870",
+"since": "2011-07-23",
+"owesCents": 0,
+"mayEmail": true,
+"extra": {
+"Cykel": null
+}
+},
+{
+"name": "Pia Kjær",
+"email": "pia.kjaer@brevpost.example",
+"phone": "55506132",
+"street": "Møllevej 91",
+"city": "Lilleå",
+"postcode": "8870",
+"since": "2024-11-14",
+"owesCents": 7823,
+"mayEmail": true,
+"extra": {
+"Cykel": "Racer"
+}
+},
+{
+"name": "Anders Krogh",
+"email": "anders.krogh@havnenet.example",
+"phone": null,
+"street": "Kirkestræde 25b",
+"city": "Ørbæk",
+"postcode": "5853",
+"since": "2010-09-12",
+"owesCents": 0,
+"mayEmail": true,
+"extra": {
+"Cykel": "Racer"
+}
+},
+{
+"name": "Lærke Holm",
+"email": "laerke.holm@brevpost.example",
+"phone": "55506150",
+"street": "Kirkestræde 158",
+"city": "Ørbæk",
+"postcode": "5853",
+"since": "2015-08-10",
+"owesCents": 0,
+"mayEmail": true,
+"extra": {
+"Cykel": "Ladcykel"
+}
+},
+{
+"name": "Mette Østergaard",
+"email": "mette.ostergaard@brevpost.example",
+"phone": "55509885",
+"street": "Kirkestræde 5",
+"city": "Ørbæk",
+"postcode": "5853",
+"since": "2021-02-19",
+"owesCents": 1048,
+"mayEmail": false,
+"extra": {
+"Cykel": "Racer"
+}
+},
+{
+"name": "Birthe Bækgaard",
+"email": "birthe.baekgaard@havnenet.example",
+"phone": "55507934",
+"street": "Søndergade 33",
+"city": "Lilleå",
+"postcode": "8870",
+"since": "2010-01-28",
+"owesCents": -4591,
+"mayEmail": true,
+"extra": {
+"Cykel": "Racer"
+}
+},
+{
+"name": "Birthe Dam",
+"email": "birthe.dam@brevpost.example",
+"phone": "55504653",
+"street": "Havnegade 89",
+"city": "Lilleå",
+"postcode": "8870",
+"since": "2011-01-22",
+"owesCents": 0,
+"mayEmail": false,
+"extra": {
+"Cykel": "Ladcykel"
+}
+},
+{
+"name": "Mette Lund",
+"email": "mette.lund@havnenet.example",
+"phone": "55505661",
+"street": "Møllevej 117",
+"city": "Sønderhavn",
+"postcode": "6091",
+"since": null,
+"owesCents": 0,
+"mayEmail": true,
+"extra": {
+"Cykel": "Christiania"
+}
+},
+{
+"name": "Ølund Krogh",
+"email": "olund.krogh@brevpost.example",
+"phone": "55506088",
+"street": "Møllevej 33",
+"city": "Lilleå",
+"postcode": "8870",
+"since": "2019-08-26",
+"owesCents": 12400,
+"mayEmail": false,
+"extra": {
+"Cykel": "Ladcykel"
+}
+},
+{
+"name": "Niels Sørensen",
+"email": "niels.sorensen@havnenet.example",
+"phone": "55504475",
+"street": "Møllevej 26",
+"city": "Sønderhavn",
+"postcode": "6091",
+"since": null,
+"owesCents": 17137,
+"mayEmail": true,
+"extra": {
+"Cykel": null
+}
+},
+{
+"name": "Kirsten Østergaard",
+"email": null,
+"phone": "55503790",
+"street": "Havnegade 63",
+"city": "Sønderhavn",
+"postcode": "6091",
+"since": "2012-09-22",
+"owesCents": 0,
+"mayEmail": false,
+"extra": {
+"Cykel": "Christiania"
+}
+},
+{
+"name": "Ølund Dam",
+"email": null,
+"phone": "55504858",
+"street": "Søndergade 112",
+"city": "Ørbæk",
+"postcode": "5853",
+"since": "2023-09-06",
+"owesCents": 254928,
+"mayEmail": true,
+"extra": {
+"Cykel": "Christiania"
+}
+},
+{
+"name": "Ølund Madsen",
+"email": "olund.madsen@havnenet.example",
+"phone": null,
+"street": "Åvænget 121b",
+"city": "Sønderhavn",
+"postcode": "6091",
+"since": "2025-03-24",
+"owesCents": -7554,
+"mayEmail": true,
+"extra": {
+"Cykel": null
+}
+},
+{
+"name": "Birthe Kjær",
+"email": "birthe.kjaer@havnenet.example",
+"phone": "55502612",
+"street": "Møllevej 101",
+"city": "Sønderhavn",
+"postcode": "6091",
+"since": "2009-09-07",
+"owesCents": 4782,
+"mayEmail": null,
+"extra": {
+"Cykel": "Racer"
+}
+},
+{
+"name": "Anders Lund",
+"email": "anders.lund@brevpost.example",
+"phone": null,
+"street": "Møllevej 19",
+"city": "Ørbæk",
+"postcode": "5853",
+"since": null,
+"owesCents": 0,
+"mayEmail": null,
+"extra": {
+"Cykel": "Ladcykel"
+}
+},
+{
+"name": "Birthe Østergaard",
+"email": "birthe.ostergaard@havnenet.example",
+"phone": "55509164",
+"street": "Kirkestræde 35",
+"city": "Ørbæk",
+"postcode": "5853",
+"since": "2016-07-14",
+"owesCents": 0,
+"mayEmail": null,
+"extra": {
+"Cykel": "Christiania"
+}
+},
+{
+"name": "Kirsten Holm",
+"email": "kirsten.holm@brevpost.example",
+"phone": "55502896",
+"street": "Søndergade 39",
+"city": "Ørbæk",
+"postcode": "5853",
+"since": "2021-07-25",
+"owesCents": 0,
+"mayEmail": false,
+"extra": {
+"Cykel": "Racer"
+}
+},
+{
+"name": "Jørgen Nygård",
+"email": "jorgen.nygaard@havnenet.example",
+"phone": "55502383",
+"street": "Møllevej 12",
+"city": "Lilleå",
+"postcode": "8870",
+"since": "2012-10-24",
+"owesCents": 265,
+"mayEmail": false,
+"extra": {
+"Cykel": "Racer"
+}
+},
+{
+"name": "Jørgen Madsen",
+"email": "jorgen.madsen@havnenet.example",
+"phone": "55507123",
+"street": "Søndergade 61",
+"city": "Ørbæk",
+"postcode": "5853",
+"since": "2023-01-08",
+"owesCents": 0,
+"mayEmail": true,
+"extra": {
+"Cykel": "Ladcykel"
+}
+},
+{
+"name": "Søren Dam",
+"email": "soren.dam@havnenet.example",
+"phone": "55501485",
+"street": "Åvænget 109",
+"city": "Sønderhavn",
+"postcode": "6091",
+"since": "2018-03-04",
+"owesCents": 0,
+"mayEmail": false,
+"extra": {
+"Cykel": null
+}
+},
+{
+"name": "Pia Østergaard",
+"email": "pia.ostergaard@brevpost.example",
+"phone": "55501981",
+"street": "Møllevej 30",
+"city": "Sønderhavn",
+"postcode": "6091",
+"since": "2016-08-05",
+"owesCents": 0,
+"mayEmail": true,
+"extra": {
+"Cykel": "Racer"
+}
+},
+{
+"name": "Pia Bækgaard",
+"email": "pia.baekgaard@brevpost.example",
+"phone": "55503446",
+"street": "Kirkestræde 115",
+"city": "Sønderhavn",
+"postcode": "6091",
+"since": "2017-05-21",
+"owesCents": 21221,
+"mayEmail": true,
+"extra": {
+"Cykel": "Racer"
+}
+},
+{
+"name": "Bjørn Lund",
+"email": "bjorn.lund@brevpost.example",
+"phone": "55507962",
+"street": "Møllevej 159",
+"city": "Sønderhavn",
+"postcode": "6091",
+"since": "2010-06-28",
+"owesCents": 0,
+"mayEmail": true,
+"extra": {
+"Cykel": "Christiania"
+}
+},
+{
+"name": "Lærke Dam",
+"email": null,
+"phone": "55509342",
+"street": "Søndergade 118",
+"city": "Sønderhavn",
+"postcode": "6091",
+"since": "2019-11-21",
+"owesCents": 266871,
+"mayEmail": true,
+"extra": {
+"Cykel": "Ladcykel"
+}
+},
+{
+"name": "Pia Bøgh",
+"email": "pia.bogh@brevpost.example",
+"phone": "55508902",
+"street": "Åvænget 123",
+"city": "Ørbæk",
+"postcode": "5853",
+"since": "2014-01-14",
+"owesCents": 10666,
+"mayEmail": true,
+"extra": {
+"Cykel": null
+}
+},
+{
+"name": "Bjørn Bøgh",
+"email": null,
+"phone": "55502240",
+"street": "Åvænget 41",
+"city": "Lilleå",
+"postcode": "8870",
+"since": "2022-04-02",
+"owesCents": 6672,
+"mayEmail": true,
+"extra": {
+"Cykel": "Christiania"
+}
+},
+{
+"name": "Ølund Sørensen",
+"email": "olund.sorensen@havnenet.example",
+"phone": "55501608",
+"street": "Kirkestræde 72",
+"city": "Lilleå",
+"postcode": "8870",
+"since": "2018-08-29",
+"owesCents": 3619,
+"mayEmail": false,
+"extra": {
+"Cykel": "Christiania"
+}
+},
+{
+"name": "Henrik Dam",
+"email": "henrik.dam@havnenet.example",
+"phone": "55509153",
+"street": "Kirkestræde 10",
+"city": "Ørbæk",
+"postcode": "5853",
+"since": "2025-02-06",
+"owesCents": 18260,
+"mayEmail": false,
+"extra": {
+"Cykel": "Racer"
+}
+},
+{
+"name": "Bjørn Sørensen",
+"email": "bjorn.sorensen@havnenet.example",
+"phone": "55509631",
+"street": "Åvænget 7",
+"city": "Ørbæk",
+"postcode": "5853",
+"since": "2018-10-25",
+"owesCents": 148728,
+"mayEmail": false,
+"extra": {
+"Cykel": "Christiania"
+}
+},
+{
+"name": "Bjørn Dam",
+"email": "bjorn.dam@havnenet.example",
+"phone": "55504540",
+"street": "Åvænget 45",
+"city": "Lilleå",
+"postcode": "8870",
+"since": "2017-04-04",
+"owesCents": 11906,
+"mayEmail": true,
+"extra": {
+"Cykel": "Racer"
+}
+},
+{
+"name": "Niels Østergaard",
+"email": "niels.ostergaard@havnenet.example",
+"phone": "55506062",
+"street": "Åvænget 70",
+"city": "Ørbæk",
+"postcode": "5853",
+"since": "2013-05-29",
+"owesCents": 0,
+"mayEmail": true,
+"extra": {
+"Cykel": null
+}
+},
+{
+"name": "Anders Bækgaard",
+"email": "anders.baekgaard@brevpost.example",
+"phone": "55504540",
+"street": "Åvænget 27",
+"city": "Ørbæk",
+"postcode": "5853",
+"since": "2018-05-20",
+"owesCents": 122811,
+"mayEmail": null,
+"extra": {
+"Cykel": "Christiania"
+}
+},
+{
+"name": "Søren Holm",
+"email": "soren.holm@havnenet.example",
+"phone": "55503336",
+"street": "Havnegade 65",
+"city": "Sønderhavn",
+"postcode": "6091",
+"since": "2021-04-24",
+"owesCents": 21185,
+"mayEmail": false,
+"extra": {
+"Cykel": "Christiania"
+}
+},
+{
+"name": "Niels Kjær",
+"email": "niels.kjaer@havnenet.example",
+"phone": "55506901",
+"street": "Havnegade 126",
+"city": "Ørbæk",
+"postcode": "5853",
+"since": "2024-03-06",
+"owesCents": 0,
+"mayEmail": false,
+"extra": {
+"Cykel": null
+}
+},
+{
+"name": "Pia Lund",
+"email": "pia.lund@brevpost.example",
+"phone": "55501117",
+"street": "Åvænget 111",
+"city": "Ørbæk",
+"postcode": "5853",
+"since": null,
+"owesCents": 0,
+"mayEmail": true,
+"extra": {
+"Cykel": "Racer"
+}
+},
+{
+"name": "Henrik Bækgaard",
+"email": "henrik.baekgaard@havnenet.example",
+"phone": "55505384",
+"street": "Kirkestræde 125",
+"city": "Lilleå",
+"postcode": "8870",
+"since": "2016-06-10",
+"owesCents": 0,
+"mayEmail": false,
+"extra": {
+"Cykel": "Christiania"
+}
+},
+{
+"name": "Mette Madsen",
+"email": null,
+"phone": "55509766",
+"street": "Åvænget 57",
+"city": "Lilleå",
+"postcode": "8870",
+"since": "2016-05-20",
+"owesCents": 17423,
+"mayEmail": false,
+"extra": {
+"Cykel": "Christiania"
+}
+},
+{
+"name": "Anders Sørensen",
+"email": "anders.sorensen@havnenet.example",
+"phone": "55509709",
+"street": "Kirkestræde 25",
+"city": "Sønderhavn",
+"postcode": "6091",
+"since": "2014-12-08",
+"owesCents": 0,
+"mayEmail": true,
+"extra": {
+"Cykel": "Ladcykel"
+}
+},
+{
+"name": "Åse Østergaard",
+"email": "aase.ostergaard@brevpost.example",
+"phone": "55508638",
+"street": "Møllevej 154",
+"city": "Sønderhavn",
+"postcode": "6091",
+"since": "2011-10-04",
+"owesCents": 0,
+"mayEmail": false,
+"extra": {
+"Cykel": null
+}
+},
+{
+"name": "Niels Madsen",
+"email": "niels.madsen@havnenet.example",
+"phone": "55502312",
+"street": "Søndergade 38",
+"city": "Ørbæk",
+"postcode": "5853",
+"since": null,
+"owesCents": 0,
+"mayEmail": true,
+"extra": {
+"Cykel": null
+}
+},
+{
+"name": "Jørgen Bøgh",
+"email": "jorgen.bogh@brevpost.example",
+"phone": "55506005",
+"street": "Møllevej 156",
+"city": "Sønderhavn",
+"postcode": "6091",
+"since": "2017-11-11",
+"owesCents": 0,
+"mayEmail": true,
+"extra": {
+"Cykel": null
+}
+},
+{
+"name": "Kirsten Dam",
+"email": "kirsten.dam@havnenet.example",
+"phone": null,
+"street": "Søndergade 126",
+"city": "Lilleå",
+"postcode": "8870",
+"since": "2015-04-04",
+"owesCents": 16526,
+"mayEmail": false,
+"extra": {
+"Cykel": "Racer"
+}
+},
+{
+"name": "Birthe Holm",
+"email": "birthe.holm@havnenet.example",
+"phone": "55507636",
+"street": "Åvænget 20",
+"city": "Sønderhavn",
+"postcode": "6091",
+"since": "2025-01-30",
+"owesCents": 12163,
+"mayEmail": null,
+"extra": {
+"Cykel": "Christiania"
+}
+},
+{
+"name": "Niels Krogh",
+"email": null,
+"phone": "55509379",
+"street": "Møllevej 149b",
+"city": "Lilleå",
+"postcode": "8870",
+"since": "2023-02-23",
+"owesCents": -2499,
+"mayEmail": false,
+"extra": {
+"Cykel": null
+}
+},
+{
+"name": "Søren Madsen",
+"email": "soren.madsen@brevpost.example",
+"phone": "55503980",
+"street": "Havnegade 35",
+"city": "Sønderhavn",
+"postcode": "6091",
+"since": "2009-02-06",
+"owesCents": -5303,
+"mayEmail": false,
+"extra": {
+"Cykel": "Racer"
+}
+},
+{
+"name": "Lærke Madsen",
+"email": "laerke.madsen@brevpost.example",
+"phone": "55505189",
+"street": "Havnegade 79",
+"city": "Sønderhavn",
+"postcode": "6091",
+"since": "2023-03-05",
+"owesCents": 0,
+"mayEmail": false,
+"extra": {
+"Cykel": "Ladcykel"
+}
+},
+{
+"name": "Kirsten Madsen",
+"email": "kirsten.madsen@havnenet.example",
+"phone": "55509627",
+"street": "Kirkestræde 106",
+"city": "Ørbæk",
+"postcode": "5853",
+"since": "2021-03-28",
+"owesCents": 13313,
+"mayEmail": true,
+"extra": {
+"Cykel": "Racer"
+}
+},
+{
+"name": "Jørgen Bækgaard",
+"email": "jorgen.baekgaard@havnenet.example",
+"phone": "55504711",
+"street": "Møllevej 86b",
+"city": "Sønderhavn",
+"postcode": "6091",
+"since": null,
+"owesCents": 0,
+"mayEmail": true,
+"extra": {
+"Cykel": null
+}
+},
+{
+"name": "Jørgen Thygesen",
+"email": null,
+"phone": "55503568",
+"street": "Møllevej 81b",
+"city": "Sønderhavn",
+"postcode": "6091",
+"since": "2025-05-17",
+"owesCents": 0,
+"mayEmail": false,
+"extra": {
+"Cykel": "Ladcykel"
+}
+},
+{
+"name": "Niels Bækgaard",
+"email": "niels.baekgaard@brevpost.example",
+"phone": "55504035",
+"street": "Havnegade 105",
+"city": "Sønderhavn",
+"postcode": "6091",
+"since": "2017-01-12",
+"owesCents": 19655,
+"mayEmail": false,
+"extra": {
+"Cykel": "Ladcykel"
+}
+},
+{
+"name": "Kirsten Bøgh",
+"email": "kirsten.bogh@brevpost.example",
+"phone": "55508368",
+"street": "Åvænget 10",
+"city": "Lilleå",
+"postcode": "8870",
+"since": "2019-01-05",
+"owesCents": 0,
+"mayEmail": true,
+"extra": {
+"Cykel": null
+}
+},
+{
+"name": "Åse Krogh",
+"email": "aase.krogh@brevpost.example",
+"phone": "55508503",
+"street": "Søndergade 136b",
+"city": "Ørbæk",
+"postcode": "5853",
+"since": "2014-06-06",
+"owesCents": 12754,
+"mayEmail": null,
+"extra": {
+"Cykel": "Racer"
+}
+},
+{
+"name": "Niels Nygård",
+"email": "niels.nygaard@havnenet.example",
+"phone": null,
+"street": "Havnegade 112",
+"city": "Sønderhavn",
+"postcode": "6091",
+"since": "2021-05-11",
+"owesCents": 0,
+"mayEmail": null,
+"extra": {
+"Cykel": "Racer"
+}
+},
+{
+"name": "Pia Nygård",
+"email": null,
+"phone": "55505839",
+"street": "Søndergade 66",
+"city": "Sønderhavn",
+"postcode": "6091",
+"since": "2019-11-29",
+"owesCents": 309269,
+"mayEmail": true,
+"extra": {
+"Cykel": "Racer"
+}
+},
+{
+"name": "Mette Bøgh",
+"email": "mette.bogh@havnenet.example",
+"phone": "55503817",
+"street": "Kirkestræde 120",
+"city": "Lilleå",
+"postcode": "8870",
+"since": "2009-04-28",
+"owesCents": 0,
+"mayEmail": true,
+"extra": {
+"Cykel": "Ladcykel"
+}
+},
+{
+"name": "Pia Dam",
+"email": "pia.dam@havnenet.example",
+"phone": "55506442",
+"street": "Havnegade 13",
+"city": "Lilleå",
+"postcode": "8870",
+"since": "2012-02-26",
+"owesCents": 14189,
+"mayEmail": null,
+"extra": {
+"Cykel": "Christiania"
+}
+},
+{
+"name": "Birthe Madsen",
+"email": null,
+"phone": "55507850",
+"street": "Søndergade 31",
+"city": "Sønderhavn",
+"postcode": "6091",
+"since": "2015-10-25",
+"owesCents": 203,
+"mayEmail": true,
+"extra": {
+"Cykel": "Racer"
+}
+},
+{
+"name": "Åse Madsen",
+"email": "aase.madsen@brevpost.example",
+"phone": "55503049",
+"street": "Kirkestræde 52",
+"city": "Sønderhavn",
+"postcode": "6091",
+"since": "2012-10-26",
+"owesCents": -5786,
+"mayEmail": true,
+"extra": {
+"Cykel": "Christiania"
+}
+},
+{
+"name": "Pia Krogh",
+"email": "pia.krogh@havnenet.example",
+"phone": "55502697",
+"street": "Havnegade 59",
+"city": "Ørbæk",
+"postcode": "5853",
+"since": "2021-07-06",
+"owesCents": 12466,
+"mayEmail": true,
+"extra": {
+"Cykel": "Ladcykel"
+}
+},
+{
+"name": "Niels Lund",
+"email": "niels.lund@havnenet.example",
+"phone": null,
+"street": "Møllevej 125",
+"city": "Lilleå",
+"postcode": "8870",
+"since": "2015-12-16",
+"owesCents": 0,
+"mayEmail": true,
+"extra": {
+"Cykel": "Christiania"
+}
+},
+{
+"name": "Anders Madsen",
+"email": "anders.madsen@brevpost.example",
+"phone": "55505396",
+"street": "Åvænget 103b",
+"city": "Ørbæk",
+"postcode": "5853",
+"since": "2011-07-12",
+"owesCents": 0,
+"mayEmail": false,
+"extra": {
+"Cykel": "Christiania"
+}
+},
+{
+"name": "Niels Holm",
+"email": "niels.holm@havnenet.example",
+"phone": null,
+"street": "Søndergade 67",
+"city": "Sønderhavn",
+"postcode": "6091",
+"since": "2013-01-22",
+"owesCents": -7808,
+"mayEmail": false,
+"extra": {
+"Cykel": "Racer"
+}
+},
+{
+"name": "Bjørn Thygesen",
+"email": "bjorn.thygesen@brevpost.example",
+"phone": null,
+"street": "Havnegade 5",
+"city": "Ørbæk",
+"postcode": "5853",
+"since": "2025-05-21",
+"owesCents": 0,
+"mayEmail": false,
+"extra": {
+"Cykel": "Racer"
+}
+},
+{
+"name": "Gitte Thygesen",
+"email": "gitte.thygesen@havnenet.example",
+"phone": "55503348",
+"street": "Åvænget 85b",
+"city": "Lilleå",
+"postcode": "8870",
+"since": "2014-03-18",
+"owesCents": 0,
+"mayEmail": false,
+"extra": {
+"Cykel": "Ladcykel"
+}
+},
+{
+"name": "Henrik Sørensen",
+"email": "henrik.sorensen@brevpost.example",
+"phone": "55507067",
+"street": "Åvænget 123",
+"city": "Lilleå",
+"postcode": "8870",
+"since": "2013-12-10",
+"owesCents": 0,
+"mayEmail": true,
+"extra": {
+"Cykel": null
+}
+},
+{
+"name": "Gitte Madsen",
+"email": "gitte.madsen@brevpost.example",
+"phone": "55502367",
+"street": "Havnegade 156",
+"city": "Lilleå",
+"postcode": "8870",
+"since": "2014-05-10",
+"owesCents": 16724,
+"mayEmail": false,
+"extra": {
+"Cykel": "Ladcykel"
+}
+},
+{
+"name": "Birthe Bøgh",
+"email": "birthe.bogh@brevpost.example",
+"phone": null,
+"street": "Kirkestræde 1",
+"city": "Lilleå",
+"postcode": "8870",
+"since": "2011-03-01",
+"owesCents": 10802,
+"mayEmail": false,
+"extra": {
+"Cykel": "Christiania"
+}
+},
+{
+"name": "Niels Dam",
+"email": "niels.dam@havnenet.example",
+"phone": "55507147",
+"street": "Søndergade 124",
+"city": "Sønderhavn",
+"postcode": "6091",
+"since": "2019-05-07",
+"owesCents": 0,
+"mayEmail": false,
+"extra": {
+"Cykel": "Racer"
+}
+},
+{
+"name": "Mette Nygård",
+"email": "mette.nygaard@havnenet.example",
+"phone": "55506593",
+"street": "Møllevej 134a",
+"city": "Lilleå",
+"postcode": "8870",
+"since": "2023-12-11",
+"owesCents": 5517,
+"mayEmail": false,
+"extra": {
+"Cykel": "Ladcykel"
+}
+},
+{
+"name": "Anders Nygård",
+"email": "anders.nygaard@havnenet.example",
+"phone": "55503347",
+"street": "Kirkestræde 75",
+"city": "Sønderhavn",
+"postcode": "6091",
+"since": "2011-03-18",
+"owesCents": 227648,
+"mayEmail": false,
+"extra": {
+"Cykel": "Ladcykel"
+}
+},
+{
+"name": "Gitte Nygård",
+"email": "gitte.nygaard@havnenet.example",
+"phone": "55508129",
+"street": "Møllevej 70",
+"city": "Sønderhavn",
+"postcode": "6091",
+"since": "2013-08-02",
+"owesCents": 2569,
+"mayEmail": true,
+"extra": {
+"Cykel": null
+}
+},
+{
+"name": "Henrik Krogh",
+"email": null,
+"phone": "55504367",
+"street": "Søndergade 16",
+"city": "Lilleå",
+"postcode": "8870",
+"since": "2021-03-30",
+"owesCents": 125421,
+"mayEmail": true,
+"extra": {
+"Cykel": null
+}
+},
+{
+"name": "Ølund Kjær",
+"email": "olund.kjaer@havnenet.example",
+"phone": "55503531",
+"street": "Møllevej 94",
+"city": "Sønderhavn",
+"postcode": "6091",
+"since": "2014-04-24",
+"owesCents": 0,
+"mayEmail": true,
+"extra": {
+"Cykel": "Racer"
+}
+},
+{
+"name": "Ølund Nygård",
+"email": "olund.nygaard@brevpost.example",
+"phone": null,
+"street": "Havnegade 92",
+"city": "Lilleå",
+"postcode": "8870",
+"since": "2011-09-28",
+"owesCents": 9933,
+"mayEmail": true,
+"extra": {
+"Cykel": "Racer"
+}
+},
+{
+"name": "Birthe Nygård",
+"email": "birthe.nygaard@brevpost.example",
+"phone": "55505567",
+"street": "Åvænget 144",
+"city": "Lilleå",
+"postcode": "8870",
+"since": "2019-01-26",
+"owesCents": 177224,
+"mayEmail": null,
+"extra": {
+"Cykel": null
+}
+},
+{
+"name": "Pia Sørensen",
+"email": "pia.sorensen@havnenet.example",
+"phone": "55503568",
+"street": "Åvænget 25",
+"city": "Lilleå",
+"postcode": "8870",
+"since": null,
+"owesCents": 0,
+"mayEmail": false,
+"extra": {
+"Cykel": "Christiania"
+}
+},
+{
+"name": "Bjørn Holm",
+"email": "bjorn.holm@havnenet.example",
+"phone": "55509377",
+"street": "Havnegade 50",
+"city": "Sønderhavn",
+"postcode": "6091",
+"since": "2009-11-20",
+"owesCents": 0,
+"mayEmail": true,
+"extra": {
+"Cykel": "Racer"
+}
+},
+{
+"name": "Lærke Lund",
+"email": "laerke.lund@brevpost.example",
+"phone": "55501712",
+"street": "Havnegade 29",
+"city": "Ørbæk",
+"postcode": "5853",
+"since": "2015-12-26",
+"owesCents": 2559,
+"mayEmail": true,
+"extra": {
+"Cykel": null
+}
+}
+]
+}

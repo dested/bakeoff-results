@@ -1,0 +1,11 @@
+#!/usr/bin/env bash
+set -e
+# Install and export for web
+if command -v bun >/dev/null 2>&1; then
+  bun install
+  bun x expo export --platform web --output-dir dist
+else
+  npm install
+  npx expo export --platform web --output-dir dist
+fi
+echo "Build complete -> dist/"

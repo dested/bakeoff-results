@@ -1,0 +1,5 @@
+#!/usr/bin/env bash
+# ./run --port <n>
+set -euo pipefail
+here="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
+exec node --no-warnings "$here/src/server.ts" "$@"

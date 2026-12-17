@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Lantern Keeper</title>
+<link rel="icon" href="data:,">
+<style>
+html,body,canvas { width:100%; height:100%; margin:0; display:block; overflow:hidden; background:#040d18; }
+canvas { touch-action:none; cursor:none; }
+</style>
+</head>
+<body>
+<canvas aria-label="A lantern keeper meets a giant flying koi at a moonlit lake"></canvas>
+<script type="module">
+import { startMusic } from './score.js'
+const canvas = document.querySelector('canvas')
+const gl = canvas.getContext('webgl2', {alpha:false, antialias:false, depth:false, stencil:false})
+const scene = await (await fetch('./scene.glsl')).text()
+const program = gl.createProgram()
+function attach(type, source) {
+    const shader = gl.createShader(type)
+    gl.shaderSource(shader, source)
+    gl.compileShader(shader)
+    if (!gl.getShaderParameter(shader, gl.COMPILE_STATUS)) throw Error(gl.getShaderInfoLog(shader))
+    gl.attachShader(program, shader)
+    gl.deleteShader(shader)
+}
+attach(gl.VERTEX_SHADER, `#version 300 es
+void main() {
+    vec2 corner = vec2(gl_VertexID & 1, gl_VertexID >> 1);
+    gl_Position = vec4(corner * 2. - 1., 0., 1.);
+}`)
+attach(gl.FRAGMENT_SHADER, scene)
+gl.linkProgram(program)
+if (!gl.getProgramParameter(program,gl.LINK_STATUS)) throw Error(gl.getProgramInfoLog(program))
+gl.useProgram(program)
+const resolution = gl.getUniformLocation(program,'resolution')
+const time = gl.getUniformLocation(program,'time')
+const pointer = gl.getUniformLocation(program,'pointer')
+const pos = [.66,.35], target = pos.slice()
+let lastMoved = -1e5, weight = 0
+function point(e) {
+    target[0] = e.clientX/innerWidth
+    target[1] = 1-e.clientY/innerHeight
+    lastMoved = performance.now()
+}
+addEventListener('pointermove',point)
+addEventListener('pointerdown',point)
+function resize() {
+    canvas.width = Math.round(innerWidth*devicePixelRatio)
+    canvas.height = Math.round(innerHeight*devicePixelRatio)
+    gl.viewport(0,0,canvas.width,canvas.height)
+    gl.uniform2f(resolution,canvas.width,canvas.height)
+}
+resize()
+addEventListener('resize',resize)
+let previous, musicTime, elapsed = 0
+function frame(now) {
+    if(previous === undefined) {
+        previous = now
+        musicTime = startMusic()
+    }
+    const step = Math.max(0, (now-previous)/1000)
+    const dt = Math.min(.1, step)
+    elapsed += step
+    // Audio is delivered in blocks. Gently correct drift against the
+    // score while still interpolating the picture at display cadence.
+    const audio = musicTime()
+    if(audio !== null) {
+        const error = (audio-elapsed)*(1-Math.exp(-dt*2.8))
+        elapsed += Math.max(-.25*dt, Math.min(.25*dt,error))
+    }
+    previous = now
+    weight += ((now-lastMoved<4200 ? 1 : 0)-weight)*(1-Math.exp(-dt*2.4))
+    for(let i=0;i<2;i++) pos[i] += (target[i]-pos[i])*(1-Math.exp(-dt*4))
+    gl.uniform1f(time,elapsed)
+    gl.uniform3f(pointer,...pos,weight)
+    gl.drawArrays(gl.TRIANGLE_STRIP,0,4)
+    requestAnimationFrame(frame)
+}
+requestAnimationFrame(frame)
+</script>
+</body>
+</html>

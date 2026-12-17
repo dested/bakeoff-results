@@ -1,0 +1,203 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <title>Ant Lab · Collective transport</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <link rel="icon" href="data:," />
+    <link rel="stylesheet" href="style.css" />
+    <link rel="preload" href="fonts/jetbrains-mono.woff2" as="font" type="font/woff2" crossorigin />
+  </head>
+  <body>
+    <svg style="position: absolute" width="0" height="0" xmlns="http://www.w3.org/2000/svg">
+      <defs>
+        <symbol id="ant" viewBox="0 0 48 48">
+          <g transform="rotate(39 24 24)" fill="currentColor">
+            <g
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+              stroke-linejoin="round"
+              stroke-linecap="round"
+            >
+              <path
+                d="M22 15L17 8 10 4 M26 15L31 8 38 4 M24 21L14 15 8 16 M24 21L34 15 40 16 M24 23L13 22 6 27 M24 23L35 22 42 27 M24 25L14 30 11 39 M24 25L34 30 37 39"
+              />
+            </g>
+            <ellipse cx="24" cy="36" rx="6.4" ry="8.8" />
+            <ellipse cx="24" cy="28" rx="2.3" ry="3.2" />
+            <ellipse cx="24" cy="22.6" rx="4.2" ry="5.5" />
+            <ellipse cx="24" cy="13.7" rx="5.4" ry="5.5" />
+            <path d="M20 11Q20 7 23 6L23 11M25 11V6Q28 7 28 11" />
+          </g>
+        </symbol>
+        <symbol id="shuffle" viewBox="0 0 24 24">
+          <path
+            d="M3 6h2.5C10 6 14 18 18 18h3m-3-3 3 3-3 3M3 18h2c2 0 3.2-1.6 4.3-3.1M14.6 9C16 6.9 17 6 18.5 6H21m-3-3 3 3-3 3"
+          />
+        </symbol>
+        <symbol id="sound" viewBox="0 0 24 24">
+          <path d="M3 9h4l5-4v14l-5-4H3zM16 8.3a5 5 0 0 1 0 7.4M18.9 5.6a9 9 0 0 1 0 12.8" />
+        </symbol>
+        <symbol id="mute" viewBox="0 0 24 24">
+          <path d="M3 9h4l5-4v14l-5-4H3zM16 10l5 5m0-5-5 5" />
+        </symbol>
+        <symbol id="info" viewBox="0 0 24 24">
+          <circle cx="12" cy="12" r="9" />
+          <path d="M12 16v-5m0-3v-.2" stroke-width="2.2" />
+        </symbol>
+        <symbol id="play" viewBox="0 0 24 24">
+          <path fill="currentColor" d="M6 4v16l14-8z" />
+        </symbol>
+        <symbol id="pause" viewBox="0 0 24 24">
+          <rect stroke="none" fill="currentColor" x="5" y="3.5" width="5" height="17" rx="1.4" />
+          <rect stroke="none" fill="currentColor" x="14" y="3.5" width="5" height="17" rx="1.4" />
+        </symbol>
+        <symbol id="plus" viewBox="0 0 24 24"><path d="M5 12h14M12 5v14" /></symbol>
+        <symbol id="minus" viewBox="0 0 24 24"><path d="M5 12h14" /></symbol>
+        <symbol id="back" viewBox="0 0 24 24"><path d="M4 5v5h5M4 10a8.1 8.1 0 1 1 .5 6" /></symbol>
+        <symbol id="clock" viewBox="0 0 24 24">
+          <circle cx="12" cy="13.5" r="8" />
+          <path d="M10 2h4M12 10v4m6-6 2-2" />
+        </symbol>
+        <symbol id="focus" viewBox="0 0 24 24">
+          <path d="M3 8V5q0-2 2-2h3m8 0h3q2 0 2 2v3m0 8v3q0 2-2 2h-3m-8 0H5q-2 0-2-2v-3" />
+          <circle cx="12" cy="12" r="4" />
+        </symbol>
+        <symbol id="arrow" viewBox="0 0 24 24">
+          <path d="M4 20 19 5m-10 0h10v10" />
+          <circle cx="5" cy="19" r="2" fill="currentColor" />
+        </symbol>
+      </defs>
+    </svg>
+    <main>
+      <header>
+        <div class="identity">
+          <svg class="emblem"><use href="#ant" /></svg>
+          <h1>Ant Lab</h1>
+          <span>Collective transport</span>
+        </div>
+        <div class="settings">
+          <button id="restart" title="Replay this seed (R)" aria-label="Replay seed">
+            <span>Seed <b id="seed"></b></span><svg><use href="#back" /></svg>
+          </button>
+          <button id="new">
+            <svg><use href="#shuffle" /></svg>New seed
+          </button>
+          <i class="divider"></i>
+          <button
+            id="follow"
+            class="icon"
+            aria-label="Follow the load"
+            aria-pressed="false"
+            title="Follow the load (C)"
+          >
+            <svg><use href="#focus" /></svg>
+          </button>
+          <button id="audio" class="icon" aria-label="Sound" aria-pressed="false" title="Sound (M)">
+            <svg><use href="#mute" /></svg>
+          </button>
+          <button
+            id="guide"
+            class="icon"
+            title="About the experiment"
+            aria-label="About the experiment"
+          >
+            <svg><use href="#info" /></svg>
+          </button>
+        </div>
+      </header>
+      <section class="tray" aria-label="Two-slit experiment">
+        <canvas id="floor"></canvas
+        ><canvas
+          id="arena"
+          aria-label="Ants transport a rigid T toward the nest. Click to drop an ant, right-click to remove."
+        ></canvas
+        ><canvas id="barriers"></canvas><canvas id="arrows"></canvas>
+        <div id="legend" hidden>
+          <span id="pull"></span>pulling <span id="seek"></span>searching
+        </div>
+        <div id="finish" hidden>
+          <span>Both slits cleared</span><strong></strong
+          ><button id="again">
+            Run next seed<svg><use href="#shuffle" /></svg>
+          </button>
+        </div>
+      </section>
+      <footer>
+        <div class="transport">
+          <button id="toggle" title="Pause (Space)" aria-label="Pause">
+            <svg><use href="#pause" /></svg>
+          </button>
+          <div id="speeds" role="group" aria-label="Simulation speed">
+            <button data-rate="1">1×</button><button data-rate="2">2×</button
+            ><button data-rate="5">5×</button><button data-rate="20">20×</button
+            ><button data-rate="max">Max</button>
+          </div>
+        </div>
+        <div id="population">
+          <button id="less" aria-label="Remove ant" title="Remove ants (hold for more)">
+            <svg><use href="#minus" /></svg>
+          </button>
+          <span id="count" title="Click the arena to add an ant. Right-click to remove one."
+            ><b>72</b> ants</span
+          >
+          <button id="more" aria-label="Add ant" title="Add ants (hold for more)">
+            <svg><use href="#plus" /></svg>
+          </button>
+        </div>
+        <button
+          id="inspect"
+          role="switch"
+          aria-checked="false"
+          title="Show force and search directions (F)"
+        >
+          <svg><use href="#arrow" /></svg>Forces<i></i>
+        </button>
+        <div class="progress">
+          <svg><use href="#clock" /></svg><time>00:00</time>
+          <i class="divider"></i>
+          <div class="gates"><i></i><i></i></div>
+          <span id="score">0 / 2 slits</span>
+        </div>
+      </footer>
+    </main>
+    <dialog>
+      <button id="close" class="icon" aria-label="Close">
+        <svg style="transform: rotate(45deg)"><use href="#plus" /></svg>
+      </button>
+      <svg class="emblem"><use href="#ant" /></svg>
+      <h2>Collective transport</h2>
+      <p>
+        How does a colony carry an awkward load through two narrow slits? In this model of the
+        Weizmann experiment, each ant can smell the nest through the walls. None can see the route.
+      </p>
+      <p>
+        Ants at the edge of the T follow the motion they feel at their jaws, mixed with scent and a
+        personal bearing that changes every second or two. Others let go, search and take a new
+        grip. Watch a leading corner catch, then follow the other end.
+      </p>
+      <dl>
+        <dt>Click or drag</dt>
+        <dd>Drop ants</dd>
+        <dt>Right-click or Shift + drag</dt>
+        <dd>Remove ants</dd>
+        <dt>C or mouse wheel</dt>
+        <dd>Zoom and follow</dd>
+        <dt>Space</dt>
+        <dd>Pause or play</dd>
+        <dt>F</dt>
+        <dd>Show directions, then hover to isolate an ant</dd>
+        <dt>R</dt>
+        <dd>Replay this seed</dd>
+        <dt>M</dt>
+        <dd>Toggle sound</dd>
+      </dl>
+      <p class="fine">
+        Each slit counts once the whole load has passed the far edge. Time is measured in simulated
+        seconds.
+      </p>
+    </dialog>
+    <script type="module" src="main.mjs"></script>
+  </body>
+</html>

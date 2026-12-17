@@ -1,0 +1,28 @@
+{
+  "name": "harbor-pine-claims",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=24"
+  },
+  "scripts": {
+    "build": "./build",
+    "start": "./run --port 4100",
+    "check": "tsc --noEmit -p .",
+    "test": "node --disable-warning=ExperimentalWarning --test \"scripts/**/*.test.ts\""
+  },
+  "dependencies": {
+    "@fontsource-variable/source-sans-3": "5.2.9",
+    "@fontsource-variable/source-serif-4": "5.2.9",
+    "esbuild": "0.27.2",
+    "react": "19.2.3",
+    "react-dom": "19.2.3"
+  },
+  "devDependencies": {
+    "@types/node": "24.10.1",
+    "@types/react": "19.2.7",
+    "@types/react-dom": "19.2.3",
+    "typescript": "5.9.3"
+  }
+}

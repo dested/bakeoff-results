@@ -1,0 +1,10 @@
+#!/usr/bin/env bash
+set -euo pipefail
+
+cd "$(dirname "$0")"
+
+if [ ! -f ./dist/app.js ] || [ ! -f ./dist/index.html ]; then
+  ./build
+fi
+
+exec node ./server.mjs "$@"

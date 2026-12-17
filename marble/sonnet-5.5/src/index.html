@@ -1,0 +1,106 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover">
+<meta name="theme-color" content="#f1ddc0">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<title>Knockwood</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect x='3' y='19' width='26' height='10' rx='3' fill='%23e4694e'/%3E%3Ccircle cx='16' cy='10' r='8' fill='%2338978f'/%3E%3Cpath d='M11 9q5-7 10 1' stroke='%23fff3d6' stroke-width='2.5' fill='none'/%3E%3C/svg%3E">
+<style>
+  :root { --cream: #fbf1da; --ink: #3a2417; --wood: #d9a86c; }
+  * { margin: 0; padding: 0; box-sizing: border-box; -webkit-tap-highlight-color: transparent; }
+  html, body { width: 100%; height: 100%; overflow: hidden; background: #f1ddc0; }
+  body { -webkit-touch-callout: none; font-family: ui-rounded, "SF Pro Rounded", "Nunito", "Quicksand", "Segoe UI", system-ui, sans-serif; color: var(--ink); user-select: none; -webkit-user-select: none; }
+  canvas#view { display: block; width: 100vw; height: 100vh; height: 100dvh; touch-action: none; cursor: none; }
+  body.dead canvas#view { cursor: pointer; }
+  #top { position: fixed; left: 0; right: 0; top: max(12px, env(safe-area-inset-top)); display: flex; flex-direction: column; align-items: center; gap: 4px; pointer-events: none; }
+  .blocks { display: flex; gap: 3px; }
+  .blocks i { font-style: normal; font-weight: 900; font-size: clamp(22px, 3.6vw, 40px); line-height: 1; width: 1.22em; height: 1.34em; display: grid; place-items: center;
+    color: var(--cream); background: var(--paint); border-radius: .22em; text-shadow: 0 .05em 0 rgba(0,0,0,.28);
+    box-shadow: inset 0 0 0 .07em rgba(255,240,210,.45), inset 0 -.12em 0 rgba(0,0,0,.18), 0 .16em 0 #a9774a, 0 .26em .3em rgba(60,30,10,.3); }
+  .blocks i:nth-child(odd) { transform: rotate(-2.5deg); }
+  .blocks i:nth-child(even) { transform: rotate(2deg); }
+  .blocks i.pop { animation: pop .22s ease-out; }
+  @keyframes pop { 40% { translate: 0 -.16em; scale: 1.1; } }
+  #best { font-weight: 800; font-size: 14px; margin-top: 6px; color: var(--cream); text-shadow: 0 1px 0 #6b4327, 0 0 6px rgba(60,30,10,.65); letter-spacing: .04em; }
+  #combo { font-weight: 900; font-size: clamp(18px, 2.6vw, 28px); color: #ffd45e; text-shadow: 0 2px 0 #8a5a1c, 0 0 10px rgba(60,30,10,.5); opacity: 0; }
+  #combo.on { opacity: 1; animation: pop .25s ease-out; }
+  #mute { position: fixed; right: max(12px, env(safe-area-inset-right)); top: max(12px, env(safe-area-inset-top)); width: 44px; height: 44px; border: 0; border-radius: 12px; cursor: pointer;
+    background: var(--cream); box-shadow: 0 3px 0 #a9774a, 0 5px 10px rgba(60,30,10,.25); display: grid; place-items: center; }
+  #mute svg { width: 24px; height: 24px; fill: var(--ink); stroke: var(--ink); }
+  #mute .off { display: none; }
+  #mute.muted .off { display: block; } #mute.muted .on { display: none; }
+  #mute.silent { animation: beckon 1.1s ease-in-out infinite; }
+  @keyframes beckon { 50% { transform: scale(1.14); box-shadow: 0 3px 0 #a9774a, 0 0 0 7px rgba(255,212,94,.55); } }
+  #card { position: fixed; left: 50%; top: 36%; transform: translate(-50%, -50%) scale(.85) rotate(-1.5deg); width: min(340px, 86vw); padding: 20px 18px 16px; text-align: center; pointer-events: none;
+    background: var(--cream); border-radius: 20px; border: 6px solid var(--wood); box-shadow: 0 8px 0 #a9774a, 0 18px 40px rgba(40,18,6,.45); opacity: 0; transition: opacity .12s, transform .18s cubic-bezier(.3,1.6,.5,1); }
+  #card.on { opacity: 1; transform: translate(-50%, -50%) scale(1) rotate(-1.5deg); }
+  #card .why { font-weight: 800; font-size: 17px; color: #b4432f; min-height: 22px; }
+  #card .final { justify-content: center; margin: 10px 0 14px; }
+  #card .final i { font-size: 46px; }
+  #card .sub { font-weight: 800; font-size: 16px; }
+  #card.isbest .sub { color: #b8801c; }
+  #card .seed { font-size: 12px; opacity: .6; margin-top: 4px; }
+  #card .rooms { display: grid; grid-template-columns: repeat(10, 1fr); gap: 3px; margin-top: 12px; }
+  #card .rooms i { aspect-ratio: 1; border-radius: 6px; display: grid; place-items: center; background: #ecdcb8; box-shadow: 0 2px 0 #cfa877; }
+  #card .rooms svg { width: 82%; height: 82%; fill: #bd9a6c; opacity: .35; }
+  #card .rooms i.seen { background: var(--paint); box-shadow: 0 2px 0 rgba(60,30,10,.35); }
+  #card .rooms i.seen svg { fill: #fbf1da; opacity: 1; }
+  #card .rooms i.seen svg [fill="#e4694e"] { fill: #e4694e; } #card .rooms i.seen svg [fill="#8a5f2e"] { fill: #8a5f2e; }
+  #card .rooms i.here { outline: 2.500px solid #ffc93c; outline-offset: 1px; translate: 0 -3px; }
+  #card .again { margin: 14px auto 0; width: 62px; height: 62px; border-radius: 50%; background: #38978f; box-shadow: 0 5px 0 #236a64; display: grid; place-items: center; animation: beckon2 1s ease-in-out infinite; }
+  #card .again svg { width: 34px; height: 34px; }
+  @keyframes beckon2 { 50% { transform: scale(1.09); } }
+  /* browsers stay silent until a click: a mouse, clicking, and then sound */
+  #sound { position: fixed; left: 50%; bottom: max(14px, env(safe-area-inset-bottom)); translate: -50% 0; display: flex; align-items: center; gap: 10px; padding: 10px 16px;
+    background: var(--cream); border-radius: 999px; box-shadow: 0 4px 0 #a9774a, 0 8px 18px rgba(60,30,10,.35); opacity: 0; visibility: hidden; transition: opacity .3s, visibility .3s; cursor: pointer; }
+  #sound.on { opacity: 1; visibility: visible; animation: nudge 1.2s ease-in-out infinite; }
+  #sound svg { width: 34px; height: 34px; fill: none; stroke: var(--ink); stroke-width: 2.4; stroke-linecap: round; stroke-linejoin: round; }
+  #sound .press { fill: #e4694e; stroke: none; animation: blink 1.2s steps(1) infinite; }
+  @keyframes blink { 50% { opacity: .15; } }
+  @keyframes nudge { 50% { transform: scale(1.07); } }
+  /* wordless hint: a hand (or mouse) sliding left and right */
+  #hint { position: fixed; left: 50%; bottom: max(70px, env(safe-area-inset-bottom)); width: 190px; height: 74px; margin-left: -95px; pointer-events: none; opacity: 0; transition: opacity .4s; filter: drop-shadow(0 3px 3px rgba(50,25,8,.45)); }
+  #hint.mouse, #hint.touch { opacity: .96; }
+  #hint svg { position: absolute; left: 0; top: 0; width: 190px; height: 74px; overflow: visible; }
+  #hint .hand, #hint .mouse { display: none; animation: slide 1.6s ease-in-out infinite; }
+  #hint.touch .hand { display: block; } #hint.mouse .mouse { display: block; }
+  @keyframes slide { 0%, 100% { translate: -44px 0; } 50% { translate: 44px 0; } }
+  @media (orientation: portrait) { #card { top: 31%; } #hint { bottom: 9%; } }
+  @media (max-height: 520px) { #card { top: 50%; scale: .82; } #hint { bottom: 4px; scale: .7; } #sound { bottom: 4px; scale: .8; } }
+</style>
+</head>
+<body>
+<canvas id="view"></canvas>
+<div id="top">
+  <div class="blocks" id="score"></div>
+  <div id="best"></div>
+  <div id="combo"></div>
+</div>
+<button id="mute" aria-label="sound">
+  <svg class="on" viewBox="0 0 24 24"><path d="M4 9v6h4l5 4V5L8 9z"/><path d="M16 8.5q2.5 3.5 0 7M18.5 6q4.4 6 0 12" fill="none" stroke-width="1.8" stroke-linecap="round"/></svg>
+  <svg class="off" viewBox="0 0 24 24"><path d="M4 9v6h4l5 4V5L8 9z"/><path d="M16 9l6 6M22 9l-6 6" fill="none" stroke-width="2" stroke-linecap="round"/></svg>
+</button>
+<div id="sound" aria-label="click for sound">
+  <svg viewBox="0 0 32 32"><path class="press" d="M15 4.500C11 5 9 8 9 12h6z"/><rect x="8" y="4" width="16" height="24" rx="8"/><path d="M16 4v9M8 13h16"/></svg>
+  <svg viewBox="0 0 32 32"><path d="M5 12h5l7-6v20l-7-6H5z" fill="#3a2417"/><path d="M21 12q3 4 0 8M25 9q5 7 0 14"/></svg>
+</div>
+<div id="hint">
+  <svg viewBox="0 0 190 74"><path d="M22 37h146M22 37l13-11M22 37l13 11M168 37l-13-11M168 37l-13 11" fill="none" stroke="#fbf1da" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+  <svg viewBox="0 0 190 74">
+    <g class="hand"><path transform="translate(75 12)" d="M15 2c3 0 5 2 5 5v17l13 3c5 1 7 4 6 9l-2 13c-1 5-4 8-9 8H17c-4 0-6-1-9-4L1 41c-2-3 1-7 5-5l4 4V7c0-3 2-5 5-5z" fill="#fbf1da" stroke="#3a2417" stroke-width="3" stroke-linejoin="round"/></g>
+    <g class="mouse"><g transform="translate(75 8)"><rect x="4" y="2" width="32" height="52" rx="16" fill="#fbf1da" stroke="#3a2417" stroke-width="3"/><path d="M20 3v18M5 22h30" stroke="#3a2417" stroke-width="3" fill="none"/></g></g>
+  </svg>
+</div>
+<div id="card">
+  <div class="why"></div>
+  <div class="blocks final"></div>
+  <div class="sub"></div>
+  <div class="seed"></div>
+  <div class="rooms"></div>
+  <div class="again"><svg viewBox="0 0 24 24" fill="none" stroke="#fbf1da" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M19 12a7 7 0 1 1-2.2-5.1M17.5 2.5v4.8h-4.8"/></svg></div>
+</div>
+<script type="module" src="./app.js"></script>
+</body>
+</html>

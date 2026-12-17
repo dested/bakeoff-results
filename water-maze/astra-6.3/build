@@ -1,0 +1,10 @@
+#!/bin/sh
+set -eu
+cd "$(dirname "$0")"
+npm ci --no-audit --no-fund
+mkdir -p dist
+cp src/index.html dist/
+cp node_modules/@fontsource-variable/inter/LICENSE dist/Inter-LICENSE.txt
+cp node_modules/@fontsource/ibm-plex-mono/LICENSE dist/Plex-LICENSE.txt
+clang++ -O3 -nostdlib -ffast-math -Wl,--no-entry -Wl,--export-all --target=wasm32 src/water.cpp -o dist/ref.wasm
+./node_modules/.bin/esbuild src/main.jsx --bundle --minify --outfile=dist/app.js --loader:.wgsl=text --loader:.woff2=file --target=chrome120

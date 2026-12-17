@@ -1,0 +1,5 @@
+#!/usr/bin/env bash
+# ./run --port <n>   serves the built game on http://127.0.0.1:<n>/
+cd "$(dirname "$0")" || exit 1
+[ -f dist/main.js ] || ./build || exit 1
+exec node tools/serve.mjs "$@"

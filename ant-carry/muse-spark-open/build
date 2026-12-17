@@ -1,0 +1,5 @@
+#!/bin/sh
+set -e
+# No build step needed - static files. Ensure executable permissions.
+chmod +x run 2>/dev/null || true
+echo "build ok"

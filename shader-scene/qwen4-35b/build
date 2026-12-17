@@ -1,0 +1,44 @@
+#!/bin/sh
+# ---------------------------------------------------------------------------
+# build - assemble everything the page needs, from a clean checkout.
+#
+# There is nothing to compile: the whole picture is one GLSL fragment shader
+# that the browser compiles at run time.  So "building" means checking the
+# pieces are present and well formed, and copying them into dist/.
+#
+# No network access is required.
+# ---------------------------------------------------------------------------
+set -e
+cd "$(dirname "$0")"
+
+need() {
+  if [ ! -s "$1" ]; then
+    echo "build: missing or empty $1" >&2
+    exit 1
+  fi
+}
+
+need index.html
+need main.js
+need scene.glsl
+
+# cheap structural checks on the shader, so an obvious mistake is caught here
+# rather than as a black screen in the browser
+grep -q '^#version 300 es' scene.glsl || { echo "build: scene.glsl needs '#version 300 es' on the first line" >&2; exit 1; }
+grep -q 'void main' scene.glsl        || { echo "build: scene.glsl has no main()" >&2; exit 1; }
+grep -q 'out vec4 fragColor' scene.glsl || { echo "build: scene.glsl does not declare fragColor" >&2; exit 1; }
+
+ob=$(tr -cd '{' < scene.glsl | wc -c)
+cb=$(tr -cd '}' < scene.glsl | wc -c)
+if [ "$ob" != "$cb" ]; then
+  echo "build: scene.glsl has unbalanced braces ($ob open, $cb close)" >&2
+  exit 1
+fi
+
+rm -rf dist
+mkdir -p dist
+cp index.html main.js scene.glsl dist/
+
+echo "build: ok"
+echo "build: $(wc -l < scene.glsl) lines of shader, $(wc -c < dist/scene.glsl) bytes"
+ls -l dist

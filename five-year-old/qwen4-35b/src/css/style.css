@@ -1,0 +1,111 @@
+html, body {
+  margin: 0;
+  padding: 0;
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+  background: #8ec9ff;
+  touch-action: none;
+  -webkit-user-select: none;
+  user-select: none;
+  -webkit-touch-callout: none;
+  -webkit-tap-highlight-color: transparent;
+  overscroll-behavior: none;
+}
+
+#game {
+  display: block;
+  width: 100vw;
+  height: 100vh;
+  touch-action: none;
+  cursor: default;
+}
+
+#grownups {
+  position: fixed;
+  inset: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: rgba(20, 24, 48, 0.82);
+  backdrop-filter: blur(6px);
+  z-index: 50;
+  font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+}
+
+#grownups[hidden] {
+  display: none;
+}
+
+#grownups-card {
+  max-width: 620px;
+  max-height: 88vh;
+  overflow-y: auto;
+  margin: 16px;
+  padding: 28px 30px;
+  border-radius: 22px;
+  background: #fffdf7;
+  color: #2a2b33;
+  box-shadow: 0 18px 60px rgba(0, 0, 0, 0.45);
+  line-height: 1.45;
+}
+
+#grownups-card h1 {
+  margin: 0 0 10px;
+  font-size: 26px;
+}
+
+#grownups-card .lead {
+  font-size: 15px;
+  color: #4a4c58;
+}
+
+#grownups-card ul {
+  font-size: 15px;
+  padding-left: 20px;
+}
+
+#grownups-card li {
+  margin: 4px 0;
+}
+
+#grownups-card .row {
+  display: flex;
+  gap: 12px;
+  align-items: center;
+  flex-wrap: wrap;
+  margin-top: 14px;
+}
+
+#grownups-card button {
+  font-size: 16px;
+  padding: 12px 18px;
+  border-radius: 14px;
+  border: none;
+  background: #6c5ce7;
+  color: #fff;
+  cursor: pointer;
+}
+
+#grownups-card button:active {
+  transform: scale(0.97);
+}
+
+#grownups-card .vol {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 15px;
+}
+
+#grownups-card input[type="range"] {
+  width: 200px;
+}
+
+#btn-close {
+  margin-top: 18px;
+  width: 100%;
+  background: #00b894 !important;
+  font-size: 18px !important;
+  padding: 16px !important;
+}

@@ -1,0 +1,11 @@
+#!/bin/sh
+set -eu
+cd "$(dirname "$0")"
+# There are no dependencies or downloads. Check the same files the server uses.
+python3 - <<'PY'
+from pathlib import Path
+for name in ('index.html', 'scene.glsl', 'score.js'):
+    assert Path(name).read_text(encoding='utf8').strip(), 'Missing ' + name
+assert Path('scene.glsl').read_text().startswith('#version 300 es')
+print('Ready to serve.')
+PY

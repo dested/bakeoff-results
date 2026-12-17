@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, user-scalable=no">
+<meta name="theme-color" content="#020508">
+<title>Lumen — A living Physarum garden</title>
+<link rel="preload" href="culture.bin" as="fetch" crossorigin>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='9' fill='%23070910'/%3E%3Ccircle cx='11' cy='19' r='6' fill='%23a0ffe1'/%3E%3Ccircle cx='21' cy='10' r='4' fill='%23ffaf55'/%3E%3Ccircle cx='23' cy='22' r='3' fill='%23a99dff'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<canvas id="world" aria-label="A living garden of three species. Drag to stir, cut or seed. Scroll or pinch to zoom."></canvas>
+<div id="cursor"></div>
+<nav id="dock" aria-label="Garden controls">
+  <div id="tools">
+    <button data-mode="1" aria-label="Swirl" aria-pressed="true" aria-keyshortcuts="1" title="Twist the currents (1)">
+      <svg viewBox="0 0 24 24"><path d="M20.9 9.8C19 2 6 1.2 3.5 10.4c-2.4 9 10 14.1 14.4 6.4 3.9-6.9-5.4-12-8.7-6.6-2.7 4.4 3.3 7.1 4.8 3.7.4-1 0-2-.9-2.3"/></svg>
+      <span>Swirl</span>
+    </button>
+    <button data-mode="2" aria-label="Cut" aria-pressed="false" aria-keyshortcuts="2" title="Carve a channel (2)">
+      <svg viewBox="0 0 24 24"><path d="m6 20 12-16M3 13c1.5-4 4-6 8-7M13 18c4-1 6.5-3 8-7"/></svg>
+      <span>Cut</span>
+    </button>
+    <button data-mode="3" aria-label="Seed" aria-pressed="false" aria-keyshortcuts="3" title="Grow a colony (3)">
+      <svg viewBox="0 0 24 24"><g transform="rotate(37 12 12)"><ellipse cx="12" cy="7" rx="2.7" ry="4.5"/><ellipse cx="6" cy="15.5" rx="2.6" ry="4" transform="rotate(-32 6 15.5)"/><ellipse cx="17.5" cy="15.5" rx="2.5" ry="4.5" transform="rotate(32 17.5 15.5)"/></g></svg>
+      <span>Seed</span>
+    </button>
+  </div>
+  <div class="separator"></div>
+  <button class="icon" id="music" aria-label="Sound" aria-pressed="false" title="Sound (M)">
+    <svg viewBox="0 0 24 24"><path class="bar" d="M3 10v4M21 10v4M7.5 7v10M16.5 7v10M12 3v18"/><path class="mute" d="m4 20 16-16"/></svg>
+  </button>
+  <button class="icon" id="pause" aria-label="Pause" title="Pause (Space)">
+    <svg viewBox="0 0 24 24"><path class="bars" stroke-width="3.1" d="M8.2 5.7v12.6M15.8 5.7v12.6"/><path class="play" fill="currentColor" d="m7 5 11.8 7L7 19Z"/></svg>
+  </button>
+  <button class="icon" id="expand" aria-label="Fullscreen" title="Fullscreen (F)">
+    <svg viewBox="0 0 24 24"><path class="enter" d="M4 10V5a1 1 0 0 1 1-1h5m4 0h5a1 1 0 0 1 1 1v5M4 14v5a1 1 0 0 0 1 1h5m4 0h5a1 1 0 0 0 1-1v-5"/><path class="exit" d="M4 9h5V4m6 0v5h5M4 15h5v5m6 0v-5h5"/></svg>
+  </button>
+  <div id="species" aria-label="Choose a species" role="group" hidden>
+    <button class="jade" title="Jade (Q)" aria-label="Jade" aria-pressed="false"></button>
+    <button class="ember" title="Ember (W)" aria-label="Ember" aria-pressed="true"></button>
+    <button class="iris" title="Iris (E)" aria-label="Iris" aria-pressed="false"></button>
+  </div>
+</nav>
+<output id="error" role="alert" hidden></output>
+<script type="module" src="main.js"></script>
+</body>
+</html>

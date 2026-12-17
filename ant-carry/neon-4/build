@@ -1,0 +1,12 @@
+#!/usr/bin/env bash
+set -euo pipefail
+
+cd "$(dirname "$0")"
+
+rm -rf dist
+mkdir -p dist
+
+cp public/index.html dist/index.html
+bun build src/main.ts --outfile dist/app.js --target browser --minify
+
+echo "Build complete: dist/index.html, dist/app.js"

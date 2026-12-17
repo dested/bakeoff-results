@@ -1,0 +1,5 @@
+#!/usr/bin/env bash
+# ./match <bank.csv> <books.csv> <out.json>
+set -euo pipefail
+here="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
+exec node --no-warnings "$here/src/match.ts" "$@"

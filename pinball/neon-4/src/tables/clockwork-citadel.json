@@ -1,0 +1,446 @@
+{
+  "id": "clockwork-citadel",
+  "name": "CLOCKWORK CITADEL",
+  "subtitle": "GILDED BRASS & ART-DECO CHRONOMETER",
+  "author": "HYPERBALL Studio",
+  "description": "An ornate brass-and-mahogany mechanical marvel featuring an upper-left 3rd mini-flipper, central Vault Lock saucer, twin brass drop banks, and sweeping gilded wireform ramps.",
+  "dimensions": {
+    "width": 560,
+    "height": 1080,
+    "ballRadius": 13.5,
+    "slopeDeg": 6.5,
+    "shooterWallX": 502
+  },
+  "theme": {
+    "cabinetColor": "#1b110a",
+    "cabinetTrimColor": "#f4b942",
+    "railMetal": "brass",
+    "playfieldBg": "#19110c",
+    "playfieldBgSecondary": "#2b1d12",
+    "primaryGlow": "#f4b942",
+    "secondaryGlow": "#10d998",
+    "tertiaryGlow": "#ff6b35",
+    "dmdColor": "amber",
+    "artStyle": "artdeco",
+    "artworkTitle": "CLOCKWORK CITADEL",
+    "musicStyle": "clockwork"
+  },
+  "physics": {
+    "gravity": 870,
+    "rollingDrag": 0.05,
+    "ballRestitution": 0.61,
+    "flipperSpeed": 25,
+    "flipperReturnSpeed": 16.5,
+    "plungerMaxSpeed": 1810,
+    "maxBallSpeed": 2250
+  },
+  "rules": {
+    "ballsPerGame": 3,
+    "ballSaveSeconds": 10,
+    "multiballLockCount": 2,
+    "multiballBallCount": 3,
+    "jackpotBase": 80000,
+    "frenzyDuration": 16
+  },
+  "plunger": {
+    "x": 525,
+    "restY": 992,
+    "laneTopY": 224,
+    "gateTop": [544, 172],
+    "gateBottom": [502, 224]
+  },
+  "walls": [
+    {
+      "id": "left_inlane_divider",
+      "points": [[59, 738], [59, 856], [146, 922]],
+      "radius": 4,
+      "restitution": 0.45,
+      "height": 24,
+      "material": "metal",
+      "color": "#f4b942"
+    },
+    {
+      "id": "right_inlane_divider",
+      "points": [[455, 738], [455, 856], [368, 922]],
+      "radius": 4,
+      "restitution": 0.45,
+      "height": 24,
+      "material": "metal",
+      "color": "#f4b942"
+    },
+    {
+      "id": "top_lane_div_1",
+      "points": [[186, 108], [186, 172]],
+      "radius": 4,
+      "restitution": 0.55,
+      "height": 24,
+      "material": "metal",
+      "color": "#f4b942"
+    },
+    {
+      "id": "top_lane_div_2",
+      "points": [[238, 102], [238, 172]],
+      "radius": 4,
+      "restitution": 0.55,
+      "height": 24,
+      "material": "metal",
+      "color": "#10d998"
+    },
+    {
+      "id": "top_lane_div_3",
+      "points": [[290, 102], [290, 172]],
+      "radius": 4,
+      "restitution": 0.55,
+      "height": 24,
+      "material": "metal",
+      "color": "#10d998"
+    },
+    {
+      "id": "top_lane_div_4",
+      "points": [[342, 108], [342, 172]],
+      "radius": 4,
+      "restitution": 0.55,
+      "height": 24,
+      "material": "metal",
+      "color": "#f4b942"
+    },
+    {
+      "id": "left_upper_feed",
+      "points": [[58, 250], [58, 430], [92, 476]],
+      "radius": 4.5,
+      "restitution": 0.5,
+      "height": 24,
+      "material": "wood",
+      "color": "#f4b942"
+    },
+    {
+      "id": "right_arch_guide",
+      "points": [[440, 232], [440, 326]],
+      "radius": 4.5,
+      "restitution": 0.55,
+      "height": 24,
+      "material": "metal",
+      "color": "#f4b942"
+    },
+    {
+      "id": "left_lower_bank_wall",
+      "points": [[15, 535], [48, 574], [52, 662], [15, 704]],
+      "radius": 4.5,
+      "restitution": 0.56,
+      "height": 26,
+      "material": "wood",
+      "color": "#f4b942"
+    },
+    {
+      "id": "right_lower_bank_wall",
+      "points": [[497, 530], [464, 568], [460, 656], [497, 700]],
+      "radius": 4.5,
+      "restitution": 0.56,
+      "height": 26,
+      "material": "wood",
+      "color": "#10d998"
+    }
+  ],
+  "posts": [
+    { "id": "post_in_l", "x": 59, "y": 732, "radius": 7, "restitution": 0.8, "color": "#f4b942", "lightColor": "#f4b942" },
+    { "id": "post_in_r", "x": 455, "y": 732, "radius": 7, "restitution": 0.8, "color": "#10d998", "lightColor": "#10d998" },
+    { "id": "post_vault_l", "x": 206, "y": 424, "radius": 7.5, "restitution": 0.78, "color": "#f4b942", "lightColor": "#f4b942" },
+    { "id": "post_vault_r", "x": 308, "y": 424, "radius": 7.5, "restitution": 0.78, "color": "#f4b942", "lightColor": "#f4b942" },
+    { "id": "post_arch_l", "x": 126, "y": 156, "radius": 8, "restitution": 0.78, "color": "#f4b942" },
+    { "id": "post_arch_r", "x": 398, "y": 156, "radius": 8, "restitution": 0.78, "color": "#10d998" }
+  ],
+  "flippers": [
+    {
+      "id": "flipper_left",
+      "side": "left",
+      "x": 158,
+      "y": 932,
+      "length": 77,
+      "baseRadius": 12,
+      "tipRadius": 7.5,
+      "restAngleDeg": 27,
+      "activeAngleDeg": -29,
+      "color": "#f5deb3",
+      "rubberColor": "#f4b942"
+    },
+    {
+      "id": "flipper_right",
+      "side": "right",
+      "x": 356,
+      "y": 932,
+      "length": 77,
+      "baseRadius": 12,
+      "tipRadius": 7.5,
+      "restAngleDeg": 153,
+      "activeAngleDeg": 209,
+      "color": "#f5deb3",
+      "rubberColor": "#10d998"
+    },
+    {
+      "id": "flipper_upper_left",
+      "side": "left",
+      "x": 102,
+      "y": 484,
+      "length": 54,
+      "baseRadius": 10,
+      "tipRadius": 6.5,
+      "restAngleDeg": 24,
+      "activeAngleDeg": -30,
+      "color": "#f5deb3",
+      "rubberColor": "#ff6b35"
+    }
+  ],
+  "bumpers": [
+    {
+      "id": "gear_bumper_1",
+      "x": 225,
+      "y": 252,
+      "radius": 25,
+      "kickSpeed": 830,
+      "points": 2200,
+      "color": "#f4b942",
+      "accentColor": "#10d998",
+      "label": "XII"
+    },
+    {
+      "id": "gear_bumper_2",
+      "x": 335,
+      "y": 252,
+      "radius": 25,
+      "kickSpeed": 830,
+      "points": 2200,
+      "color": "#10d998",
+      "accentColor": "#f4b942",
+      "label": "III"
+    },
+    {
+      "id": "gear_bumper_3",
+      "x": 280,
+      "y": 344,
+      "radius": 26,
+      "kickSpeed": 860,
+      "points": 2800,
+      "color": "#ff6b35",
+      "accentColor": "#f4b942",
+      "label": "IX"
+    }
+  ],
+  "slingshots": [
+    {
+      "id": "sling_left",
+      "points": [[107, 738], [162, 874], [107, 838]],
+      "kickSpeed": 760,
+      "pointsValue": 1000,
+      "color": "#f4b942",
+      "accentColor": "#ff6b35"
+    },
+    {
+      "id": "sling_right",
+      "points": [[407, 738], [352, 874], [407, 838]],
+      "kickSpeed": 760,
+      "pointsValue": 1000,
+      "color": "#10d998",
+      "accentColor": "#f4b942"
+    }
+  ],
+  "targets": [
+    {
+      "id": "gear_1",
+      "bankId": "gear_bank",
+      "kind": "drop",
+      "x": 58,
+      "y": 582,
+      "angleDeg": 86,
+      "width": 25,
+      "thickness": 7,
+      "points": 3200,
+      "bankBonus": 24000,
+      "color": "#f4b942",
+      "label": "G",
+      "reward": "lock"
+    },
+    {
+      "id": "gear_2",
+      "bankId": "gear_bank",
+      "kind": "drop",
+      "x": 60,
+      "y": 616,
+      "angleDeg": 86,
+      "width": 25,
+      "thickness": 7,
+      "points": 3200,
+      "bankBonus": 24000,
+      "color": "#f4b942",
+      "label": "E",
+      "reward": "lock"
+    },
+    {
+      "id": "gear_3",
+      "bankId": "gear_bank",
+      "kind": "drop",
+      "x": 62,
+      "y": 650,
+      "angleDeg": 86,
+      "width": 25,
+      "thickness": 7,
+      "points": 3200,
+      "bankBonus": 24000,
+      "color": "#f4b942",
+      "label": "R",
+      "reward": "lock"
+    },
+    {
+      "id": "time_1",
+      "bankId": "time_bank",
+      "kind": "drop",
+      "x": 454,
+      "y": 576,
+      "angleDeg": -86,
+      "width": 25,
+      "thickness": 7,
+      "points": 3200,
+      "bankBonus": 24000,
+      "color": "#10d998",
+      "label": "T",
+      "reward": "frenzy"
+    },
+    {
+      "id": "time_2",
+      "bankId": "time_bank",
+      "kind": "drop",
+      "x": 452,
+      "y": 610,
+      "angleDeg": -86,
+      "width": 25,
+      "thickness": 7,
+      "points": 3200,
+      "bankBonus": 24000,
+      "color": "#10d998",
+      "label": "I",
+      "reward": "frenzy"
+    },
+    {
+      "id": "time_3",
+      "bankId": "time_bank",
+      "kind": "drop",
+      "x": 450,
+      "y": 644,
+      "angleDeg": -86,
+      "width": 25,
+      "thickness": 7,
+      "points": 3200,
+      "bankBonus": 24000,
+      "color": "#10d998",
+      "label": "M",
+      "reward": "frenzy"
+    }
+  ],
+  "rollovers": [
+    { "id": "top_1", "groupId": "clock_top", "x": 212, "y": 140, "radius": 13, "points": 1500, "color": "#f4b942", "label": "I", "laneChange": true, "skillShot": true, "role": "top" },
+    { "id": "top_2", "groupId": "clock_top", "x": 264, "y": 136, "radius": 13, "points": 1500, "color": "#10d998", "label": "V", "laneChange": true, "skillShot": true, "role": "top" },
+    { "id": "top_3", "groupId": "clock_top", "x": 316, "y": 140, "radius": 13, "points": 1500, "color": "#ff6b35", "label": "X", "laneChange": true, "skillShot": true, "role": "top" },
+    { "id": "out_l", "groupId": "clock_bot", "x": 35, "y": 810, "radius": 12, "points": 1500, "color": "#ff6b35", "label": "K", "laneChange": false, "skillShot": false, "role": "outlane" },
+    { "id": "in_l", "groupId": "clock_bot", "x": 82, "y": 808, "radius": 12, "points": 1500, "color": "#f4b942", "label": "C", "laneChange": false, "skillShot": false, "role": "inlane" },
+    { "id": "in_r", "groupId": "clock_bot", "x": 432, "y": 808, "radius": 12, "points": 1500, "color": "#10d998", "label": "C", "laneChange": false, "skillShot": false, "role": "inlane" },
+    { "id": "out_r", "groupId": "clock_bot", "x": 478, "y": 810, "radius": 12, "points": 1500, "color": "#ff6b35", "label": "O", "laneChange": false, "skillShot": false, "role": "outlane" }
+  ],
+  "spinners": [
+    {
+      "id": "spinner_clock_left",
+      "x": 34,
+      "y": 340,
+      "angleDeg": 0,
+      "width": 36,
+      "pointsPerSpin": 1500,
+      "color": "#f4b942",
+      "label": "CHRONO"
+    }
+  ],
+  "saucers": [
+    {
+      "id": "vault_lock",
+      "x": 257,
+      "y": 468,
+      "radius": 19,
+      "ejectAngleDeg": 102,
+      "ejectSpeed": 740,
+      "holdSeconds": 0.75,
+      "points": 15000,
+      "role": "lock",
+      "color": "#f4b942",
+      "label": "VAULT"
+    },
+    {
+      "id": "relic_mystery",
+      "x": 444,
+      "y": 374,
+      "radius": 18,
+      "ejectAngleDeg": 135,
+      "ejectSpeed": 720,
+      "holdSeconds": 0.65,
+      "points": 12000,
+      "role": "mystery",
+      "color": "#10d998",
+      "label": "RELIC"
+    }
+  ],
+  "ramps": [
+    {
+      "id": "ramp_vault_cross",
+      "name": "CLOCKWORK ARCH",
+      "points": [
+        { "x": 376, "y": 456, "z": 0, "width": 50 },
+        { "x": 400, "y": 330, "z": 32, "width": 44 },
+        { "x": 388, "y": 175, "z": 60, "width": 42 },
+        { "x": 265, "y": 104, "z": 66, "width": 40 },
+        { "x": 138, "y": 168, "z": 54, "width": 40 },
+        { "x": 86, "y": 330, "z": 34, "width": 38 },
+        { "x": 82, "y": 540, "z": 16, "width": 36 },
+        { "x": 82, "y": 738, "z": 0, "width": 38 }
+      ],
+      "defaultWidth": 42,
+      "entryMinSpeed": 290,
+      "climbGravityScale": 0.76,
+      "exitSpeed": 310,
+      "pointsValue": 26000,
+      "color": "#f4b942",
+      "railColor": "#ffe08a",
+      "isJackpotShot": true
+    },
+    {
+      "id": "ramp_citadel_left",
+      "name": "EMERALD SPIRE",
+      "points": [
+        { "x": 146, "y": 382, "z": 0, "width": 48 },
+        { "x": 130, "y": 260, "z": 34, "width": 44 },
+        { "x": 164, "y": 140, "z": 68, "width": 42 },
+        { "x": 310, "y": 115, "z": 78, "width": 40 },
+        { "x": 438, "y": 225, "z": 56, "width": 40 },
+        { "x": 438, "y": 470, "z": 26, "width": 38 },
+        { "x": 432, "y": 738, "z": 0, "width": 38 }
+      ],
+      "defaultWidth": 42,
+      "entryMinSpeed": 290,
+      "climbGravityScale": 0.76,
+      "exitSpeed": 310,
+      "pointsValue": 26000,
+      "color": "#10d998",
+      "railColor": "#8cf5d0",
+      "isJackpotShot": true
+    }
+  ],
+  "inserts": [
+    { "id": "ins_shoot_again", "x": 257, "y": 878, "shape": "pill", "size": 24, "angleDeg": 0, "color": "#ff6b35", "label": "SHOOT AGAIN", "bind": "ballSave" },
+    { "id": "ins_vault_arrow", "x": 257, "y": 524, "shape": "arrow", "size": 20, "angleDeg": -90, "color": "#f4b942", "label": "VAULT", "bind": "lock1" },
+    { "id": "ins_ramp_r", "x": 366, "y": 506, "shape": "arrow", "size": 20, "angleDeg": -78, "color": "#f4b942", "label": "ARCH", "bind": "jackpot" },
+    { "id": "ins_ramp_l", "x": 156, "y": 432, "shape": "arrow", "size": 19, "angleDeg": -102, "color": "#10d998", "label": "SPIRE", "bind": "jackpot" },
+    { "id": "ins_multiball", "x": 257, "y": 592, "shape": "star", "size": 28, "angleDeg": 0, "color": "#10d998", "label": "CHRONO", "bind": "multiball" },
+    { "id": "ins_lock1", "x": 216, "y": 654, "shape": "diamond", "size": 16, "angleDeg": 0, "color": "#f4b942", "label": "I", "bind": "lock1" },
+    { "id": "ins_lock2", "x": 298, "y": 654, "shape": "diamond", "size": 16, "angleDeg": 0, "color": "#f4b942", "label": "II", "bind": "lock2" },
+    { "id": "ins_2x", "x": 197, "y": 738, "shape": "circle", "size": 15, "angleDeg": 0, "color": "#f4b942", "label": "2X", "bind": "mult2x" },
+    { "id": "ins_3x", "x": 237, "y": 724, "shape": "circle", "size": 15, "angleDeg": 0, "color": "#10d998", "label": "3X", "bind": "mult3x" },
+    { "id": "ins_4x", "x": 277, "y": 724, "shape": "circle", "size": 15, "angleDeg": 0, "color": "#10d998", "label": "4X", "bind": "mult4x" },
+    { "id": "ins_6x", "x": 317, "y": 738, "shape": "circle", "size": 15, "angleDeg": 0, "color": "#ff6b35", "label": "6X", "bind": "mult6x" },
+    { "id": "ins_kickback", "x": 35, "y": 756, "shape": "diamond", "size": 14, "angleDeg": 0, "color": "#f4b942", "label": "KB", "bind": "kickback" }
+  ]
+}

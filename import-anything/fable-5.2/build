@@ -1,0 +1,8 @@
+#!/bin/sh
+# Nothing to download and nothing to compile: the server uses only what comes with Node, and the page is
+# served as it is written. This checks that everything is there and reads the ten files once.
+set -e
+cd "$(dirname "$0")"
+chmod +x run
+NODE="$(command -v node || command -v bun)"
+"$NODE" test/check.mjs

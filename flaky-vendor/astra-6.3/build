@@ -1,0 +1,8 @@
+#!/bin/sh
+set -eu
+cd "$(dirname "$0")"
+bun install --frozen-lockfile
+mkdir -p dist
+bun src/prepare.ts
+bun build web/main.tsx --outdir dist --target browser --minify --production
+cp web/main.css dist/

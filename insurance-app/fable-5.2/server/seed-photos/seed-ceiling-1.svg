@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600" role="img" aria-labelledby="t d">
+  <title id="t">Water stain on the kitchen ceiling</title>
+  <desc id="d">A wide view of the kitchen. A large brown water stain spreads across the ceiling above the table, and drops fall into a pot.</desc>
+
+  <!-- the room: ceiling, two side walls, back wall -->
+  <rect width="800" height="600" fill="#F4EEE1"/>
+  <polygon points="0,0 800,0 800,250 668,338 132,338 0,250" fill="#FBF8F0"/>
+  <polygon points="0,250 132,338 132,600 0,600" fill="#E8DEC8"/>
+  <polygon points="800,250 668,338 668,600 800,600" fill="#E1D6BD"/>
+  <rect x="132" y="338" width="536" height="262" fill="#EFE7D3"/>
+  <polyline points="0,250 132,338 668,338 800,250" fill="none" stroke="#16382B" stroke-opacity="0.22" stroke-width="3" stroke-linejoin="round"/>
+  <line x1="132" y1="338" x2="132" y2="600" stroke="#16382B" stroke-opacity="0.14" stroke-width="3"/>
+  <line x1="668" y1="338" x2="668" y2="600" stroke="#16382B" stroke-opacity="0.14" stroke-width="3"/>
+
+  <!-- ceiling light -->
+  <ellipse cx="176" cy="150" rx="52" ry="18" fill="#16382B"/>
+  <ellipse cx="176" cy="157" rx="43" ry="15" fill="#F2B84B"/>
+  <ellipse cx="164" cy="153" rx="16" ry="5" fill="#FBE3A6"/>
+
+  <!-- the water stain -->
+  <path d="M300,170 C295,120 360,85 430,88 C500,78 590,100 615,150 C640,195 590,240 520,245 C470,262 400,250 360,235 C320,228 302,205 300,170 Z" fill="#EBD5A8" stroke="#B8442A" stroke-opacity="0.35" stroke-width="3"/>
+  <path d="M335,170 C335,135 385,110 440,112 C500,105 565,122 580,155 C596,190 555,218 505,222 C462,234 405,226 375,212 C348,204 335,190 335,170 Z" fill="#DDB673" stroke="#B8442A" stroke-opacity="0.3" stroke-width="2.5"/>
+  <path d="M395,165 C398,143 432,132 465,134 C505,131 538,146 542,166 C546,188 515,200 482,201 C450,206 415,199 402,186 C396,180 394,172 395,165 Z" fill="#C8924A"/>
+  <ellipse cx="252" cy="214" rx="27" ry="11" fill="#EBD5A8" stroke="#B8442A" stroke-opacity="0.3" stroke-width="2.5"/>
+  <ellipse cx="648" cy="226" rx="17" ry="7" fill="#EBD5A8" stroke="#B8442A" stroke-opacity="0.3" stroke-width="2.5"/>
+  <polyline points="432,163 455,170 474,164 497,173 512,168" fill="none" stroke="#16382B" stroke-opacity="0.55" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <!-- window on the back wall -->
+  <rect x="166" y="384" width="150" height="150" rx="4" fill="#FBEFCB" stroke="#16382B" stroke-width="8"/>
+  <line x1="241" y1="384" x2="241" y2="534" stroke="#16382B" stroke-width="5"/>
+  <line x1="166" y1="459" x2="316" y2="459" stroke="#16382B" stroke-width="5"/>
+
+  <!-- cupboards on the back wall -->
+  <rect x="352" y="372" width="316" height="128" fill="#16382B"/>
+  <g fill="none" stroke="#2F5A47" stroke-width="3">
+    <rect x="364" y="384" width="88" height="104" rx="3"/>
+    <rect x="466" y="384" width="88" height="104" rx="3"/>
+    <rect x="568" y="384" width="88" height="104" rx="3"/>
+  </g>
+  <g fill="#F2B84B">
+    <circle cx="440" cy="474" r="4.5"/>
+    <circle cx="478" cy="474" r="4.5"/>
+    <circle cx="644" cy="474" r="4.5"/>
+  </g>
+
+  <!-- counter along the back wall -->
+  <rect x="132" y="548" width="536" height="10" fill="#B8442A"/>
+  <rect x="132" y="558" width="536" height="42" fill="#234A3A"/>
+
+  <!-- drops falling from the stain -->
+  <g fill="#7DAFA6">
+    <path d="M470,236 c-6,11 -8,16 -8,21 a8,8 0 0 0 16,0 c0,-5 -2,-10 -8,-21 z"/>
+    <path d="M470,312 c-6,11 -8,16 -8,21 a8,8 0 0 0 16,0 c0,-5 -2,-10 -8,-21 z"/>
+    <path d="M470,402 c-6,11 -8,16 -8,21 a8,8 0 0 0 16,0 c0,-5 -2,-10 -8,-21 z"/>
+  </g>
+
+  <!-- kitchen table with a pot under the drip -->
+  <polygon points="236,556 704,556 770,600 170,600" fill="#D9A24A"/>
+  <polygon points="236,556 704,556 708,559 232,559" fill="#EBC27A"/>
+  <ellipse cx="470" cy="572" rx="52" ry="9" fill="#16382B" fill-opacity="0.18"/>
+  <rect x="392" y="500" width="26" height="12" rx="6" fill="#8E3420"/>
+  <rect x="522" y="500" width="26" height="12" rx="6" fill="#8E3420"/>
+  <path d="M410,490 L530,490 L522,562 Q470,574 418,562 Z" fill="#B8442A"/>
+  <ellipse cx="470" cy="490" rx="60" ry="11" fill="#8E3420"/>
+  <ellipse cx="470" cy="492" rx="50" ry="7.5" fill="#7DAFA6"/>
+  <ellipse cx="470" cy="492" rx="20" ry="3" fill="none" stroke="#F4EEE1" stroke-opacity="0.8" stroke-width="1.5"/>
+</svg>

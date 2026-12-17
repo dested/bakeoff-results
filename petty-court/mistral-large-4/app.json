@@ -1,0 +1,51 @@
+{
+  "expo": {
+    "name": "Petty Court",
+    "slug": "petty-court",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "dark",
+    "newArchEnabled": true,
+    "splash": {
+      "image": "./assets/splash.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#17131F"
+    },
+    "assetBundlePatterns": ["assets/**/*"],
+    "ios": {
+      "supportsTablet": false,
+      "bundleIdentifier": "app.pettycourt.court",
+      "infoPlist": {
+        "NSCameraUsageDescription": "Evidence photos for the Petty Court.",
+        "NSPhotoLibraryUsageDescription": "Pick evidence photos for the Petty Court."
+      }
+    },
+    "android": {
+      "package": "app.pettycourt.court",
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/adaptive-icon.png",
+        "backgroundColor": "#17131F"
+      },
+      "permissions": ["CAMERA", "READ_MEDIA_IMAGES"]
+    },
+    "web": {
+      "favicon": "./assets/favicon.png",
+      "output": "static",
+      "bundler": "metro",
+      "backgroundColor": "#17131F"
+    },
+    "plugins": [
+      "expo-router",
+      [
+        "expo-image-picker",
+        {
+          "photosPermission": "The court needs photos as evidence.",
+          "cameraPermission": "The court needs photos as evidence."
+        }
+      ],
+      "expo-font"
+    ],
+    "scheme": "petty-court"
+  }
+}

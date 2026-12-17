@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>REEFKEEP — a tower defense worth losing to</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="stage">
+  <canvas id="game" width="1920" height="1080"></canvas>
+  <div id="hud">
+    <div id="topbar">
+      <div class="stat" id="st-gold" title="Gold"><span class="ico gold"></span><b id="v-gold">0</b></div>
+      <div class="stat" id="st-lives" title="Lives"><span class="ico heart"></span><b id="v-lives">0</b></div>
+      <div class="stat" id="st-wave" title="Wave"><span class="ico wave"></span><b id="v-wave">–</b></div>
+      <div class="spacer"></div>
+      <button id="b-pause" class="tbtn" title="Pause / resume (Space)">⏸</button>
+      <button id="b-speed" class="tbtn" title="Game speed (F)">1×</button>
+      <button id="b-next" class="tbtn wide" title="Start next wave now (Enter)">▶ wave</button>
+      <button id="b-mute" class="tbtn" title="Mute (M)">♪</button>
+    </div>
+    <div id="shop"></div>
+    <div id="selpanel" class="hidden">
+      <div id="sel-head"><span id="sel-name">Tower</span><span id="sel-tier"></span></div>
+      <div id="sel-stats"></div>
+      <div id="sel-actions">
+        <button id="b-target" class="abtn" title="Target mode (T)">◎ first</button>
+        <button id="b-upgrade" class="abtn" title="Upgrade (U)">⬆</button>
+        <button id="b-sell" class="abtn" title="Sell (X)">✖</button>
+      </div>
+      <div id="sel-note"></div>
+    </div>
+    <div id="wavepanel">
+      <div class="phead">Next wave <span id="wave-count"></span></div>
+      <div id="wave-list"></div>
+      <div id="build-timer"></div>
+    </div>
+    <div id="logpanel"><div class="phead">Reef log</div><div id="log"></div></div>
+    <div id="hintbar">
+      <button id="b-undo" class="tbtn" title="Undo last build while paused (Z)" disabled>↶ undo</button>
+      <span id="hint">1–7 pick tower · click reef to build · Space pause · F speed · Z undo · T target · U upgrade · X sell · M mute</span>
+    </div>
+  </div>
+  <div id="menu">
+    <div id="menu-card">
+      <h1>REEFKEEP</h1>
+      <p class="tag">The last coral garden. Thirty waves of hungry invaders are swimming in.</p>
+      <p class="lore">You are the reefkeeper. Plant reef creatures on the sand patches beside the channel —
+      bubble spitters, slowing anemones, shell-clams, rooting kelp, chain-lightning eels, sniper spires, armored puffers —
+      and make them work <i>together</i>. Slow what you cannot kill; kill what you cannot slow.</p>
+      <div class="menu-btns">
+        <button id="b-start">Dive in (Enter)</button>
+        <button id="b-how">How to play</button>
+      </div>
+      <div id="how" class="hidden">
+        <p><b>Goal:</b> stop every invader before it reaches the reef gate at the right edge. 20 lives. 30 waves.</p>
+        <p><b>Build:</b> pick a creature (keys 1–7) and click a glowing sand patch. Upgrade with U, sell with X, change targeting with T.</p>
+        <p><b>Pause to plan:</b> Space pauses (also during a wave). While paused you can build and press Z to undo. F changes speed.</p>
+        <p><b>Read the channel:</b> invaders flash red near the gate — that's a leak about to happen. The reef log says what leaked and why.</p>
+        <p><b>Synergies:</b> anemones/kelp slow and root so clams, eels and spires hit harder; jellies ignore slows; turtles and sharks shrug off small hits; puffers stun your towers when they pop; starfish heal; octopi split.</p>
+      </div>
+      <p class="foot">No servers were harmed. Everything is computed locally, deterministically.</p>
+    </div>
+  </div>
+  <div id="banner" class="hidden"></div>
+  <div id="gameover" class="hidden">
+    <div id="go-card">
+      <h1 id="go-title">THE REEF FALLS</h1>
+      <p id="go-sub"></p>
+      <button id="b-again">Try again (Enter)</button>
+    </div>
+  </div>
+  <div id="film-tag" class="hidden">● FILM — self-playing</div>
+</div>
+<script src="js/data.js"></script>
+<script src="js/engine.js"></script>
+<script src="js/audio.js"></script>
+<script src="js/render.js"></script>
+<script src="js/ui.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>

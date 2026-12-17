@@ -1,0 +1,390 @@
+{
+"file": "bee supplies.csv",
+"what": "10 rows, address on two lines, BOM",
+"rows": 10,
+"waiting": [
+{
+"line": 18,
+"fields": [
+"email"
+],
+"fix": {
+"email": "elaine_tuttle@shoreline.example"
+},
+"n": 1
+}
+],
+"records": [
+{
+"line": 2,
+"rec": {
+"name": "Nathan Wadsworth",
+"email": "nathanwadsworth10@lakemail.example",
+"phone": "5556678185",
+"street": "41 Cattail Ln",
+"city": "Little Sedge",
+"postcode": "04033",
+"since": "2010-05-22",
+"owesCents": 13540,
+"mayEmail": true,
+"extra": {
+"Notes": null
+}
+},
+"waits": null
+},
+{
+"line": 4,
+"rec": {
+"name": "Matthew Rasmussen",
+"email": "matthew.rasmussen@shoreline.example",
+"phone": "5556558683",
+"street": "1128 Lantern Hill Rd",
+"city": "Birchmere",
+"postcode": "04107",
+"since": "2025-09-14",
+"owesCents": 4464,
+"mayEmail": true,
+"extra": {
+"Notes": "Pays in May, always"
+}
+},
+"waits": null
+},
+{
+"line": 6,
+"rec": {
+"name": "Camille McElroy",
+"email": "camille_mcelroy44@orrinnet.example",
+"phone": "5553918381",
+"street": "678 Shore Rd",
+"city": "Little Sedge",
+"postcode": "04033",
+"since": "2009-04-15",
+"owesCents": 0,
+"mayEmail": true,
+"extra": {
+"Notes": "Pays in May, always"
+}
+},
+"waits": null
+},
+{
+"line": 8,
+"rec": {
+"name": "Margaret Van Dyke",
+"email": "margaret.vandyke@orrinnet.example",
+"phone": "5556918968",
+"street": "1394 Chapel Hill Rd",
+"city": "Harrow Landing",
+"postcode": "04163",
+"since": "2018-11-14",
+"owesCents": 0,
+"mayEmail": true,
+"extra": {
+"Notes": "Allergic to bees.\r\nBuys honey anyway"
+}
+},
+"waits": null
+},
+{
+"line": 11,
+"rec": {
+"name": "Amina Rinaldi",
+"email": "amina_rinaldi@lakemail.example",
+"phone": "5552736211",
+"street": "140 Chapel Hill Rd",
+"city": "Birchmere",
+"postcode": "04107",
+"since": "2022-05-27",
+"owesCents": 14084,
+"mayEmail": true,
+"extra": {
+"Notes": null
+}
+},
+"waits": null
+},
+{
+"line": 13,
+"rec": {
+"name": "Curtis Jankowski",
+"email": "curtis_jankowski@shoreline.example",
+"phone": "5552930466",
+"street": "1020 Depot St",
+"city": "Marl Bay",
+"postcode": "04219",
+"since": "2017-02-05",
+"owesCents": 0,
+"mayEmail": false,
+"extra": {
+"Notes": "Allergic to bees.\r\nBuys honey anyway"
+}
+},
+"waits": null
+},
+{
+"line": 16,
+"rec": {
+"name": "Barbara Alvarado",
+"email": "barbara.alvarado@orrinnet.example",
+"phone": "5554219985",
+"street": "10 Stone Bridge Rd",
+"city": "Marl Bay",
+"postcode": "04219",
+"since": "2021-02-26",
+"owesCents": 0,
+"mayEmail": true,
+"extra": {
+"Notes": "Pays in May, always"
+}
+},
+"waits": null
+},
+{
+"line": 18,
+"rec": {
+"name": "Elaine Tuttle",
+"email": "elaine_tuttle@shoreline.example",
+"phone": "5555816003",
+"street": "123 Depot St",
+"city": "Birchmere",
+"postcode": "04107",
+"since": "2023-01-17",
+"owesCents": 0,
+"mayEmail": false,
+"extra": {
+"Notes": "Pays in May, always"
+}
+},
+"waits": {
+"line": 18,
+"fields": [
+"email"
+],
+"fix": {
+"email": "elaine_tuttle@shoreline.example"
+},
+"n": 1
+}
+},
+{
+"line": 20,
+"rec": {
+"name": "Reggie Abernathy",
+"email": "reggie_abernathy@post.example",
+"phone": "5554193866",
+"street": "852 Osprey Ct",
+"city": "Harrow Landing",
+"postcode": "04163",
+"since": "2014-06-01",
+"owesCents": -602,
+"mayEmail": true,
+"extra": {
+"Notes": "Pays in May, always"
+}
+},
+"waits": null
+},
+{
+"line": 22,
+"rec": {
+"name": "Carmen Chaudhry",
+"email": "carmenchaudhry@shoreline.example",
+"phone": "5555866952",
+"street": "974 Perch Cove Rd",
+"city": "Marl Bay",
+"postcode": "04219",
+"since": "2017-04-29",
+"owesCents": 0,
+"mayEmail": false,
+"extra": {
+"Notes": null
+}
+},
+"waits": null
+}
+],
+"columns": [
+[
+"Name",
+[
+"name"
+]
+],
+[
+"Address",
+[
+"street",
+"city",
+"postcode"
+]
+],
+[
+"Phone",
+[
+"phone"
+]
+],
+[
+"Email address",
+[
+"email"
+]
+],
+[
+"Customer since",
+[
+"since"
+]
+],
+[
+"Account",
+[
+"owesCents"
+]
+],
+[
+"OK to email?",
+[
+"mayEmail"
+]
+],
+[
+"Notes",
+[
+"x"
+]
+]
+],
+"headless": false,
+"id": "t08",
+"customers": [
+{
+"name": "Nathan Wadsworth",
+"email": "nathanwadsworth10@lakemail.example",
+"phone": "5556678185",
+"street": "41 Cattail Ln",
+"city": "Little Sedge",
+"postcode": "04033",
+"since": "2010-05-22",
+"owesCents": 13540,
+"mayEmail": true,
+"extra": {
+"Notes": null
+}
+},
+{
+"name": "Matthew Rasmussen",
+"email": "matthew.rasmussen@shoreline.example",
+"phone": "5556558683",
+"street": "1128 Lantern Hill Rd",
+"city": "Birchmere",
+"postcode": "04107",
+"since": "2025-09-14",
+"owesCents": 4464,
+"mayEmail": true,
+"extra": {
+"Notes": "Pays in May, always"
+}
+},
+{
+"name": "Camille McElroy",
+"email": "camille_mcelroy44@orrinnet.example",
+"phone": "5553918381",
+"street": "678 Shore Rd",
+"city": "Little Sedge",
+"postcode": "04033",
+"since": "2009-04-15",
+"owesCents": 0,
+"mayEmail": true,
+"extra": {
+"Notes": "Pays in May, always"
+}
+},
+{
+"name": "Margaret Van Dyke",
+"email": "margaret.vandyke@orrinnet.example",
+"phone": "5556918968",
+"street": "1394 Chapel Hill Rd",
+"city": "Harrow Landing",
+"postcode": "04163",
+"since": "2018-11-14",
+"owesCents": 0,
+"mayEmail": true,
+"extra": {
+"Notes": "Allergic to bees.\r\nBuys honey anyway"
+}
+},
+{
+"name": "Amina Rinaldi",
+"email": "amina_rinaldi@lakemail.example",
+"phone": "5552736211",
+"street": "140 Chapel Hill Rd",
+"city": "Birchmere",
+"postcode": "04107",
+"since": "2022-05-27",
+"owesCents": 14084,
+"mayEmail": true,
+"extra": {
+"Notes": null
+}
+},
+{
+"name": "Curtis Jankowski",
+"email": "curtis_jankowski@shoreline.example",
+"phone": "5552930466",
+"street": "1020 Depot St",
+"city": "Marl Bay",
+"postcode": "04219",
+"since": "2017-02-05",
+"owesCents": 0,
+"mayEmail": false,
+"extra": {
+"Notes": "Allergic to bees.\r\nBuys honey anyway"
+}
+},
+{
+"name": "Barbara Alvarado",
+"email": "barbara.alvarado@orrinnet.example",
+"phone": "5554219985",
+"street": "10 Stone Bridge Rd",
+"city": "Marl Bay",
+"postcode": "04219",
+"since": "2021-02-26",
+"owesCents": 0,
+"mayEmail": true,
+"extra": {
+"Notes": "Pays in May, always"
+}
+},
+{
+"name": "Reggie Abernathy",
+"email": "reggie_abernathy@post.example",
+"phone": "5554193866",
+"street": "852 Osprey Ct",
+"city": "Harrow Landing",
+"postcode": "04163",
+"since": "2014-06-01",
+"owesCents": -602,
+"mayEmail": true,
+"extra": {
+"Notes": "Pays in May, always"
+}
+},
+{
+"name": "Carmen Chaudhry",
+"email": "carmenchaudhry@shoreline.example",
+"phone": "5555866952",
+"street": "974 Perch Cove Rd",
+"city": "Marl Bay",
+"postcode": "04219",
+"since": "2017-04-29",
+"owesCents": 0,
+"mayEmail": false,
+"extra": {
+"Notes": null
+}
+}
+]
+}

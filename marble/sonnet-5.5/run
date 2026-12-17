@@ -1,0 +1,5 @@
+#!/usr/bin/env bash
+# ./run --port <n>  — serves the built game at http://127.0.0.1:<n>/
+set -euo pipefail
+cd "$(dirname "$0")"
+exec node server.mjs "$@"

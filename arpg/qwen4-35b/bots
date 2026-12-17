@@ -1,0 +1,11 @@
+#!/usr/bin/env bash
+# Runs the bots against a running server: ./bots --port <n> --count <n> --seconds <n>
+set -euo pipefail
+cd "$(dirname "$0")"
+
+if [ ! -f dist/bots.js ]; then
+  echo "[bots] dist/bots.js missing - running ./build first" >&2
+  ./build
+fi
+
+exec node dist/bots.js "$@"

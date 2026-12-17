@@ -1,0 +1,20 @@
+{
+  "name": "cellar-door",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "check": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@fontsource/alegreya-sans": "5.3.1",
+    "@fontsource/fraunces": "5.3.2",
+    "three": "0.180.0"
+  },
+  "devDependencies": {
+    "@types/three": "0.180.0",
+    "esbuild": "0.28.2",
+    "typescript": "5.9.3"
+  }
+}

@@ -1,0 +1,15 @@
+#!/usr/bin/env bash
+# Build everything from a clean checkout (internet available for package registries).
+set -euo pipefail
+
+cd "$(dirname "$0")"
+
+if [ ! -d node_modules ]; then
+  echo "installing dependencies..."
+  npm install --no-audit --no-fund
+fi
+
+echo "bundling app..."
+node esbuild.build.js
+
+echo "build complete -> dist/"

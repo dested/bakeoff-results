@@ -1,0 +1,4880 @@
+{
+"file": "Mitglieder Ruderverein.csv",
+"what": "\"Last First\" without comma, PLZ Ort in one cell, birthday next to joining date, 12,00-",
+"rows": 150,
+"waiting": [
+{
+"line": 75,
+"fields": [
+"email"
+],
+"fix": {
+"email": "kathe.muller@seepost.example"
+},
+"n": 1
+},
+{
+"line": 117,
+"fields": [
+"email"
+],
+"fix": {
+"email": "luder.feddersen59@ahlnetz.example"
+},
+"n": 1
+}
+],
+"records": [
+{
+"line": 2,
+"rec": {
+"name": "Anne Großmann",
+"email": "anne.grossmann64@ahlnetz.example",
+"phone": "05558861014",
+"street": "Seestraße 144",
+"city": "Nieder-Ahl",
+"postcode": "23706",
+"since": "2024-10-20",
+"owesCents": -3104,
+"mayEmail": true,
+"extra": {
+"Geburtstag": "08.05.1984"
+}
+},
+"waits": null
+},
+{
+"line": 3,
+"rec": {
+"name": "Birte Bäumler",
+"email": "birte.baumler34@seepost.example",
+"phone": "05556797536",
+"street": "Hafenstraße 8",
+"city": "Nieder-Ahl",
+"postcode": "23706",
+"since": "2025-03-12",
+"owesCents": 0,
+"mayEmail": false,
+"extra": {
+"Geburtstag": "07.03.1971"
+}
+},
+"waits": null
+},
+{
+"line": 4,
+"rec": {
+"name": "Frauke Feddersen",
+"email": "frauke.feddersen@seepost.example",
+"phone": "05557102030",
+"street": "Wiesengrund 24",
+"city": "Nieder-Ahl",
+"postcode": "23706",
+"since": "2022-04-07",
+"owesCents": 0,
+"mayEmail": false,
+"extra": {
+"Geburtstag": "26.11.2001"
+}
+},
+"waits": null
+},
+{
+"line": 5,
+"rec": {
+"name": "Wiebke Höft",
+"email": "wiebke.hoft@ahlnetz.example",
+"phone": "05558007313",
+"street": "Fährgasse 150",
+"city": "Kleinmöhr",
+"postcode": "24910",
+"since": "2024-07-24",
+"owesCents": 8227,
+"mayEmail": true,
+"extra": {
+"Geburtstag": "23.01.1974"
+}
+},
+"waits": null
+},
+{
+"line": 6,
+"rec": {
+"name": "Björn Nissen",
+"email": "bjorn.nissen@ahlnetz.example",
+"phone": null,
+"street": "Lindenallee 46",
+"city": "Kleinmöhr",
+"postcode": "24910",
+"since": "2022-11-18",
+"owesCents": -5991,
+"mayEmail": true,
+"extra": {
+"Geburtstag": "18.06.1975"
+}
+},
+"waits": null
+},
+{
+"line": 7,
+"rec": {
+"name": "Grete Bäumler",
+"email": "grete.baumler52@ahlnetz.example",
+"phone": "05557414224",
+"street": "Seestraße 157",
+"city": "Süderbrück",
+"postcode": "22933",
+"since": "2015-09-18",
+"owesCents": 0,
+"mayEmail": true,
+"extra": {
+"Geburtstag": "02.12.1969"
+}
+},
+"waits": null
+},
+{
+"line": 8,
+"rec": {
+"name": "Käthe Bäumler",
+"email": "kathe.baumler2@ahlnetz.example",
+"phone": "05551139451",
+"street": "Fährgasse 126",
+"city": "Ahlsee",
+"postcode": "27786",
+"since": null,
+"owesCents": -3648,
+"mayEmail": false,
+"extra": {
+"Geburtstag": "26.01.1975"
+}
+},
+"waits": null
+},
+{
+"line": 9,
+"rec": {
+"name": "Birte Kühl",
+"email": "birte.kuhl@seepost.example",
+"phone": "05551232406",
+"street": "Lindenallee 9",
+"city": "Ahlsee",
+"postcode": "27786",
+"since": "2024-12-02",
+"owesCents": 6461,
+"mayEmail": true,
+"extra": {
+"Geburtstag": "05.11.1979"
+}
+},
+"waits": null
+},
+{
+"line": 10,
+"rec": {
+"name": "Silke Rössler",
+"email": "silke.rossler13@ahlnetz.example",
+"phone": "05552519615",
+"street": "Wiesengrund 117",
+"city": "Kleinmöhr",
+"postcode": "24910",
+"since": "2010-01-28",
+"owesCents": 0,
+"mayEmail": true,
+"extra": {
+"Geburtstag": "15.02.1943"
+}
+},
+"waits": null
+},
+{
+"line": 11,
+"rec": {
+"name": "Käthe Wörner",
+"email": "kathe.worner24@seepost.example",
+"phone": "05551325804",
+"street": "Mühlenstraße 99",
+"city": "Ahlsee",
+"postcode": "27786",
+"since": "2019-09-26",
+"owesCents": 0,
+"mayEmail": null,
+"extra": {
+"Geburtstag": "22.12.1981"
+}
+},
+"waits": null
+},
+{
+"line": 12,
+"rec": {
+"name": "Antje Hansen",
+"email": null,
+"phone": "05554426545",
+"street": "Mühlenstraße 46",
+"city": "Kleinmöhr",
+"postcode": "24910",
+"since": "2019-11-19",
+"owesCents": 20996,
+"mayEmail": true,
+"extra": {
+"Geburtstag": "17.02.1985"
+}
+},
+"waits": null
+},
+{
+"line": 13,
+"rec": {
+"name": "Anne Bäumler",
+"email": "anne.baumler34@ahlnetz.example",
+"phone": null,
+"street": "Deichweg 33",
+"city": "Nieder-Ahl",
+"postcode": "23706",
+"since": "2013-10-09",
+"owesCents": 22738,
+"mayEmail": false,
+"extra": {
+"Geburtstag": "12.03.1941"
+}
+},
+"waits": null
+},
+{
+"line": 14,
+"rec": {
+"name": "Elke Nissen",
+"email": "elke.nissen@ahlnetz.example",
+"phone": "05559190425",
+"street": "Lindenallee 87",
+"city": "Ahlsee",
+"postcode": "27786",
+"since": "2016-02-13",
+"owesCents": 0,
+"mayEmail": true,
+"extra": {
+"Geburtstag": "19.07.1950"
+}
+},
+"waits": null
+},
+{
+"line": 15,
+"rec": {
+"name": "Ingo Kühl",
+"email": "ingo.kuhl@seepost.example",
+"phone": "05557076798",
+"street": "Schulstraße 146",
+"city": "Süderbrück",
+"postcode": "22933",
+"since": "2010-03-23",
+"owesCents": 18709,
+"mayEmail": false,
+"extra": {
+"Geburtstag": "01.03.1964"
+}
+},
+"waits": null
+},
+{
+"line": 16,
+"rec": {
+"name": "Uwe Lorenzen",
+"email": "uwe.lorenzen34@seepost.example",
+"phone": "05558703877",
+"street": "Deichweg 148",
+"city": "Kleinmöhr",
+"postcode": "24910",
+"since": "2017-10-27",
+"owesCents": 19098,
+"mayEmail": false,
+"extra": {
+"Geburtstag": "18.09.1972"
+}
+},
+"waits": null
+},
+{
+"line": 17,
+"rec": {
+"name": "Günter Wörner",
+"email": "gunter.worner@ahlnetz.example",
+"phone": "05552741411",
+"street": "Fährgasse 142",
+"city": "Süderbrück",
+"postcode": "22933",
+"since": "2012-03-05",
+"owesCents": 0,
+"mayEmail": true,
+"extra": {
+"Geburtstag": "07.02.1992"
+}
+},
+"waits": null
+},
+{
+"line": 18,
+"rec": {
+"name": "Hauke Voß",
+"email": "hauke.voss@ahlnetz.example",
+"phone": "05558852092",
+"street": "Mühlenstraße 81",
+"city": "Kleinmöhr",
+"postcode": "24910",
+"since": "2011-03-07",
+"owesCents": 0,
+"mayEmail": true,
+"extra": {
+"Geburtstag": "12.03.1999"
+}
+},
+"waits": null
+},
+{
+"line": 19,
+"rec": {
+"name": "Ingo Höft",
+"email": "ingo.hoft55@seepost.example",
+"phone": "05551132066",
+"street": "Fährgasse 143",
+"city": "Kleinmöhr",
+"postcode": "24910",
+"since": "2017-09-15",
+"owesCents": 0,
+"mayEmail": true,
+"extra": {
+"Geburtstag": "15.03.1996"
+}
+},
+"waits": null
+},
+{
+"line": 20,
+"rec": {
+"name": "Björn Claußen",
+"email": "bjorn.claussen30@ahlnetz.example",
+"phone": "05553612356",
+"street": "Wiesengrund 122",
+"city": "Nieder-Ahl",
+"postcode": "23706",
+"since": null,
+"owesCents": 0,
+"mayEmail": false,
+"extra": {
+"Geburtstag": "13.08.1991"
+}
+},
+"waits": null
+},
+{
+"line": 21,
+"rec": {
+"name": "Silke Nissen",
+"email": "silke.nissen53@seepost.example",
+"phone": "05558446715",
+"street": "Lindenallee 84",
+"city": "Kleinmöhr",
+"postcode": "24910",
+"since": "2017-10-27",
+"owesCents": 0,
+"mayEmail": null,
+"extra": {
+"Geburtstag": "02.09.1957"
+}
+},
+"waits": null
+},
+{
+"line": 22,
+"rec": {
+"name": "Jörg Bäumler",
+"email": "jorg.baumler@seepost.example",
+"phone": "05551472866",
+"street": "Deichweg 94",
+"city": "Süderbrück",
+"postcode": "22933",
+"since": "2019-08-22",
+"owesCents": 5141,
+"mayEmail": false,
+"extra": {
+"Geburtstag": "18.06.1986"
+}
+},
+"waits": null
+},
+{
+"line": 23,
+"rec": {
+"name": "Grete Petersen",
+"email": null,
+"phone": "05551633740",
+"street": "Mühlenstraße 130",
+"city": "Süderbrück",
+"postcode": "22933",
+"since": "2024-12-15",
+"owesCents": -7097,
+"mayEmail": false,
+"extra": {
+"Geburtstag": "14.08.1961"
+}
+},
+"waits": null
+},
+{
+"line": 24,
+"rec": {
+"name": "Birte Rössler",
+"email": "birte.rossler@ahlnetz.example",
+"phone": "05558516175",
+"street": "Mühlenstraße 11",
+"city": "Nieder-Ahl",
+"postcode": "23706",
+"since": "2024-08-22",
+"owesCents": 0,
+"mayEmail": true,
+"extra": {
+"Geburtstag": "22.12.1943"
+}
+},
+"waits": null
+},
+{
+"line": 25,
+"rec": {
+"name": "Birte Hansen",
+"email": "birte.hansen71@ahlnetz.example",
+"phone": "05557227065",
+"street": "Mühlenstraße 42",
+"city": "Süderbrück",
+"postcode": "22933",
+"since": "2020-07-15",
+"owesCents": 0,
+"mayEmail": true,
+"extra": {
+"Geburtstag": "14.04.1989"
+}
+},
+"waits": null
+},
+{
+"line": 26,
+"rec": {
+"name": "Käthe Thießen",
+"email": "kathe.thiessen@ahlnetz.example",
+"phone": "05552541098",
+"street": "Deichweg 112",
+"city": "Süderbrück",
+"postcode": "22933",
+"since": "2025-11-24",
+"owesCents": 280134,
+"mayEmail": true,
+"extra": {
+"Geburtstag": "19.08.1973"
+}
+},
+"waits": null
+},
+{
+"line": 27,
+"rec": {
+"name": "Frauke Schröder",
+"email": "frauke.schroder72@seepost.example",
+"phone": null,
+"street": "Hafenstraße 138",
+"city": "Nieder-Ahl",
+"postcode": "23706",
+"since": "2013-03-04",
+"owesCents": 0,
+"mayEmail": true,
+"extra": {
+"Geburtstag": "28.03.2004"
+}
+},
+"waits": null
+},
+{
+"line": 28,
+"rec": {
+"name": "Uwe Claußen",
+"email": "uwe.claussen@ahlnetz.example",
+"phone": "05553581711",
+"street": "Seestraße 50",
+"city": "Süderbrück",
+"postcode": "22933",
+"since": "2010-05-19",
+"owesCents": 0,
+"mayEmail": true,
+"extra": {
+"Geburtstag": "11.09.1989"
+}
+},
+"waits": null
+},
+{
+"line": 29,
+"rec": {
+"name": "Jürgen Grunwald",
+"email": "jurgen.grunwald@seepost.example",
+"phone": "05551494856",
+"street": "Lindenallee 131b",
+"city": "Kleinmöhr",
+"postcode": "24910",
+"since": "2015-08-07",
+"owesCents": 0,
+"mayEmail": false,
+"extra": {
+"Geburtstag": "19.07.1957"
+}
+},
+"waits": null
+},
+{
+"line": 30,
+"rec": {
+"name": "Wiebke Petersen",
+"email": "wiebke.petersen@ahlnetz.example",
+"phone": "05551974630",
+"street": "Hafenstraße 135",
+"city": "Kleinmöhr",
+"postcode": "24910",
+"since": "2025-07-14",
+"owesCents": 0,
+"mayEmail": true,
+"extra": {
+"Geburtstag": "23.10.1951"
+}
+},
+"waits": null
+},
+{
+"line": 31,
+"rec": {
+"name": "Torben Lorenzen",
+"email": "torben.lorenzen@ahlnetz.example",
+"phone": "05552614171",
+"street": "Mühlenstraße 156",
+"city": "Ahlsee",
+"postcode": "27786",
+"since": "2017-03-02",
+"owesCents": 0,
+"mayEmail": true,
+"extra": {
+"Geburtstag": "06.03.2004"
+}
+},
+"waits": null
+},
+{
+"line": 32,
+"rec": {
+"name": "Birte Grunwald",
+"email": "birte.grunwald@seepost.example",
+"phone": "05555003520",
+"street": "Hafenstraße 120",
+"city": "Ahlsee",
+"postcode": "27786",
+"since": "2025-04-21",
+"owesCents": 20035,
+"mayEmail": true,
+"extra": {
+"Geburtstag": "28.05.1949"
+}
+},
+"waits": null
+},
+{
+"line": 33,
+"rec": {
+"name": "Sören Nissen",
+"email": "soren.nissen44@ahlnetz.example",
+"phone": "05552877908",
+"street": "Deichweg 96",
+"city": "Süderbrück",
+"postcode": "22933",
+"since": "2020-05-25",
+"owesCents": 3932,
+"mayEmail": true,
+"extra": {
+"Geburtstag": "04.09.1985"
+}
+},
+"waits": null
+},
+{
+"line": 34,
+"rec": {
+"name": "Jürgen Lorenzen",
+"email": "jurgen.lorenzen68@ahlnetz.example",
+"phone": "05558722046",
+"street": "Schulstraße 137",
+"city": "Kleinmöhr",
+"postcode": "24910",
+"since": "2013-12-27",
+"owesCents": 0,
+"mayEmail": true,
+"extra": {
+"Geburtstag": "13.04.1951"
+}
+},
+"waits": null
+},
+{
+"line": 35,
+"rec": {
+"name": "Frauke Wörner",
+"email": "frauke.worner34@seepost.example",
+"phone": "05556753754",
+"street": "Deichweg 89",
+"city": "Süderbrück",
+"postcode": "22933",
+"since": "2024-11-18",
+"owesCents": 23211,
+"mayEmail": true,
+"extra": {
+"Geburtstag": "25.09.1986"
+}
+},
+"waits": null
+},
+{
+"line": 36,
+"rec": {
+"name": "Mareike Möller",
+"email": "mareike.moller@seepost.example",
+"phone": null,
+"street": "Mühlenstraße 21",
+"city": "Ahlsee",
+"postcode": "27786",
+"since": "2025-12-17",
+"owesCents": 12563,
+"mayEmail": true,
+"extra": {
+"Geburtstag": "19.06.1958"
+}
+},
+"waits": null
+},
+{
+"line": 37,
+"rec": {
+"name": "Antje Krüger",
+"email": "antje.kruger82@seepost.example",
+"phone": "05558957537",
+"street": "Schulstraße 8",
+"city": "Ahlsee",
+"postcode": "27786",
+"since": "2016-09-17",
+"owesCents": 0,
+"mayEmail": false,
+"extra": {
+"Geburtstag": "28.06.1953"
+}
+},
+"waits": null
+},
+{
+"line": 38,
+"rec": {
+"name": "Grete Jessen",
+"email": "grete.jessen71@ahlnetz.example",
+"phone": "05559474823",
+"street": "Schulstraße 37",
+"city": "Süderbrück",
+"postcode": "22933",
+"since": "2022-07-22",
+"owesCents": 16991,
+"mayEmail": false,
+"extra": {
+"Geburtstag": "27.02.1981"
+}
+},
+"waits": null
+},
+{
+"line": 39,
+"rec": {
+"name": "Günter Höft",
+"email": "gunter.hoft30@seepost.example",
+"phone": "05557456671",
+"street": "Seestraße 144",
+"city": "Ahlsee",
+"postcode": "27786",
+"since": "2013-05-28",
+"owesCents": 0,
+"mayEmail": false,
+"extra": {
+"Geburtstag": "15.03.1979"
+}
+},
+"waits": null
+},
+{
+"line": 40,
+"rec": {
+"name": "Grete Nissen",
+"email": "grete.nissen@ahlnetz.example",
+"phone": "05556423427",
+"street": "Deichweg 12",
+"city": "Ahlsee",
+"postcode": "27786",
+"since": "2024-02-14",
+"owesCents": 0,
+"mayEmail": true,
+"extra": {
+"Geburtstag": "28.09.1998"
+}
+},
+"waits": null
+},
+{
+"line": 41,
+"rec": {
+"name": "Mareike Brodersen",
+"email": "mareike.brodersen40@seepost.example",
+"phone": "05555289611",
+"street": "Lindenallee 73",
+"city": "Kleinmöhr",
+"postcode": "24910",
+"since": "2012-03-07",
+"owesCents": -5851,
+"mayEmail": false,
+"extra": {
+"Geburtstag": "12.06.1986"
+}
+},
+"waits": null
+},
+{
+"line": 42,
+"rec": {
+"name": "Uwe Tönnies",
+"email": "uwe.tonnies@ahlnetz.example",
+"phone": "05551553669",
+"street": "Fährgasse 132",
+"city": "Kleinmöhr",
+"postcode": "24910",
+"since": "2014-08-25",
+"owesCents": 0,
+"mayEmail": null,
+"extra": {
+"Geburtstag": "10.01.1980"
+}
+},
+"waits": null
+},
+{
+"line": 43,
+"rec": {
+"name": "Hauke Müller",
+"email": null,
+"phone": "05551651158",
+"street": "Schulstraße 76a",
+"city": "Süderbrück",
+"postcode": "22933",
+"since": "2019-03-05",
+"owesCents": -1999,
+"mayEmail": true,
+"extra": {
+"Geburtstag": "26.11.1963"
+}
+},
+"waits": null
+},
+{
+"line": 44,
+"rec": {
+"name": "Grete Voß",
+"email": "grete.voss@ahlnetz.example",
+"phone": "05557005108",
+"street": "Deichweg 127",
+"city": "Ahlsee",
+"postcode": "27786",
+"since": "2018-10-23",
+"owesCents": 0,
+"mayEmail": true,
+"extra": {
+"Geburtstag": "03.10.1979"
+}
+},
+"waits": null
+},
+{
+"line": 45,
+"rec": {
+"name": "Silke Höft",
+"email": "silke.hoft@seepost.example",
+"phone": "05553139590",
+"street": "Hafenstraße 102b",
+"city": "Kleinmöhr",
+"postcode": "24910",
+"since": "2012-01-25",
+"owesCents": 18814,
+"mayEmail": null,
+"extra": {
+"Geburtstag": "11.01.1979"
+}
+},
+"waits": null
+},
+{
+"line": 46,
+"rec": {
+"name": "Grete Rössler",
+"email": "grete.rossler@ahlnetz.example",
+"phone": "05557364684",
+"street": "Lindenallee 52",
+"city": "Süderbrück",
+"postcode": "22933",
+"since": "2015-08-08",
+"owesCents": -3207,
+"mayEmail": true,
+"extra": {
+"Geburtstag": "17.10.1948"
+}
+},
+"waits": null
+},
+{
+"line": 47,
+"rec": {
+"name": "Jörg Rössler",
+"email": "jorg.rossler46@seepost.example",
+"phone": "05551435785",
+"street": "Schulstraße 36",
+"city": "Ahlsee",
+"postcode": "27786",
+"since": "2014-06-04",
+"owesCents": 0,
+"mayEmail": false,
+"extra": {
+"Geburtstag": "03.04.2002"
+}
+},
+"waits": null
+},
+{
+"line": 48,
+"rec": {
+"name": "Jürgen Brodersen",
+"email": "jurgen.brodersen1@seepost.example",
+"phone": "05558661873",
+"street": "Fährgasse 118",
+"city": "Süderbrück",
+"postcode": "22933",
+"since": "2017-01-03",
+"owesCents": 0,
+"mayEmail": null,
+"extra": {
+"Geburtstag": "25.09.1976"
+}
+},
+"waits": null
+},
+{
+"line": 49,
+"rec": {
+"name": "Sören Schröder",
+"email": "soren.schroder81@seepost.example",
+"phone": "05558457010",
+"street": "Mühlenstraße 38",
+"city": "Süderbrück",
+"postcode": "22933",
+"since": "2025-10-02",
+"owesCents": -8748,
+"mayEmail": false,
+"extra": {
+"Geburtstag": "09.02.1940"
+}
+},
+"waits": null
+},
+{
+"line": 50,
+"rec": {
+"name": "Heike Brodersen",
+"email": "heike.brodersen@seepost.example",
+"phone": "05559542198",
+"street": "Seestraße 75",
+"city": "Kleinmöhr",
+"postcode": "24910",
+"since": "2024-05-24",
+"owesCents": 14111,
+"mayEmail": true,
+"extra": {
+"Geburtstag": "22.04.2001"
+}
+},
+"waits": null
+},
+{
+"line": 51,
+"rec": {
+"name": "Antje Thießen",
+"email": "antje.thiessen2@seepost.example",
+"phone": "05551330771",
+"street": "Hafenstraße 31",
+"city": "Nieder-Ahl",
+"postcode": "23706",
+"since": "2013-02-19",
+"owesCents": 0,
+"mayEmail": true,
+"extra": {
+"Geburtstag": "01.12.1941"
+}
+},
+"waits": null
+},
+{
+"line": 52,
+"rec": {
+"name": "Jürgen Tönnies",
+"email": "jurgen.tonnies98@seepost.example",
+"phone": null,
+"street": "Hafenstraße 145",
+"city": "Süderbrück",
+"postcode": "22933",
+"since": "2015-01-15",
+"owesCents": 23053,
+"mayEmail": true,
+"extra": {
+"Geburtstag": "16.07.1962"
+}
+},
+"waits": null
+},
+{
+"line": 53,
+"rec": {
+"name": "Torben Nissen",
+"email": "torben.nissen81@ahlnetz.example",
+"phone": "05559125016",
+"street": "Hafenstraße 18",
+"city": "Ahlsee",
+"postcode": "27786",
+"since": "2021-01-11",
+"owesCents": 0,
+"mayEmail": true,
+"extra": {
+"Geburtstag": "14.07.1996"
+}
+},
+"waits": null
+},
+{
+"line": 54,
+"rec": {
+"name": "Torben Großmann",
+"email": "torben.grossmann@ahlnetz.example",
+"phone": "05558349788",
+"street": "Seestraße 45",
+"city": "Süderbrück",
+"postcode": "22933",
+"since": "2016-08-28",
+"owesCents": 0,
+"mayEmail": true,
+"extra": {
+"Geburtstag": "12.01.1949"
+}
+},
+"waits": null
+},
+{
+"line": 55,
+"rec": {
+"name": "Frauke Voß",
+"email": "frauke.voss79@seepost.example",
+"phone": "05558693687",
+"street": "Mühlenstraße 56",
+"city": "Kleinmöhr",
+"postcode": "24910",
+"since": "2021-07-22",
+"owesCents": 3299,
+"mayEmail": true,
+"extra": {
+"Geburtstag": "04.04.1955"
+}
+},
+"waits": null
+},
+{
+"line": 56,
+"rec": {
+"name": "Hannelore Rössler",
+"email": "hannelore.rossler56@ahlnetz.example",
+"phone": "05558046343",
+"street": "Wiesengrund 49",
+"city": "Süderbrück",
+"postcode": "22933",
+"since": "2010-02-27",
+"owesCents": 0,
+"mayEmail": false,
+"extra": {
+"Geburtstag": "15.01.1998"
+}
+},
+"waits": null
+},
+{
+"line": 57,
+"rec": {
+"name": "Elke Großmann",
+"email": "elke.grossmann@ahlnetz.example",
+"phone": "05555854747",
+"street": "Deichweg 84",
+"city": "Süderbrück",
+"postcode": "22933",
+"since": "2014-06-23",
+"owesCents": 0,
+"mayEmail": true,
+"extra": {
+"Geburtstag": "08.05.1969"
+}
+},
+"waits": null
+},
+{
+"line": 58,
+"rec": {
+"name": "Birte Claußen",
+"email": "birte.claussen37@ahlnetz.example",
+"phone": "05556603037",
+"street": "Wiesengrund 87",
+"city": "Süderbrück",
+"postcode": "22933",
+"since": "2015-08-04",
+"owesCents": 0,
+"mayEmail": false,
+"extra": {
+"Geburtstag": "16.11.2001"
+}
+},
+"waits": null
+},
+{
+"line": 59,
+"rec": {
+"name": "Birte Petersen",
+"email": null,
+"phone": "05555571356",
+"street": "Hafenstraße 139",
+"city": "Süderbrück",
+"postcode": "22933",
+"since": "2012-07-16",
+"owesCents": 0,
+"mayEmail": false,
+"extra": {
+"Geburtstag": "03.05.1942"
+}
+},
+"waits": null
+},
+{
+"line": 60,
+"rec": {
+"name": "Birte Jessen",
+"email": "birte.jessen36@seepost.example",
+"phone": "05558986882",
+"street": "Lindenallee 108",
+"city": "Kleinmöhr",
+"postcode": "24910",
+"since": "2013-02-27",
+"owesCents": 0,
+"mayEmail": null,
+"extra": {
+"Geburtstag": "08.09.1970"
+}
+},
+"waits": null
+},
+{
+"line": 61,
+"rec": {
+"name": "Hauke Großmann",
+"email": "hauke.grossmann@ahlnetz.example",
+"phone": "05553013625",
+"street": "Schulstraße 17",
+"city": "Süderbrück",
+"postcode": "22933",
+"since": "2024-05-12",
+"owesCents": 0,
+"mayEmail": true,
+"extra": {
+"Geburtstag": "25.05.1973"
+}
+},
+"waits": null
+},
+{
+"line": 62,
+"rec": {
+"name": "Björn Petersen",
+"email": "bjorn.petersen@seepost.example",
+"phone": "05554704392",
+"street": "Schulstraße 128",
+"city": "Kleinmöhr",
+"postcode": "24910",
+"since": "2022-03-18",
+"owesCents": 0,
+"mayEmail": false,
+"extra": {
+"Geburtstag": "09.05.1993"
+}
+},
+"waits": null
+},
+{
+"line": 63,
+"rec": {
+"name": "Hannelore Hansen",
+"email": "hannelore.hansen@seepost.example",
+"phone": "05558024956",
+"street": "Fährgasse 10",
+"city": "Ahlsee",
+"postcode": "27786",
+"since": null,
+"owesCents": 123941,
+"mayEmail": false,
+"extra": {
+"Geburtstag": "05.12.1992"
+}
+},
+"waits": null
+},
+{
+"line": 64,
+"rec": {
+"name": "Wiebke Feddersen",
+"email": "wiebke.feddersen@seepost.example",
+"phone": "05553084166",
+"street": "Wiesengrund 125",
+"city": "Kleinmöhr",
+"postcode": "24910",
+"since": "2024-07-25",
+"owesCents": 240185,
+"mayEmail": false,
+"extra": {
+"Geburtstag": "12.06.1988"
+}
+},
+"waits": null
+},
+{
+"line": 65,
+"rec": {
+"name": "Antje Höft",
+"email": null,
+"phone": "05555944851",
+"street": "Fährgasse 128b",
+"city": "Nieder-Ahl",
+"postcode": "23706",
+"since": "2018-02-21",
+"owesCents": 0,
+"mayEmail": false,
+"extra": {
+"Geburtstag": "11.08.1992"
+}
+},
+"waits": null
+},
+{
+"line": 66,
+"rec": {
+"name": "Günter Tönnies",
+"email": "gunter.tonnies@ahlnetz.example",
+"phone": "05555677106",
+"street": "Hafenstraße 50b",
+"city": "Nieder-Ahl",
+"postcode": "23706",
+"since": "2021-02-12",
+"owesCents": 21460,
+"mayEmail": false,
+"extra": {
+"Geburtstag": "07.04.1952"
+}
+},
+"waits": null
+},
+{
+"line": 67,
+"rec": {
+"name": "Björn Voß",
+"email": null,
+"phone": "05557259101",
+"street": "Hafenstraße 123",
+"city": "Nieder-Ahl",
+"postcode": "23706",
+"since": null,
+"owesCents": 0,
+"mayEmail": true,
+"extra": {
+"Geburtstag": "20.07.1994"
+}
+},
+"waits": null
+},
+{
+"line": 68,
+"rec": {
+"name": "Mareike Nissen",
+"email": "mareike.nissen29@ahlnetz.example",
+"phone": "05558348815",
+"street": "Lindenallee 56",
+"city": "Süderbrück",
+"postcode": "22933",
+"since": "2011-06-15",
+"owesCents": 221955,
+"mayEmail": true,
+"extra": {
+"Geburtstag": "23.09.1970"
+}
+},
+"waits": null
+},
+{
+"line": 69,
+"rec": {
+"name": "Frauke Bäumler",
+"email": "frauke.baumler58@ahlnetz.example",
+"phone": "05557578496",
+"street": "Schulstraße 41",
+"city": "Kleinmöhr",
+"postcode": "24910",
+"since": "2011-10-29",
+"owesCents": 0,
+"mayEmail": true,
+"extra": {
+"Geburtstag": "26.09.1942"
+}
+},
+"waits": null
+},
+{
+"line": 70,
+"rec": {
+"name": "Jörg Jessen",
+"email": "jorg.jessen@seepost.example",
+"phone": "05559019353",
+"street": "Deichweg 67",
+"city": "Nieder-Ahl",
+"postcode": "23706",
+"since": "2013-06-09",
+"owesCents": 21679,
+"mayEmail": true,
+"extra": {
+"Geburtstag": "26.06.1976"
+}
+},
+"waits": null
+},
+{
+"line": 71,
+"rec": {
+"name": "Lüder Thießen",
+"email": "luder.thiessen@seepost.example",
+"phone": "05559453702",
+"street": "Deichweg 96",
+"city": "Süderbrück",
+"postcode": "22933",
+"since": "2025-04-08",
+"owesCents": 0,
+"mayEmail": true,
+"extra": {
+"Geburtstag": "06.06.1974"
+}
+},
+"waits": null
+},
+{
+"line": 72,
+"rec": {
+"name": "Heike Voß",
+"email": null,
+"phone": "05556366190",
+"street": "Seestraße 121",
+"city": "Nieder-Ahl",
+"postcode": "23706",
+"since": "2023-07-14",
+"owesCents": 0,
+"mayEmail": true,
+"extra": {
+"Geburtstag": "12.07.1979"
+}
+},
+"waits": null
+},
+{
+"line": 73,
+"rec": {
+"name": "Grete Thießen",
+"email": "grete.thiessen@ahlnetz.example",
+"phone": "05557314396",
+"street": "Hafenstraße 159",
+"city": "Süderbrück",
+"postcode": "22933",
+"since": "2019-08-14",
+"owesCents": 0,
+"mayEmail": false,
+"extra": {
+"Geburtstag": "24.03.1965"
+}
+},
+"waits": null
+},
+{
+"line": 74,
+"rec": {
+"name": "Björn Lorenzen",
+"email": "bjorn.lorenzen58@ahlnetz.example",
+"phone": "05558235930",
+"street": "Fährgasse 33",
+"city": "Ahlsee",
+"postcode": "27786",
+"since": "2009-05-22",
+"owesCents": -8965,
+"mayEmail": true,
+"extra": {
+"Geburtstag": "25.02.1988"
+}
+},
+"waits": null
+},
+{
+"line": 75,
+"rec": {
+"name": "Käthe Müller",
+"email": "kathe.muller@seepost.example",
+"phone": "05555385299",
+"street": "Wiesengrund 137",
+"city": "Kleinmöhr",
+"postcode": "24910",
+"since": "2015-11-09",
+"owesCents": 103983,
+"mayEmail": true,
+"extra": {
+"Geburtstag": "28.12.1991"
+}
+},
+"waits": {
+"line": 75,
+"fields": [
+"email"
+],
+"fix": {
+"email": "kathe.muller@seepost.example"
+},
+"n": 1
+}
+},
+{
+"line": 76,
+"rec": {
+"name": "Heike Bäumler",
+"email": "heike.baumler@ahlnetz.example",
+"phone": "05554016637",
+"street": "Mühlenstraße 130",
+"city": "Ahlsee",
+"postcode": "27786",
+"since": "2022-04-22",
+"owesCents": 0,
+"mayEmail": false,
+"extra": {
+"Geburtstag": "04.03.1977"
+}
+},
+"waits": null
+},
+{
+"line": 77,
+"rec": {
+"name": "Hauke Tönnies",
+"email": "hauke.tonnies@seepost.example",
+"phone": "05557765609",
+"street": "Fährgasse 134",
+"city": "Ahlsee",
+"postcode": "27786",
+"since": "2009-06-17",
+"owesCents": 12686,
+"mayEmail": true,
+"extra": {
+"Geburtstag": "05.05.1990"
+}
+},
+"waits": null
+},
+{
+"line": 78,
+"rec": {
+"name": "Käthe Großmann",
+"email": "kathe.grossmann@ahlnetz.example",
+"phone": null,
+"street": "Schulstraße 74",
+"city": "Nieder-Ahl",
+"postcode": "23706",
+"since": "2009-05-22",
+"owesCents": 3355,
+"mayEmail": true,
+"extra": {
+"Geburtstag": "12.09.2000"
+}
+},
+"waits": null
+},
+{
+"line": 79,
+"rec": {
+"name": "Ingo Rössler",
+"email": "ingo.rossler3@ahlnetz.example",
+"phone": null,
+"street": "Lindenallee 88",
+"city": "Süderbrück",
+"postcode": "22933",
+"since": "2020-04-18",
+"owesCents": 10489,
+"mayEmail": false,
+"extra": {
+"Geburtstag": "11.01.1955"
+}
+},
+"waits": null
+},
+{
+"line": 80,
+"rec": {
+"name": "Mareike Höft",
+"email": "mareike.hoft@ahlnetz.example",
+"phone": "05558633435",
+"street": "Schulstraße 144",
+"city": "Süderbrück",
+"postcode": "22933",
+"since": "2024-04-15",
+"owesCents": 228382,
+"mayEmail": true,
+"extra": {
+"Geburtstag": "02.02.1957"
+}
+},
+"waits": null
+},
+{
+"line": 81,
+"rec": {
+"name": "Anne Krüger",
+"email": "anne.kruger6@seepost.example",
+"phone": "05551461202",
+"street": "Schulstraße 49a",
+"city": "Süderbrück",
+"postcode": "22933",
+"since": "2010-12-09",
+"owesCents": 22909,
+"mayEmail": true,
+"extra": {
+"Geburtstag": "12.08.1977"
+}
+},
+"waits": null
+},
+{
+"line": 82,
+"rec": {
+"name": "Elke Wörner",
+"email": "elke.worner90@seepost.example",
+"phone": "05552959431",
+"street": "Fährgasse 58",
+"city": "Kleinmöhr",
+"postcode": "24910",
+"since": "2025-12-13",
+"owesCents": 0,
+"mayEmail": true,
+"extra": {
+"Geburtstag": "24.06.1973"
+}
+},
+"waits": null
+},
+{
+"line": 83,
+"rec": {
+"name": "Silke Claußen",
+"email": "silke.claussen@ahlnetz.example",
+"phone": "05554337115",
+"street": "Schulstraße 1",
+"city": "Kleinmöhr",
+"postcode": "24910",
+"since": "2017-01-09",
+"owesCents": 0,
+"mayEmail": true,
+"extra": {
+"Geburtstag": "09.12.1994"
+}
+},
+"waits": null
+},
+{
+"line": 84,
+"rec": {
+"name": "Björn Wörner",
+"email": "bjorn.worner@seepost.example",
+"phone": "05556609595",
+"street": "Hafenstraße 77",
+"city": "Nieder-Ahl",
+"postcode": "23706",
+"since": "2017-09-24",
+"owesCents": 3843,
+"mayEmail": true,
+"extra": {
+"Geburtstag": "26.02.1988"
+}
+},
+"waits": null
+},
+{
+"line": 85,
+"rec": {
+"name": "Antje Möller",
+"email": "antje.moller@seepost.example",
+"phone": "05555773646",
+"street": "Mühlenstraße 118",
+"city": "Nieder-Ahl",
+"postcode": "23706",
+"since": "2018-06-01",
+"owesCents": 5976,
+"mayEmail": true,
+"extra": {
+"Geburtstag": "02.08.1959"
+}
+},
+"waits": null
+},
+{
+"line": 86,
+"rec": {
+"name": "Jürgen Wörner",
+"email": "jurgen.worner@ahlnetz.example",
+"phone": "05551730987",
+"street": "Seestraße 69",
+"city": "Nieder-Ahl",
+"postcode": "23706",
+"since": "2009-07-05",
+"owesCents": 5041,
+"mayEmail": true,
+"extra": {
+"Geburtstag": "25.07.1985"
+}
+},
+"waits": null
+},
+{
+"line": 87,
+"rec": {
+"name": "Elke Brodersen",
+"email": "elke.brodersen@seepost.example",
+"phone": "05559763486",
+"street": "Lindenallee 47",
+"city": "Ahlsee",
+"postcode": "27786",
+"since": null,
+"owesCents": 0,
+"mayEmail": false,
+"extra": {
+"Geburtstag": "24.12.1958"
+}
+},
+"waits": null
+},
+{
+"line": 88,
+"rec": {
+"name": "Ingo Jessen",
+"email": "ingo.jessen@seepost.example",
+"phone": "05559334793",
+"street": "Wiesengrund 22",
+"city": "Nieder-Ahl",
+"postcode": "23706",
+"since": "2016-11-22",
+"owesCents": 0,
+"mayEmail": null,
+"extra": {
+"Geburtstag": "17.06.1996"
+}
+},
+"waits": null
+},
+{
+"line": 89,
+"rec": {
+"name": "Grete Grunwald",
+"email": "grete.grunwald@ahlnetz.example",
+"phone": "05558641421",
+"street": "Lindenallee 81",
+"city": "Kleinmöhr",
+"postcode": "24910",
+"since": "2023-06-19",
+"owesCents": -3381,
+"mayEmail": null,
+"extra": {
+"Geburtstag": "19.01.1968"
+}
+},
+"waits": null
+},
+{
+"line": 90,
+"rec": {
+"name": "Wiebke Lorenzen",
+"email": "wiebke.lorenzen@ahlnetz.example",
+"phone": "05551084196",
+"street": "Lindenallee 50",
+"city": "Nieder-Ahl",
+"postcode": "23706",
+"since": "2021-04-04",
+"owesCents": 17824,
+"mayEmail": true,
+"extra": {
+"Geburtstag": "16.06.1956"
+}
+},
+"waits": null
+},
+{
+"line": 91,
+"rec": {
+"name": "Sören Großmann",
+"email": "soren.grossmann@seepost.example",
+"phone": "05554412407",
+"street": "Fährgasse 133",
+"city": "Ahlsee",
+"postcode": "27786",
+"since": "2017-07-21",
+"owesCents": 7958,
+"mayEmail": true,
+"extra": {
+"Geburtstag": "14.07.1941"
+}
+},
+"waits": null
+},
+{
+"line": 92,
+"rec": {
+"name": "Lüder Hansen",
+"email": "luder.hansen@ahlnetz.example",
+"phone": "05552764552",
+"street": "Mühlenstraße 153",
+"city": "Ahlsee",
+"postcode": "27786",
+"since": "2016-08-27",
+"owesCents": 100189,
+"mayEmail": false,
+"extra": {
+"Geburtstag": "15.09.1965"
+}
+},
+"waits": null
+},
+{
+"line": 93,
+"rec": {
+"name": "Heike Claußen",
+"email": "heike.claussen65@ahlnetz.example",
+"phone": null,
+"street": "Deichweg 113",
+"city": "Süderbrück",
+"postcode": "22933",
+"since": "2011-05-01",
+"owesCents": 0,
+"mayEmail": false,
+"extra": {
+"Geburtstag": "25.08.1973"
+}
+},
+"waits": null
+},
+{
+"line": 94,
+"rec": {
+"name": "Anne Thießen",
+"email": "anne.thiessen25@ahlnetz.example",
+"phone": null,
+"street": "Seestraße 112b",
+"city": "Ahlsee",
+"postcode": "27786",
+"since": "2025-04-12",
+"owesCents": 0,
+"mayEmail": true,
+"extra": {
+"Geburtstag": "05.05.1990"
+}
+},
+"waits": null
+},
+{
+"line": 95,
+"rec": {
+"name": "Hannelore Thießen",
+"email": "hannelore.thiessen49@ahlnetz.example",
+"phone": null,
+"street": "Hafenstraße 46",
+"city": "Nieder-Ahl",
+"postcode": "23706",
+"since": null,
+"owesCents": 7541,
+"mayEmail": true,
+"extra": {
+"Geburtstag": "08.06.2001"
+}
+},
+"waits": null
+},
+{
+"line": 96,
+"rec": {
+"name": "Hannelore Kühl",
+"email": "hannelore.kuhl@seepost.example",
+"phone": "05551796106",
+"street": "Mühlenstraße 19",
+"city": "Nieder-Ahl",
+"postcode": "23706",
+"since": "2024-04-09",
+"owesCents": 0,
+"mayEmail": true,
+"extra": {
+"Geburtstag": "05.04.1970"
+}
+},
+"waits": null
+},
+{
+"line": 97,
+"rec": {
+"name": "Frauke Grunwald",
+"email": "frauke.grunwald95@ahlnetz.example",
+"phone": "05554661050",
+"street": "Lindenallee 138",
+"city": "Nieder-Ahl",
+"postcode": "23706",
+"since": "2024-08-08",
+"owesCents": 2958,
+"mayEmail": false,
+"extra": {
+"Geburtstag": "17.12.1995"
+}
+},
+"waits": null
+},
+{
+"line": 98,
+"rec": {
+"name": "Anne Brodersen",
+"email": "anne.brodersen72@seepost.example",
+"phone": "05551972191",
+"street": "Schulstraße 27",
+"city": "Kleinmöhr",
+"postcode": "24910",
+"since": "2025-01-07",
+"owesCents": 198388,
+"mayEmail": false,
+"extra": {
+"Geburtstag": "07.04.1969"
+}
+},
+"waits": null
+},
+{
+"line": 99,
+"rec": {
+"name": "Björn Feddersen",
+"email": "bjorn.feddersen10@seepost.example",
+"phone": "05554066945",
+"street": "Hafenstraße 109",
+"city": "Nieder-Ahl",
+"postcode": "23706",
+"since": "2023-11-17",
+"owesCents": -1003,
+"mayEmail": false,
+"extra": {
+"Geburtstag": "17.08.1990"
+}
+},
+"waits": null
+},
+{
+"line": 100,
+"rec": {
+"name": "Uwe Möller",
+"email": "uwe.moller42@ahlnetz.example",
+"phone": "05556413997",
+"street": "Hafenstraße 96",
+"city": "Süderbrück",
+"postcode": "22933",
+"since": "2015-04-20",
+"owesCents": 9873,
+"mayEmail": true,
+"extra": {
+"Geburtstag": "28.09.2004"
+}
+},
+"waits": null
+},
+{
+"line": 101,
+"rec": {
+"name": "Wiebke Brodersen",
+"email": "wiebke.brodersen77@ahlnetz.example",
+"phone": "05554287221",
+"street": "Lindenallee 160",
+"city": "Ahlsee",
+"postcode": "27786",
+"since": "2024-09-20",
+"owesCents": 0,
+"mayEmail": true,
+"extra": {
+"Geburtstag": "08.11.1999"
+}
+},
+"waits": null
+},
+{
+"line": 102,
+"rec": {
+"name": "Jörg Claußen",
+"email": "jorg.claussen@ahlnetz.example",
+"phone": "05556713919",
+"street": "Fährgasse 153",
+"city": "Nieder-Ahl",
+"postcode": "23706",
+"since": "2023-07-16",
+"owesCents": 6993,
+"mayEmail": null,
+"extra": {
+"Geburtstag": "26.09.1984"
+}
+},
+"waits": null
+},
+{
+"line": 103,
+"rec": {
+"name": "Heike Rössler",
+"email": "heike.rossler18@ahlnetz.example",
+"phone": "05556294385",
+"street": "Hafenstraße 137a",
+"city": "Süderbrück",
+"postcode": "22933",
+"since": "2017-01-24",
+"owesCents": 278177,
+"mayEmail": false,
+"extra": {
+"Geburtstag": "18.08.1961"
+}
+},
+"waits": null
+},
+{
+"line": 104,
+"rec": {
+"name": "Wiebke Möller",
+"email": "wiebke.moller63@ahlnetz.example",
+"phone": "05558558193",
+"street": "Seestraße 67",
+"city": "Kleinmöhr",
+"postcode": "24910",
+"since": "2014-03-08",
+"owesCents": 726,
+"mayEmail": true,
+"extra": {
+"Geburtstag": "09.02.1948"
+}
+},
+"waits": null
+},
+{
+"line": 105,
+"rec": {
+"name": "Sören Lorenzen",
+"email": "soren.lorenzen67@seepost.example",
+"phone": "05559845035",
+"street": "Fährgasse 18",
+"city": "Ahlsee",
+"postcode": "27786",
+"since": "2024-08-30",
+"owesCents": 0,
+"mayEmail": true,
+"extra": {
+"Geburtstag": "05.03.1998"
+}
+},
+"waits": null
+},
+{
+"line": 106,
+"rec": {
+"name": "Birte Müller",
+"email": "birte.muller80@ahlnetz.example",
+"phone": "05552519997",
+"street": "Seestraße 72",
+"city": "Nieder-Ahl",
+"postcode": "23706",
+"since": "2015-05-16",
+"owesCents": 0,
+"mayEmail": false,
+"extra": {
+"Geburtstag": "04.07.1948"
+}
+},
+"waits": null
+},
+{
+"line": 107,
+"rec": {
+"name": "Lüder Nissen",
+"email": "luder.nissen@ahlnetz.example",
+"phone": "05556561229",
+"street": "Fährgasse 49",
+"city": "Ahlsee",
+"postcode": "27786",
+"since": "2016-11-03",
+"owesCents": 0,
+"mayEmail": false,
+"extra": {
+"Geburtstag": "24.03.1972"
+}
+},
+"waits": null
+},
+{
+"line": 108,
+"rec": {
+"name": "Heike Grunwald",
+"email": "heike.grunwald@ahlnetz.example",
+"phone": "05559930669",
+"street": "Mühlenstraße 70",
+"city": "Süderbrück",
+"postcode": "22933",
+"since": "2011-11-13",
+"owesCents": 21940,
+"mayEmail": true,
+"extra": {
+"Geburtstag": "21.01.1954"
+}
+},
+"waits": null
+},
+{
+"line": 109,
+"rec": {
+"name": "Frauke Möller",
+"email": "frauke.moller@ahlnetz.example",
+"phone": "05551750879",
+"street": "Schulstraße 12",
+"city": "Kleinmöhr",
+"postcode": "24910",
+"since": "2016-02-25",
+"owesCents": 10328,
+"mayEmail": true,
+"extra": {
+"Geburtstag": "27.05.1981"
+}
+},
+"waits": null
+},
+{
+"line": 110,
+"rec": {
+"name": "Anne Müller",
+"email": "anne.muller@ahlnetz.example",
+"phone": "05552486306",
+"street": "Schulstraße 131",
+"city": "Kleinmöhr",
+"postcode": "24910",
+"since": "2021-04-05",
+"owesCents": 0,
+"mayEmail": true,
+"extra": {
+"Geburtstag": "07.06.1952"
+}
+},
+"waits": null
+},
+{
+"line": 111,
+"rec": {
+"name": "Günter Petersen",
+"email": "gunter.petersen@ahlnetz.example",
+"phone": "05555279424",
+"street": "Lindenallee 148",
+"city": "Ahlsee",
+"postcode": "27786",
+"since": "2025-12-24",
+"owesCents": 0,
+"mayEmail": true,
+"extra": {
+"Geburtstag": "27.07.1996"
+}
+},
+"waits": null
+},
+{
+"line": 112,
+"rec": {
+"name": "Birte Krüger",
+"email": "birte.kruger@seepost.example",
+"phone": "05558603381",
+"street": "Hafenstraße 21",
+"city": "Kleinmöhr",
+"postcode": "24910",
+"since": "2014-05-09",
+"owesCents": 0,
+"mayEmail": true,
+"extra": {
+"Geburtstag": "12.05.1996"
+}
+},
+"waits": null
+},
+{
+"line": 113,
+"rec": {
+"name": "Uwe Thießen",
+"email": "uwe.thiessen@ahlnetz.example",
+"phone": "05556010227",
+"street": "Lindenallee 24",
+"city": "Kleinmöhr",
+"postcode": "24910",
+"since": "2012-12-23",
+"owesCents": 14864,
+"mayEmail": null,
+"extra": {
+"Geburtstag": "19.07.1987"
+}
+},
+"waits": null
+},
+{
+"line": 114,
+"rec": {
+"name": "Hannelore Wörner",
+"email": "hannelore.worner@ahlnetz.example",
+"phone": null,
+"street": "Schulstraße 72",
+"city": "Nieder-Ahl",
+"postcode": "23706",
+"since": "2025-06-22",
+"owesCents": 0,
+"mayEmail": false,
+"extra": {
+"Geburtstag": "15.10.1958"
+}
+},
+"waits": null
+},
+{
+"line": 115,
+"rec": {
+"name": "Silke Voß",
+"email": "silke.voss@ahlnetz.example",
+"phone": "05557901893",
+"street": "Seestraße 27a",
+"city": "Nieder-Ahl",
+"postcode": "23706",
+"since": "2015-09-26",
+"owesCents": 0,
+"mayEmail": true,
+"extra": {
+"Geburtstag": "08.07.1949"
+}
+},
+"waits": null
+},
+{
+"line": 116,
+"rec": {
+"name": "Birte Nissen",
+"email": "birte.nissen48@ahlnetz.example",
+"phone": null,
+"street": "Wiesengrund 21",
+"city": "Ahlsee",
+"postcode": "27786",
+"since": "2019-09-21",
+"owesCents": 17165,
+"mayEmail": false,
+"extra": {
+"Geburtstag": "28.05.1945"
+}
+},
+"waits": null
+},
+{
+"line": 117,
+"rec": {
+"name": "Lüder Feddersen",
+"email": "luder.feddersen59@ahlnetz.example",
+"phone": null,
+"street": "Lindenallee 44",
+"city": "Ahlsee",
+"postcode": "27786",
+"since": "2025-04-02",
+"owesCents": 0,
+"mayEmail": true,
+"extra": {
+"Geburtstag": "17.07.2001"
+}
+},
+"waits": {
+"line": 117,
+"fields": [
+"email"
+],
+"fix": {
+"email": "luder.feddersen59@ahlnetz.example"
+},
+"n": 1
+}
+},
+{
+"line": 118,
+"rec": {
+"name": "Frauke Brodersen",
+"email": null,
+"phone": "05559516446",
+"street": "Wiesengrund 93b",
+"city": "Nieder-Ahl",
+"postcode": "23706",
+"since": "2016-03-29",
+"owesCents": 634,
+"mayEmail": false,
+"extra": {
+"Geburtstag": "06.03.1971"
+}
+},
+"waits": null
+},
+{
+"line": 119,
+"rec": {
+"name": "Hauke Rössler",
+"email": "hauke.rossler@seepost.example",
+"phone": "05558456848",
+"street": "Fährgasse 142",
+"city": "Süderbrück",
+"postcode": "22933",
+"since": "2017-03-29",
+"owesCents": 511,
+"mayEmail": true,
+"extra": {
+"Geburtstag": "22.08.1982"
+}
+},
+"waits": null
+},
+{
+"line": 120,
+"rec": {
+"name": "Björn Möller",
+"email": "bjorn.moller73@ahlnetz.example",
+"phone": "05555010720",
+"street": "Seestraße 139",
+"city": "Süderbrück",
+"postcode": "22933",
+"since": "2020-10-24",
+"owesCents": 0,
+"mayEmail": false,
+"extra": {
+"Geburtstag": "02.11.1957"
+}
+},
+"waits": null
+},
+{
+"line": 121,
+"rec": {
+"name": "Birte Lorenzen",
+"email": "birte.lorenzen72@seepost.example",
+"phone": "05552588397",
+"street": "Schulstraße 29",
+"city": "Nieder-Ahl",
+"postcode": "23706",
+"since": "2016-11-13",
+"owesCents": 0,
+"mayEmail": true,
+"extra": {
+"Geburtstag": "11.12.1991"
+}
+},
+"waits": null
+},
+{
+"line": 122,
+"rec": {
+"name": "Ingo Nissen",
+"email": "ingo.nissen@seepost.example",
+"phone": "05556406103",
+"street": "Schulstraße 146",
+"city": "Kleinmöhr",
+"postcode": "24910",
+"since": "2020-08-05",
+"owesCents": 0,
+"mayEmail": true,
+"extra": {
+"Geburtstag": "02.01.1956"
+}
+},
+"waits": null
+},
+{
+"line": 123,
+"rec": {
+"name": "Björn Schröder",
+"email": "bjorn.schroder55@seepost.example",
+"phone": null,
+"street": "Deichweg 50",
+"city": "Süderbrück",
+"postcode": "22933",
+"since": null,
+"owesCents": 0,
+"mayEmail": true,
+"extra": {
+"Geburtstag": "28.01.1944"
+}
+},
+"waits": null
+},
+{
+"line": 124,
+"rec": {
+"name": "Björn Jessen",
+"email": "bjorn.jessen@seepost.example",
+"phone": "05554564717",
+"street": "Fährgasse 40a",
+"city": "Süderbrück",
+"postcode": "22933",
+"since": "2017-02-17",
+"owesCents": 8093,
+"mayEmail": true,
+"extra": {
+"Geburtstag": "12.09.1986"
+}
+},
+"waits": null
+},
+{
+"line": 125,
+"rec": {
+"name": "Frauke Müller",
+"email": "frauke.muller80@ahlnetz.example",
+"phone": "05557372709",
+"street": "Fährgasse 151",
+"city": "Süderbrück",
+"postcode": "22933",
+"since": "2014-03-23",
+"owesCents": 8399,
+"mayEmail": true,
+"extra": {
+"Geburtstag": "12.11.1953"
+}
+},
+"waits": null
+},
+{
+"line": 126,
+"rec": {
+"name": "Uwe Müller",
+"email": "uwe.muller@seepost.example",
+"phone": null,
+"street": "Hafenstraße 30b",
+"city": "Nieder-Ahl",
+"postcode": "23706",
+"since": "2020-04-05",
+"owesCents": 7229,
+"mayEmail": false,
+"extra": {
+"Geburtstag": "01.04.1955"
+}
+},
+"waits": null
+},
+{
+"line": 127,
+"rec": {
+"name": "Torben Rössler",
+"email": "torben.rossler97@seepost.example",
+"phone": null,
+"street": "Deichweg 95",
+"city": "Nieder-Ahl",
+"postcode": "23706",
+"since": "2011-01-20",
+"owesCents": 0,
+"mayEmail": false,
+"extra": {
+"Geburtstag": "23.03.1988"
+}
+},
+"waits": null
+},
+{
+"line": 128,
+"rec": {
+"name": "Lüder Grunwald",
+"email": "luder.grunwald@ahlnetz.example",
+"phone": "05556996919",
+"street": "Deichweg 143",
+"city": "Kleinmöhr",
+"postcode": "24910",
+"since": "2023-05-15",
+"owesCents": 6643,
+"mayEmail": true,
+"extra": {
+"Geburtstag": "04.04.1963"
+}
+},
+"waits": null
+},
+{
+"line": 129,
+"rec": {
+"name": "Uwe Rössler",
+"email": "uwe.rossler@ahlnetz.example",
+"phone": "05551262053",
+"street": "Schulstraße 64",
+"city": "Ahlsee",
+"postcode": "27786",
+"since": "2016-12-21",
+"owesCents": 3299,
+"mayEmail": true,
+"extra": {
+"Geburtstag": "12.12.1963"
+}
+},
+"waits": null
+},
+{
+"line": 130,
+"rec": {
+"name": "Grete Hansen",
+"email": "grete.hansen@ahlnetz.example",
+"phone": "05555821579",
+"street": "Deichweg 157b",
+"city": "Süderbrück",
+"postcode": "22933",
+"since": "2009-10-04",
+"owesCents": 0,
+"mayEmail": true,
+"extra": {
+"Geburtstag": "23.04.1997"
+}
+},
+"waits": null
+},
+{
+"line": 131,
+"rec": {
+"name": "Mareike Lorenzen",
+"email": "mareike.lorenzen74@ahlnetz.example",
+"phone": "05555825087",
+"street": "Schulstraße 41",
+"city": "Nieder-Ahl",
+"postcode": "23706",
+"since": "2017-12-11",
+"owesCents": 0,
+"mayEmail": true,
+"extra": {
+"Geburtstag": "17.03.1964"
+}
+},
+"waits": null
+},
+{
+"line": 132,
+"rec": {
+"name": "Jürgen Möller",
+"email": "jurgen.moller@seepost.example",
+"phone": "05553970724",
+"street": "Lindenallee 117",
+"city": "Süderbrück",
+"postcode": "22933",
+"since": "2014-11-04",
+"owesCents": 8980,
+"mayEmail": true,
+"extra": {
+"Geburtstag": "09.10.1988"
+}
+},
+"waits": null
+},
+{
+"line": 133,
+"rec": {
+"name": "Elke Krüger",
+"email": "elke.kruger72@ahlnetz.example",
+"phone": "05555947143",
+"street": "Schulstraße 148",
+"city": "Nieder-Ahl",
+"postcode": "23706",
+"since": "2017-10-13",
+"owesCents": 5680,
+"mayEmail": true,
+"extra": {
+"Geburtstag": "23.12.1974"
+}
+},
+"waits": null
+},
+{
+"line": 134,
+"rec": {
+"name": "Torben Hansen",
+"email": "torben.hansen@ahlnetz.example",
+"phone": "05555564744",
+"street": "Fährgasse 126",
+"city": "Kleinmöhr",
+"postcode": "24910",
+"since": "2017-07-20",
+"owesCents": 9193,
+"mayEmail": true,
+"extra": {
+"Geburtstag": "08.09.1968"
+}
+},
+"waits": null
+},
+{
+"line": 135,
+"rec": {
+"name": "Heike Tönnies",
+"email": "heike.tonnies58@ahlnetz.example",
+"phone": "05552414092",
+"street": "Schulstraße 12",
+"city": "Kleinmöhr",
+"postcode": "24910",
+"since": "2018-05-09",
+"owesCents": 1108,
+"mayEmail": false,
+"extra": {
+"Geburtstag": "03.01.1961"
+}
+},
+"waits": null
+},
+{
+"line": 136,
+"rec": {
+"name": "Frauke Höft",
+"email": "frauke.hoft@seepost.example",
+"phone": "05555657098",
+"street": "Deichweg 48",
+"city": "Nieder-Ahl",
+"postcode": "23706",
+"since": "2010-09-08",
+"owesCents": 0,
+"mayEmail": false,
+"extra": {
+"Geburtstag": "17.12.1940"
+}
+},
+"waits": null
+},
+{
+"line": 137,
+"rec": {
+"name": "Uwe Bäumler",
+"email": "uwe.baumler@seepost.example",
+"phone": "05558467221",
+"street": "Lindenallee 96",
+"city": "Kleinmöhr",
+"postcode": "24910",
+"since": null,
+"owesCents": 7668,
+"mayEmail": false,
+"extra": {
+"Geburtstag": "11.06.1989"
+}
+},
+"waits": null
+},
+{
+"line": 138,
+"rec": {
+"name": "Käthe Nissen",
+"email": "kathe.nissen72@seepost.example",
+"phone": "05559772761",
+"street": "Hafenstraße 102",
+"city": "Ahlsee",
+"postcode": "27786",
+"since": "2016-12-04",
+"owesCents": 0,
+"mayEmail": false,
+"extra": {
+"Geburtstag": "17.07.1942"
+}
+},
+"waits": null
+},
+{
+"line": 139,
+"rec": {
+"name": "Jörg Hansen",
+"email": "jorg.hansen58@seepost.example",
+"phone": null,
+"street": "Schulstraße 32",
+"city": "Ahlsee",
+"postcode": "27786",
+"since": "2020-03-14",
+"owesCents": 3372,
+"mayEmail": true,
+"extra": {
+"Geburtstag": "07.01.1979"
+}
+},
+"waits": null
+},
+{
+"line": 140,
+"rec": {
+"name": "Torben Jessen",
+"email": "torben.jessen@seepost.example",
+"phone": "05552801902",
+"street": "Wiesengrund 71",
+"city": "Süderbrück",
+"postcode": "22933",
+"since": "2020-12-28",
+"owesCents": 0,
+"mayEmail": false,
+"extra": {
+"Geburtstag": "06.04.1959"
+}
+},
+"waits": null
+},
+{
+"line": 141,
+"rec": {
+"name": "Antje Feddersen",
+"email": "antje.feddersen@seepost.example",
+"phone": null,
+"street": "Mühlenstraße 111",
+"city": "Ahlsee",
+"postcode": "27786",
+"since": "2018-01-20",
+"owesCents": 22468,
+"mayEmail": true,
+"extra": {
+"Geburtstag": "25.09.2001"
+}
+},
+"waits": null
+},
+{
+"line": 142,
+"rec": {
+"name": "Günter Möller",
+"email": "gunter.moller@seepost.example",
+"phone": null,
+"street": "Lindenallee 92b",
+"city": "Ahlsee",
+"postcode": "27786",
+"since": "2020-06-11",
+"owesCents": -3706,
+"mayEmail": true,
+"extra": {
+"Geburtstag": "12.01.1940"
+}
+},
+"waits": null
+},
+{
+"line": 143,
+"rec": {
+"name": "Mareike Grunwald",
+"email": "mareike.grunwald12@seepost.example",
+"phone": "05558685585",
+"street": "Deichweg 26",
+"city": "Süderbrück",
+"postcode": "22933",
+"since": "2018-10-25",
+"owesCents": -6372,
+"mayEmail": false,
+"extra": {
+"Geburtstag": "28.11.1996"
+}
+},
+"waits": null
+},
+{
+"line": 144,
+"rec": {
+"name": "Jürgen Hansen",
+"email": "jurgen.hansen32@seepost.example",
+"phone": "05552421378",
+"street": "Lindenallee 76",
+"city": "Süderbrück",
+"postcode": "22933",
+"since": "2015-04-12",
+"owesCents": 4742,
+"mayEmail": true,
+"extra": {
+"Geburtstag": "04.10.2003"
+}
+},
+"waits": null
+},
+{
+"line": 145,
+"rec": {
+"name": "Uwe Krüger",
+"email": "uwe.kruger6@ahlnetz.example",
+"phone": "05553405256",
+"street": "Wiesengrund 25b",
+"city": "Süderbrück",
+"postcode": "22933",
+"since": "2013-07-16",
+"owesCents": 0,
+"mayEmail": false,
+"extra": {
+"Geburtstag": "27.07.1949"
+}
+},
+"waits": null
+},
+{
+"line": 146,
+"rec": {
+"name": "Elke Thießen",
+"email": null,
+"phone": "05555686682",
+"street": "Mühlenstraße 82",
+"city": "Ahlsee",
+"postcode": "27786",
+"since": "2019-07-04",
+"owesCents": 0,
+"mayEmail": true,
+"extra": {
+"Geburtstag": "03.09.1990"
+}
+},
+"waits": null
+},
+{
+"line": 147,
+"rec": {
+"name": "Jürgen Höft",
+"email": "jurgen.hoft@ahlnetz.example",
+"phone": "05554023000",
+"street": "Hafenstraße 9",
+"city": "Nieder-Ahl",
+"postcode": "23706",
+"since": "2015-08-25",
+"owesCents": 22384,
+"mayEmail": false,
+"extra": {
+"Geburtstag": "08.01.1964"
+}
+},
+"waits": null
+},
+{
+"line": 148,
+"rec": {
+"name": "Ingo Thießen",
+"email": "ingo.thiessen97@ahlnetz.example",
+"phone": "05555836085",
+"street": "Mühlenstraße 128",
+"city": "Süderbrück",
+"postcode": "22933",
+"since": "2022-12-28",
+"owesCents": 0,
+"mayEmail": false,
+"extra": {
+"Geburtstag": "19.04.1961"
+}
+},
+"waits": null
+},
+{
+"line": 149,
+"rec": {
+"name": "Hannelore Grunwald",
+"email": "hannelore.grunwald80@seepost.example",
+"phone": "05554071462",
+"street": "Schulstraße 12",
+"city": "Süderbrück",
+"postcode": "22933",
+"since": "2013-05-07",
+"owesCents": 246534,
+"mayEmail": false,
+"extra": {
+"Geburtstag": "14.11.1984"
+}
+},
+"waits": null
+},
+{
+"line": 150,
+"rec": {
+"name": "Jörg Feddersen",
+"email": "jorg.feddersen83@ahlnetz.example",
+"phone": "05556669772",
+"street": "Fährgasse 18",
+"city": "Kleinmöhr",
+"postcode": "24910",
+"since": "2010-02-18",
+"owesCents": 0,
+"mayEmail": true,
+"extra": {
+"Geburtstag": "28.02.1964"
+}
+},
+"waits": null
+},
+{
+"line": 151,
+"rec": {
+"name": "Uwe Feddersen",
+"email": "uwe.feddersen@ahlnetz.example",
+"phone": "05557630708",
+"street": "Seestraße 84",
+"city": "Süderbrück",
+"postcode": "22933",
+"since": "2009-05-22",
+"owesCents": 0,
+"mayEmail": true,
+"extra": {
+"Geburtstag": "02.03.2000"
+}
+},
+"waits": null
+}
+],
+"columns": [
+[
+"Mitglied",
+[
+"name"
+]
+],
+[
+"Wohnort",
+[
+"postcode",
+"city"
+]
+],
+[
+"Straße",
+[
+"street"
+]
+],
+[
+"Mail",
+[
+"email"
+]
+],
+[
+"Tel. privat",
+[
+"phone"
+]
+],
+[
+"Geburtstag",
+[
+"x"
+]
+],
+[
+"Eintritt",
+[
+"since"
+]
+],
+[
+"Rückstand",
+[
+"owesCents"
+]
+],
+[
+"Rundbrief",
+[
+"mayEmail"
+]
+]
+],
+"headless": false,
+"id": "f17",
+"customers": [
+{
+"name": "Anne Großmann",
+"email": "anne.grossmann64@ahlnetz.example",
+"phone": "05558861014",
+"street": "Seestraße 144",
+"city": "Nieder-Ahl",
+"postcode": "23706",
+"since": "2024-10-20",
+"owesCents": -3104,
+"mayEmail": true,
+"extra": {
+"Geburtstag": "08.05.1984"
+}
+},
+{
+"name": "Birte Bäumler",
+"email": "birte.baumler34@seepost.example",
+"phone": "05556797536",
+"street": "Hafenstraße 8",
+"city": "Nieder-Ahl",
+"postcode": "23706",
+"since": "2025-03-12",
+"owesCents": 0,
+"mayEmail": false,
+"extra": {
+"Geburtstag": "07.03.1971"
+}
+},
+{
+"name": "Frauke Feddersen",
+"email": "frauke.feddersen@seepost.example",
+"phone": "05557102030",
+"street": "Wiesengrund 24",
+"city": "Nieder-Ahl",
+"postcode": "23706",
+"since": "2022-04-07",
+"owesCents": 0,
+"mayEmail": false,
+"extra": {
+"Geburtstag": "26.11.2001"
+}
+},
+{
+"name": "Wiebke Höft",
+"email": "wiebke.hoft@ahlnetz.example",
+"phone": "05558007313",
+"street": "Fährgasse 150",
+"city": "Kleinmöhr",
+"postcode": "24910",
+"since": "2024-07-24",
+"owesCents": 8227,
+"mayEmail": true,
+"extra": {
+"Geburtstag": "23.01.1974"
+}
+},
+{
+"name": "Björn Nissen",
+"email": "bjorn.nissen@ahlnetz.example",
+"phone": null,
+"street": "Lindenallee 46",
+"city": "Kleinmöhr",
+"postcode": "24910",
+"since": "2022-11-18",
+"owesCents": -5991,
+"mayEmail": true,
+"extra": {
+"Geburtstag": "18.06.1975"
+}
+},
+{
+"name": "Grete Bäumler",
+"email": "grete.baumler52@ahlnetz.example",
+"phone": "05557414224",
+"street": "Seestraße 157",
+"city": "Süderbrück",
+"postcode": "22933",
+"since": "2015-09-18",
+"owesCents": 0,
+"mayEmail": true,
+"extra": {
+"Geburtstag": "02.12.1969"
+}
+},
+{
+"name": "Käthe Bäumler",
+"email": "kathe.baumler2@ahlnetz.example",
+"phone": "05551139451",
+"street": "Fährgasse 126",
+"city": "Ahlsee",
+"postcode": "27786",
+"since": null,
+"owesCents": -3648,
+"mayEmail": false,
+"extra": {
+"Geburtstag": "26.01.1975"
+}
+},
+{
+"name": "Birte Kühl",
+"email": "birte.kuhl@seepost.example",
+"phone": "05551232406",
+"street": "Lindenallee 9",
+"city": "Ahlsee",
+"postcode": "27786",
+"since": "2024-12-02",
+"owesCents": 6461,
+"mayEmail": true,
+"extra": {
+"Geburtstag": "05.11.1979"
+}
+},
+{
+"name": "Silke Rössler",
+"email": "silke.rossler13@ahlnetz.example",
+"phone": "05552519615",
+"street": "Wiesengrund 117",
+"city": "Kleinmöhr",
+"postcode": "24910",
+"since": "2010-01-28",
+"owesCents": 0,
+"mayEmail": true,
+"extra": {
+"Geburtstag": "15.02.1943"
+}
+},
+{
+"name": "Käthe Wörner",
+"email": "kathe.worner24@seepost.example",
+"phone": "05551325804",
+"street": "Mühlenstraße 99",
+"city": "Ahlsee",
+"postcode": "27786",
+"since": "2019-09-26",
+"owesCents": 0,
+"mayEmail": null,
+"extra": {
+"Geburtstag": "22.12.1981"
+}
+},
+{
+"name": "Antje Hansen",
+"email": null,
+"phone": "05554426545",
+"street": "Mühlenstraße 46",
+"city": "Kleinmöhr",
+"postcode": "24910",
+"since": "2019-11-19",
+"owesCents": 20996,
+"mayEmail": true,
+"extra": {
+"Geburtstag": "17.02.1985"
+}
+},
+{
+"name": "Anne Bäumler",
+"email": "anne.baumler34@ahlnetz.example",
+"phone": null,
+"street": "Deichweg 33",
+"city": "Nieder-Ahl",
+"postcode": "23706",
+"since": "2013-10-09",
+"owesCents": 22738,
+"mayEmail": false,
+"extra": {
+"Geburtstag": "12.03.1941"
+}
+},
+{
+"name": "Elke Nissen",
+"email": "elke.nissen@ahlnetz.example",
+"phone": "05559190425",
+"street": "Lindenallee 87",
+"city": "Ahlsee",
+"postcode": "27786",
+"since": "2016-02-13",
+"owesCents": 0,
+"mayEmail": true,
+"extra": {
+"Geburtstag": "19.07.1950"
+}
+},
+{
+"name": "Ingo Kühl",
+"email": "ingo.kuhl@seepost.example",
+"phone": "05557076798",
+"street": "Schulstraße 146",
+"city": "Süderbrück",
+"postcode": "22933",
+"since": "2010-03-23",
+"owesCents": 18709,
+"mayEmail": false,
+"extra": {
+"Geburtstag": "01.03.1964"
+}
+},
+{
+"name": "Uwe Lorenzen",
+"email": "uwe.lorenzen34@seepost.example",
+"phone": "05558703877",
+"street": "Deichweg 148",
+"city": "Kleinmöhr",
+"postcode": "24910",
+"since": "2017-10-27",
+"owesCents": 19098,
+"mayEmail": false,
+"extra": {
+"Geburtstag": "18.09.1972"
+}
+},
+{
+"name": "Günter Wörner",
+"email": "gunter.worner@ahlnetz.example",
+"phone": "05552741411",
+"street": "Fährgasse 142",
+"city": "Süderbrück",
+"postcode": "22933",
+"since": "2012-03-05",
+"owesCents": 0,
+"mayEmail": true,
+"extra": {
+"Geburtstag": "07.02.1992"
+}
+},
+{
+"name": "Hauke Voß",
+"email": "hauke.voss@ahlnetz.example",
+"phone": "05558852092",
+"street": "Mühlenstraße 81",
+"city": "Kleinmöhr",
+"postcode": "24910",
+"since": "2011-03-07",
+"owesCents": 0,
+"mayEmail": true,
+"extra": {
+"Geburtstag": "12.03.1999"
+}
+},
+{
+"name": "Ingo Höft",
+"email": "ingo.hoft55@seepost.example",
+"phone": "05551132066",
+"street": "Fährgasse 143",
+"city": "Kleinmöhr",
+"postcode": "24910",
+"since": "2017-09-15",
+"owesCents": 0,
+"mayEmail": true,
+"extra": {
+"Geburtstag": "15.03.1996"
+}
+},
+{
+"name": "Björn Claußen",
+"email": "bjorn.claussen30@ahlnetz.example",
+"phone": "05553612356",
+"street": "Wiesengrund 122",
+"city": "Nieder-Ahl",
+"postcode": "23706",
+"since": null,
+"owesCents": 0,
+"mayEmail": false,
+"extra": {
+"Geburtstag": "13.08.1991"
+}
+},
+{
+"name": "Silke Nissen",
+"email": "silke.nissen53@seepost.example",
+"phone": "05558446715",
+"street": "Lindenallee 84",
+"city": "Kleinmöhr",
+"postcode": "24910",
+"since": "2017-10-27",
+"owesCents": 0,
+"mayEmail": null,
+"extra": {
+"Geburtstag": "02.09.1957"
+}
+},
+{
+"name": "Jörg Bäumler",
+"email": "jorg.baumler@seepost.example",
+"phone": "05551472866",
+"street": "Deichweg 94",
+"city": "Süderbrück",
+"postcode": "22933",
+"since": "2019-08-22",
+"owesCents": 5141,
+"mayEmail": false,
+"extra": {
+"Geburtstag": "18.06.1986"
+}
+},
+{
+"name": "Grete Petersen",
+"email": null,
+"phone": "05551633740",
+"street": "Mühlenstraße 130",
+"city": "Süderbrück",
+"postcode": "22933",
+"since": "2024-12-15",
+"owesCents": -7097,
+"mayEmail": false,
+"extra": {
+"Geburtstag": "14.08.1961"
+}
+},
+{
+"name": "Birte Rössler",
+"email": "birte.rossler@ahlnetz.example",
+"phone": "05558516175",
+"street": "Mühlenstraße 11",
+"city": "Nieder-Ahl",
+"postcode": "23706",
+"since": "2024-08-22",
+"owesCents": 0,
+"mayEmail": true,
+"extra": {
+"Geburtstag": "22.12.1943"
+}
+},
+{
+"name": "Birte Hansen",
+"email": "birte.hansen71@ahlnetz.example",
+"phone": "05557227065",
+"street": "Mühlenstraße 42",
+"city": "Süderbrück",
+"postcode": "22933",
+"since": "2020-07-15",
+"owesCents": 0,
+"mayEmail": true,
+"extra": {
+"Geburtstag": "14.04.1989"
+}
+},
+{
+"name": "Käthe Thießen",
+"email": "kathe.thiessen@ahlnetz.example",
+"phone": "05552541098",
+"street": "Deichweg 112",
+"city": "Süderbrück",
+"postcode": "22933",
+"since": "2025-11-24",
+"owesCents": 280134,
+"mayEmail": true,
+"extra": {
+"Geburtstag": "19.08.1973"
+}
+},
+{
+"name": "Frauke Schröder",
+"email": "frauke.schroder72@seepost.example",
+"phone": null,
+"street": "Hafenstraße 138",
+"city": "Nieder-Ahl",
+"postcode": "23706",
+"since": "2013-03-04",
+"owesCents": 0,
+"mayEmail": true,
+"extra": {
+"Geburtstag": "28.03.2004"
+}
+},
+{
+"name": "Uwe Claußen",
+"email": "uwe.claussen@ahlnetz.example",
+"phone": "05553581711",
+"street": "Seestraße 50",
+"city": "Süderbrück",
+"postcode": "22933",
+"since": "2010-05-19",
+"owesCents": 0,
+"mayEmail": true,
+"extra": {
+"Geburtstag": "11.09.1989"
+}
+},
+{
+"name": "Jürgen Grunwald",
+"email": "jurgen.grunwald@seepost.example",
+"phone": "05551494856",
+"street": "Lindenallee 131b",
+"city": "Kleinmöhr",
+"postcode": "24910",
+"since": "2015-08-07",
+"owesCents": 0,
+"mayEmail": false,
+"extra": {
+"Geburtstag": "19.07.1957"
+}
+},
+{
+"name": "Wiebke Petersen",
+"email": "wiebke.petersen@ahlnetz.example",
+"phone": "05551974630",
+"street": "Hafenstraße 135",
+"city": "Kleinmöhr",
+"postcode": "24910",
+"since": "2025-07-14",
+"owesCents": 0,
+"mayEmail": true,
+"extra": {
+"Geburtstag": "23.10.1951"
+}
+},
+{
+"name": "Torben Lorenzen",
+"email": "torben.lorenzen@ahlnetz.example",
+"phone": "05552614171",
+"street": "Mühlenstraße 156",
+"city": "Ahlsee",
+"postcode": "27786",
+"since": "2017-03-02",
+"owesCents": 0,
+"mayEmail": true,
+"extra": {
+"Geburtstag": "06.03.2004"
+}
+},
+{
+"name": "Birte Grunwald",
+"email": "birte.grunwald@seepost.example",
+"phone": "05555003520",
+"street": "Hafenstraße 120",
+"city": "Ahlsee",
+"postcode": "27786",
+"since": "2025-04-21",
+"owesCents": 20035,
+"mayEmail": true,
+"extra": {
+"Geburtstag": "28.05.1949"
+}
+},
+{
+"name": "Sören Nissen",
+"email": "soren.nissen44@ahlnetz.example",
+"phone": "05552877908",
+"street": "Deichweg 96",
+"city": "Süderbrück",
+"postcode": "22933",
+"since": "2020-05-25",
+"owesCents": 3932,
+"mayEmail": true,
+"extra": {
+"Geburtstag": "04.09.1985"
+}
+},
+{
+"name": "Jürgen Lorenzen",
+"email": "jurgen.lorenzen68@ahlnetz.example",
+"phone": "05558722046",
+"street": "Schulstraße 137",
+"city": "Kleinmöhr",
+"postcode": "24910",
+"since": "2013-12-27",
+"owesCents": 0,
+"mayEmail": true,
+"extra": {
+"Geburtstag": "13.04.1951"
+}
+},
+{
+"name": "Frauke Wörner",
+"email": "frauke.worner34@seepost.example",
+"phone": "05556753754",
+"street": "Deichweg 89",
+"city": "Süderbrück",
+"postcode": "22933",
+"since": "2024-11-18",
+"owesCents": 23211,
+"mayEmail": true,
+"extra": {
+"Geburtstag": "25.09.1986"
+}
+},
+{
+"name": "Mareike Möller",
+"email": "mareike.moller@seepost.example",
+"phone": null,
+"street": "Mühlenstraße 21",
+"city": "Ahlsee",
+"postcode": "27786",
+"since": "2025-12-17",
+"owesCents": 12563,
+"mayEmail": true,
+"extra": {
+"Geburtstag": "19.06.1958"
+}
+},
+{
+"name": "Antje Krüger",
+"email": "antje.kruger82@seepost.example",
+"phone": "05558957537",
+"street": "Schulstraße 8",
+"city": "Ahlsee",
+"postcode": "27786",
+"since": "2016-09-17",
+"owesCents": 0,
+"mayEmail": false,
+"extra": {
+"Geburtstag": "28.06.1953"
+}
+},
+{
+"name": "Grete Jessen",
+"email": "grete.jessen71@ahlnetz.example",
+"phone": "05559474823",
+"street": "Schulstraße 37",
+"city": "Süderbrück",
+"postcode": "22933",
+"since": "2022-07-22",
+"owesCents": 16991,
+"mayEmail": false,
+"extra": {
+"Geburtstag": "27.02.1981"
+}
+},
+{
+"name": "Günter Höft",
+"email": "gunter.hoft30@seepost.example",
+"phone": "05557456671",
+"street": "Seestraße 144",
+"city": "Ahlsee",
+"postcode": "27786",
+"since": "2013-05-28",
+"owesCents": 0,
+"mayEmail": false,
+"extra": {
+"Geburtstag": "15.03.1979"
+}
+},
+{
+"name": "Grete Nissen",
+"email": "grete.nissen@ahlnetz.example",
+"phone": "05556423427",
+"street": "Deichweg 12",
+"city": "Ahlsee",
+"postcode": "27786",
+"since": "2024-02-14",
+"owesCents": 0,
+"mayEmail": true,
+"extra": {
+"Geburtstag": "28.09.1998"
+}
+},
+{
+"name": "Mareike Brodersen",
+"email": "mareike.brodersen40@seepost.example",
+"phone": "05555289611",
+"street": "Lindenallee 73",
+"city": "Kleinmöhr",
+"postcode": "24910",
+"since": "2012-03-07",
+"owesCents": -5851,
+"mayEmail": false,
+"extra": {
+"Geburtstag": "12.06.1986"
+}
+},
+{
+"name": "Uwe Tönnies",
+"email": "uwe.tonnies@ahlnetz.example",
+"phone": "05551553669",
+"street": "Fährgasse 132",
+"city": "Kleinmöhr",
+"postcode": "24910",
+"since": "2014-08-25",
+"owesCents": 0,
+"mayEmail": null,
+"extra": {
+"Geburtstag": "10.01.1980"
+}
+},
+{
+"name": "Hauke Müller",
+"email": null,
+"phone": "05551651158",
+"street": "Schulstraße 76a",
+"city": "Süderbrück",
+"postcode": "22933",
+"since": "2019-03-05",
+"owesCents": -1999,
+"mayEmail": true,
+"extra": {
+"Geburtstag": "26.11.1963"
+}
+},
+{
+"name": "Grete Voß",
+"email": "grete.voss@ahlnetz.example",
+"phone": "05557005108",
+"street": "Deichweg 127",
+"city": "Ahlsee",
+"postcode": "27786",
+"since": "2018-10-23",
+"owesCents": 0,
+"mayEmail": true,
+"extra": {
+"Geburtstag": "03.10.1979"
+}
+},
+{
+"name": "Silke Höft",
+"email": "silke.hoft@seepost.example",
+"phone": "05553139590",
+"street": "Hafenstraße 102b",
+"city": "Kleinmöhr",
+"postcode": "24910",
+"since": "2012-01-25",
+"owesCents": 18814,
+"mayEmail": null,
+"extra": {
+"Geburtstag": "11.01.1979"
+}
+},
+{
+"name": "Grete Rössler",
+"email": "grete.rossler@ahlnetz.example",
+"phone": "05557364684",
+"street": "Lindenallee 52",
+"city": "Süderbrück",
+"postcode": "22933",
+"since": "2015-08-08",
+"owesCents": -3207,
+"mayEmail": true,
+"extra": {
+"Geburtstag": "17.10.1948"
+}
+},
+{
+"name": "Jörg Rössler",
+"email": "jorg.rossler46@seepost.example",
+"phone": "05551435785",
+"street": "Schulstraße 36",
+"city": "Ahlsee",
+"postcode": "27786",
+"since": "2014-06-04",
+"owesCents": 0,
+"mayEmail": false,
+"extra": {
+"Geburtstag": "03.04.2002"
+}
+},
+{
+"name": "Jürgen Brodersen",
+"email": "jurgen.brodersen1@seepost.example",
+"phone": "05558661873",
+"street": "Fährgasse 118",
+"city": "Süderbrück",
+"postcode": "22933",
+"since": "2017-01-03",
+"owesCents": 0,
+"mayEmail": null,
+"extra": {
+"Geburtstag": "25.09.1976"
+}
+},
+{
+"name": "Sören Schröder",
+"email": "soren.schroder81@seepost.example",
+"phone": "05558457010",
+"street": "Mühlenstraße 38",
+"city": "Süderbrück",
+"postcode": "22933",
+"since": "2025-10-02",
+"owesCents": -8748,
+"mayEmail": false,
+"extra": {
+"Geburtstag": "09.02.1940"
+}
+},
+{
+"name": "Heike Brodersen",
+"email": "heike.brodersen@seepost.example",
+"phone": "05559542198",
+"street": "Seestraße 75",
+"city": "Kleinmöhr",
+"postcode": "24910",
+"since": "2024-05-24",
+"owesCents": 14111,
+"mayEmail": true,
+"extra": {
+"Geburtstag": "22.04.2001"
+}
+},
+{
+"name": "Antje Thießen",
+"email": "antje.thiessen2@seepost.example",
+"phone": "05551330771",
+"street": "Hafenstraße 31",
+"city": "Nieder-Ahl",
+"postcode": "23706",
+"since": "2013-02-19",
+"owesCents": 0,
+"mayEmail": true,
+"extra": {
+"Geburtstag": "01.12.1941"
+}
+},
+{
+"name": "Jürgen Tönnies",
+"email": "jurgen.tonnies98@seepost.example",
+"phone": null,
+"street": "Hafenstraße 145",
+"city": "Süderbrück",
+"postcode": "22933",
+"since": "2015-01-15",
+"owesCents": 23053,
+"mayEmail": true,
+"extra": {
+"Geburtstag": "16.07.1962"
+}
+},
+{
+"name": "Torben Nissen",
+"email": "torben.nissen81@ahlnetz.example",
+"phone": "05559125016",
+"street": "Hafenstraße 18",
+"city": "Ahlsee",
+"postcode": "27786",
+"since": "2021-01-11",
+"owesCents": 0,
+"mayEmail": true,
+"extra": {
+"Geburtstag": "14.07.1996"
+}
+},
+{
+"name": "Torben Großmann",
+"email": "torben.grossmann@ahlnetz.example",
+"phone": "05558349788",
+"street": "Seestraße 45",
+"city": "Süderbrück",
+"postcode": "22933",
+"since": "2016-08-28",
+"owesCents": 0,
+"mayEmail": true,
+"extra": {
+"Geburtstag": "12.01.1949"
+}
+},
+{
+"name": "Frauke Voß",
+"email": "frauke.voss79@seepost.example",
+"phone": "05558693687",
+"street": "Mühlenstraße 56",
+"city": "Kleinmöhr",
+"postcode": "24910",
+"since": "2021-07-22",
+"owesCents": 3299,
+"mayEmail": true,
+"extra": {
+"Geburtstag": "04.04.1955"
+}
+},
+{
+"name": "Hannelore Rössler",
+"email": "hannelore.rossler56@ahlnetz.example",
+"phone": "05558046343",
+"street": "Wiesengrund 49",
+"city": "Süderbrück",
+"postcode": "22933",
+"since": "2010-02-27",
+"owesCents": 0,
+"mayEmail": false,
+"extra": {
+"Geburtstag": "15.01.1998"
+}
+},
+{
+"name": "Elke Großmann",
+"email": "elke.grossmann@ahlnetz.example",
+"phone": "05555854747",
+"street": "Deichweg 84",
+"city": "Süderbrück",
+"postcode": "22933",
+"since": "2014-06-23",
+"owesCents": 0,
+"mayEmail": true,
+"extra": {
+"Geburtstag": "08.05.1969"
+}
+},
+{
+"name": "Birte Claußen",
+"email": "birte.claussen37@ahlnetz.example",
+"phone": "05556603037",
+"street": "Wiesengrund 87",
+"city": "Süderbrück",
+"postcode": "22933",
+"since": "2015-08-04",
+"owesCents": 0,
+"mayEmail": false,
+"extra": {
+"Geburtstag": "16.11.2001"
+}
+},
+{
+"name": "Birte Petersen",
+"email": null,
+"phone": "05555571356",
+"street": "Hafenstraße 139",
+"city": "Süderbrück",
+"postcode": "22933",
+"since": "2012-07-16",
+"owesCents": 0,
+"mayEmail": false,
+"extra": {
+"Geburtstag": "03.05.1942"
+}
+},
+{
+"name": "Birte Jessen",
+"email": "birte.jessen36@seepost.example",
+"phone": "05558986882",
+"street": "Lindenallee 108",
+"city": "Kleinmöhr",
+"postcode": "24910",
+"since": "2013-02-27",
+"owesCents": 0,
+"mayEmail": null,
+"extra": {
+"Geburtstag": "08.09.1970"
+}
+},
+{
+"name": "Hauke Großmann",
+"email": "hauke.grossmann@ahlnetz.example",
+"phone": "05553013625",
+"street": "Schulstraße 17",
+"city": "Süderbrück",
+"postcode": "22933",
+"since": "2024-05-12",
+"owesCents": 0,
+"mayEmail": true,
+"extra": {
+"Geburtstag": "25.05.1973"
+}
+},
+{
+"name": "Björn Petersen",
+"email": "bjorn.petersen@seepost.example",
+"phone": "05554704392",
+"street": "Schulstraße 128",
+"city": "Kleinmöhr",
+"postcode": "24910",
+"since": "2022-03-18",
+"owesCents": 0,
+"mayEmail": false,
+"extra": {
+"Geburtstag": "09.05.1993"
+}
+},
+{
+"name": "Hannelore Hansen",
+"email": "hannelore.hansen@seepost.example",
+"phone": "05558024956",
+"street": "Fährgasse 10",
+"city": "Ahlsee",
+"postcode": "27786",
+"since": null,
+"owesCents": 123941,
+"mayEmail": false,
+"extra": {
+"Geburtstag": "05.12.1992"
+}
+},
+{
+"name": "Wiebke Feddersen",
+"email": "wiebke.feddersen@seepost.example",
+"phone": "05553084166",
+"street": "Wiesengrund 125",
+"city": "Kleinmöhr",
+"postcode": "24910",
+"since": "2024-07-25",
+"owesCents": 240185,
+"mayEmail": false,
+"extra": {
+"Geburtstag": "12.06.1988"
+}
+},
+{
+"name": "Antje Höft",
+"email": null,
+"phone": "05555944851",
+"street": "Fährgasse 128b",
+"city": "Nieder-Ahl",
+"postcode": "23706",
+"since": "2018-02-21",
+"owesCents": 0,
+"mayEmail": false,
+"extra": {
+"Geburtstag": "11.08.1992"
+}
+},
+{
+"name": "Günter Tönnies",
+"email": "gunter.tonnies@ahlnetz.example",
+"phone": "05555677106",
+"street": "Hafenstraße 50b",
+"city": "Nieder-Ahl",
+"postcode": "23706",
+"since": "2021-02-12",
+"owesCents": 21460,
+"mayEmail": false,
+"extra": {
+"Geburtstag": "07.04.1952"
+}
+},
+{
+"name": "Björn Voß",
+"email": null,
+"phone": "05557259101",
+"street": "Hafenstraße 123",
+"city": "Nieder-Ahl",
+"postcode": "23706",
+"since": null,
+"owesCents": 0,
+"mayEmail": true,
+"extra": {
+"Geburtstag": "20.07.1994"
+}
+},
+{
+"name": "Mareike Nissen",
+"email": "mareike.nissen29@ahlnetz.example",
+"phone": "05558348815",
+"street": "Lindenallee 56",
+"city": "Süderbrück",
+"postcode": "22933",
+"since": "2011-06-15",
+"owesCents": 221955,
+"mayEmail": true,
+"extra": {
+"Geburtstag": "23.09.1970"
+}
+},
+{
+"name": "Frauke Bäumler",
+"email": "frauke.baumler58@ahlnetz.example",
+"phone": "05557578496",
+"street": "Schulstraße 41",
+"city": "Kleinmöhr",
+"postcode": "24910",
+"since": "2011-10-29",
+"owesCents": 0,
+"mayEmail": true,
+"extra": {
+"Geburtstag": "26.09.1942"
+}
+},
+{
+"name": "Jörg Jessen",
+"email": "jorg.jessen@seepost.example",
+"phone": "05559019353",
+"street": "Deichweg 67",
+"city": "Nieder-Ahl",
+"postcode": "23706",
+"since": "2013-06-09",
+"owesCents": 21679,
+"mayEmail": true,
+"extra": {
+"Geburtstag": "26.06.1976"
+}
+},
+{
+"name": "Lüder Thießen",
+"email": "luder.thiessen@seepost.example",
+"phone": "05559453702",
+"street": "Deichweg 96",
+"city": "Süderbrück",
+"postcode": "22933",
+"since": "2025-04-08",
+"owesCents": 0,
+"mayEmail": true,
+"extra": {
+"Geburtstag": "06.06.1974"
+}
+},
+{
+"name": "Heike Voß",
+"email": null,
+"phone": "05556366190",
+"street": "Seestraße 121",
+"city": "Nieder-Ahl",
+"postcode": "23706",
+"since": "2023-07-14",
+"owesCents": 0,
+"mayEmail": true,
+"extra": {
+"Geburtstag": "12.07.1979"
+}
+},
+{
+"name": "Grete Thießen",
+"email": "grete.thiessen@ahlnetz.example",
+"phone": "05557314396",
+"street": "Hafenstraße 159",
+"city": "Süderbrück",
+"postcode": "22933",
+"since": "2019-08-14",
+"owesCents": 0,
+"mayEmail": false,
+"extra": {
+"Geburtstag": "24.03.1965"
+}
+},
+{
+"name": "Björn Lorenzen",
+"email": "bjorn.lorenzen58@ahlnetz.example",
+"phone": "05558235930",
+"street": "Fährgasse 33",
+"city": "Ahlsee",
+"postcode": "27786",
+"since": "2009-05-22",
+"owesCents": -8965,
+"mayEmail": true,
+"extra": {
+"Geburtstag": "25.02.1988"
+}
+},
+{
+"name": "Heike Bäumler",
+"email": "heike.baumler@ahlnetz.example",
+"phone": "05554016637",
+"street": "Mühlenstraße 130",
+"city": "Ahlsee",
+"postcode": "27786",
+"since": "2022-04-22",
+"owesCents": 0,
+"mayEmail": false,
+"extra": {
+"Geburtstag": "04.03.1977"
+}
+},
+{
+"name": "Hauke Tönnies",
+"email": "hauke.tonnies@seepost.example",
+"phone": "05557765609",
+"street": "Fährgasse 134",
+"city": "Ahlsee",
+"postcode": "27786",
+"since": "2009-06-17",
+"owesCents": 12686,
+"mayEmail": true,
+"extra": {
+"Geburtstag": "05.05.1990"
+}
+},
+{
+"name": "Käthe Großmann",
+"email": "kathe.grossmann@ahlnetz.example",
+"phone": null,
+"street": "Schulstraße 74",
+"city": "Nieder-Ahl",
+"postcode": "23706",
+"since": "2009-05-22",
+"owesCents": 3355,
+"mayEmail": true,
+"extra": {
+"Geburtstag": "12.09.2000"
+}
+},
+{
+"name": "Ingo Rössler",
+"email": "ingo.rossler3@ahlnetz.example",
+"phone": null,
+"street": "Lindenallee 88",
+"city": "Süderbrück",
+"postcode": "22933",
+"since": "2020-04-18",
+"owesCents": 10489,
+"mayEmail": false,
+"extra": {
+"Geburtstag": "11.01.1955"
+}
+},
+{
+"name": "Mareike Höft",
+"email": "mareike.hoft@ahlnetz.example",
+"phone": "05558633435",
+"street": "Schulstraße 144",
+"city": "Süderbrück",
+"postcode": "22933",
+"since": "2024-04-15",
+"owesCents": 228382,
+"mayEmail": true,
+"extra": {
+"Geburtstag": "02.02.1957"
+}
+},
+{
+"name": "Anne Krüger",
+"email": "anne.kruger6@seepost.example",
+"phone": "05551461202",
+"street": "Schulstraße 49a",
+"city": "Süderbrück",
+"postcode": "22933",
+"since": "2010-12-09",
+"owesCents": 22909,
+"mayEmail": true,
+"extra": {
+"Geburtstag": "12.08.1977"
+}
+},
+{
+"name": "Elke Wörner",
+"email": "elke.worner90@seepost.example",
+"phone": "05552959431",
+"street": "Fährgasse 58",
+"city": "Kleinmöhr",
+"postcode": "24910",
+"since": "2025-12-13",
+"owesCents": 0,
+"mayEmail": true,
+"extra": {
+"Geburtstag": "24.06.1973"
+}
+},
+{
+"name": "Silke Claußen",
+"email": "silke.claussen@ahlnetz.example",
+"phone": "05554337115",
+"street": "Schulstraße 1",
+"city": "Kleinmöhr",
+"postcode": "24910",
+"since": "2017-01-09",
+"owesCents": 0,
+"mayEmail": true,
+"extra": {
+"Geburtstag": "09.12.1994"
+}
+},
+{
+"name": "Björn Wörner",
+"email": "bjorn.worner@seepost.example",
+"phone": "05556609595",
+"street": "Hafenstraße 77",
+"city": "Nieder-Ahl",
+"postcode": "23706",
+"since": "2017-09-24",
+"owesCents": 3843,
+"mayEmail": true,
+"extra": {
+"Geburtstag": "26.02.1988"
+}
+},
+{
+"name": "Antje Möller",
+"email": "antje.moller@seepost.example",
+"phone": "05555773646",
+"street": "Mühlenstraße 118",
+"city": "Nieder-Ahl",
+"postcode": "23706",
+"since": "2018-06-01",
+"owesCents": 5976,
+"mayEmail": true,
+"extra": {
+"Geburtstag": "02.08.1959"
+}
+},
+{
+"name": "Jürgen Wörner",
+"email": "jurgen.worner@ahlnetz.example",
+"phone": "05551730987",
+"street": "Seestraße 69",
+"city": "Nieder-Ahl",
+"postcode": "23706",
+"since": "2009-07-05",
+"owesCents": 5041,
+"mayEmail": true,
+"extra": {
+"Geburtstag": "25.07.1985"
+}
+},
+{
+"name": "Elke Brodersen",
+"email": "elke.brodersen@seepost.example",
+"phone": "05559763486",
+"street": "Lindenallee 47",
+"city": "Ahlsee",
+"postcode": "27786",
+"since": null,
+"owesCents": 0,
+"mayEmail": false,
+"extra": {
+"Geburtstag": "24.12.1958"
+}
+},
+{
+"name": "Ingo Jessen",
+"email": "ingo.jessen@seepost.example",
+"phone": "05559334793",
+"street": "Wiesengrund 22",
+"city": "Nieder-Ahl",
+"postcode": "23706",
+"since": "2016-11-22",
+"owesCents": 0,
+"mayEmail": null,
+"extra": {
+"Geburtstag": "17.06.1996"
+}
+},
+{
+"name": "Grete Grunwald",
+"email": "grete.grunwald@ahlnetz.example",
+"phone": "05558641421",
+"street": "Lindenallee 81",
+"city": "Kleinmöhr",
+"postcode": "24910",
+"since": "2023-06-19",
+"owesCents": -3381,
+"mayEmail": null,
+"extra": {
+"Geburtstag": "19.01.1968"
+}
+},
+{
+"name": "Wiebke Lorenzen",
+"email": "wiebke.lorenzen@ahlnetz.example",
+"phone": "05551084196",
+"street": "Lindenallee 50",
+"city": "Nieder-Ahl",
+"postcode": "23706",
+"since": "2021-04-04",
+"owesCents": 17824,
+"mayEmail": true,
+"extra": {
+"Geburtstag": "16.06.1956"
+}
+},
+{
+"name": "Sören Großmann",
+"email": "soren.grossmann@seepost.example",
+"phone": "05554412407",
+"street": "Fährgasse 133",
+"city": "Ahlsee",
+"postcode": "27786",
+"since": "2017-07-21",
+"owesCents": 7958,
+"mayEmail": true,
+"extra": {
+"Geburtstag": "14.07.1941"
+}
+},
+{
+"name": "Lüder Hansen",
+"email": "luder.hansen@ahlnetz.example",
+"phone": "05552764552",
+"street": "Mühlenstraße 153",
+"city": "Ahlsee",
+"postcode": "27786",
+"since": "2016-08-27",
+"owesCents": 100189,
+"mayEmail": false,
+"extra": {
+"Geburtstag": "15.09.1965"
+}
+},
+{
+"name": "Heike Claußen",
+"email": "heike.claussen65@ahlnetz.example",
+"phone": null,
+"street": "Deichweg 113",
+"city": "Süderbrück",
+"postcode": "22933",
+"since": "2011-05-01",
+"owesCents": 0,
+"mayEmail": false,
+"extra": {
+"Geburtstag": "25.08.1973"
+}
+},
+{
+"name": "Anne Thießen",
+"email": "anne.thiessen25@ahlnetz.example",
+"phone": null,
+"street": "Seestraße 112b",
+"city": "Ahlsee",
+"postcode": "27786",
+"since": "2025-04-12",
+"owesCents": 0,
+"mayEmail": true,
+"extra": {
+"Geburtstag": "05.05.1990"
+}
+},
+{
+"name": "Hannelore Thießen",
+"email": "hannelore.thiessen49@ahlnetz.example",
+"phone": null,
+"street": "Hafenstraße 46",
+"city": "Nieder-Ahl",
+"postcode": "23706",
+"since": null,
+"owesCents": 7541,
+"mayEmail": true,
+"extra": {
+"Geburtstag": "08.06.2001"
+}
+},
+{
+"name": "Hannelore Kühl",
+"email": "hannelore.kuhl@seepost.example",
+"phone": "05551796106",
+"street": "Mühlenstraße 19",
+"city": "Nieder-Ahl",
+"postcode": "23706",
+"since": "2024-04-09",
+"owesCents": 0,
+"mayEmail": true,
+"extra": {
+"Geburtstag": "05.04.1970"
+}
+},
+{
+"name": "Frauke Grunwald",
+"email": "frauke.grunwald95@ahlnetz.example",
+"phone": "05554661050",
+"street": "Lindenallee 138",
+"city": "Nieder-Ahl",
+"postcode": "23706",
+"since": "2024-08-08",
+"owesCents": 2958,
+"mayEmail": false,
+"extra": {
+"Geburtstag": "17.12.1995"
+}
+},
+{
+"name": "Anne Brodersen",
+"email": "anne.brodersen72@seepost.example",
+"phone": "05551972191",
+"street": "Schulstraße 27",
+"city": "Kleinmöhr",
+"postcode": "24910",
+"since": "2025-01-07",
+"owesCents": 198388,
+"mayEmail": false,
+"extra": {
+"Geburtstag": "07.04.1969"
+}
+},
+{
+"name": "Björn Feddersen",
+"email": "bjorn.feddersen10@seepost.example",
+"phone": "05554066945",
+"street": "Hafenstraße 109",
+"city": "Nieder-Ahl",
+"postcode": "23706",
+"since": "2023-11-17",
+"owesCents": -1003,
+"mayEmail": false,
+"extra": {
+"Geburtstag": "17.08.1990"
+}
+},
+{
+"name": "Uwe Möller",
+"email": "uwe.moller42@ahlnetz.example",
+"phone": "05556413997",
+"street": "Hafenstraße 96",
+"city": "Süderbrück",
+"postcode": "22933",
+"since": "2015-04-20",
+"owesCents": 9873,
+"mayEmail": true,
+"extra": {
+"Geburtstag": "28.09.2004"
+}
+},
+{
+"name": "Wiebke Brodersen",
+"email": "wiebke.brodersen77@ahlnetz.example",
+"phone": "05554287221",
+"street": "Lindenallee 160",
+"city": "Ahlsee",
+"postcode": "27786",
+"since": "2024-09-20",
+"owesCents": 0,
+"mayEmail": true,
+"extra": {
+"Geburtstag": "08.11.1999"
+}
+},
+{
+"name": "Jörg Claußen",
+"email": "jorg.claussen@ahlnetz.example",
+"phone": "05556713919",
+"street": "Fährgasse 153",
+"city": "Nieder-Ahl",
+"postcode": "23706",
+"since": "2023-07-16",
+"owesCents": 6993,
+"mayEmail": null,
+"extra": {
+"Geburtstag": "26.09.1984"
+}
+},
+{
+"name": "Heike Rössler",
+"email": "heike.rossler18@ahlnetz.example",
+"phone": "05556294385",
+"street": "Hafenstraße 137a",
+"city": "Süderbrück",
+"postcode": "22933",
+"since": "2017-01-24",
+"owesCents": 278177,
+"mayEmail": false,
+"extra": {
+"Geburtstag": "18.08.1961"
+}
+},
+{
+"name": "Wiebke Möller",
+"email": "wiebke.moller63@ahlnetz.example",
+"phone": "05558558193",
+"street": "Seestraße 67",
+"city": "Kleinmöhr",
+"postcode": "24910",
+"since": "2014-03-08",
+"owesCents": 726,
+"mayEmail": true,
+"extra": {
+"Geburtstag": "09.02.1948"
+}
+},
+{
+"name": "Sören Lorenzen",
+"email": "soren.lorenzen67@seepost.example",
+"phone": "05559845035",
+"street": "Fährgasse 18",
+"city": "Ahlsee",
+"postcode": "27786",
+"since": "2024-08-30",
+"owesCents": 0,
+"mayEmail": true,
+"extra": {
+"Geburtstag": "05.03.1998"
+}
+},
+{
+"name": "Birte Müller",
+"email": "birte.muller80@ahlnetz.example",
+"phone": "05552519997",
+"street": "Seestraße 72",
+"city": "Nieder-Ahl",
+"postcode": "23706",
+"since": "2015-05-16",
+"owesCents": 0,
+"mayEmail": false,
+"extra": {
+"Geburtstag": "04.07.1948"
+}
+},
+{
+"name": "Lüder Nissen",
+"email": "luder.nissen@ahlnetz.example",
+"phone": "05556561229",
+"street": "Fährgasse 49",
+"city": "Ahlsee",
+"postcode": "27786",
+"since": "2016-11-03",
+"owesCents": 0,
+"mayEmail": false,
+"extra": {
+"Geburtstag": "24.03.1972"
+}
+},
+{
+"name": "Heike Grunwald",
+"email": "heike.grunwald@ahlnetz.example",
+"phone": "05559930669",
+"street": "Mühlenstraße 70",
+"city": "Süderbrück",
+"postcode": "22933",
+"since": "2011-11-13",
+"owesCents": 21940,
+"mayEmail": true,
+"extra": {
+"Geburtstag": "21.01.1954"
+}
+},
+{
+"name": "Frauke Möller",
+"email": "frauke.moller@ahlnetz.example",
+"phone": "05551750879",
+"street": "Schulstraße 12",
+"city": "Kleinmöhr",
+"postcode": "24910",
+"since": "2016-02-25",
+"owesCents": 10328,
+"mayEmail": true,
+"extra": {
+"Geburtstag": "27.05.1981"
+}
+},
+{
+"name": "Anne Müller",
+"email": "anne.muller@ahlnetz.example",
+"phone": "05552486306",
+"street": "Schulstraße 131",
+"city": "Kleinmöhr",
+"postcode": "24910",
+"since": "2021-04-05",
+"owesCents": 0,
+"mayEmail": true,
+"extra": {
+"Geburtstag": "07.06.1952"
+}
+},
+{
+"name": "Günter Petersen",
+"email": "gunter.petersen@ahlnetz.example",
+"phone": "05555279424",
+"street": "Lindenallee 148",
+"city": "Ahlsee",
+"postcode": "27786",
+"since": "2025-12-24",
+"owesCents": 0,
+"mayEmail": true,
+"extra": {
+"Geburtstag": "27.07.1996"
+}
+},
+{
+"name": "Birte Krüger",
+"email": "birte.kruger@seepost.example",
+"phone": "05558603381",
+"street": "Hafenstraße 21",
+"city": "Kleinmöhr",
+"postcode": "24910",
+"since": "2014-05-09",
+"owesCents": 0,
+"mayEmail": true,
+"extra": {
+"Geburtstag": "12.05.1996"
+}
+},
+{
+"name": "Uwe Thießen",
+"email": "uwe.thiessen@ahlnetz.example",
+"phone": "05556010227",
+"street": "Lindenallee 24",
+"city": "Kleinmöhr",
+"postcode": "24910",
+"since": "2012-12-23",
+"owesCents": 14864,
+"mayEmail": null,
+"extra": {
+"Geburtstag": "19.07.1987"
+}
+},
+{
+"name": "Hannelore Wörner",
+"email": "hannelore.worner@ahlnetz.example",
+"phone": null,
+"street": "Schulstraße 72",
+"city": "Nieder-Ahl",
+"postcode": "23706",
+"since": "2025-06-22",
+"owesCents": 0,
+"mayEmail": false,
+"extra": {
+"Geburtstag": "15.10.1958"
+}
+},
+{
+"name": "Silke Voß",
+"email": "silke.voss@ahlnetz.example",
+"phone": "05557901893",
+"street": "Seestraße 27a",
+"city": "Nieder-Ahl",
+"postcode": "23706",
+"since": "2015-09-26",
+"owesCents": 0,
+"mayEmail": true,
+"extra": {
+"Geburtstag": "08.07.1949"
+}
+},
+{
+"name": "Birte Nissen",
+"email": "birte.nissen48@ahlnetz.example",
+"phone": null,
+"street": "Wiesengrund 21",
+"city": "Ahlsee",
+"postcode": "27786",
+"since": "2019-09-21",
+"owesCents": 17165,
+"mayEmail": false,
+"extra": {
+"Geburtstag": "28.05.1945"
+}
+},
+{
+"name": "Frauke Brodersen",
+"email": null,
+"phone": "05559516446",
+"street": "Wiesengrund 93b",
+"city": "Nieder-Ahl",
+"postcode": "23706",
+"since": "2016-03-29",
+"owesCents": 634,
+"mayEmail": false,
+"extra": {
+"Geburtstag": "06.03.1971"
+}
+},
+{
+"name": "Hauke Rössler",
+"email": "hauke.rossler@seepost.example",
+"phone": "05558456848",
+"street": "Fährgasse 142",
+"city": "Süderbrück",
+"postcode": "22933",
+"since": "2017-03-29",
+"owesCents": 511,
+"mayEmail": true,
+"extra": {
+"Geburtstag": "22.08.1982"
+}
+},
+{
+"name": "Björn Möller",
+"email": "bjorn.moller73@ahlnetz.example",
+"phone": "05555010720",
+"street": "Seestraße 139",
+"city": "Süderbrück",
+"postcode": "22933",
+"since": "2020-10-24",
+"owesCents": 0,
+"mayEmail": false,
+"extra": {
+"Geburtstag": "02.11.1957"
+}
+},
+{
+"name": "Birte Lorenzen",
+"email": "birte.lorenzen72@seepost.example",
+"phone": "05552588397",
+"street": "Schulstraße 29",
+"city": "Nieder-Ahl",
+"postcode": "23706",
+"since": "2016-11-13",
+"owesCents": 0,
+"mayEmail": true,
+"extra": {
+"Geburtstag": "11.12.1991"
+}
+},
+{
+"name": "Ingo Nissen",
+"email": "ingo.nissen@seepost.example",
+"phone": "05556406103",
+"street": "Schulstraße 146",
+"city": "Kleinmöhr",
+"postcode": "24910",
+"since": "2020-08-05",
+"owesCents": 0,
+"mayEmail": true,
+"extra": {
+"Geburtstag": "02.01.1956"
+}
+},
+{
+"name": "Björn Schröder",
+"email": "bjorn.schroder55@seepost.example",
+"phone": null,
+"street": "Deichweg 50",
+"city": "Süderbrück",
+"postcode": "22933",
+"since": null,
+"owesCents": 0,
+"mayEmail": true,
+"extra": {
+"Geburtstag": "28.01.1944"
+}
+},
+{
+"name": "Björn Jessen",
+"email": "bjorn.jessen@seepost.example",
+"phone": "05554564717",
+"street": "Fährgasse 40a",
+"city": "Süderbrück",
+"postcode": "22933",
+"since": "2017-02-17",
+"owesCents": 8093,
+"mayEmail": true,
+"extra": {
+"Geburtstag": "12.09.1986"
+}
+},
+{
+"name": "Frauke Müller",
+"email": "frauke.muller80@ahlnetz.example",
+"phone": "05557372709",
+"street": "Fährgasse 151",
+"city": "Süderbrück",
+"postcode": "22933",
+"since": "2014-03-23",
+"owesCents": 8399,
+"mayEmail": true,
+"extra": {
+"Geburtstag": "12.11.1953"
+}
+},
+{
+"name": "Uwe Müller",
+"email": "uwe.muller@seepost.example",
+"phone": null,
+"street": "Hafenstraße 30b",
+"city": "Nieder-Ahl",
+"postcode": "23706",
+"since": "2020-04-05",
+"owesCents": 7229,
+"mayEmail": false,
+"extra": {
+"Geburtstag": "01.04.1955"
+}
+},
+{
+"name": "Torben Rössler",
+"email": "torben.rossler97@seepost.example",
+"phone": null,
+"street": "Deichweg 95",
+"city": "Nieder-Ahl",
+"postcode": "23706",
+"since": "2011-01-20",
+"owesCents": 0,
+"mayEmail": false,
+"extra": {
+"Geburtstag": "23.03.1988"
+}
+},
+{
+"name": "Lüder Grunwald",
+"email": "luder.grunwald@ahlnetz.example",
+"phone": "05556996919",
+"street": "Deichweg 143",
+"city": "Kleinmöhr",
+"postcode": "24910",
+"since": "2023-05-15",
+"owesCents": 6643,
+"mayEmail": true,
+"extra": {
+"Geburtstag": "04.04.1963"
+}
+},
+{
+"name": "Uwe Rössler",
+"email": "uwe.rossler@ahlnetz.example",
+"phone": "05551262053",
+"street": "Schulstraße 64",
+"city": "Ahlsee",
+"postcode": "27786",
+"since": "2016-12-21",
+"owesCents": 3299,
+"mayEmail": true,
+"extra": {
+"Geburtstag": "12.12.1963"
+}
+},
+{
+"name": "Grete Hansen",
+"email": "grete.hansen@ahlnetz.example",
+"phone": "05555821579",
+"street": "Deichweg 157b",
+"city": "Süderbrück",
+"postcode": "22933",
+"since": "2009-10-04",
+"owesCents": 0,
+"mayEmail": true,
+"extra": {
+"Geburtstag": "23.04.1997"
+}
+},
+{
+"name": "Mareike Lorenzen",
+"email": "mareike.lorenzen74@ahlnetz.example",
+"phone": "05555825087",
+"street": "Schulstraße 41",
+"city": "Nieder-Ahl",
+"postcode": "23706",
+"since": "2017-12-11",
+"owesCents": 0,
+"mayEmail": true,
+"extra": {
+"Geburtstag": "17.03.1964"
+}
+},
+{
+"name": "Jürgen Möller",
+"email": "jurgen.moller@seepost.example",
+"phone": "05553970724",
+"street": "Lindenallee 117",
+"city": "Süderbrück",
+"postcode": "22933",
+"since": "2014-11-04",
+"owesCents": 8980,
+"mayEmail": true,
+"extra": {
+"Geburtstag": "09.10.1988"
+}
+},
+{
+"name": "Elke Krüger",
+"email": "elke.kruger72@ahlnetz.example",
+"phone": "05555947143",
+"street": "Schulstraße 148",
+"city": "Nieder-Ahl",
+"postcode": "23706",
+"since": "2017-10-13",
+"owesCents": 5680,
+"mayEmail": true,
+"extra": {
+"Geburtstag": "23.12.1974"
+}
+},
+{
+"name": "Torben Hansen",
+"email": "torben.hansen@ahlnetz.example",
+"phone": "05555564744",
+"street": "Fährgasse 126",
+"city": "Kleinmöhr",
+"postcode": "24910",
+"since": "2017-07-20",
+"owesCents": 9193,
+"mayEmail": true,
+"extra": {
+"Geburtstag": "08.09.1968"
+}
+},
+{
+"name": "Heike Tönnies",
+"email": "heike.tonnies58@ahlnetz.example",
+"phone": "05552414092",
+"street": "Schulstraße 12",
+"city": "Kleinmöhr",
+"postcode": "24910",
+"since": "2018-05-09",
+"owesCents": 1108,
+"mayEmail": false,
+"extra": {
+"Geburtstag": "03.01.1961"
+}
+},
+{
+"name": "Frauke Höft",
+"email": "frauke.hoft@seepost.example",
+"phone": "05555657098",
+"street": "Deichweg 48",
+"city": "Nieder-Ahl",
+"postcode": "23706",
+"since": "2010-09-08",
+"owesCents": 0,
+"mayEmail": false,
+"extra": {
+"Geburtstag": "17.12.1940"
+}
+},
+{
+"name": "Uwe Bäumler",
+"email": "uwe.baumler@seepost.example",
+"phone": "05558467221",
+"street": "Lindenallee 96",
+"city": "Kleinmöhr",
+"postcode": "24910",
+"since": null,
+"owesCents": 7668,
+"mayEmail": false,
+"extra": {
+"Geburtstag": "11.06.1989"
+}
+},
+{
+"name": "Käthe Nissen",
+"email": "kathe.nissen72@seepost.example",
+"phone": "05559772761",
+"street": "Hafenstraße 102",
+"city": "Ahlsee",
+"postcode": "27786",
+"since": "2016-12-04",
+"owesCents": 0,
+"mayEmail": false,
+"extra": {
+"Geburtstag": "17.07.1942"
+}
+},
+{
+"name": "Jörg Hansen",
+"email": "jorg.hansen58@seepost.example",
+"phone": null,
+"street": "Schulstraße 32",
+"city": "Ahlsee",
+"postcode": "27786",
+"since": "2020-03-14",
+"owesCents": 3372,
+"mayEmail": true,
+"extra": {
+"Geburtstag": "07.01.1979"
+}
+},
+{
+"name": "Torben Jessen",
+"email": "torben.jessen@seepost.example",
+"phone": "05552801902",
+"street": "Wiesengrund 71",
+"city": "Süderbrück",
+"postcode": "22933",
+"since": "2020-12-28",
+"owesCents": 0,
+"mayEmail": false,
+"extra": {
+"Geburtstag": "06.04.1959"
+}
+},
+{
+"name": "Antje Feddersen",
+"email": "antje.feddersen@seepost.example",
+"phone": null,
+"street": "Mühlenstraße 111",
+"city": "Ahlsee",
+"postcode": "27786",
+"since": "2018-01-20",
+"owesCents": 22468,
+"mayEmail": true,
+"extra": {
+"Geburtstag": "25.09.2001"
+}
+},
+{
+"name": "Günter Möller",
+"email": "gunter.moller@seepost.example",
+"phone": null,
+"street": "Lindenallee 92b",
+"city": "Ahlsee",
+"postcode": "27786",
+"since": "2020-06-11",
+"owesCents": -3706,
+"mayEmail": true,
+"extra": {
+"Geburtstag": "12.01.1940"
+}
+},
+{
+"name": "Mareike Grunwald",
+"email": "mareike.grunwald12@seepost.example",
+"phone": "05558685585",
+"street": "Deichweg 26",
+"city": "Süderbrück",
+"postcode": "22933",
+"since": "2018-10-25",
+"owesCents": -6372,
+"mayEmail": false,
+"extra": {
+"Geburtstag": "28.11.1996"
+}
+},
+{
+"name": "Jürgen Hansen",
+"email": "jurgen.hansen32@seepost.example",
+"phone": "05552421378",
+"street": "Lindenallee 76",
+"city": "Süderbrück",
+"postcode": "22933",
+"since": "2015-04-12",
+"owesCents": 4742,
+"mayEmail": true,
+"extra": {
+"Geburtstag": "04.10.2003"
+}
+},
+{
+"name": "Uwe Krüger",
+"email": "uwe.kruger6@ahlnetz.example",
+"phone": "05553405256",
+"street": "Wiesengrund 25b",
+"city": "Süderbrück",
+"postcode": "22933",
+"since": "2013-07-16",
+"owesCents": 0,
+"mayEmail": false,
+"extra": {
+"Geburtstag": "27.07.1949"
+}
+},
+{
+"name": "Elke Thießen",
+"email": null,
+"phone": "05555686682",
+"street": "Mühlenstraße 82",
+"city": "Ahlsee",
+"postcode": "27786",
+"since": "2019-07-04",
+"owesCents": 0,
+"mayEmail": true,
+"extra": {
+"Geburtstag": "03.09.1990"
+}
+},
+{
+"name": "Jürgen Höft",
+"email": "jurgen.hoft@ahlnetz.example",
+"phone": "05554023000",
+"street": "Hafenstraße 9",
+"city": "Nieder-Ahl",
+"postcode": "23706",
+"since": "2015-08-25",
+"owesCents": 22384,
+"mayEmail": false,
+"extra": {
+"Geburtstag": "08.01.1964"
+}
+},
+{
+"name": "Ingo Thießen",
+"email": "ingo.thiessen97@ahlnetz.example",
+"phone": "05555836085",
+"street": "Mühlenstraße 128",
+"city": "Süderbrück",
+"postcode": "22933",
+"since": "2022-12-28",
+"owesCents": 0,
+"mayEmail": false,
+"extra": {
+"Geburtstag": "19.04.1961"
+}
+},
+{
+"name": "Hannelore Grunwald",
+"email": "hannelore.grunwald80@seepost.example",
+"phone": "05554071462",
+"street": "Schulstraße 12",
+"city": "Süderbrück",
+"postcode": "22933",
+"since": "2013-05-07",
+"owesCents": 246534,
+"mayEmail": false,
+"extra": {
+"Geburtstag": "14.11.1984"
+}
+},
+{
+"name": "Jörg Feddersen",
+"email": "jorg.feddersen83@ahlnetz.example",
+"phone": "05556669772",
+"street": "Fährgasse 18",
+"city": "Kleinmöhr",
+"postcode": "24910",
+"since": "2010-02-18",
+"owesCents": 0,
+"mayEmail": true,
+"extra": {
+"Geburtstag": "28.02.1964"
+}
+},
+{
+"name": "Uwe Feddersen",
+"email": "uwe.feddersen@ahlnetz.example",
+"phone": "05557630708",
+"street": "Seestraße 84",
+"city": "Süderbrück",
+"postcode": "22933",
+"since": "2009-05-22",
+"owesCents": 0,
+"mayEmail": true,
+"extra": {
+"Geburtstag": "02.03.2000"
+}
+}
+]
+}

@@ -1,0 +1,19 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Queen of Toots</title>
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover">
+<meta name="apple-mobile-web-app-capable" content="yes"><meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-status-bar-style" content="black-translucent"><meta name="apple-mobile-web-app-title" content="Queen of Toots">
+<meta name="theme-color" content="#a9e0f2"><link rel="manifest" href="manifest.json"><link rel="icon" href="icon-192.png"><link rel="apple-touch-icon" href="icon-192.png">
+<style>
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent;-webkit-touch-callout:none;-webkit-user-select:none;user-select:none}
+html,body{margin:0;height:100%;overflow:hidden;background:#a9e0f2;overscroll-behavior:none;touch-action:none;position:fixed;inset:0;width:100%}
+#c{position:absolute;inset:0;width:100%;height:100%;display:block;touch-action:none;outline:none}
+#load{position:absolute;inset:0;display:grid;place-items:center;background:linear-gradient(#5fb9ee,#a9e0f2 55%,#ffe9cf);transition:opacity .6s;pointer-events:none}
+#load i{width:min(30vmin,200px);aspect-ratio:1;border-radius:50%;background:radial-gradient(circle at 32% 28%,#fff 0 7%,transparent 9%),radial-gradient(circle at 50% 50%,transparent 52%,#ffd0f0aa 60%,#b7f3ffcc 66%,#fff6b8cc 70%);animation:b 1.5s ease-in-out infinite alternate}
+@keyframes b{from{transform:translateY(8%) scale(1.04,.96)}to{transform:translateY(-8%) scale(.96,1.04)}}
+</style>
+</head>
+<body><canvas id="c"></canvas><div id="load"><i></i></div><script type="module" src="game.js"></script></body>
+</html>

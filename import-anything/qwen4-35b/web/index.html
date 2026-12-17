@@ -1,0 +1,119 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The customer book</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Ccircle cx='20' cy='14' r='7' fill='%238a5a86'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="/style.css">
+</head>
+<body>
+<div class="wrap">
+
+  <header class="top">
+    <div class="brand">
+      <svg class="mark" viewBox="0 0 40 40" aria-hidden="true">
+        <path d="M20 36 C20 24 20 16 20 8" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round"/>
+        <path d="M20 20 C14 18 10 14 9 9 C15 9 19 13 20 18 Z" fill="currentColor" opacity=".55"/>
+        <path d="M20 26 C26 24 30 20 31 15 C25 15 21 19 20 24 Z" fill="currentColor" opacity=".55"/>
+        <circle cx="20" cy="7" r="3.4" fill="currentColor"/>
+      </svg>
+      <div>
+        <h1>The customer book</h1>
+        <p class="sub">Foxglove &middot; bring your customers with you</p>
+      </div>
+    </div>
+    <div class="top-right">
+      <div class="tally">
+        <span class="tally-num" id="tallyNum">0</span>
+        <span class="tally-label">in the book</span>
+      </div>
+      <button class="iconbtn" id="soundBtn" type="button" aria-pressed="true" title="Sound">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9v6h4l5 4V5L8 9H4z" fill="currentColor"/><path class="wave" d="M16.5 8.5a5 5 0 0 1 0 7M19 6a8.5 8.5 0 0 1 0 12" stroke="currentColor" stroke-width="1.8" fill="none" stroke-linecap="round"/></svg>
+      </button>
+    </div>
+  </header>
+
+  <main>
+
+    <section class="drop" id="dropzone">
+      <div class="drop-inner">
+        <p class="drop-big">Drop the file you were given</p>
+        <p class="drop-small">however it came out of the old thing &mdash; a comma file, a tab file, one that was saved funny. Or <button class="link" id="pickBtn" type="button">choose one from your machine</button>.</p>
+        <input type="file" id="fileInput" hidden>
+      </div>
+      <div class="drop-ghost" id="dropGhost" hidden></div>
+    </section>
+
+    <section class="panel" id="filePanel" hidden>
+      <div class="file-head">
+        <div class="file-id">
+          <h2 id="fileName">file</h2>
+          <p class="muted" id="fileNote"></p>
+        </div>
+        <button class="ghost" id="anotherBtn" type="button">Use another file</button>
+      </div>
+      <ul class="badges" id="badges"></ul>
+    </section>
+
+    <section class="panel" id="addsPanel" hidden>
+      <h2>How it adds up</h2>
+      <div class="adds" id="adds"></div>
+      <p class="preview" id="preview"></p>
+    </section>
+
+    <div class="split">
+      <section class="panel" id="columnsPanel" hidden>
+        <div class="panel-head">
+          <h2>What each column is</h2>
+          <p class="muted">Change one and the whole file is read again.</p>
+        </div>
+        <div class="cols" id="cols"></div>
+      </section>
+
+      <section class="panel" id="waitingPanel" hidden>
+        <div class="panel-head">
+          <h2>Waiting to be put right <span class="pill" id="waitingCount"></span></h2>
+          <p class="muted" id="waitingNote"></p>
+        </div>
+        <div id="waiting"></div>
+      </section>
+    </div>
+
+    <section class="commitbar" id="commitBar" hidden>
+      <p class="commit-say" id="commitSay"></p>
+      <div class="commit-actions">
+        <button class="ghost" id="undoBtn" type="button" hidden>Take this back</button>
+        <button class="primary" id="commitBtn" type="button">Put them in the book</button>
+      </div>
+    </section>
+
+    <section class="panel" id="bookPanel" hidden>
+      <div class="panel-head book-head">
+        <h2>The book <span class="pill" id="bookCount"></span></h2>
+        <input id="search" type="search" placeholder="Look for a name, an email or a town" autocomplete="off">
+      </div>
+      <div class="tablewrap">
+        <table id="bookTable">
+          <thead><tr>
+            <th>Name</th><th>Email</th><th>Phone</th><th>Town</th><th>Since</th><th class="num">Owes</th><th>May we email</th><th>Kept aside</th>
+          </tr></thead>
+          <tbody></tbody>
+        </table>
+      </div>
+      <p class="empty-book" id="emptyBook" hidden>The book is empty.</p>
+      <p class="muted" id="bookNote" hidden style="padding:10px 12px"></p>
+    </section>
+
+  </main>
+
+  <footer>
+    <p>Nothing here is sent anywhere. The book lives in this one window and starts empty every time.</p>
+  </footer>
+
+</div>
+<div class="toast" id="toast" hidden></div>
+<script src="/app.js"></script>
+<script src="/film.js"></script>
+</body>
+</html>

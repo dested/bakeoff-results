@@ -1,0 +1,10 @@
+#!/bin/sh
+set -eu
+cd "$(dirname "$0")"
+npm ci --include=dev --ignore-scripts --no-audit --no-fund
+mkdir -p dist
+cp node_modules/three/LICENSE dist/three-license.txt
+cp index.html style.css dist/
+cp node_modules/@fontsource/nunito/files/nunito-latin-900-normal.woff2 dist/nunito.woff2
+cp node_modules/@fontsource/nunito/LICENSE dist/font-license.txt
+./node_modules/.bin/esbuild src/main.js --bundle --minify --outfile=dist/game.js --legal-comments=linked

@@ -1,0 +1,12 @@
+#!/bin/sh
+set -eu
+cd "$(dirname "$0")"
+exec python3 - "$@" <<'PY'
+import http.server,functools,argparse
+parser=argparse.ArgumentParser()
+parser.add_argument('--port',type=int,default=8080)
+args=parser.parse_args()
+serve=functools.partial(http.server.SimpleHTTPRequestHandler,directory='dist')
+with http.server.ThreadingHTTPServer(('127.0.0.1',args.port),serve) as server:
+    server.serve_forever()
+PY

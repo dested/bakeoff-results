@@ -1,0 +1,2656 @@
+{
+"file": "klienci warsztat.csv",
+"what": "Polish, cp1250, 27-188, 1 234,50 zł, tak/nie",
+"rows": 80,
+"waiting": [
+{
+"line": 12,
+"fields": [
+"email"
+],
+"fix": {
+"email": "pawel.mazur@jezionet.example"
+},
+"n": 1
+},
+{
+"line": 15,
+"fields": [
+"email"
+],
+"fix": {
+"email": "krzysztof.lukasik@poczta.example"
+},
+"n": 1
+},
+{
+"line": 57,
+"fields": [
+"since"
+],
+"fix": {
+"since": "03.07.2017"
+},
+"n": 1
+}
+],
+"records": [
+{
+"line": 2,
+"rec": {
+"name": "Elżbieta Nowak",
+"email": "elzbieta.nowak@poczta.example",
+"phone": "5551531138",
+"street": "ul. Długa 81",
+"city": "Jeziorko",
+"postcode": "27-188",
+"since": "2024-07-17",
+"owesCents": 4772,
+"mayEmail": false,
+"extra": {
+"Uwagi": null
+}
+},
+"waits": null
+},
+{
+"line": 3,
+"rec": {
+"name": "Grażyna Mazur",
+"email": "grazynamazur@poczta.example",
+"phone": null,
+"street": "ul. Szkolna 105",
+"city": "Górne Pole",
+"postcode": "27-163",
+"since": "2012-12-17",
+"owesCents": 0,
+"mayEmail": true,
+"extra": {
+"Uwagi": null
+}
+},
+"waits": null
+},
+{
+"line": 4,
+"rec": {
+"name": "Małgorzata Źrebiec",
+"email": "malgorzata_zrebiec@poczta.example",
+"phone": null,
+"street": "ul. Łąkowa 111",
+"city": "Młynki",
+"postcode": "27-021",
+"since": "2011-04-15",
+"owesCents": -7227,
+"mayEmail": true,
+"extra": {
+"Uwagi": "dzwonić po 18"
+}
+},
+"waits": null
+},
+{
+"line": 5,
+"rec": {
+"name": "Krzysztof Nowak",
+"email": "krzysztof_nowak@jezionet.example",
+"phone": "5553451023",
+"street": "ul. Długa 79a",
+"city": "Górne Pole",
+"postcode": "27-163",
+"since": "2024-09-24",
+"owesCents": 21917,
+"mayEmail": false,
+"extra": {
+"Uwagi": "dzwonić po 18"
+}
+},
+"waits": null
+},
+{
+"line": 6,
+"rec": {
+"name": "Zofia Górska",
+"email": "zofiagorska@poczta.example",
+"phone": "5556105021",
+"street": "ul. Łąkowa 101b",
+"city": "Górne Pole",
+"postcode": "27-163",
+"since": "2022-02-16",
+"owesCents": 242527,
+"mayEmail": true,
+"extra": {
+"Uwagi": null
+}
+},
+"waits": null
+},
+{
+"line": 7,
+"rec": {
+"name": "Elżbieta Wójcik",
+"email": null,
+"phone": "5555574844",
+"street": "ul. Młyńska 116",
+"city": "Górne Pole",
+"postcode": "27-163",
+"since": "2013-02-21",
+"owesCents": 12689,
+"mayEmail": false,
+"extra": {
+"Uwagi": "dzwonić po 18"
+}
+},
+"waits": null
+},
+{
+"line": 8,
+"rec": {
+"name": "Elżbieta Jabłońska",
+"email": "elzbieta.jablonska@poczta.example",
+"phone": "5557377158",
+"street": "ul. Młyńska 30",
+"city": "Młynki",
+"postcode": "27-021",
+"since": "2021-03-12",
+"owesCents": -4683,
+"mayEmail": false,
+"extra": {
+"Uwagi": "dzwonić po 18"
+}
+},
+"waits": null
+},
+{
+"line": 9,
+"rec": {
+"name": "Zofia Źrebiec",
+"email": "zofia_zrebiec@jezionet.example",
+"phone": "5554972994",
+"street": "ul. Szkolna 12",
+"city": "Młynki",
+"postcode": "27-021",
+"since": "2023-01-25",
+"owesCents": -7529,
+"mayEmail": true,
+"extra": {
+"Uwagi": "dzwonić po 18"
+}
+},
+"waits": null
+},
+{
+"line": 10,
+"rec": {
+"name": "Grażyna Nowak",
+"email": "grazyna.nowak@poczta.example",
+"phone": null,
+"street": "ul. Młyńska 46b",
+"city": "Młynki",
+"postcode": "27-021",
+"since": "2017-03-15",
+"owesCents": 0,
+"mayEmail": false,
+"extra": {
+"Uwagi": null
+}
+},
+"waits": null
+},
+{
+"line": 11,
+"rec": {
+"name": "Wojciech Źrebiec",
+"email": "wojciech.zrebiec@poczta.example",
+"phone": "5559263642",
+"street": "ul. Łąkowa 51b",
+"city": "Młynki",
+"postcode": "27-021",
+"since": null,
+"owesCents": 0,
+"mayEmail": true,
+"extra": {
+"Uwagi": null
+}
+},
+"waits": null
+},
+{
+"line": 12,
+"rec": {
+"name": "Paweł Mazur",
+"email": "pawel.mazur@jezionet.example",
+"phone": "5559671529",
+"street": "ul. Długa 84",
+"city": "Młynki",
+"postcode": "27-021",
+"since": "2015-08-04",
+"owesCents": 4492,
+"mayEmail": false,
+"extra": {
+"Uwagi": null
+}
+},
+"waits": {
+"line": 12,
+"fields": [
+"email"
+],
+"fix": {
+"email": "pawel.mazur@jezionet.example"
+},
+"n": 1
+}
+},
+{
+"line": 13,
+"rec": {
+"name": "Wojciech Wiśniewska",
+"email": "wojciechwisniewska@jezionet.example",
+"phone": "5557247718",
+"street": "ul. Szkolna 101",
+"city": "Górne Pole",
+"postcode": "27-163",
+"since": "2018-05-20",
+"owesCents": 0,
+"mayEmail": true,
+"extra": {
+"Uwagi": null
+}
+},
+"waits": null
+},
+{
+"line": 14,
+"rec": {
+"name": "Święto Wiśniewska",
+"email": "swietowisniewska@jezionet.example",
+"phone": "5557660336",
+"street": "ul. Młyńska 74",
+"city": "Jeziorko",
+"postcode": "27-188",
+"since": "2022-03-09",
+"owesCents": 0,
+"mayEmail": false,
+"extra": {
+"Uwagi": null
+}
+},
+"waits": null
+},
+{
+"line": 15,
+"rec": {
+"name": "Krzysztof Łukasik",
+"email": "krzysztof.lukasik@poczta.example",
+"phone": "5556793309",
+"street": "ul. Łąkowa 51",
+"city": "Górne Pole",
+"postcode": "27-163",
+"since": "2024-05-10",
+"owesCents": 0,
+"mayEmail": false,
+"extra": {
+"Uwagi": null
+}
+},
+"waits": {
+"line": 15,
+"fields": [
+"email"
+],
+"fix": {
+"email": "krzysztof.lukasik@poczta.example"
+},
+"n": 1
+}
+},
+{
+"line": 16,
+"rec": {
+"name": "Łucja Nowak",
+"email": "lucjanowak@poczta.example",
+"phone": "5551447059",
+"street": "ul. Łąkowa 18",
+"city": "Młynki",
+"postcode": "27-021",
+"since": "2017-06-27",
+"owesCents": 0,
+"mayEmail": true,
+"extra": {
+"Uwagi": null
+}
+},
+"waits": null
+},
+{
+"line": 17,
+"rec": {
+"name": "Żaneta Górska",
+"email": "zaneta_gorska@jezionet.example",
+"phone": "5558496211",
+"street": "ul. Młyńska 73",
+"city": "Jeziorko",
+"postcode": "27-188",
+"since": "2020-03-22",
+"owesCents": 10091,
+"mayEmail": false,
+"extra": {
+"Uwagi": null
+}
+},
+"waits": null
+},
+{
+"line": 18,
+"rec": {
+"name": "Elżbieta Mazur",
+"email": "elzbieta.mazur@jezionet.example",
+"phone": "5554303769",
+"street": "ul. Szkolna 64",
+"city": "Jeziorko",
+"postcode": "27-188",
+"since": "2017-06-24",
+"owesCents": 0,
+"mayEmail": true,
+"extra": {
+"Uwagi": null
+}
+},
+"waits": null
+},
+{
+"line": 19,
+"rec": {
+"name": "Wojciech Zieliński",
+"email": "wojciech.zielinski@jezionet.example",
+"phone": "5559499989",
+"street": "ul. Młyńska 20",
+"city": "Górne Pole",
+"postcode": "27-163",
+"since": null,
+"owesCents": 4548,
+"mayEmail": false,
+"extra": {
+"Uwagi": null
+}
+},
+"waits": null
+},
+{
+"line": 20,
+"rec": {
+"name": "Paweł Wójcik",
+"email": "pawel_wojcik@poczta.example",
+"phone": null,
+"street": "ul. Długa 106",
+"city": "Jeziorko",
+"postcode": "27-188",
+"since": "2018-12-13",
+"owesCents": 12773,
+"mayEmail": null,
+"extra": {
+"Uwagi": null
+}
+},
+"waits": null
+},
+{
+"line": 21,
+"rec": {
+"name": "Żaneta Jabłońska",
+"email": "zaneta.jablonska@jezionet.example",
+"phone": "5559593365",
+"street": "ul. Szkolna 9",
+"city": "Młynki",
+"postcode": "27-021",
+"since": "2015-11-30",
+"owesCents": 0,
+"mayEmail": true,
+"extra": {
+"Uwagi": null
+}
+},
+"waits": null
+},
+{
+"line": 22,
+"rec": {
+"name": "Wojciech Pawłowski",
+"email": null,
+"phone": "5555365858",
+"street": "ul. Łąkowa 85",
+"city": "Młynki",
+"postcode": "27-021",
+"since": "2017-12-06",
+"owesCents": 0,
+"mayEmail": true,
+"extra": {
+"Uwagi": null
+}
+},
+"waits": null
+},
+{
+"line": 23,
+"rec": {
+"name": "Łucja Wójcik",
+"email": "lucja.wojcik@poczta.example",
+"phone": null,
+"street": "ul. Młyńska 69",
+"city": "Młynki",
+"postcode": "27-021",
+"since": "2021-11-20",
+"owesCents": 0,
+"mayEmail": false,
+"extra": {
+"Uwagi": null
+}
+},
+"waits": null
+},
+{
+"line": 24,
+"rec": {
+"name": "Grażyna Dąbrowska",
+"email": "grazynadabrowska@jezionet.example",
+"phone": null,
+"street": "ul. Długa 14a",
+"city": "Młynki",
+"postcode": "27-021",
+"since": "2014-03-29",
+"owesCents": 21162,
+"mayEmail": false,
+"extra": {
+"Uwagi": null
+}
+},
+"waits": null
+},
+{
+"line": 25,
+"rec": {
+"name": "Paweł Kowalski",
+"email": "pawel.kowalski@poczta.example",
+"phone": "5557637527",
+"street": "ul. Szkolna 37",
+"city": "Górne Pole",
+"postcode": "27-163",
+"since": "2024-04-03",
+"owesCents": 15425,
+"mayEmail": false,
+"extra": {
+"Uwagi": null
+}
+},
+"waits": null
+},
+{
+"line": 26,
+"rec": {
+"name": "Łucja Łukasik",
+"email": "lucjalukasik@poczta.example",
+"phone": "5556839812",
+"street": "ul. Szkolna 136",
+"city": "Jeziorko",
+"postcode": "27-188",
+"since": "2023-01-16",
+"owesCents": 2506,
+"mayEmail": true,
+"extra": {
+"Uwagi": null
+}
+},
+"waits": null
+},
+{
+"line": 27,
+"rec": {
+"name": "Zofia Jabłońska",
+"email": "zofiajablonska@poczta.example",
+"phone": "5551226894",
+"street": "ul. Długa 6",
+"city": "Górne Pole",
+"postcode": "27-163",
+"since": "2022-03-13",
+"owesCents": -6850,
+"mayEmail": false,
+"extra": {
+"Uwagi": null
+}
+},
+"waits": null
+},
+{
+"line": 28,
+"rec": {
+"name": "Małgorzata Jabłońska",
+"email": "malgorzata.jablonska@poczta.example",
+"phone": "5557953071",
+"street": "ul. Długa 139",
+"city": "Jeziorko",
+"postcode": "27-188",
+"since": "2014-09-11",
+"owesCents": 0,
+"mayEmail": true,
+"extra": {
+"Uwagi": null
+}
+},
+"waits": null
+},
+{
+"line": 29,
+"rec": {
+"name": "Paweł Źrebiec",
+"email": "pawelzrebiec@jezionet.example",
+"phone": null,
+"street": "ul. Młyńska 86",
+"city": "Młynki",
+"postcode": "27-021",
+"since": "2012-04-22",
+"owesCents": 233833,
+"mayEmail": true,
+"extra": {
+"Uwagi": null
+}
+},
+"waits": null
+},
+{
+"line": 30,
+"rec": {
+"name": "Krzysztof Pawłowski",
+"email": "krzysztofpawlowski@jezionet.example",
+"phone": "5559329566",
+"street": "ul. Szkolna 157b",
+"city": "Górne Pole",
+"postcode": "27-163",
+"since": "2014-11-12",
+"owesCents": 319641,
+"mayEmail": true,
+"extra": {
+"Uwagi": null
+}
+},
+"waits": null
+},
+{
+"line": 31,
+"rec": {
+"name": "Łucja Pawłowski",
+"email": "lucjapawlowski@jezionet.example",
+"phone": "5551903253",
+"street": "ul. Szkolna 68",
+"city": "Jeziorko",
+"postcode": "27-188",
+"since": null,
+"owesCents": -5405,
+"mayEmail": true,
+"extra": {
+"Uwagi": null
+}
+},
+"waits": null
+},
+{
+"line": 32,
+"rec": {
+"name": "Wojciech Górska",
+"email": "wojciech.gorska@poczta.example",
+"phone": "5552195602",
+"street": "ul. Szkolna 4",
+"city": "Młynki",
+"postcode": "27-021",
+"since": null,
+"owesCents": 202500,
+"mayEmail": false,
+"extra": {
+"Uwagi": null
+}
+},
+"waits": null
+},
+{
+"line": 33,
+"rec": {
+"name": "Elżbieta Łukasik",
+"email": "elzbietalukasik@jezionet.example",
+"phone": "5557612284",
+"street": "ul. Długa 66",
+"city": "Górne Pole",
+"postcode": "27-163",
+"since": "2017-01-12",
+"owesCents": 7818,
+"mayEmail": false,
+"extra": {
+"Uwagi": null
+}
+},
+"waits": null
+},
+{
+"line": 34,
+"rec": {
+"name": "Elżbieta Wiśniewska",
+"email": "elzbieta.wisniewska@jezionet.example",
+"phone": "5553015080",
+"street": "ul. Szkolna 142",
+"city": "Jeziorko",
+"postcode": "27-188",
+"since": "2010-10-17",
+"owesCents": 0,
+"mayEmail": false,
+"extra": {
+"Uwagi": null
+}
+},
+"waits": null
+},
+{
+"line": 35,
+"rec": {
+"name": "Małgorzata Łukasik",
+"email": "malgorzata_lukasik@jezionet.example",
+"phone": "5555657961",
+"street": "ul. Szkolna 131",
+"city": "Jeziorko",
+"postcode": "27-188",
+"since": "2010-11-05",
+"owesCents": -6456,
+"mayEmail": false,
+"extra": {
+"Uwagi": null
+}
+},
+"waits": null
+},
+{
+"line": 36,
+"rec": {
+"name": "Wojciech Dąbrowska",
+"email": "wojciech.dabrowska@jezionet.example",
+"phone": "5551277176",
+"street": "ul. Łąkowa 72",
+"city": "Górne Pole",
+"postcode": "27-163",
+"since": null,
+"owesCents": 0,
+"mayEmail": true,
+"extra": {
+"Uwagi": null
+}
+},
+"waits": null
+},
+{
+"line": 37,
+"rec": {
+"name": "Wojciech Nowak",
+"email": "wojciech.nowak@poczta.example",
+"phone": "5559155327",
+"street": "ul. Szkolna 58",
+"city": "Jeziorko",
+"postcode": "27-188",
+"since": "2010-08-03",
+"owesCents": -811,
+"mayEmail": null,
+"extra": {
+"Uwagi": null
+}
+},
+"waits": null
+},
+{
+"line": 38,
+"rec": {
+"name": "Krzysztof Jabłońska",
+"email": "krzysztof.jablonska@jezionet.example",
+"phone": "5554814086",
+"street": "ul. Młyńska 79b",
+"city": "Jeziorko",
+"postcode": "27-188",
+"since": "2015-05-22",
+"owesCents": 103768,
+"mayEmail": true,
+"extra": {
+"Uwagi": "dzwonić po 18"
+}
+},
+"waits": null
+},
+{
+"line": 39,
+"rec": {
+"name": "Michał Zieliński",
+"email": "michalzielinski@jezionet.example",
+"phone": "5553085559",
+"street": "ul. Łąkowa 20",
+"city": "Górne Pole",
+"postcode": "27-163",
+"since": "2022-06-07",
+"owesCents": -1174,
+"mayEmail": true,
+"extra": {
+"Uwagi": null
+}
+},
+"waits": null
+},
+{
+"line": 40,
+"rec": {
+"name": "Elżbieta Pawłowski",
+"email": "elzbietapawlowski@jezionet.example",
+"phone": "5553535903",
+"street": "ul. Młyńska 19",
+"city": "Jeziorko",
+"postcode": "27-188",
+"since": "2021-06-26",
+"owesCents": 1995,
+"mayEmail": true,
+"extra": {
+"Uwagi": null
+}
+},
+"waits": null
+},
+{
+"line": 41,
+"rec": {
+"name": "Michał Górska",
+"email": "michal_gorska@jezionet.example",
+"phone": "5558471473",
+"street": "ul. Młyńska 42",
+"city": "Górne Pole",
+"postcode": "27-163",
+"since": "2019-01-09",
+"owesCents": 23355,
+"mayEmail": null,
+"extra": {
+"Uwagi": null
+}
+},
+"waits": null
+},
+{
+"line": 42,
+"rec": {
+"name": "Elżbieta Górska",
+"email": "elzbietagorska@jezionet.example",
+"phone": "5557680432",
+"street": "ul. Długa 135",
+"city": "Jeziorko",
+"postcode": "27-188",
+"since": "2022-07-07",
+"owesCents": 0,
+"mayEmail": false,
+"extra": {
+"Uwagi": null
+}
+},
+"waits": null
+},
+{
+"line": 43,
+"rec": {
+"name": "Paweł Wiśniewska",
+"email": "pawel.wisniewska@jezionet.example",
+"phone": "5551031017",
+"street": "ul. Długa 116",
+"city": "Górne Pole",
+"postcode": "27-163",
+"since": null,
+"owesCents": 0,
+"mayEmail": false,
+"extra": {
+"Uwagi": null
+}
+},
+"waits": null
+},
+{
+"line": 44,
+"rec": {
+"name": "Wojciech Jabłońska",
+"email": "wojciech_jablonska@poczta.example",
+"phone": "5553890055",
+"street": "ul. Łąkowa 3",
+"city": "Jeziorko",
+"postcode": "27-188",
+"since": "2011-04-19",
+"owesCents": 0,
+"mayEmail": false,
+"extra": {
+"Uwagi": null
+}
+},
+"waits": null
+},
+{
+"line": 45,
+"rec": {
+"name": "Paweł Pawłowski",
+"email": "pawel_pawlowski@jezionet.example",
+"phone": "5559499916",
+"street": "ul. Szkolna 153",
+"city": "Jeziorko",
+"postcode": "27-188",
+"since": "2013-09-15",
+"owesCents": 0,
+"mayEmail": true,
+"extra": {
+"Uwagi": null
+}
+},
+"waits": null
+},
+{
+"line": 46,
+"rec": {
+"name": "Agnieszka Górska",
+"email": "agnieszkagorska@jezionet.example",
+"phone": null,
+"street": "ul. Młyńska 23",
+"city": "Młynki",
+"postcode": "27-021",
+"since": "2023-12-24",
+"owesCents": 0,
+"mayEmail": true,
+"extra": {
+"Uwagi": null
+}
+},
+"waits": null
+},
+{
+"line": 47,
+"rec": {
+"name": "Grażyna Wiśniewska",
+"email": "grazyna.wisniewska@poczta.example",
+"phone": "5557392312",
+"street": "ul. Młyńska 91",
+"city": "Jeziorko",
+"postcode": "27-188",
+"since": "2023-08-03",
+"owesCents": 0,
+"mayEmail": false,
+"extra": {
+"Uwagi": null
+}
+},
+"waits": null
+},
+{
+"line": 48,
+"rec": {
+"name": "Krzysztof Zieliński",
+"email": "krzysztof_zielinski@jezionet.example",
+"phone": "5553625567",
+"street": "ul. Szkolna 15",
+"city": "Górne Pole",
+"postcode": "27-163",
+"since": "2013-12-04",
+"owesCents": -7078,
+"mayEmail": true,
+"extra": {
+"Uwagi": "dzwonić po 18"
+}
+},
+"waits": null
+},
+{
+"line": 49,
+"rec": {
+"name": "Zofia Pawłowski",
+"email": "zofiapawlowski@poczta.example",
+"phone": "5556399406",
+"street": "ul. Łąkowa 64",
+"city": "Jeziorko",
+"postcode": "27-188",
+"since": "2022-05-04",
+"owesCents": 10545,
+"mayEmail": false,
+"extra": {
+"Uwagi": "dzwonić po 18"
+}
+},
+"waits": null
+},
+{
+"line": 50,
+"rec": {
+"name": "Łucja Wiśniewska",
+"email": "lucjawisniewska@poczta.example",
+"phone": "5556446545",
+"street": "ul. Szkolna 77",
+"city": "Młynki",
+"postcode": "27-021",
+"since": "2021-01-24",
+"owesCents": 0,
+"mayEmail": true,
+"extra": {
+"Uwagi": null
+}
+},
+"waits": null
+},
+{
+"line": 51,
+"rec": {
+"name": "Agnieszka Źrebiec",
+"email": "agnieszkazrebiec@jezionet.example",
+"phone": "5559401553",
+"street": "ul. Szkolna 105b",
+"city": "Górne Pole",
+"postcode": "27-163",
+"since": "2010-05-27",
+"owesCents": 205545,
+"mayEmail": true,
+"extra": {
+"Uwagi": null
+}
+},
+"waits": null
+},
+{
+"line": 52,
+"rec": {
+"name": "Święto Dąbrowska",
+"email": "swietodabrowska@jezionet.example",
+"phone": "5554813055",
+"street": "ul. Łąkowa 136",
+"city": "Górne Pole",
+"postcode": "27-163",
+"since": "2024-04-12",
+"owesCents": 0,
+"mayEmail": null,
+"extra": {
+"Uwagi": "dzwonić po 18"
+}
+},
+"waits": null
+},
+{
+"line": 53,
+"rec": {
+"name": "Łucja Jabłońska",
+"email": "lucja.jablonska@jezionet.example",
+"phone": "5555433158",
+"street": "ul. Długa 68",
+"city": "Młynki",
+"postcode": "27-021",
+"since": "2015-02-04",
+"owesCents": 750,
+"mayEmail": false,
+"extra": {
+"Uwagi": "dzwonić po 18"
+}
+},
+"waits": null
+},
+{
+"line": 54,
+"rec": {
+"name": "Święto Nowak",
+"email": "swieto_nowak@jezionet.example",
+"phone": "5559420883",
+"street": "ul. Młyńska 41a",
+"city": "Młynki",
+"postcode": "27-021",
+"since": "2016-05-13",
+"owesCents": 0,
+"mayEmail": false,
+"extra": {
+"Uwagi": "dzwonić po 18"
+}
+},
+"waits": null
+},
+{
+"line": 55,
+"rec": {
+"name": "Żaneta Zieliński",
+"email": "zaneta.zielinski@jezionet.example",
+"phone": "5556652945",
+"street": "ul. Młyńska 107",
+"city": "Jeziorko",
+"postcode": "27-188",
+"since": "2015-10-12",
+"owesCents": 13644,
+"mayEmail": true,
+"extra": {
+"Uwagi": null
+}
+},
+"waits": null
+},
+{
+"line": 56,
+"rec": {
+"name": "Małgorzata Dąbrowska",
+"email": "malgorzata.dabrowska@poczta.example",
+"phone": "5557838794",
+"street": "ul. Szkolna 5",
+"city": "Jeziorko",
+"postcode": "27-188",
+"since": null,
+"owesCents": 0,
+"mayEmail": true,
+"extra": {
+"Uwagi": "dzwonić po 18"
+}
+},
+"waits": null
+},
+{
+"line": 57,
+"rec": {
+"name": "Michał Nowak",
+"email": "michal.nowak@poczta.example",
+"phone": "5554377713",
+"street": "ul. Młyńska 94",
+"city": "Młynki",
+"postcode": "27-021",
+"since": "2017-07-03",
+"owesCents": -8272,
+"mayEmail": true,
+"extra": {
+"Uwagi": null
+}
+},
+"waits": {
+"line": 57,
+"fields": [
+"since"
+],
+"fix": {
+"since": "03.07.2017"
+},
+"n": 1
+}
+},
+{
+"line": 58,
+"rec": {
+"name": "Wojciech Kowalski",
+"email": "wojciech_kowalski@jezionet.example",
+"phone": null,
+"street": "ul. Łąkowa 102",
+"city": "Jeziorko",
+"postcode": "27-188",
+"since": "2018-01-15",
+"owesCents": 251747,
+"mayEmail": null,
+"extra": {
+"Uwagi": null
+}
+},
+"waits": null
+},
+{
+"line": 59,
+"rec": {
+"name": "Michał Wiśniewska",
+"email": "michal.wisniewska@poczta.example",
+"phone": "5557543790",
+"street": "ul. Młyńska 153",
+"city": "Górne Pole",
+"postcode": "27-163",
+"since": "2013-03-31",
+"owesCents": 0,
+"mayEmail": true,
+"extra": {
+"Uwagi": "dzwonić po 18"
+}
+},
+"waits": null
+},
+{
+"line": 60,
+"rec": {
+"name": "Agnieszka Dąbrowska",
+"email": "agnieszka.dabrowska@jezionet.example",
+"phone": "5556926136",
+"street": "ul. Młyńska 49",
+"city": "Jeziorko",
+"postcode": "27-188",
+"since": "2021-07-09",
+"owesCents": 280053,
+"mayEmail": true,
+"extra": {
+"Uwagi": null
+}
+},
+"waits": null
+},
+{
+"line": 61,
+"rec": {
+"name": "Agnieszka Pawłowski",
+"email": "agnieszka_pawlowski@jezionet.example",
+"phone": "5555569627",
+"street": "ul. Młyńska 66",
+"city": "Młynki",
+"postcode": "27-021",
+"since": "2015-05-21",
+"owesCents": 0,
+"mayEmail": true,
+"extra": {
+"Uwagi": null
+}
+},
+"waits": null
+},
+{
+"line": 62,
+"rec": {
+"name": "Grażyna Pawłowski",
+"email": "grazynapawlowski@jezionet.example",
+"phone": null,
+"street": "ul. Długa 9",
+"city": "Jeziorko",
+"postcode": "27-188",
+"since": "2016-06-21",
+"owesCents": -8142,
+"mayEmail": false,
+"extra": {
+"Uwagi": null
+}
+},
+"waits": null
+},
+{
+"line": 63,
+"rec": {
+"name": "Żaneta Wójcik",
+"email": "zanetawojcik@jezionet.example",
+"phone": "5555017214",
+"street": "ul. Młyńska 158",
+"city": "Jeziorko",
+"postcode": "27-188",
+"since": "2020-04-27",
+"owesCents": 280026,
+"mayEmail": false,
+"extra": {
+"Uwagi": null
+}
+},
+"waits": null
+},
+{
+"line": 64,
+"rec": {
+"name": "Małgorzata Nowak",
+"email": "malgorzatanowak@poczta.example",
+"phone": "5554377889",
+"street": "ul. Młyńska 52",
+"city": "Górne Pole",
+"postcode": "27-163",
+"since": "2013-06-23",
+"owesCents": 0,
+"mayEmail": true,
+"extra": {
+"Uwagi": null
+}
+},
+"waits": null
+},
+{
+"line": 65,
+"rec": {
+"name": "Żaneta Kowalski",
+"email": "zaneta_kowalski@jezionet.example",
+"phone": "5557576210",
+"street": "ul. Długa 132",
+"city": "Górne Pole",
+"postcode": "27-163",
+"since": "2011-06-04",
+"owesCents": 0,
+"mayEmail": true,
+"extra": {
+"Uwagi": "dzwonić po 18"
+}
+},
+"waits": null
+},
+{
+"line": 66,
+"rec": {
+"name": "Zofia Wójcik",
+"email": "zofia_wojcik@poczta.example",
+"phone": "5555242560",
+"street": "ul. Młyńska 10b",
+"city": "Jeziorko",
+"postcode": "27-188",
+"since": "2019-03-29",
+"owesCents": 0,
+"mayEmail": true,
+"extra": {
+"Uwagi": null
+}
+},
+"waits": null
+},
+{
+"line": 67,
+"rec": {
+"name": "Krzysztof Górska",
+"email": "krzysztof.gorska@jezionet.example",
+"phone": "5554280694",
+"street": "ul. Szkolna 98",
+"city": "Jeziorko",
+"postcode": "27-188",
+"since": "2010-05-11",
+"owesCents": -5190,
+"mayEmail": false,
+"extra": {
+"Uwagi": "dzwonić po 18"
+}
+},
+"waits": null
+},
+{
+"line": 68,
+"rec": {
+"name": "Łucja Źrebiec",
+"email": "lucja.zrebiec@poczta.example",
+"phone": "5555464681",
+"street": "ul. Długa 126",
+"city": "Jeziorko",
+"postcode": "27-188",
+"since": "2012-03-11",
+"owesCents": 709,
+"mayEmail": null,
+"extra": {
+"Uwagi": null
+}
+},
+"waits": null
+},
+{
+"line": 69,
+"rec": {
+"name": "Elżbieta Źrebiec",
+"email": "elzbieta_zrebiec@poczta.example",
+"phone": "5555965387",
+"street": "ul. Szkolna 156",
+"city": "Młynki",
+"postcode": "27-021",
+"since": "2022-07-02",
+"owesCents": 0,
+"mayEmail": true,
+"extra": {
+"Uwagi": "dzwonić po 18"
+}
+},
+"waits": null
+},
+{
+"line": 70,
+"rec": {
+"name": "Zofia Łukasik",
+"email": "zofia.lukasik@jezionet.example",
+"phone": "5552317347",
+"street": "ul. Łąkowa 73b",
+"city": "Młynki",
+"postcode": "27-021",
+"since": "2014-11-11",
+"owesCents": 0,
+"mayEmail": true,
+"extra": {
+"Uwagi": "dzwonić po 18"
+}
+},
+"waits": null
+},
+{
+"line": 71,
+"rec": {
+"name": "Krzysztof Kowalski",
+"email": "krzysztof_kowalski@poczta.example",
+"phone": "5554932251",
+"street": "ul. Długa 9",
+"city": "Młynki",
+"postcode": "27-021",
+"since": null,
+"owesCents": 0,
+"mayEmail": false,
+"extra": {
+"Uwagi": "dzwonić po 18"
+}
+},
+"waits": null
+},
+{
+"line": 72,
+"rec": {
+"name": "Grażyna Zieliński",
+"email": "grazyna.zielinski@jezionet.example",
+"phone": "5557146664",
+"street": "ul. Młyńska 89",
+"city": "Górne Pole",
+"postcode": "27-163",
+"since": "2014-10-06",
+"owesCents": 0,
+"mayEmail": false,
+"extra": {
+"Uwagi": null
+}
+},
+"waits": null
+},
+{
+"line": 73,
+"rec": {
+"name": "Krzysztof Źrebiec",
+"email": "krzysztofzrebiec@jezionet.example",
+"phone": "5555062005",
+"street": "ul. Szkolna 108",
+"city": "Jeziorko",
+"postcode": "27-188",
+"since": "2015-04-25",
+"owesCents": -3611,
+"mayEmail": null,
+"extra": {
+"Uwagi": null
+}
+},
+"waits": null
+},
+{
+"line": 74,
+"rec": {
+"name": "Małgorzata Wójcik",
+"email": "malgorzata.wojcik@jezionet.example",
+"phone": "5552925553",
+"street": "ul. Długa 27",
+"city": "Górne Pole",
+"postcode": "27-163",
+"since": "2017-08-25",
+"owesCents": 0,
+"mayEmail": false,
+"extra": {
+"Uwagi": null
+}
+},
+"waits": null
+},
+{
+"line": 75,
+"rec": {
+"name": "Żaneta Nowak",
+"email": "zanetanowak@jezionet.example",
+"phone": "5555185313",
+"street": "ul. Łąkowa 71",
+"city": "Jeziorko",
+"postcode": "27-188",
+"since": "2017-06-05",
+"owesCents": 0,
+"mayEmail": true,
+"extra": {
+"Uwagi": "dzwonić po 18"
+}
+},
+"waits": null
+},
+{
+"line": 76,
+"rec": {
+"name": "Zofia Kowalski",
+"email": "zofiakowalski@jezionet.example",
+"phone": "5559076014",
+"street": "ul. Łąkowa 7",
+"city": "Jeziorko",
+"postcode": "27-188",
+"since": "2017-11-27",
+"owesCents": 0,
+"mayEmail": false,
+"extra": {
+"Uwagi": null
+}
+},
+"waits": null
+},
+{
+"line": 77,
+"rec": {
+"name": "Michał Mazur",
+"email": "michalmazur@poczta.example",
+"phone": "5553312157",
+"street": "ul. Łąkowa 99",
+"city": "Jeziorko",
+"postcode": "27-188",
+"since": null,
+"owesCents": 0,
+"mayEmail": true,
+"extra": {
+"Uwagi": null
+}
+},
+"waits": null
+},
+{
+"line": 78,
+"rec": {
+"name": "Agnieszka Wójcik",
+"email": "agnieszkawojcik@poczta.example",
+"phone": "5557410393",
+"street": "ul. Szkolna 72",
+"city": "Jeziorko",
+"postcode": "27-188",
+"since": "2015-12-13",
+"owesCents": 0,
+"mayEmail": null,
+"extra": {
+"Uwagi": null
+}
+},
+"waits": null
+},
+{
+"line": 79,
+"rec": {
+"name": "Grażyna Kowalski",
+"email": "grazyna_kowalski@jezionet.example",
+"phone": "5557062260",
+"street": "ul. Szkolna 113",
+"city": "Młynki",
+"postcode": "27-021",
+"since": "2012-06-09",
+"owesCents": -1554,
+"mayEmail": false,
+"extra": {
+"Uwagi": null
+}
+},
+"waits": null
+},
+{
+"line": 80,
+"rec": {
+"name": "Małgorzata Wiśniewska",
+"email": null,
+"phone": "5559557801",
+"street": "ul. Łąkowa 68",
+"city": "Górne Pole",
+"postcode": "27-163",
+"since": "2023-05-06",
+"owesCents": 0,
+"mayEmail": false,
+"extra": {
+"Uwagi": "dzwonić po 18"
+}
+},
+"waits": null
+},
+{
+"line": 81,
+"rec": {
+"name": "Grażyna Łukasik",
+"email": "grazynalukasik@poczta.example",
+"phone": "5552925510",
+"street": "ul. Łąkowa 84",
+"city": "Jeziorko",
+"postcode": "27-188",
+"since": "2016-06-23",
+"owesCents": 0,
+"mayEmail": true,
+"extra": {
+"Uwagi": "dzwonić po 18"
+}
+},
+"waits": null
+}
+],
+"columns": [
+[
+"Nazwisko",
+[
+"last"
+]
+],
+[
+"Imię",
+[
+"first"
+]
+],
+[
+"Ulica",
+[
+"street"
+]
+],
+[
+"Kod pocztowy",
+[
+"postcode"
+]
+],
+[
+"Miasto",
+[
+"city"
+]
+],
+[
+"Telefon",
+[
+"phone"
+]
+],
+[
+"E-mail",
+[
+"email"
+]
+],
+[
+"Klient od",
+[
+"since"
+]
+],
+[
+"Saldo",
+[
+"owesCents"
+]
+],
+[
+"Newsletter",
+[
+"mayEmail"
+]
+],
+[
+"Uwagi",
+[
+"x"
+]
+]
+],
+"headless": false,
+"id": "h09",
+"customers": [
+{
+"name": "Elżbieta Nowak",
+"email": "elzbieta.nowak@poczta.example",
+"phone": "5551531138",
+"street": "ul. Długa 81",
+"city": "Jeziorko",
+"postcode": "27-188",
+"since": "2024-07-17",
+"owesCents": 4772,
+"mayEmail": false,
+"extra": {
+"Uwagi": null
+}
+},
+{
+"name": "Grażyna Mazur",
+"email": "grazynamazur@poczta.example",
+"phone": null,
+"street": "ul. Szkolna 105",
+"city": "Górne Pole",
+"postcode": "27-163",
+"since": "2012-12-17",
+"owesCents": 0,
+"mayEmail": true,
+"extra": {
+"Uwagi": null
+}
+},
+{
+"name": "Małgorzata Źrebiec",
+"email": "malgorzata_zrebiec@poczta.example",
+"phone": null,
+"street": "ul. Łąkowa 111",
+"city": "Młynki",
+"postcode": "27-021",
+"since": "2011-04-15",
+"owesCents": -7227,
+"mayEmail": true,
+"extra": {
+"Uwagi": "dzwonić po 18"
+}
+},
+{
+"name": "Krzysztof Nowak",
+"email": "krzysztof_nowak@jezionet.example",
+"phone": "5553451023",
+"street": "ul. Długa 79a",
+"city": "Górne Pole",
+"postcode": "27-163",
+"since": "2024-09-24",
+"owesCents": 21917,
+"mayEmail": false,
+"extra": {
+"Uwagi": "dzwonić po 18"
+}
+},
+{
+"name": "Zofia Górska",
+"email": "zofiagorska@poczta.example",
+"phone": "5556105021",
+"street": "ul. Łąkowa 101b",
+"city": "Górne Pole",
+"postcode": "27-163",
+"since": "2022-02-16",
+"owesCents": 242527,
+"mayEmail": true,
+"extra": {
+"Uwagi": null
+}
+},
+{
+"name": "Elżbieta Wójcik",
+"email": null,
+"phone": "5555574844",
+"street": "ul. Młyńska 116",
+"city": "Górne Pole",
+"postcode": "27-163",
+"since": "2013-02-21",
+"owesCents": 12689,
+"mayEmail": false,
+"extra": {
+"Uwagi": "dzwonić po 18"
+}
+},
+{
+"name": "Elżbieta Jabłońska",
+"email": "elzbieta.jablonska@poczta.example",
+"phone": "5557377158",
+"street": "ul. Młyńska 30",
+"city": "Młynki",
+"postcode": "27-021",
+"since": "2021-03-12",
+"owesCents": -4683,
+"mayEmail": false,
+"extra": {
+"Uwagi": "dzwonić po 18"
+}
+},
+{
+"name": "Zofia Źrebiec",
+"email": "zofia_zrebiec@jezionet.example",
+"phone": "5554972994",
+"street": "ul. Szkolna 12",
+"city": "Młynki",
+"postcode": "27-021",
+"since": "2023-01-25",
+"owesCents": -7529,
+"mayEmail": true,
+"extra": {
+"Uwagi": "dzwonić po 18"
+}
+},
+{
+"name": "Grażyna Nowak",
+"email": "grazyna.nowak@poczta.example",
+"phone": null,
+"street": "ul. Młyńska 46b",
+"city": "Młynki",
+"postcode": "27-021",
+"since": "2017-03-15",
+"owesCents": 0,
+"mayEmail": false,
+"extra": {
+"Uwagi": null
+}
+},
+{
+"name": "Wojciech Źrebiec",
+"email": "wojciech.zrebiec@poczta.example",
+"phone": "5559263642",
+"street": "ul. Łąkowa 51b",
+"city": "Młynki",
+"postcode": "27-021",
+"since": null,
+"owesCents": 0,
+"mayEmail": true,
+"extra": {
+"Uwagi": null
+}
+},
+{
+"name": "Wojciech Wiśniewska",
+"email": "wojciechwisniewska@jezionet.example",
+"phone": "5557247718",
+"street": "ul. Szkolna 101",
+"city": "Górne Pole",
+"postcode": "27-163",
+"since": "2018-05-20",
+"owesCents": 0,
+"mayEmail": true,
+"extra": {
+"Uwagi": null
+}
+},
+{
+"name": "Święto Wiśniewska",
+"email": "swietowisniewska@jezionet.example",
+"phone": "5557660336",
+"street": "ul. Młyńska 74",
+"city": "Jeziorko",
+"postcode": "27-188",
+"since": "2022-03-09",
+"owesCents": 0,
+"mayEmail": false,
+"extra": {
+"Uwagi": null
+}
+},
+{
+"name": "Łucja Nowak",
+"email": "lucjanowak@poczta.example",
+"phone": "5551447059",
+"street": "ul. Łąkowa 18",
+"city": "Młynki",
+"postcode": "27-021",
+"since": "2017-06-27",
+"owesCents": 0,
+"mayEmail": true,
+"extra": {
+"Uwagi": null
+}
+},
+{
+"name": "Żaneta Górska",
+"email": "zaneta_gorska@jezionet.example",
+"phone": "5558496211",
+"street": "ul. Młyńska 73",
+"city": "Jeziorko",
+"postcode": "27-188",
+"since": "2020-03-22",
+"owesCents": 10091,
+"mayEmail": false,
+"extra": {
+"Uwagi": null
+}
+},
+{
+"name": "Elżbieta Mazur",
+"email": "elzbieta.mazur@jezionet.example",
+"phone": "5554303769",
+"street": "ul. Szkolna 64",
+"city": "Jeziorko",
+"postcode": "27-188",
+"since": "2017-06-24",
+"owesCents": 0,
+"mayEmail": true,
+"extra": {
+"Uwagi": null
+}
+},
+{
+"name": "Wojciech Zieliński",
+"email": "wojciech.zielinski@jezionet.example",
+"phone": "5559499989",
+"street": "ul. Młyńska 20",
+"city": "Górne Pole",
+"postcode": "27-163",
+"since": null,
+"owesCents": 4548,
+"mayEmail": false,
+"extra": {
+"Uwagi": null
+}
+},
+{
+"name": "Paweł Wójcik",
+"email": "pawel_wojcik@poczta.example",
+"phone": null,
+"street": "ul. Długa 106",
+"city": "Jeziorko",
+"postcode": "27-188",
+"since": "2018-12-13",
+"owesCents": 12773,
+"mayEmail": null,
+"extra": {
+"Uwagi": null
+}
+},
+{
+"name": "Żaneta Jabłońska",
+"email": "zaneta.jablonska@jezionet.example",
+"phone": "5559593365",
+"street": "ul. Szkolna 9",
+"city": "Młynki",
+"postcode": "27-021",
+"since": "2015-11-30",
+"owesCents": 0,
+"mayEmail": true,
+"extra": {
+"Uwagi": null
+}
+},
+{
+"name": "Wojciech Pawłowski",
+"email": null,
+"phone": "5555365858",
+"street": "ul. Łąkowa 85",
+"city": "Młynki",
+"postcode": "27-021",
+"since": "2017-12-06",
+"owesCents": 0,
+"mayEmail": true,
+"extra": {
+"Uwagi": null
+}
+},
+{
+"name": "Łucja Wójcik",
+"email": "lucja.wojcik@poczta.example",
+"phone": null,
+"street": "ul. Młyńska 69",
+"city": "Młynki",
+"postcode": "27-021",
+"since": "2021-11-20",
+"owesCents": 0,
+"mayEmail": false,
+"extra": {
+"Uwagi": null
+}
+},
+{
+"name": "Grażyna Dąbrowska",
+"email": "grazynadabrowska@jezionet.example",
+"phone": null,
+"street": "ul. Długa 14a",
+"city": "Młynki",
+"postcode": "27-021",
+"since": "2014-03-29",
+"owesCents": 21162,
+"mayEmail": false,
+"extra": {
+"Uwagi": null
+}
+},
+{
+"name": "Paweł Kowalski",
+"email": "pawel.kowalski@poczta.example",
+"phone": "5557637527",
+"street": "ul. Szkolna 37",
+"city": "Górne Pole",
+"postcode": "27-163",
+"since": "2024-04-03",
+"owesCents": 15425,
+"mayEmail": false,
+"extra": {
+"Uwagi": null
+}
+},
+{
+"name": "Łucja Łukasik",
+"email": "lucjalukasik@poczta.example",
+"phone": "5556839812",
+"street": "ul. Szkolna 136",
+"city": "Jeziorko",
+"postcode": "27-188",
+"since": "2023-01-16",
+"owesCents": 2506,
+"mayEmail": true,
+"extra": {
+"Uwagi": null
+}
+},
+{
+"name": "Zofia Jabłońska",
+"email": "zofiajablonska@poczta.example",
+"phone": "5551226894",
+"street": "ul. Długa 6",
+"city": "Górne Pole",
+"postcode": "27-163",
+"since": "2022-03-13",
+"owesCents": -6850,
+"mayEmail": false,
+"extra": {
+"Uwagi": null
+}
+},
+{
+"name": "Małgorzata Jabłońska",
+"email": "malgorzata.jablonska@poczta.example",
+"phone": "5557953071",
+"street": "ul. Długa 139",
+"city": "Jeziorko",
+"postcode": "27-188",
+"since": "2014-09-11",
+"owesCents": 0,
+"mayEmail": true,
+"extra": {
+"Uwagi": null
+}
+},
+{
+"name": "Paweł Źrebiec",
+"email": "pawelzrebiec@jezionet.example",
+"phone": null,
+"street": "ul. Młyńska 86",
+"city": "Młynki",
+"postcode": "27-021",
+"since": "2012-04-22",
+"owesCents": 233833,
+"mayEmail": true,
+"extra": {
+"Uwagi": null
+}
+},
+{
+"name": "Krzysztof Pawłowski",
+"email": "krzysztofpawlowski@jezionet.example",
+"phone": "5559329566",
+"street": "ul. Szkolna 157b",
+"city": "Górne Pole",
+"postcode": "27-163",
+"since": "2014-11-12",
+"owesCents": 319641,
+"mayEmail": true,
+"extra": {
+"Uwagi": null
+}
+},
+{
+"name": "Łucja Pawłowski",
+"email": "lucjapawlowski@jezionet.example",
+"phone": "5551903253",
+"street": "ul. Szkolna 68",
+"city": "Jeziorko",
+"postcode": "27-188",
+"since": null,
+"owesCents": -5405,
+"mayEmail": true,
+"extra": {
+"Uwagi": null
+}
+},
+{
+"name": "Wojciech Górska",
+"email": "wojciech.gorska@poczta.example",
+"phone": "5552195602",
+"street": "ul. Szkolna 4",
+"city": "Młynki",
+"postcode": "27-021",
+"since": null,
+"owesCents": 202500,
+"mayEmail": false,
+"extra": {
+"Uwagi": null
+}
+},
+{
+"name": "Elżbieta Łukasik",
+"email": "elzbietalukasik@jezionet.example",
+"phone": "5557612284",
+"street": "ul. Długa 66",
+"city": "Górne Pole",
+"postcode": "27-163",
+"since": "2017-01-12",
+"owesCents": 7818,
+"mayEmail": false,
+"extra": {
+"Uwagi": null
+}
+},
+{
+"name": "Elżbieta Wiśniewska",
+"email": "elzbieta.wisniewska@jezionet.example",
+"phone": "5553015080",
+"street": "ul. Szkolna 142",
+"city": "Jeziorko",
+"postcode": "27-188",
+"since": "2010-10-17",
+"owesCents": 0,
+"mayEmail": false,
+"extra": {
+"Uwagi": null
+}
+},
+{
+"name": "Małgorzata Łukasik",
+"email": "malgorzata_lukasik@jezionet.example",
+"phone": "5555657961",
+"street": "ul. Szkolna 131",
+"city": "Jeziorko",
+"postcode": "27-188",
+"since": "2010-11-05",
+"owesCents": -6456,
+"mayEmail": false,
+"extra": {
+"Uwagi": null
+}
+},
+{
+"name": "Wojciech Dąbrowska",
+"email": "wojciech.dabrowska@jezionet.example",
+"phone": "5551277176",
+"street": "ul. Łąkowa 72",
+"city": "Górne Pole",
+"postcode": "27-163",
+"since": null,
+"owesCents": 0,
+"mayEmail": true,
+"extra": {
+"Uwagi": null
+}
+},
+{
+"name": "Wojciech Nowak",
+"email": "wojciech.nowak@poczta.example",
+"phone": "5559155327",
+"street": "ul. Szkolna 58",
+"city": "Jeziorko",
+"postcode": "27-188",
+"since": "2010-08-03",
+"owesCents": -811,
+"mayEmail": null,
+"extra": {
+"Uwagi": null
+}
+},
+{
+"name": "Krzysztof Jabłońska",
+"email": "krzysztof.jablonska@jezionet.example",
+"phone": "5554814086",
+"street": "ul. Młyńska 79b",
+"city": "Jeziorko",
+"postcode": "27-188",
+"since": "2015-05-22",
+"owesCents": 103768,
+"mayEmail": true,
+"extra": {
+"Uwagi": "dzwonić po 18"
+}
+},
+{
+"name": "Michał Zieliński",
+"email": "michalzielinski@jezionet.example",
+"phone": "5553085559",
+"street": "ul. Łąkowa 20",
+"city": "Górne Pole",
+"postcode": "27-163",
+"since": "2022-06-07",
+"owesCents": -1174,
+"mayEmail": true,
+"extra": {
+"Uwagi": null
+}
+},
+{
+"name": "Elżbieta Pawłowski",
+"email": "elzbietapawlowski@jezionet.example",
+"phone": "5553535903",
+"street": "ul. Młyńska 19",
+"city": "Jeziorko",
+"postcode": "27-188",
+"since": "2021-06-26",
+"owesCents": 1995,
+"mayEmail": true,
+"extra": {
+"Uwagi": null
+}
+},
+{
+"name": "Michał Górska",
+"email": "michal_gorska@jezionet.example",
+"phone": "5558471473",
+"street": "ul. Młyńska 42",
+"city": "Górne Pole",
+"postcode": "27-163",
+"since": "2019-01-09",
+"owesCents": 23355,
+"mayEmail": null,
+"extra": {
+"Uwagi": null
+}
+},
+{
+"name": "Elżbieta Górska",
+"email": "elzbietagorska@jezionet.example",
+"phone": "5557680432",
+"street": "ul. Długa 135",
+"city": "Jeziorko",
+"postcode": "27-188",
+"since": "2022-07-07",
+"owesCents": 0,
+"mayEmail": false,
+"extra": {
+"Uwagi": null
+}
+},
+{
+"name": "Paweł Wiśniewska",
+"email": "pawel.wisniewska@jezionet.example",
+"phone": "5551031017",
+"street": "ul. Długa 116",
+"city": "Górne Pole",
+"postcode": "27-163",
+"since": null,
+"owesCents": 0,
+"mayEmail": false,
+"extra": {
+"Uwagi": null
+}
+},
+{
+"name": "Wojciech Jabłońska",
+"email": "wojciech_jablonska@poczta.example",
+"phone": "5553890055",
+"street": "ul. Łąkowa 3",
+"city": "Jeziorko",
+"postcode": "27-188",
+"since": "2011-04-19",
+"owesCents": 0,
+"mayEmail": false,
+"extra": {
+"Uwagi": null
+}
+},
+{
+"name": "Paweł Pawłowski",
+"email": "pawel_pawlowski@jezionet.example",
+"phone": "5559499916",
+"street": "ul. Szkolna 153",
+"city": "Jeziorko",
+"postcode": "27-188",
+"since": "2013-09-15",
+"owesCents": 0,
+"mayEmail": true,
+"extra": {
+"Uwagi": null
+}
+},
+{
+"name": "Agnieszka Górska",
+"email": "agnieszkagorska@jezionet.example",
+"phone": null,
+"street": "ul. Młyńska 23",
+"city": "Młynki",
+"postcode": "27-021",
+"since": "2023-12-24",
+"owesCents": 0,
+"mayEmail": true,
+"extra": {
+"Uwagi": null
+}
+},
+{
+"name": "Grażyna Wiśniewska",
+"email": "grazyna.wisniewska@poczta.example",
+"phone": "5557392312",
+"street": "ul. Młyńska 91",
+"city": "Jeziorko",
+"postcode": "27-188",
+"since": "2023-08-03",
+"owesCents": 0,
+"mayEmail": false,
+"extra": {
+"Uwagi": null
+}
+},
+{
+"name": "Krzysztof Zieliński",
+"email": "krzysztof_zielinski@jezionet.example",
+"phone": "5553625567",
+"street": "ul. Szkolna 15",
+"city": "Górne Pole",
+"postcode": "27-163",
+"since": "2013-12-04",
+"owesCents": -7078,
+"mayEmail": true,
+"extra": {
+"Uwagi": "dzwonić po 18"
+}
+},
+{
+"name": "Zofia Pawłowski",
+"email": "zofiapawlowski@poczta.example",
+"phone": "5556399406",
+"street": "ul. Łąkowa 64",
+"city": "Jeziorko",
+"postcode": "27-188",
+"since": "2022-05-04",
+"owesCents": 10545,
+"mayEmail": false,
+"extra": {
+"Uwagi": "dzwonić po 18"
+}
+},
+{
+"name": "Łucja Wiśniewska",
+"email": "lucjawisniewska@poczta.example",
+"phone": "5556446545",
+"street": "ul. Szkolna 77",
+"city": "Młynki",
+"postcode": "27-021",
+"since": "2021-01-24",
+"owesCents": 0,
+"mayEmail": true,
+"extra": {
+"Uwagi": null
+}
+},
+{
+"name": "Agnieszka Źrebiec",
+"email": "agnieszkazrebiec@jezionet.example",
+"phone": "5559401553",
+"street": "ul. Szkolna 105b",
+"city": "Górne Pole",
+"postcode": "27-163",
+"since": "2010-05-27",
+"owesCents": 205545,
+"mayEmail": true,
+"extra": {
+"Uwagi": null
+}
+},
+{
+"name": "Święto Dąbrowska",
+"email": "swietodabrowska@jezionet.example",
+"phone": "5554813055",
+"street": "ul. Łąkowa 136",
+"city": "Górne Pole",
+"postcode": "27-163",
+"since": "2024-04-12",
+"owesCents": 0,
+"mayEmail": null,
+"extra": {
+"Uwagi": "dzwonić po 18"
+}
+},
+{
+"name": "Łucja Jabłońska",
+"email": "lucja.jablonska@jezionet.example",
+"phone": "5555433158",
+"street": "ul. Długa 68",
+"city": "Młynki",
+"postcode": "27-021",
+"since": "2015-02-04",
+"owesCents": 750,
+"mayEmail": false,
+"extra": {
+"Uwagi": "dzwonić po 18"
+}
+},
+{
+"name": "Święto Nowak",
+"email": "swieto_nowak@jezionet.example",
+"phone": "5559420883",
+"street": "ul. Młyńska 41a",
+"city": "Młynki",
+"postcode": "27-021",
+"since": "2016-05-13",
+"owesCents": 0,
+"mayEmail": false,
+"extra": {
+"Uwagi": "dzwonić po 18"
+}
+},
+{
+"name": "Żaneta Zieliński",
+"email": "zaneta.zielinski@jezionet.example",
+"phone": "5556652945",
+"street": "ul. Młyńska 107",
+"city": "Jeziorko",
+"postcode": "27-188",
+"since": "2015-10-12",
+"owesCents": 13644,
+"mayEmail": true,
+"extra": {
+"Uwagi": null
+}
+},
+{
+"name": "Małgorzata Dąbrowska",
+"email": "malgorzata.dabrowska@poczta.example",
+"phone": "5557838794",
+"street": "ul. Szkolna 5",
+"city": "Jeziorko",
+"postcode": "27-188",
+"since": null,
+"owesCents": 0,
+"mayEmail": true,
+"extra": {
+"Uwagi": "dzwonić po 18"
+}
+},
+{
+"name": "Wojciech Kowalski",
+"email": "wojciech_kowalski@jezionet.example",
+"phone": null,
+"street": "ul. Łąkowa 102",
+"city": "Jeziorko",
+"postcode": "27-188",
+"since": "2018-01-15",
+"owesCents": 251747,
+"mayEmail": null,
+"extra": {
+"Uwagi": null
+}
+},
+{
+"name": "Michał Wiśniewska",
+"email": "michal.wisniewska@poczta.example",
+"phone": "5557543790",
+"street": "ul. Młyńska 153",
+"city": "Górne Pole",
+"postcode": "27-163",
+"since": "2013-03-31",
+"owesCents": 0,
+"mayEmail": true,
+"extra": {
+"Uwagi": "dzwonić po 18"
+}
+},
+{
+"name": "Agnieszka Dąbrowska",
+"email": "agnieszka.dabrowska@jezionet.example",
+"phone": "5556926136",
+"street": "ul. Młyńska 49",
+"city": "Jeziorko",
+"postcode": "27-188",
+"since": "2021-07-09",
+"owesCents": 280053,
+"mayEmail": true,
+"extra": {
+"Uwagi": null
+}
+},
+{
+"name": "Agnieszka Pawłowski",
+"email": "agnieszka_pawlowski@jezionet.example",
+"phone": "5555569627",
+"street": "ul. Młyńska 66",
+"city": "Młynki",
+"postcode": "27-021",
+"since": "2015-05-21",
+"owesCents": 0,
+"mayEmail": true,
+"extra": {
+"Uwagi": null
+}
+},
+{
+"name": "Grażyna Pawłowski",
+"email": "grazynapawlowski@jezionet.example",
+"phone": null,
+"street": "ul. Długa 9",
+"city": "Jeziorko",
+"postcode": "27-188",
+"since": "2016-06-21",
+"owesCents": -8142,
+"mayEmail": false,
+"extra": {
+"Uwagi": null
+}
+},
+{
+"name": "Żaneta Wójcik",
+"email": "zanetawojcik@jezionet.example",
+"phone": "5555017214",
+"street": "ul. Młyńska 158",
+"city": "Jeziorko",
+"postcode": "27-188",
+"since": "2020-04-27",
+"owesCents": 280026,
+"mayEmail": false,
+"extra": {
+"Uwagi": null
+}
+},
+{
+"name": "Małgorzata Nowak",
+"email": "malgorzatanowak@poczta.example",
+"phone": "5554377889",
+"street": "ul. Młyńska 52",
+"city": "Górne Pole",
+"postcode": "27-163",
+"since": "2013-06-23",
+"owesCents": 0,
+"mayEmail": true,
+"extra": {
+"Uwagi": null
+}
+},
+{
+"name": "Żaneta Kowalski",
+"email": "zaneta_kowalski@jezionet.example",
+"phone": "5557576210",
+"street": "ul. Długa 132",
+"city": "Górne Pole",
+"postcode": "27-163",
+"since": "2011-06-04",
+"owesCents": 0,
+"mayEmail": true,
+"extra": {
+"Uwagi": "dzwonić po 18"
+}
+},
+{
+"name": "Zofia Wójcik",
+"email": "zofia_wojcik@poczta.example",
+"phone": "5555242560",
+"street": "ul. Młyńska 10b",
+"city": "Jeziorko",
+"postcode": "27-188",
+"since": "2019-03-29",
+"owesCents": 0,
+"mayEmail": true,
+"extra": {
+"Uwagi": null
+}
+},
+{
+"name": "Krzysztof Górska",
+"email": "krzysztof.gorska@jezionet.example",
+"phone": "5554280694",
+"street": "ul. Szkolna 98",
+"city": "Jeziorko",
+"postcode": "27-188",
+"since": "2010-05-11",
+"owesCents": -5190,
+"mayEmail": false,
+"extra": {
+"Uwagi": "dzwonić po 18"
+}
+},
+{
+"name": "Łucja Źrebiec",
+"email": "lucja.zrebiec@poczta.example",
+"phone": "5555464681",
+"street": "ul. Długa 126",
+"city": "Jeziorko",
+"postcode": "27-188",
+"since": "2012-03-11",
+"owesCents": 709,
+"mayEmail": null,
+"extra": {
+"Uwagi": null
+}
+},
+{
+"name": "Elżbieta Źrebiec",
+"email": "elzbieta_zrebiec@poczta.example",
+"phone": "5555965387",
+"street": "ul. Szkolna 156",
+"city": "Młynki",
+"postcode": "27-021",
+"since": "2022-07-02",
+"owesCents": 0,
+"mayEmail": true,
+"extra": {
+"Uwagi": "dzwonić po 18"
+}
+},
+{
+"name": "Zofia Łukasik",
+"email": "zofia.lukasik@jezionet.example",
+"phone": "5552317347",
+"street": "ul. Łąkowa 73b",
+"city": "Młynki",
+"postcode": "27-021",
+"since": "2014-11-11",
+"owesCents": 0,
+"mayEmail": true,
+"extra": {
+"Uwagi": "dzwonić po 18"
+}
+},
+{
+"name": "Krzysztof Kowalski",
+"email": "krzysztof_kowalski@poczta.example",
+"phone": "5554932251",
+"street": "ul. Długa 9",
+"city": "Młynki",
+"postcode": "27-021",
+"since": null,
+"owesCents": 0,
+"mayEmail": false,
+"extra": {
+"Uwagi": "dzwonić po 18"
+}
+},
+{
+"name": "Grażyna Zieliński",
+"email": "grazyna.zielinski@jezionet.example",
+"phone": "5557146664",
+"street": "ul. Młyńska 89",
+"city": "Górne Pole",
+"postcode": "27-163",
+"since": "2014-10-06",
+"owesCents": 0,
+"mayEmail": false,
+"extra": {
+"Uwagi": null
+}
+},
+{
+"name": "Krzysztof Źrebiec",
+"email": "krzysztofzrebiec@jezionet.example",
+"phone": "5555062005",
+"street": "ul. Szkolna 108",
+"city": "Jeziorko",
+"postcode": "27-188",
+"since": "2015-04-25",
+"owesCents": -3611,
+"mayEmail": null,
+"extra": {
+"Uwagi": null
+}
+},
+{
+"name": "Małgorzata Wójcik",
+"email": "malgorzata.wojcik@jezionet.example",
+"phone": "5552925553",
+"street": "ul. Długa 27",
+"city": "Górne Pole",
+"postcode": "27-163",
+"since": "2017-08-25",
+"owesCents": 0,
+"mayEmail": false,
+"extra": {
+"Uwagi": null
+}
+},
+{
+"name": "Żaneta Nowak",
+"email": "zanetanowak@jezionet.example",
+"phone": "5555185313",
+"street": "ul. Łąkowa 71",
+"city": "Jeziorko",
+"postcode": "27-188",
+"since": "2017-06-05",
+"owesCents": 0,
+"mayEmail": true,
+"extra": {
+"Uwagi": "dzwonić po 18"
+}
+},
+{
+"name": "Zofia Kowalski",
+"email": "zofiakowalski@jezionet.example",
+"phone": "5559076014",
+"street": "ul. Łąkowa 7",
+"city": "Jeziorko",
+"postcode": "27-188",
+"since": "2017-11-27",
+"owesCents": 0,
+"mayEmail": false,
+"extra": {
+"Uwagi": null
+}
+},
+{
+"name": "Michał Mazur",
+"email": "michalmazur@poczta.example",
+"phone": "5553312157",
+"street": "ul. Łąkowa 99",
+"city": "Jeziorko",
+"postcode": "27-188",
+"since": null,
+"owesCents": 0,
+"mayEmail": true,
+"extra": {
+"Uwagi": null
+}
+},
+{
+"name": "Agnieszka Wójcik",
+"email": "agnieszkawojcik@poczta.example",
+"phone": "5557410393",
+"street": "ul. Szkolna 72",
+"city": "Jeziorko",
+"postcode": "27-188",
+"since": "2015-12-13",
+"owesCents": 0,
+"mayEmail": null,
+"extra": {
+"Uwagi": null
+}
+},
+{
+"name": "Grażyna Kowalski",
+"email": "grazyna_kowalski@jezionet.example",
+"phone": "5557062260",
+"street": "ul. Szkolna 113",
+"city": "Młynki",
+"postcode": "27-021",
+"since": "2012-06-09",
+"owesCents": -1554,
+"mayEmail": false,
+"extra": {
+"Uwagi": null
+}
+},
+{
+"name": "Małgorzata Wiśniewska",
+"email": null,
+"phone": "5559557801",
+"street": "ul. Łąkowa 68",
+"city": "Górne Pole",
+"postcode": "27-163",
+"since": "2023-05-06",
+"owesCents": 0,
+"mayEmail": false,
+"extra": {
+"Uwagi": "dzwonić po 18"
+}
+},
+{
+"name": "Grażyna Łukasik",
+"email": "grazynalukasik@poczta.example",
+"phone": "5552925510",
+"street": "ul. Łąkowa 84",
+"city": "Jeziorko",
+"postcode": "27-188",
+"since": "2016-06-23",
+"owesCents": 0,
+"mayEmail": true,
+"extra": {
+"Uwagi": "dzwonić po 18"
+}
+}
+]
+}

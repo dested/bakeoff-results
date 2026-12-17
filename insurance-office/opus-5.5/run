@@ -1,0 +1,8 @@
+#!/usr/bin/env bash
+# ./run --port 8080            serves the portal; what people do is kept in data/portal.db
+# ./run --port 8080 --fresh    starts again from the first morning
+# ./run --today 2026-12-07     moves the portal's day on
+set -euo pipefail
+cd "$(dirname "${BASH_SOURCE[0]}")"
+[ -f dist/server.mjs ] || ./build
+exec node --disable-warning=ExperimentalWarning dist/server.mjs "$@"

@@ -1,0 +1,137 @@
+asset kilnborn "Kilnborn" complexity=10
+let way = byseed(0, 1, 2, 3)
+let hideC = sel(way, barkA, greystone, hedge, sandstone)
+let plateC = sel(way, granite, steel, teal, driftwood)
+let bellyC = sel(way, cream, foam, leafLight, warmstone)
+let lightC = sel(way, marigold, sky, mint, honey)
+ball hull at=(0, 4.6, -.3) r=(2.1, 1.9, 3.3) color=hideC under=bellyC surface=rock noise=.04 segs=32 rings=20 joint
+ball chest on=hull at=(0, .3, 2.1) r=(1.9, 1.7, 1.8) color=hideC surface=rock noise=.04 segs=26 rings=16 joint
+ball rump on=hull at=(0, .1, -2.4) r=(2.0, 1.8, 2.1) color=hideC surface=rock noise=.04 segs=26 rings=16 joint
+ball belly on=hull at=(0, -1.2, -.2) r=(1.8, 1.3, 2.8) color=bellyC segs=26 rings=16
+limb leg on=hull at=(1.45, -1.2, 1.5) mirror len=2.3 r=(.95, .8) color=hideC surface=rock segs=16 joint
+ball foot on=leg at=end+(0, -.5, .3) r=(1.05, .6, 1.25) color=hideC segs=16 rings=9
+cone claw x6 on=foot at=(0, .1, 1.1) row=(.36, 0, 0) rot=(80, 0, 0) h=.6 r=.18 color=bellyC segs=6
+limb hleg on=hull at=(1.55, -1.3, -2.4) mirror len=2.15 r=(1.0, .85) color=hideC surface=rock segs=16 joint
+ball hfoot on=hleg at=end+(0, -.55, .3) r=(1.1, .6, 1.3) color=hideC segs=16 rings=9
+cone hclaw x6 on=hfoot at=(0, .1, 1.15) row=(.4, 0, 0) rot=(80, 0, 0) h=.6 r=.19 color=bellyC segs=6
+lathe neck on=hull at=(0, 1.4, 2.4) h=2.2 r=1.15 prof=[0:1.2 .4:1 .8:.85 1:.8] bend=16 color=hideC surface=rock segs=22 joint
+cone nplate x4 on=neck at=(0, 1.0, .9) row=(0, 0, -.45) rot=(-25, 0, 0) h=.7 r=.3 color=plateC segs=6
+ball cranium on=neck at=end+(0, .3, .2) r=(1.8, 1.5, 1.9) color=hideC surface=rock noise=.03 segs=26 rings=16 joint
+ball snout on=cranium at=(0, -.35, 1.9) r=(1.25, .95, 1.7) color=hideC segs=22 rings=13
+ball jaw on=cranium at=(0, -1.25, 1.6) r=(1.1, .62, 1.6) color=hideC segs=22 rings=13 joint
+ball throat on=cranium at=(0, -.8, 1.4) r=(.6, .5, .95) color=lightC ink=glow joint
+ball hvent on=snout surf=(90, 10) mirror r=.16 color=lightC ink=glow segs=8 rings=5
+ball eye on=cranium at=(1.0, .5, 1.45) mirror r=.42 color=lightC ink=glow segs=12 rings=7
+box brow on=cranium at=(.95, .85, 1.3) mirror size=(1.25, .5, 1.0) round=.2 rot=(-18, 0, -12) color=plateC
+cone browhorn on=cranium at=(.8, 1.0, 1.0) mirror rot=(-40, 0, -20) h=.9 r=.28 color=bellyC segs=6
+tube horn on=cranium at=(.95, 1.15, -.3) mirror pts=[0, 0, 0 .3, .9, -.6 .4, 1.8, -1.6 .3, 2.4, -2.8] r=.38, .07 smooth color=bellyC
+cone nosehorn on=snout at=(0, .75, 1.3) rot=(-30, 0, 0) h=.85 r=.32 color=bellyC segs=8
+cone crest x4 on=cranium at=(0, 1.25, -.4) row=(0, 0, -.5) rot=(-22, 0, 0) h=(1.5 - .28*abs(i - 1.5)) r=.42 color=plateC segs=6
+cone crest2 x3 on=cranium at=(0, 1.1, .6) row=(0, 0, -.45) rot=(-35, 0, 0) h=(.9 - .2*abs(i - 1)) r=.3 color=plateC segs=6
+cone frill on=cranium at=(1.55, -.1, -.3) mirror rot=(0, 0, -80) h=2.1 r=.85 depth=.45 color=plateC segs=8
+cone cheek on=cranium surf=(90, -12) mirror rot=(0, 0, -60) h=1.0 r=.32 color=plateC segs=6
+cone fang on=snout at=(.75, -.55, 1.75) mirror rot=(140, 0, 14) h=1.0 r=.22 color=bellyC segs=6
+cone tooth x6 on=snout at=(.4, -.55, 1.5) mirror row=(0, 0, -.45) rot=(160, 0, 0) h=.45 r=.12 color=bellyC segs=5
+cone jtooth x6 on=jaw at=(.5, .4, 1.3) mirror row=(0, 0, -.45) rot=(-20, 0, 0) h=.45 r=.12 color=bellyC segs=5
+cone jtusk on=jaw at=(.7, .4, 1.9) mirror rot=(-40, 0, 20) h=1.1 r=.24 color=bellyC segs=6
+cone jspike on=jaw surf=(90, -20) mirror rot=(0, 0, -70) h=.7 r=.22 color=bellyC segs=6
+tube spineglow on=hull pts=[0, 1.6, 2.6 0, 1.85, .4 0, 1.75, -1.6 0, 1.45, -3.2] r=.5, .42 color=lightC ink=glow
+cone spine x12 on=hull at=(0, 1.85, .6) row=(0, 0, -.62) rot=(-12, 0, 0) h=(2.3 - .2*abs(i - 3.5)) r=.6 color=plateC segs=8
+cone spine2 x11 on=hull at=(0, 1.55, .6) row=(0, 0, -.58) rot=(-12, 0, 0) h=(1.2 - .12*abs(i - 3)) r=.4 color=plateC segs=6
+cone spineglowstud x8 on=hull at=(0, 1.5, .3) row=(0, 0, -.9) r=.22 color=lightC ink=glow segs=8 rings=5
+cone spike on=hull surf=(90, 30) mirror rot=(0, 0, -35) h=1.8 r=.6 color=plateC segs=8
+cone spikex2 on=hull surf=(90, 45) mirror rot=(0, 0, -50) h=1.2 r=.42 color=plateC segs=6
+slab pauldron on=hull surf=(90, 18) decal mirror pts=[-.95, -.8 .95, -.8 .95, .8 -.95, .8] round=.2 t=.5 color=plateC surface=stone
+ball stud x9 on=pauldron at=(0, 0, .3) row=(0, .28, 0) r=.14 color=bellyC segs=8 rings=5
+slab hipplate on=rump surf=(90, 18) decal mirror pts=[-.9, -.75 .9, -.75 .9, .75 -.9, .75] round=.2 t=.5 color=plateC surface=stone
+ball histud x9 on=hipplate at=(0, 0, .3) row=(0, .28, 0) r=.14 color=bellyC segs=8 rings=5
+cone rib x10 on=hull at=(1.5, .1, 2.2) row=(0, 0, -.62) mirror rot=(0, 0, -90) h=.8 r=.5 depth=.5 color=plateC segs=6
+cone rib2 x10 on=hull at=(1.4, -.8, 1.8) row=(0, 0, -.62) mirror rot=(0, 0, -100) h=.6 r=.35 depth=.4 color=plateC segs=6
+slab legarm on=leg surf=(90, 0) decal pts=[-.5, -.6 .5, -.6 .5, .6 -.5, .6] round=.15 t=.3 color=plateC
+slab legarm2 on=leg surf=(-90, 0) decal pts=[-.5, -.6 .5, -.6 .5, .6 -.5, .6] round=.15 t=.3 color=plateC
+ball socket on=chest at=(0, -1.0, 1.45) r=(.8, .8, .5) color=inkDark segs=16 rings=9
+ball core on=chest at=(0, -1.0, 1.6) r=.62 color=lightC ink=glow joint
+torus coreshape on=chest at=(0, -1.0, 1.55) rot=(-90, 0, 0) R=.7 r=.18 color=plateC segs=20 sides=8
+torus coreshape2 on=chest at=(0, -1.0, 1.5) rot=(-90, 0, 0) R=.85 r=.12 color=bellyC segs=20 sides=6
+slab crack on=hull surf=(90, 10) decal mirror lift=-.05 pts=[-.6, 0 .1, .25 .5, 0 .15, -.3 -.4, -.2] t=.1 color=lightC ink=glow
+slab crack2 on=chest surf=(60, -20) decal lift=-.05 pts=[-.4, 0 .1, .2 .35, 0 .1, -.25 -.3, -.15] t=.08 color=lightC ink=glow
+slab crack3 on=rump surf=(90, 30) decal mirror lift=-.05 pts=[-.5, 0 .1, .22 .45, 0 .12, -.28 -.35, -.18] t=.09 color=lightC ink=glow
+ball vent on=hull surf=(90, -10) mirror r=.3 color=lightC ink=glow segs=10 rings=6
+ball vent2 on=hull surf=(-60, 20) mirror r=.26 color=lightC ink=glow segs=10 rings=6
+ball vent3 on=hull surf=(150, 30) r=.28 color=lightC ink=glow segs=10 rings=6
+ball vent4 on=chest surf=(-90, 10) mirror r=.24 color=lightC ink=glow segs=10 rings=6
+ball vent5 on=rump surf=(90, -25) mirror r=.26 color=lightC ink=glow segs=10 rings=6
+ball scute x12 on=belly at=(0, -1.0, 2.4) row=(0, 0, -.42) r=(.45, .28, .45) color=bellyC segs=10 rings=6
+ball scute2 x8 on=belly at=(1.1, -.9, 1.7) row=(0, 0, -.55) mirror r=(.3, .2, .35) color=bellyC segs=8 rings=5
+ball t1 on=rump at=(0, -.2, -1.9) r=(1.25, 1.15, 1.5) color=hideC surface=rock noise=.04 segs=20 rings=12 joint
+ball t2 on=t1 at=(0, -.3, -1.6) r=(1.05, 1.0, 1.4) color=hideC surface=rock noise=.04 segs=18 rings=11 joint
+ball t3 on=t2 at=(0, -.3, -1.4) r=(.85, .8, 1.2) color=hideC surface=rock noise=.04 segs=18 rings=11 joint
+ball t4 on=t3 at=(0, -.35, -1.2) r=(.65, .6, 1.0) color=hideC segs=16 rings=10 joint
+ball t5 on=t4 at=(0, -.4, -1.0) r=(.45, .42, .8) color=hideC segs=14 rings=9 joint
+ball tailtip on=t5 at=(0, -.3, -.8) r=(.5, .5, .6) color=lightC ink=glow joint
+cone tspine1 on=t1 at=(0, 1.0, 0) h=1.1 r=.42 color=plateC segs=8
+cone tspine2 on=t2 at=(0, .85, 0) h=.9 r=.36 color=plateC segs=8
+cone tspine3 on=t3 at=(0, .7, 0) h=.7 r=.3 color=plateC segs=8
+cone tspine4 on=t4 at=(0, .55, 0) h=.55 r=.25 color=plateC segs=6
+cone tspine5 on=t5 at=(0, .42, 0) h=.4 r=.2 color=plateC segs=6
+cone tside1 on=t1 surf=(90, 0) mirror rot=(0, 0, -90) h=.6 r=.26 color=plateC segs=6
+cone tside2 on=t2 surf=(90, 0) mirror rot=(0, 0, -90) h=.5 r=.22 color=plateC segs=6
+cone tside3 on=t3 surf=(90, 0) mirror rot=(0, 0, -90) h=.4 r=.18 color=plateC segs=6
+ball tseam1 on=t1 at=(0, .8, -.6) r=.3 color=lightC ink=glow segs=8 rings=5
+ball tseam2 on=t2 at=(0, .7, -.55) r=.26 color=lightC ink=glow segs=8 rings=5
+ball tseam3 on=t3 at=(0, .58, -.5) r=.22 color=lightC ink=glow segs=8 rings=5
+ball tseam4 on=t4 at=(0, .46, -.45) r=.18 color=lightC ink=glow segs=8 rings=5
+ball tseam5 on=t5 at=(0, .36, -.4) r=.15 color=lightC ink=glow segs=8 rings=5
+cone spine3 x6 on=hull at=(0, 1.3, 2.2) row=(0, 0, -.8) rot=(-12, 0, 0) h=.8 r=.3 color=plateC segs=5
+cone neckscale x6 on=neck at=(0, .8, 1.0) row=(0, 0, -.35) r=.16 color=plateC segs=6 rings=4
+ball tailstud x6 on=t2 at=(0, .6, .4) row=(0, 0, -.5) r=.14 color=lightC ink=glow segs=6 rings=4
+cone sshoulder x3 on=hull at=(1.6, 1.6, 1.2) row=(0, 0, -.6) mirror rot=(0, 0, -40) h=.9 r=.3 color=plateC segs=6
+cone shhip x3 on=rump at=(1.2, 1.1, -2.2) row=(0, 0, -.6) mirror rot=(0, 0, -40) h=.8 r=.28 color=plateC segs=6
+ball scute3 x6 on=belly at=(0, -1.1, 1.6) row=(0, 0, -.7) r=(.35, .22, .35) color=bellyC segs=8 rings=5
+ball headstud x6 on=cranium at=(.6, 1.3, .6) row=(0, 0, -.4) mirror r=.14 color=plateC segs=6 rings=4
+slab crack4 on=t1 surf=(90, 20) decal mirror lift=-.04 pts=[-.4, 0 .08, .18 .35, 0 .1, -.2 -.3, -.15] t=.08 color=lightC ink=glow
+ball vent6 on=hull surf=(30, 40) r=.24 color=lightC ink=glow segs=8 rings=5
+ball chestscute x6 on=chest at=(0, -1.4, .8) row=(0, 0, -.5) r=(.28, .2, .3) color=bellyC segs=8 rings=5
+ball neckstud x6 on=neck at=(0, .7, .9) row=(0, 0, -.32) r=.12 color=plateC segs=6 rings=4
+cone chinrow x5 on=jaw at=(0, -.45, 1.5) row=(.28, 0, 0) rot=(175, 0, 0) h=.3 r=.1 color=bellyC segs=5
+ball tailstud2 x5 on=t3 at=(0, -.5, .3) row=(0, 0, -.45) r=.14 color=lightC ink=glow segs=6 rings=4
+ball pstud x4 on=pauldron at=(0, -.6, .3) row=(.3, 0, 0) r=.14 color=bellyC segs=8 rings=5
+ball histud2 x4 on=hipplate at=(0, -.6, .3) row=(.3, 0, 0) r=.14 color=bellyC segs=8 rings=5
+cone backstud x8 on=hull at=(0, 1.2, 2.4) row=(0, 0, -.7) rot=(-12, 0, 0) h=.5 r=.2 color=plateC segs=5
+fx idle: puff on=hull at=(0, 2.4, -.2) hz=1.2 n=8 size=.12 color=lightC color2=white gravity=-.5 grow=1.6
+fx roar: jet on=throat at=top speed=4.5 spread=9 dir=(0, .5, 1) hz=2.5 n=14 size=.09 color=lightC color2=white grow=.6
+fx roar: smoke on=throat at=top+(0, .2, .5) hz=1.1 n=5 size=.2 color=soil color2=lightC gravity=-.6 grow=1.6
+fx roar: sparkle on=throat at=top n=12 size=.08 color=lightC color2=white hz=3 spread=.7
+fx charge: smoke on=foot at=(0, 0, .6) hz=2 n=6 size=.18 color=soil color2=cream gravity=-.3
+anim idle: hull breathe amp=.025 hz=.5
+anim idle: hull py sin amp=.05 hz=.5
+anim idle: core s keys=[0:1 .5:1.25 1:1] hz=.5
+anim idle: throat s keys=[0:1 .5:1.2 1:1] hz=.5
+anim idle: cranium nod amp=3 hz=.5
+anim idle: t1 wag amp=7 hz=.5
+anim idle: t2 wag amp=8 hz=.5 phase=.2
+anim idle: t3 wag amp=9 hz=.5 phase=.4
+anim idle: tailtip s sin amp=.12 hz=1
+anim walk: leg gait amp=16 hz=.7
+anim walk: hleg gait amp=16 hz=.7 phase=.5
+anim walk: hull py bounce amp=.12 hz=.7
+anim walk: hull rx sin amp=2 hz=.7
+anim walk: cranium nod amp=4 hz=.7
+anim walk: t1 wag amp=9 hz=.7
+anim walk: t2 wag amp=10 hz=.7 phase=.25
+anim walk: t3 wag amp=11 hz=.7 phase=.5
+anim roar: neck rx keys=[0:0 .45:-9 1:-8] hz=.55
+anim roar: cranium rx keys=[0:0 .45:-6 1:-5] hz=.55
+anim roar: jaw py keys=[0:0 .4:-.5 1:-.45] hz=.55
+anim roar: core s keys=[0:1 .4:1.3 .55:1.8 .62:1.1 1:1.1] hz=.55
+anim roar: throat s keys=[0:1 .4:1.1 .55:1.25 .62:1.02 1:1.08] hz=.55
+anim roar: t1 rx keys=[0:0 .45:-12 1:-10] hz=.55
+anim roar: t2 rx keys=[0:0 .45:-10 1:-8] hz=.55 phase=.1
+anim charge: hull rx keys=[0:0 .3:10 1:10] hz=1.4
+anim charge: neck rx keys=[0:0 .3:30 1:30] hz=1.4
+anim charge: cranium rx keys=[0:0 .3:20 1:20] hz=1.4
+anim charge: leg gait amp=26 hz=1.5
+anim charge: hleg gait amp=26 hz=1.5 phase=.5
+anim charge: hull py sin amp=.06 hz=1.5
+anim charge: t1 rx keys=[0:0 .3:14 1:14] hz=1.4
+anim charge: tailtip s sin amp=.15 hz=2

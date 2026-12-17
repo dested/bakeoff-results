@@ -1,0 +1,640 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Ants carry a T through two slits</title>
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+body{background:#0e0e12;color:#ddd;font-family:system-ui,sans-serif;overflow:hidden}
+#cv{display:block;width:100vw;height:100vh}
+#hud{position:absolute;top:0;left:0;right:0;display:flex;flex-wrap:wrap;gap:6px;padding:8px 10px;background:rgba(14,14,18,.82);backdrop-filter:blur(6px);align-items:center;font-size:13px;z-index:10}
+#hud label{display:flex;align-items:center;gap:4px}
+#hud input[type=range]{width:90px}
+#hud button{padding:4px 10px;border:0;border-radius:6px;background:#2a5bd7;color:#fff;cursor:pointer;font-size:13px}
+#hud button:hover{background:#3a6be7}
+#hud select{padding:3px 6px;border-radius:6px;border:0;background:#222;color:#ddd}
+#stats{margin-left:auto;display:flex;gap:10px;align-items:center}
+#legend{display:flex;gap:8px;align-items:center;font-size:11px}
+.dot{width:10px;height:10px;border-radius:50%;display:inline-block}
+#filmBadge{position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);font-size:48px;font-weight:800;color:#fff;text-shadow:0 2px 20px #000;pointer-events:none;opacity:0;transition:opacity .3s}
+#filmBadge.show{opacity:1}
+</style>
+</head>
+<body>
+<canvas id="cv"></canvas>
+<div id="hud">
+  <label>Ants <input id="antCount" type="range" min="10" max="120" value="50"><span id="antCountV">50</span></label>
+  <label>Speed <input id="speedR" type="range" min="1" max="30" value="1" step="1"><span id="speedV">1×</span></label>
+  <label><input id="showDir" type="checkbox" checked> arrows</label>
+  <label><input id="showScent" type="checkbox"> scent</label>
+  <button id="restart">↻ New seed</button>
+  <button id="addAnt">+ ant (click map)</button>
+  <div id="legend">
+    <span><i class="dot" style="background:#ff3b30"></i> pulling</span>
+    <span><i class="dot" style="background:#ffcc00"></i> pushing/stuck</span>
+    <span><i class="dot" style="background:#5ac8fa"></i> searching</span>
+  </div>
+  <div id="stats"><span id="timeEl">0.0s</span><span id="throughEl">0/2</span><span id="seedEl"></span></div>
+</div>
+<div id="filmBadge"></div>
+<script>
+/* ============ CONFIG ============ */
+const WORLD_W=1200, WORLD_H=700;
+const WALL_THICK=18;
+const WALL1_X=380, WALL2_X=780;
+const SLIT_W=90, SLIT_H1=220, SLIT_H2=500; // center y of slits
+const SLIT_GAP= 90; // width of gap
+const T_BAR_W=140, T_BAR_H=22, T_STEM_W=22, T_STEM_H=110;
+const LOAD_MASS= 60, LOAD_INERTIA= 18000;
+const ANT_R=5, ANT_SPEED=55, GRIP_DIST=28, SENSE_R=40;
+const DT=1/60, MAX_DT=1/30;
+const NEST_X= WORLD_W+200; // scent source to the right
+
+/* ============ RNG ============ */
+function mulberry32(a){
+  return function(){
+    a|=0; a=a+0x6D2B79F5|0;
+    let t=Math.imul(a^a>>>15,a|1);
+    t^=t+Math.imul(t^a>>>7,a|61);
+    return ((t^t>>>14)>>>0)/4294967296;
+  }
+}
+let rng=mulberry32(1);
+function rand(){return rng()}
+function randRange(a,b){return a+rand()*(b-a)}
+function choice(a){return a[Math.floor(rand()*a.length)]}
+
+/* ============ URL PARAMS ============ */
+const qp=new URLSearchParams(location.search);
+let seedParam=qp.get('seed');
+let filmMode=qp.get('film')==='1';
+let speedParam=qp.get('speed');
+let seed = seedParam!==null ? (parseInt(seedParam)|0) : Math.floor(Math.random()*1000000);
+rng=mulberry32(seed);
+let initSpeed = 1;
+if(speedParam==='max') initSpeed=30;
+else if(speedParam) initSpeed=Math.min(30,Math.max(1,parseInt(speedParam)||1));
+if(filmMode) initSpeed=1;
+
+/* ============ STATE ============ */
+let simTime=0, through=0, done=false;
+let nAnts=50;
+let speedMult=initSpeed;
+let showArrows=true, showScent=false;
+let addAntMode=false;
+let load, walls, ants=[];
+let animId=null, lastTS=0, acc=0;
+
+/* ============ LOAD (rigid body) ============ */
+function createLoad(){
+  return {
+    x:140, y:WORLD_H/2, ang:0,
+    vx:0, vy:0, av:0,
+    fx:0, fy:0, torque:0,
+    mass:LOAD_MASS, invMass:1/LOAD_MASS,
+    inertia:LOAD_INERTIA, invInertia:1/LOAD_INERTIA
+  };
+}
+function getLoadPolys(ld){
+  // two rects -> 8 points, return as two polygons
+  const c=Math.cos(ld.ang), s=Math.sin(ld.ang);
+  function transRect(cx,cy,w,h){
+    const pts=[[-w/2,-h/2],[w/2,-h/2],[w/2,h/2],[-w/2,h/2]];
+    return pts.map(([px,py])=>{
+      const rx=px*c - py*s + cx;
+      const ry=px*s + py*c + cy;
+      return [rx,ry];
+    });
+  }
+  // bar centered at load pos, stem below bar
+  const barCy = ld.y - T_STEM_H/2;
+  // Actually define T: bar on top, stem down
+  // Use local coords relative to ld.(x,y) at center of T
+  // Let ld pos be center of T (approx)
+  // bar at y = - (T_STEM_H/2) relative, stem at y = +...
+  // Simpler: define polygons in world after transform
+  const bar = transRect(ld.x, ld.y - T_STEM_H/2 - T_BAR_H/2 + 11, T_BAR_W, T_BAR_H);
+  const stem = transRect(ld.x, ld.y + T_STEM_H/2 -11, T_STEM_W, T_STEM_H);
+  return [bar, stem];
+}
+
+/* ============ WALLS ============ */
+function buildWalls(){
+  // each wall is two rects with gap
+  function wallAt(wx, slitCy){
+    const gapHalf=SLIT_GAP/2;
+    return [
+      {x:wx-WALL_THICK/2, y:0, w:WALL_THICK, h:slitCy-gapHalf},
+      {x:wx-WALL_THICK/2, y:slitCy+gapHalf, w:WALL_THICK, h:WORLD_H-(slitCy+gapHalf)}
+    ];
+  }
+  return [...wallAt(WALL1_X, SLIT_H1), ...wallAt(WALL2_X, SLIT_H2)];
+}
+
+/* ============ ANT ============ */
+function createAnt(i){
+  // spawn around load
+  const ang=rand()*Math.PI*2, r=randRange(30,70);
+  return {
+    x: load.x + Math.cos(ang)*r,
+    y: load.y + Math.sin(ang)*r,
+    vx:0, vy:0,
+    heading: rand()*Math.PI*2,
+    gripping:false,
+    gripLx:0, gripLy:0, // local offset on load when gripping
+    stuckTime:0,
+    frust:0,
+    pullX:0, pullY:0,
+    state:'search', // search, pull, stuck
+    noisePhase: rand()*Math.PI*2
+  };
+}
+
+/* ============ SCENT (weak, through walls) ============ */
+function scentAt(x,y){
+  // increases toward nest (to the right), slight vertical centering
+  const dx = NEST_X - x;
+  const s = Math.max(0, dx)/600; // 0..~2
+  const gx = 1.0; // gradient x (positive = toward nest)
+  const gy = (WORLD_H/2 - y)*0.001; // weak vertical centering
+  // normalize a bit
+  const len=Math.hypot(gx,gy)||1;
+  return {gx:gx/len, gy:gy/len, strength:s};
+}
+
+/* ============ PHYSICS HELPERS ============ */
+function polyAxes(poly){
+  const axes=[];
+  for(let i=0;i<poly.length;i++){
+    const p1=poly[i], p2=poly[(i+1)%poly.length];
+    const ex=p2[0]-p1[0], ey=p2[1]-p1[1];
+    const nx=-ey, ny=ex;
+    const l=Math.hypot(nx,ny)||1;
+    axes.push([nx/l, ny/l]);
+  }
+  return axes;
+}
+function project(poly, ax){
+  let min=Infinity,max=-Infinity;
+  for(const p of poly){ const d=p[0]*ax[0]+p[1]*ax[1]; if(d<min)min=d; if(d>max)max=d; }
+  return [min,max];
+}
+function polysOverlap(a,b){
+  const axes=[...polyAxes(a),...polyAxes(b)];
+  for(const ax of axes){
+    const [amin,amax]=project(a,ax);
+    const [bmin,bmax]=project(b,ax);
+    if(amax<bmin || bmax<amin) return null;
+  }
+  // compute MTV (minimum translation vector) for resolution
+  let best=null, bestPen=Infinity;
+  for(const ax of axes){
+    const [amin,amax]=project(a,ax);
+    const [bmin,bmax]=project(b,ax);
+    const pen=Math.min(amax-bmin, bmax-amin);
+    if(pen<bestPen){bestPen=pen; best=ax;}
+  }
+  // direction: from b to a
+  const acx=a.reduce((s,p)=>s+p[0],0)/a.length, acy=a.reduce((s,p)=>s+p[1],0)/a.length;
+  const bcx=b.reduce((s,p)=>s+p[0],0)/b.length, bcy=b.reduce((s,p)=>s+p[1],0)/b.length;
+  let dot=(acx-bcx)*best[0]+(acy-bcy)*best[1];
+  if(dot<0) best=[-best[0],-best[1]];
+  return {nx:best[0], ny:best[1], pen:bestPen};
+}
+function wallPoly(w){ return [[w.x,w.y],[w.x+w.w,w.y],[w.x+w.w,w.y+w.h],[w.x,w.y+w.h]]; }
+
+function resolveCollisions(){
+  let iter=6;
+  while(iter--){
+    let moved=false;
+    const lpolys=getLoadPolys(load);
+    for(const lp of lpolys){
+      for(const w of walls){
+        const wp=wallPoly(w);
+        const col=polysOverlap(lp, wp);
+        if(col){
+          // push load out
+          load.x += col.nx* (col.pen+0.5);
+          load.y += col.ny* (col.pen+0.5);
+          // kill velocity into wall
+          const vn= load.vx*col.nx + load.vy*col.ny;
+          if(vn<0){
+            load.vx -= vn*col.nx*0.9;
+            load.vy -= vn*col.ny*0.9;
+            load.av *= 0.85;
+          }
+          moved=true;
+        }
+      }
+    }
+    if(!moved) break;
+  }
+  // bounds
+  if(load.y<20){load.y=20; load.vy=Math.max(0,load.vy)}
+  if(load.y>WORLD_H-20){load.y=WORLD_H-20; load.vy=Math.min(0,load.vy)}
+  if(load.x<20){load.x=20; load.vx=Math.max(0,load.vx)}
+  if(load.x>WORLD_W-20){load.x=WORLD_W-20; load.vx=Math.min(0,load.vx)}
+}
+
+/* ============ ANT UPDATE ============ */
+function updateAnts(dt){
+  for(const a of ants){
+    const sc=scentAt(a.x,a.y);
+    // nearest point on load (approx: distance to load center minus size)
+    const dxL=load.x-a.x, dyL=load.y-a.y;
+    const distL=Math.hypot(dxL,dyL);
+    const canGrip = distL < GRIP_DIST+45;
+
+    // sense nearby walls (local only)
+    let wallPushX=0, wallPushY=0;
+    for(const w of walls){
+      // closest point on wall rect
+      const cx=Math.max(w.x, Math.min(a.x, w.x+w.w));
+      const cy=Math.max(w.y, Math.min(a.y, w.y+w.h));
+      const dx=a.x-cx, dy=a.y-cy, d=Math.hypot(dx,dy);
+      if(d<28 && d>0.1){
+        const f=(28-d)/28 * 1.2;
+        wallPushX+= dx/d*f; wallPushY+= dy/d*f;
+      }
+    }
+
+    // sense nearby ants for alignment/cohesion (within SENSE_R)
+    let neighX=0, neighY=0, neighN=0;
+    for(const o of ants){
+      if(o===a) continue;
+      const d=Math.hypot(o.x-a.x,o.y-a.y);
+      if(d<SENSE_R && d>0.1){
+        // if neighbor is pulling, align slightly
+        if(o.gripping){
+          neighX+= o.pullX; neighY+= o.pullY; neighN++;
+        }
+      }
+    }
+    if(neighN>0){neighX/=neighN; neighY/=neighN;}
+
+    let wantX=0, wantY=0;
+
+    if(canGrip){
+      // grip the load
+      if(!a.gripping){
+        a.gripping=true;
+        // store local offset (for torque calc)
+        const c=Math.cos(-load.ang), s=Math.sin(-load.ang);
+        const lx=(a.x-load.x)*c - (a.y-load.y)*s;
+        const ly=(a.x-load.x)*s + (a.y-load.y)*c;
+        a.gripLx=lx; a.gripLy=ly;
+      }
+      // desired pull = scent + small noise + neighbor alignment + frustration variance
+      let px=sc.gx, py=sc.gy;
+      // if load is rotated badly, ants on sides will create torque naturally because force applied at offset
+      // add perpendicular bias based on ant's position relative to load center to help rotation
+      // frustration makes ant try alternative directions
+      const frustDir = a.frust>0.6 ? Math.sin(simTime*1.3 + a.noisePhase)*0.8 : 0;
+      // lateral exploration
+      px += neighX*0.4;
+      py += neighY*0.4;
+      // perpendicular to scent when frustrated (helps turn)
+      if(a.frust>0.5){
+        const perp = (a.gripLy>0?1:-1);
+        px += -py*frustDir*perp*0.7;
+        py += px*frustDir*perp*0.3;
+      }
+      // wall avoidance
+      px+= wallPushX*0.6; py+= wallPushY*0.6;
+      // noise
+      px+= (rand()-0.5)*0.35; py+= (rand()-0.5)*0.35;
+      const l=Math.hypot(px,py)||1; px/=l; py/=l;
+      wantX=px; wantY=py;
+      a.pullX=px; a.pullY=py;
+
+      // move ant to stay on load edge (follow load)
+      const c=Math.cos(load.ang), s=Math.sin(load.ang);
+      const wx= load.x + a.gripLx*c - a.gripLy*s;
+      const wy= load.y + a.gripLx*s + a.gripLy*c;
+      // ant tries to walk toward want direction but constrained to stay near grip point
+      // lerp ant toward grip point + small offset in pull dir
+      a.x += (wx - a.x)*0.25 + px*2*dt*60;
+      a.y += (wy - a.y)*0.25 + py*2*dt*60;
+      a.heading=Math.atan2(py,px);
+
+      // detect stuck: if load velocity opposite to pull or near zero for a while
+      const loadSpeedAlong = load.vx*px + load.vy*py;
+      // also consider angular contribution? simplified
+      if(loadSpeedAlong < 5){
+        a.stuckTime+= dt;
+      } else {
+        a.stuckTime=Math.max(0,a.stuckTime - dt*2);
+      }
+      a.frust = Math.min(1, a.stuckTime/2.5);
+      if(a.frust>0.5) a.state='stuck';
+      else a.state='pull';
+
+      // random detachment to allow repositioning
+      if(a.frust>0.85 && rand()<0.02){
+        a.gripping=false; a.stuckTime=0; a.frust=0;
+      }
+    } else {
+      // searching: walk toward load + scent bias
+      a.gripping=false; a.state='search';
+      a.stuckTime=Math.max(0,a.stuckTime - dt);
+      a.frust=Math.max(0,a.frust - dt*0.5);
+      let tx=0,ty=0;
+      if(distL<200){
+        tx= dxL/distL; ty= dyL/distL;
+        // blend with scent
+        tx= tx*0.7 + sc.gx*0.3;
+        ty= ty*0.7 + sc.gy*0.3;
+      } else {
+        tx= sc.gx + (rand()-0.5)*0.6;
+        ty= sc.gy + (rand()-0.5)*0.6;
+      }
+      tx+= wallPushX; ty+= wallPushY;
+      const l=Math.hypot(tx,ty)||1; tx/=l; ty/=l;
+      // smooth heading
+      const desired=Math.atan2(ty,tx);
+      let diff=desired - a.heading;
+      while(diff>Math.PI) diff-=Math.PI*2;
+      while(diff<-Math.PI) diff+=Math.PI*2;
+      a.heading+= diff* dt*4 + (rand()-0.5)*0.2;
+      wantX=Math.cos(a.heading); wantY=Math.sin(a.heading);
+      a.pullX=wantX; a.pullY=wantY;
+      a.x+= wantX*ANT_SPEED*dt;
+      a.y+= wantY*ANT_SPEED*dt;
+      // clamp
+      a.x=Math.max(5,Math.min(WORLD_W-5,a.x));
+      a.y=Math.max(5,Math.min(WORLD_H-5,a.y));
+    }
+  }
+}
+
+/* ============ LOAD PHYSICS STEP ============ */
+function stepLoad(dt){
+  // ants apply forces
+  load.fx=0; load.fy=0; load.torque=0;
+  for(const a of ants){
+    if(!a.gripping) continue;
+    // force magnitude: pulling ants 14, stuck ants less + random
+    let fmag = a.state==='stuck' ? 6 : 14;
+    fmag *= (0.7 + rand()*0.6);
+    const fx=a.pullX*fmag, fy=a.pullY*fmag;
+    load.fx+= fx; load.fy+= fy;
+    // torque = r cross F
+    const c=Math.cos(load.ang), s=Math.sin(load.ang);
+    const rx= a.gripLx*c - a.gripLy*s;
+    const ry= a.gripLx*s + a.gripLy*c;
+    load.torque+= rx*fy - ry*fx;
+    // add small rotational noise when frustrated (ants jostle)
+    if(a.frust>0.5) load.torque+= (rand()-0.5)*120;
+  }
+  // integrate
+  const damp=0.92, angDamp=0.90;
+  // linear
+  load.vx = load.vx*damp + (load.fx*load.invMass)*dt;
+  load.vy = load.vy*damp + (load.fy*load.invMass)*dt;
+  // extra friction when near wall (simulates scraping)
+  load.vx*=0.985; load.vy*=0.985;
+  load.x+= load.vx*dt;
+  load.y+= load.vy*dt;
+  // angular
+  load.av = load.av*angDamp + (load.torque*load.invInertia)*dt;
+  load.ang+= load.av*dt;
+  // normalize angle
+  // resolve collisions after move
+  resolveCollisions();
+}
+
+/* ============ PROGRESS ============ */
+function updateProgress(){
+  // walls at 380,780 ; through counts when load center passes slit
+  const x=load.x;
+  let t=0;
+  if(x > WALL1_X+20) t=1;
+  if(x > WALL2_X+20) t=2;
+  through=t;
+  if(t===2 && !done){ done=true; }
+}
+
+/* ============ RENDER ============ */
+const cv=document.getElementById('cv'), ctx=cv.getContext('2d');
+let view={x:0,y:0,s:1};
+function resize(){
+  cv.width=innerWidth*devicePixelRatio;
+  cv.height=innerHeight*devicePixelRatio;
+  cv.style.width=innerWidth+'px'; cv.style.height=innerHeight+'px';
+}
+addEventListener('resize',resize); resize();
+
+function worldToScreen(wx,wy){
+  return [(wx-view.x)*view.s, (wy-view.y)*view.s];
+}
+function updateView(){
+  const pad=60;
+  const sx=(innerWidth)/(WORLD_W+pad*2), sy=(innerHeight-60)/(WORLD_H+pad*2);
+  view.s=Math.min(sx,sy)*devicePixelRatio;
+  view.x= -pad + (WORLD_W+pad*2 - innerWidth/view.s/ devicePixelRatio*view.s)/(2*view.s) ; // simplify
+  // easier: compute transform to fit world in viewport
+  const availW=innerWidth, availH=innerHeight-46;
+  const scale=Math.min(availW/(WORLD_W+80), availH/(WORLD_H+40));
+  view.s=scale*devicePixelRatio;
+  view.x= (WORLD_W - availW/scale)/2;
+  view.y= (WORLD_H - availH/scale)/2 -10;
+}
+
+function draw(){
+  updateView();
+  const w=cv.width, h=cv.height;
+  ctx.setTransform(1,0,0,1,0,0);
+  ctx.clearRect(0,0,w,h);
+  // bg
+  ctx.fillStyle='#15151b'; ctx.fillRect(0,0,w,h);
+  // ground
+  ctx.save();
+  ctx.scale(view.s,view.s); ctx.translate(-view.x,-view.y);
+  // floor
+  ctx.fillStyle='#1c1c24'; ctx.fillRect(0,0,WORLD_W,WORLD_H);
+  // scent viz
+  if(showScent){
+    for(let x=0;x<WORLD_W;x+=18){
+      const sc=scentAt(x,WORLD_H/2);
+      ctx.strokeStyle='rgba(120,200,255,0.18)'; ctx.beginPath();
+      ctx.moveTo(x,WORLD_H/2); ctx.lineTo(x+sc.gx*14, WORLD_H/2+sc.gy*14); ctx.stroke();
+    }
+  }
+  // nest arrow
+  ctx.fillStyle='#2a5'; ctx.beginPath(); ctx.arc(WORLD_W-20,WORLD_H/2,18,0,Math.PI*2); ctx.fill();
+  ctx.fillStyle='#fff'; ctx.font='12px system-ui'; ctx.textAlign='center'; ctx.fillText('NEST',WORLD_W-20,WORLD_H/2+4);
+  // scent gradient bg
+  const grad=ctx.createLinearGradient(0,0,WORLD_W,0);
+  grad.addColorStop(0,'rgba(80,180,120,0)'); grad.addColorStop(1,'rgba(80,180,120,0.07)');
+  ctx.fillStyle=grad; ctx.fillRect(0,0,WORLD_W,WORLD_H);
+
+  // walls
+  ctx.fillStyle='#3a3a48'; ctx.strokeStyle='#4a4a5a'; ctx.lineWidth=2;
+  for(const wa of walls){
+    ctx.fillRect(wa.x,wa.y,wa.w,wa.h);
+    ctx.strokeRect(wa.x,wa.y,wa.w,wa.h);
+    // rivets
+  }
+  // slit highlights
+  ctx.fillStyle='rgba(90,200,250,0.12)';
+  ctx.fillRect(WALL1_X-WALL_THICK/2, SLIT_H1-SLIT_GAP/2, WALL_THICK, SLIT_GAP);
+  ctx.fillRect(WALL2_X-WALL_THICK/2, SLIT_H2-SLIT_GAP/2, WALL_THICK, SLIT_GAP);
+
+  // load T
+  const polys=getLoadPolys(load);
+  ctx.fillStyle='#e8c76a'; ctx.strokeStyle='#b89a3e'; ctx.lineWidth=2;
+  for(const p of polys){
+    ctx.beginPath(); ctx.moveTo(p[0][0],p[0][1]);
+    for(let i=1;i<p.length;i++) ctx.lineTo(p[i][0],p[i][1]);
+    ctx.closePath(); ctx.fill(); ctx.stroke();
+  }
+  // load center dot
+  ctx.fillStyle='#8a6d1b'; ctx.beginPath(); ctx.arc(load.x,load.y,4,0,Math.PI*2); ctx.fill();
+
+  // ants
+  for(const a of ants){
+    let col='#5ac8fa';
+    if(a.gripping) col = a.state==='stuck' ? '#ffcc00' : '#ff3b30';
+    ctx.fillStyle=col;
+    ctx.beginPath(); ctx.arc(a.x,a.y,ANT_R,0,Math.PI*2); ctx.fill();
+    ctx.strokeStyle='rgba(0,0,0,0.4)'; ctx.lineWidth=1; ctx.stroke();
+    if(showArrows){
+      ctx.strokeStyle=col; ctx.lineWidth=1.4; ctx.beginPath();
+      ctx.moveTo(a.x,a.y); ctx.lineTo(a.x+a.pullX*14, a.y+a.pullY*14); ctx.stroke();
+      // arrowhead
+      const ah=Math.atan2(a.pullY,a.pullX);
+      const ex=a.x+a.pullX*14, ey=a.y+a.pullY*14;
+      ctx.beginPath(); ctx.moveTo(ex,ey);
+      ctx.lineTo(ex-6*Math.cos(ah-0.45), ey-6*Math.sin(ah-0.45));
+      ctx.moveTo(ex,ey); ctx.lineTo(ex-6*Math.cos(ah+0.45), ey-6*Math.sin(ah+0.45));
+      ctx.stroke();
+    }
+  }
+
+  ctx.restore();
+  // top text for film
+  if(filmMode){
+    ctx.setTransform(1,0,0,1,0,0);
+    ctx.fillStyle='rgba(0,0,0,0.55)'; ctx.fillRect(0,46, w, 28*devicePixelRatio);
+    ctx.fillStyle='#fff'; ctx.font=`${13*devicePixelRatio}px system-ui`; ctx.textAlign='center';
+    ctx.fillText(`SEED ${seed}  ·  ${simTime.toFixed(1)}s  ·  ${through}/2 slits  ·  ${ants.length} ants`, w/2, (46+18)*devicePixelRatio);
+  }
+}
+
+/* ============ LOOP ============ */
+function step(dt){
+  updateAnts(dt);
+  stepLoad(dt);
+  updateProgress();
+  simTime+= dt;
+}
+
+function frame(ts){
+  animId=requestAnimationFrame(frame);
+  if(!lastTS) lastTS=ts;
+  let realDt=(ts-lastTS)/1000; lastTS=ts;
+  if(realDt>0.1) realDt=0.1;
+  if(filmMode) document.getElementById('filmBadge').textContent='';
+  // speed multiplier: do N physics steps
+  let steps = Math.max(1, Math.round(speedMult));
+  // for speed >10, increase dt steps
+  for(let i=0;i<steps;i++){
+    step(DT);
+    if(done && !filmMode) {} // keep running
+  }
+  // update HUD
+  document.getElementById('timeEl').textContent=simTime.toFixed(1)+'s';
+  document.getElementById('throughEl').textContent=through+'/2';
+  draw();
+  // window.__ants
+  window.__ants={seed, time:simTime, through, done};
+}
+
+function init(){
+  load=createLoad();
+  walls=buildWalls();
+  simTime=0; through=0; done=false;
+  ants=[]; rng=mulberry32(seed);
+  for(let i=0;i<nAnts;i++) ants.push(createAnt(i));
+  document.getElementById('seedEl').textContent='seed '+seed;
+  // expose
+  window.__ants={seed,time:0,through:0,done:false};
+}
+
+/* ============ UI ============ */
+document.getElementById('antCount').addEventListener('input',e=>{
+  nAnts=parseInt(e.target.value); document.getElementById('antCountV').textContent=nAnts;
+  // adjust ants array
+  while(ants.length<nAnts) ants.push(createAnt(ants.length));
+  while(ants.length>nAnts) ants.pop();
+});
+document.getElementById('speedR').addEventListener('input',e=>{
+  speedMult=parseInt(e.target.value); document.getElementById('speedV').textContent=speedMult+'×';
+});
+document.getElementById('showDir').addEventListener('change',e=>showArrows=e.target.checked);
+document.getElementById('showScent').addEventListener('change',e=>showScent=e.target.checked);
+document.getElementById('restart').addEventListener('click',()=>{
+  seed=Math.floor(Math.random()*1000000);
+  rng=mulberry32(seed);
+  init();
+});
+document.getElementById('addAnt').addEventListener('click',()=>{
+  addAntMode=!addAntMode;
+  document.getElementById('addAnt').textContent= addAntMode ? 'click to place ✓' : '+ ant (click map)';
+});
+cv.addEventListener('click',e=>{
+  if(!addAntMode) return;
+  const rect=cv.getBoundingClientRect();
+  const px=(e.clientX-rect.left), py=(e.clientY-rect.top-46);
+  // invert view transform
+  updateView();
+  const wx= px / view.s * devicePixelRatio + view.x;
+  const wy= py / view.s * devicePixelRatio + view.y;
+  // if near existing ant, remove it
+  let removed=false;
+  for(let i=ants.length-1;i>=0;i--){
+    if(Math.hypot(ants[i].x-wx, ants[i].y-wy)<18){ ants.splice(i,1); removed=true; break; }
+  }
+  if(!removed){
+    ants.push({x:wx,y:wy,vx:0,vy:0,heading:rand()*Math.PI*2,gripping:false,gripLx:0,gripLy:0,stuckTime:0,frust:0,pullX:1,pullY:0,state:'search',noisePhase:rand()*Math.PI*2});
+    nAnts=ants.length; document.getElementById('antCount').value=nAnts; document.getElementById('antCountV').textContent=nAnts;
+  }
+});
+
+// init speed from param
+speedMult=initSpeed;
+document.getElementById('speedR').value=speedMult; document.getElementById('speedV').textContent=speedMult+'×';
+
+// film mode: auto sound
+if(filmMode){
+  // create audio context drone on first interaction, but try autoplay
+  let audioCtx;
+  function startSound(){
+    try{
+      audioCtx=new (window.AudioContext||window.webkitAudioContext)();
+      const o=audioCtx.createOscillator(), g=audioCtx.createGain();
+      o.type='sawtooth'; o.frequency.value=55;
+      g.gain.value=0.04;
+      o.connect(g); g.connect(audioCtx.destination); o.start();
+      // subtle panning based on load x
+      setInterval(()=>{
+        if(!audioCtx) return;
+        const t=simTime;
+        o.frequency.value=50 + Math.sin(t*0.7)*8 + through*10;
+      },100);
+    }catch(e){}
+  }
+  // attempt autoplay, fallback to click
+  startSound();
+  document.addEventListener('click',startSound,{once:true});
+}
+
+init();
+requestAnimationFrame(frame);
+
+// handle window.__ants seed update on restart etc
+const origInit=init;
+</script>
+</body>
+</html>

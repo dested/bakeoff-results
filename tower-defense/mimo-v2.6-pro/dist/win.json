@@ -1,0 +1,677 @@
+{
+ "seed": 1,
+ "orders": [
+  {
+   "wave": 1,
+   "at": 2.0166666666666666,
+   "action": "build",
+   "tower": "vent",
+   "x": 342,
+   "y": 445
+  },
+  {
+   "wave": 1,
+   "at": 2.0166666666666666,
+   "action": "build",
+   "tower": "vent",
+   "x": 1160,
+   "y": 498
+  },
+  {
+   "wave": 1,
+   "at": 2.0166666666666666,
+   "action": "build",
+   "tower": "kelp",
+   "x": 1638,
+   "y": 305
+  },
+  {
+   "wave": 1,
+   "at": 2.0166666666666666,
+   "action": "build",
+   "tower": "anemone",
+   "x": 265,
+   "y": 298
+  },
+  {
+   "wave": 1,
+   "at": 12.25,
+   "action": "upgrade",
+   "tower": "vent.superheated",
+   "x": 342,
+   "y": 445
+  },
+  {
+   "wave": 2,
+   "at": 33.25,
+   "action": "upgrade",
+   "tower": "vent.superheated",
+   "x": 1160,
+   "y": 498
+  },
+  {
+   "wave": 3,
+   "at": 76.25,
+   "action": "upgrade",
+   "tower": "anemone.nematocyst",
+   "x": 265,
+   "y": 298
+  },
+  {
+   "wave": 4,
+   "at": 110,
+   "action": "upgrade",
+   "tower": "kelp.spore",
+   "x": 1638,
+   "y": 305
+  },
+  {
+   "wave": 5,
+   "at": 156.25,
+   "action": "upgrade",
+   "tower": "vent.inferno",
+   "x": 342,
+   "y": 445
+  },
+  {
+   "wave": 5,
+   "at": 205.75,
+   "action": "upgrade",
+   "tower": "vent.inferno",
+   "x": 1160,
+   "y": 498
+  },
+  {
+   "wave": 6,
+   "at": 247.75,
+   "action": "build",
+   "tower": "sonar",
+   "x": 778,
+   "y": 625
+  },
+  {
+   "wave": 7,
+   "at": 285.25,
+   "action": "upgrade",
+   "tower": "sonar.resonance",
+   "x": 778,
+   "y": 625
+  },
+  {
+   "wave": 8,
+   "at": 326.25,
+   "action": "upgrade",
+   "tower": "anemone.colony",
+   "x": 265,
+   "y": 298
+  },
+  {
+   "wave": 9,
+   "at": 371,
+   "action": "upgrade",
+   "tower": "kelp.bloom",
+   "x": 1638,
+   "y": 305
+  },
+  {
+   "wave": 9,
+   "at": 398.75,
+   "action": "build",
+   "tower": "jelly",
+   "x": 622,
+   "y": 530
+  },
+  {
+   "wave": 10,
+   "at": 426.25,
+   "action": "upgrade",
+   "tower": "jelly.storm",
+   "x": 622,
+   "y": 530
+  },
+  {
+   "wave": 10,
+   "at": 452.25,
+   "action": "build",
+   "tower": "harpoon",
+   "x": 75,
+   "y": 298
+  },
+  {
+   "wave": 11,
+   "at": 478.25,
+   "action": "upgrade",
+   "tower": "harpoon.barbed",
+   "x": 75,
+   "y": 298
+  },
+  {
+   "wave": 12,
+   "at": 488.4166666666667,
+   "action": "build",
+   "tower": "vent",
+   "x": 210,
+   "y": 598
+  },
+  {
+   "wave": 12,
+   "at": 492.25,
+   "action": "upgrade",
+   "tower": "vent.superheated",
+   "x": 210,
+   "y": 598
+  },
+  {
+   "wave": 12,
+   "at": 514.75,
+   "action": "build",
+   "tower": "anemone",
+   "x": 1638,
+   "y": 495
+  },
+  {
+   "wave": 13,
+   "at": 519.5,
+   "action": "upgrade",
+   "tower": "anemone.nematocyst",
+   "x": 1638,
+   "y": 495
+  },
+  {
+   "wave": 13,
+   "at": 544.75,
+   "action": "upgrade",
+   "tower": "vent.inferno",
+   "x": 210,
+   "y": 598
+  },
+  {
+   "wave": 13,
+   "at": 558.25,
+   "action": "upgrade",
+   "tower": "anemone.colony",
+   "x": 1638,
+   "y": 495
+  },
+  {
+   "wave": 14,
+   "at": 587.5,
+   "action": "build",
+   "tower": "jelly",
+   "x": 778,
+   "y": 435
+  },
+  {
+   "wave": 14,
+   "at": 598.25,
+   "action": "build",
+   "tower": "anemone",
+   "x": 1820,
+   "y": 358
+  },
+  {
+   "wave": 15,
+   "at": 604.25,
+   "action": "upgrade",
+   "tower": "anemone.nematocyst",
+   "x": 1820,
+   "y": 358
+  },
+  {
+   "wave": 15,
+   "at": 628.25,
+   "action": "upgrade",
+   "tower": "jelly.storm",
+   "x": 778,
+   "y": 435
+  },
+  {
+   "wave": 15,
+   "at": 638.75,
+   "action": "upgrade",
+   "tower": "anemone.colony",
+   "x": 1820,
+   "y": 358
+  },
+  {
+   "wave": 16,
+   "at": 654.25,
+   "action": "build",
+   "tower": "anemone",
+   "x": 1102,
+   "y": 685
+  },
+  {
+   "wave": 16,
+   "at": 670.25,
+   "action": "build",
+   "tower": "vent",
+   "x": 1258,
+   "y": 780
+  },
+  {
+   "wave": 16,
+   "at": 674.5,
+   "action": "upgrade",
+   "tower": "anemone.hypothermia",
+   "x": 1102,
+   "y": 685
+  },
+  {
+   "wave": 16,
+   "at": 674.5,
+   "action": "upgrade",
+   "tower": "vent.superheated",
+   "x": 1258,
+   "y": 780
+  },
+  {
+   "wave": 17,
+   "at": 699.75,
+   "action": "build",
+   "tower": "sonar",
+   "x": 1560,
+   "y": 702
+  },
+  {
+   "wave": 17,
+   "at": 708.25,
+   "action": "build",
+   "tower": "harpoon",
+   "x": 1482,
+   "y": 400
+  },
+  {
+   "wave": 18,
+   "at": 728.5,
+   "action": "upgrade",
+   "tower": "sonar.resonance",
+   "x": 1560,
+   "y": 702
+  },
+  {
+   "wave": 18,
+   "at": 750.25,
+   "action": "build",
+   "tower": "lure",
+   "x": 325,
+   "y": 742
+  },
+  {
+   "wave": 19,
+   "at": 772,
+   "action": "upgrade",
+   "tower": "vent.inferno",
+   "x": 1258,
+   "y": 780
+  },
+  {
+   "wave": 19,
+   "at": 788.5,
+   "action": "upgrade",
+   "tower": "harpoon.barbed",
+   "x": 1482,
+   "y": 400
+  },
+  {
+   "wave": 19,
+   "at": 794.5,
+   "action": "upgrade",
+   "tower": "anemone.glacial",
+   "x": 1102,
+   "y": 685
+  },
+  {
+   "wave": 20,
+   "at": 814.5,
+   "action": "build",
+   "tower": "vent",
+   "x": 970,
+   "y": 498
+  },
+  {
+   "wave": 20,
+   "at": 836.75,
+   "action": "upgrade",
+   "tower": "vent.superheated",
+   "x": 970,
+   "y": 498
+  },
+  {
+   "wave": 20,
+   "at": 872.25,
+   "action": "upgrade",
+   "tower": "vent.inferno",
+   "x": 970,
+   "y": 498
+  },
+  {
+   "wave": 20,
+   "at": 903.25,
+   "action": "build",
+   "tower": "jelly",
+   "x": 170,
+   "y": 142
+  },
+  {
+   "wave": 21,
+   "at": 911.75,
+   "action": "build",
+   "tower": "anemone",
+   "x": 498,
+   "y": 255
+  },
+  {
+   "wave": 21,
+   "at": 924.25,
+   "action": "upgrade",
+   "tower": "anemone.nematocyst",
+   "x": 498,
+   "y": 255
+  },
+  {
+   "wave": 21,
+   "at": 938.5,
+   "action": "build",
+   "tower": "anemone",
+   "x": 1065,
+   "y": 342
+  },
+  {
+   "wave": 21,
+   "at": 938.5,
+   "action": "upgrade",
+   "tower": "jelly.storm",
+   "x": 170,
+   "y": 142
+  },
+  {
+   "wave": 22,
+   "at": 952.25,
+   "action": "upgrade",
+   "tower": "anemone.nematocyst",
+   "x": 1065,
+   "y": 342
+  },
+  {
+   "wave": 22,
+   "at": 976.25,
+   "action": "upgrade",
+   "tower": "anemone.colony",
+   "x": 498,
+   "y": 255
+  },
+  {
+   "wave": 22,
+   "at": 979.5,
+   "action": "upgrade",
+   "tower": "lure.whirlpool",
+   "x": 325,
+   "y": 742
+  },
+  {
+   "wave": 23,
+   "at": 1006.25,
+   "action": "upgrade",
+   "tower": "anemone.colony",
+   "x": 1065,
+   "y": 342
+  },
+  {
+   "wave": 23,
+   "at": 1027,
+   "action": "build",
+   "tower": "harpoon",
+   "x": 515,
+   "y": 742
+  },
+  {
+   "wave": 23,
+   "at": 1027,
+   "action": "build",
+   "tower": "vent",
+   "x": 610,
+   "y": 898
+  },
+  {
+   "wave": 24,
+   "at": 1043.5,
+   "action": "upgrade",
+   "tower": "vent.superheated",
+   "x": 610,
+   "y": 898
+  },
+  {
+   "wave": 24,
+   "at": 1051.25,
+   "action": "build",
+   "tower": "kelp",
+   "x": 1465,
+   "y": 858
+  },
+  {
+   "wave": 24,
+   "at": 1084.25,
+   "action": "upgrade",
+   "tower": "kelp.spore",
+   "x": 1465,
+   "y": 858
+  },
+  {
+   "wave": 24,
+   "at": 1126.5,
+   "action": "build",
+   "tower": "sonar",
+   "x": 420,
+   "y": 898
+  },
+  {
+   "wave": 24,
+   "at": 1126.5,
+   "action": "build",
+   "tower": "jelly",
+   "x": 360,
+   "y": 142
+  },
+  {
+   "wave": 24,
+   "at": 1126.5,
+   "action": "build",
+   "tower": "harpoon",
+   "x": 230,
+   "y": 898
+  },
+  {
+   "wave": 25,
+   "at": 1138.25,
+   "action": "upgrade",
+   "tower": "sonar.resonance",
+   "x": 420,
+   "y": 898
+  },
+  {
+   "wave": 25,
+   "at": 1153.75,
+   "action": "upgrade",
+   "tower": "jelly.storm",
+   "x": 360,
+   "y": 142
+  },
+  {
+   "wave": 25,
+   "at": 1164.25,
+   "action": "upgrade",
+   "tower": "vent.inferno",
+   "x": 610,
+   "y": 898
+  },
+  {
+   "wave": 25,
+   "at": 1165.5,
+   "action": "upgrade",
+   "tower": "harpoon.barbed",
+   "x": 515,
+   "y": 742
+  },
+  {
+   "wave": 26,
+   "at": 1186.25,
+   "action": "upgrade",
+   "tower": "harpoon.barbed",
+   "x": 230,
+   "y": 898
+  },
+  {
+   "wave": 26,
+   "at": 1195.25,
+   "action": "upgrade",
+   "tower": "kelp.bloom",
+   "x": 1465,
+   "y": 858
+  },
+  {
+   "wave": 26,
+   "at": 1195.5,
+   "action": "build",
+   "tower": "lure",
+   "x": 102,
+   "y": 775
+  },
+  {
+   "wave": 27,
+   "at": 1205,
+   "action": "build",
+   "tower": "vent",
+   "x": 778,
+   "y": 815
+  },
+  {
+   "wave": 27,
+   "at": 1211,
+   "action": "upgrade",
+   "tower": "vent.superheated",
+   "x": 778,
+   "y": 815
+  },
+  {
+   "wave": 27,
+   "at": 1218.75,
+   "action": "upgrade",
+   "tower": "vent.inferno",
+   "x": 778,
+   "y": 815
+  },
+  {
+   "wave": 27,
+   "at": 1226.5,
+   "action": "upgrade",
+   "tower": "sonar.cascade",
+   "x": 778,
+   "y": 625
+  },
+  {
+   "wave": 28,
+   "at": 1240.25,
+   "action": "upgrade",
+   "tower": "lure.whirlpool",
+   "x": 102,
+   "y": 775
+  },
+  {
+   "wave": 28,
+   "at": 1250.75,
+   "action": "upgrade",
+   "tower": "sonar.cascade",
+   "x": 1560,
+   "y": 702
+  },
+  {
+   "wave": 28,
+   "at": 1286.25,
+   "action": "upgrade",
+   "tower": "sonar.cascade",
+   "x": 420,
+   "y": 898
+  },
+  {
+   "wave": 28,
+   "at": 1324.5,
+   "action": "upgrade",
+   "tower": "jelly.tempest",
+   "x": 622,
+   "y": 530
+  },
+  {
+   "wave": 28,
+   "at": 1324.5,
+   "action": "upgrade",
+   "tower": "jelly.tempest",
+   "x": 778,
+   "y": 435
+  },
+  {
+   "wave": 28,
+   "at": 1324.5,
+   "action": "upgrade",
+   "tower": "jelly.tempest",
+   "x": 170,
+   "y": 142
+  },
+  {
+   "wave": 29,
+   "at": 1344.75,
+   "action": "upgrade",
+   "tower": "jelly.tempest",
+   "x": 360,
+   "y": 142
+  },
+  {
+   "wave": 29,
+   "at": 1356.5,
+   "action": "upgrade",
+   "tower": "harpoon.harvest",
+   "x": 75,
+   "y": 298
+  },
+  {
+   "wave": 29,
+   "at": 1368.25,
+   "action": "upgrade",
+   "tower": "harpoon.harvest",
+   "x": 1482,
+   "y": 400
+  },
+  {
+   "wave": 29,
+   "at": 1370.25,
+   "action": "upgrade",
+   "tower": "harpoon.harvest",
+   "x": 515,
+   "y": 742
+  },
+  {
+   "wave": 30,
+   "at": 1394.5,
+   "action": "upgrade",
+   "tower": "harpoon.harvest",
+   "x": 230,
+   "y": 898
+  },
+  {
+   "wave": 30,
+   "at": 1406.25,
+   "action": "upgrade",
+   "tower": "lure.maelstrom",
+   "x": 325,
+   "y": 742
+  },
+  {
+   "wave": 30,
+   "at": 1418.25,
+   "action": "upgrade",
+   "tower": "lure.maelstrom",
+   "x": 102,
+   "y": 775
+  }
+ ]
+}

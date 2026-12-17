@@ -1,0 +1,21 @@
+#!/usr/bin/env node
+'use strict';
+
+const path = require('node:path');
+const { buildDatabase } = require(path.join(__dirname, 'src', 'db.js'));
+
+if (process.argv.length !== 2) {
+  console.error('Usage: build');
+  process.exitCode = 1;
+} else {
+  try {
+    const result = buildDatabase(__dirname);
+    console.log(`Built ${result.path}`);
+    for (const [name, count] of Object.entries(result.counts)) {
+      console.log(`${name}: ${count}`);
+    }
+  } catch (error) {
+    console.error(`Build failed: ${error.message}`);
+    process.exitCode = 1;
+  }
+}

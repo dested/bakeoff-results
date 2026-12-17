@@ -1,0 +1,23 @@
+#!/usr/bin/env bash
+# Build everything from a clean checkout. No arguments.
+set -euo pipefail
+cd "$(dirname "$0")"
+
+echo "Harbor & Pine — building"
+
+if [ ! -d node_modules ]; then
+  if [ -f package-lock.json ]; then
+    echo "· installing packages"
+    npm ci --no-audit --no-fund
+  else
+    npm install --no-audit --no-fund
+  fi
+fi
+
+echo "· building the portal"
+npm run build
+
+echo "· putting the old records into the database"
+node --disable-warning=ExperimentalWarning server/import.mjs
+
+echo "done. Start it with ./run --port 3000"

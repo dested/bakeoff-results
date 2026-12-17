@@ -1,0 +1,15 @@
+{
+  "name": "hydro-maze",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "bun --hot server.js",
+    "start": "bun server.js",
+    "build": "bun build src/index.html --outdir=dist --minify"
+  },
+  "dependencies": {
+    "react": "19.2.3",
+    "react-dom": "19.2.3"
+  }
+}

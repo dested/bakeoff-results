@@ -1,0 +1,5 @@
+#!/usr/bin/env bash
+# Nothing to compile: the game is plain ES modules. We verify the shipped order scripts against the sim.
+set -e
+cd "$(dirname "$0")"
+node tools/check.mjs

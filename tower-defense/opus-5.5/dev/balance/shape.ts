@@ -1,0 +1,3 @@
+import {NIGHT,ENEMY,hpMul,bountyMul,nightBonus,START_SUGAR} from '../../src/sim/data';
+let inc=START_SUGAR;NIGHT.forEach((q,i)=>{const w=i+1;let hp=0,b=0,len=0,bite=0;for(const [k,n,g,at] of q.g){hp+=n*ENEMY[k].hp*hpMul(w)*(k==='slug'?1.8:k==='weevil'?1.6:k==='puffball'?1.4:k==='roach'?1.3:k==='pillbug'?1.6:k==='queen'?1.6:k==='rat'?1.4:1);b+=n*ENEMY[k].bounty*bountyMul(w);len=Math.max(len,at+n*g);bite+=n*ENEMY[k].bite}
+console.log(String(w).padStart(2),q.name.padEnd(24),'mul',hpMul(w).toFixed(2),'effHP',String(hp|0).padStart(6),'dur',len.toFixed(0).padStart(3),'hp/s',String(hp/len|0).padStart(5),'income',String(b+nightBonus(w)|0).padStart(4),'cumInc',String(inc|0).padStart(5),'hp/cum$',(hp/inc).toFixed(1),'bite',bite);inc+=b+nightBonus(w)})

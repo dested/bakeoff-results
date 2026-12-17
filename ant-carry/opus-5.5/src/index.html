@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ants carry a T through two slits</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%2314262a'/%3E%3Cpath d='M6 7h20v5H18.5v14h-5V12H6z' fill='%23f0a22e'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<canvas id="stage" aria-label="A tray seen from above. Ants carry a T-shaped load from left to right through two walls with a slit each."></canvas>
+<aside id="panel">
+  <h1>Ants carry a T through two slits</h1>
+  <section class="clock">
+    <output id="clock">0:00</output>
+    <p id="rate"></p>
+  </section>
+  <ol class="slits">
+    <li id="slit1"><span class="mark"></span><b>First slit</b><span class="at">not yet</span></li>
+    <li id="slit2"><span class="mark"></span><b>Second slit</b><span class="at">not yet</span></li>
+  </ol>
+  <section class="crew">
+    <div class="bar" aria-hidden="true"><i class="pull"></i><i class="lift"></i><i class="search"></i><i class="climb"></i></div>
+    <dl>
+      <div><dt class="pull">Pulling</dt><dd id="nPull">0</dd></div>
+      <div><dt class="lift">Lifting</dt><dd id="nLift">0</dd></div>
+      <div><dt class="search">Searching</dt><dd id="nSearch">0</dd></div>
+      <div><dt class="climb">On top of the load</dt><dd id="nClimb">0</dd></div>
+    </dl>
+  </section>
+  <section class="inner" id="crewWants">
+    <h2>Which way the carriers want to go</h2>
+    <canvas id="rose" width="440" height="300"></canvas>
+    <p id="mood"></p>
+  </section>
+  <section class="inner" id="one" hidden>
+    <h2><span id="oneName"></span><button id="oneClose" type="button">Let it go</button></h2>
+    <p id="oneDoes"></p>
+    <dl id="oneState"></dl>
+  </section>
+  <section class="controls">
+    <div class="row">
+      <button id="play" type="button">Pause</button>
+      <div class="seg" id="speeds" role="group" aria-label="Speed">
+        <button type="button" data-v="1">1×</button><button type="button" data-v="4">4×</button><button type="button" data-v="20">20×</button><button type="button" data-v="max">Max</button>
+      </div>
+    </div>
+    <label class="slide"><span>Ants</span><output id="count">180</output><input id="ants" type="range" min="10" max="400" step="1" value="180"></label>
+    <div class="field"><span>Mouse</span>
+      <div class="seg" id="tools" role="group" aria-label="What the mouse does">
+        <button type="button" data-v="look">Look</button><button type="button" data-v="add">Add</button><button type="button" data-v="take">Remove</button>
+      </div>
+    </div>
+    <div class="field"><span>Show</span>
+      <div class="chips" id="shows">
+        <button type="button" data-v="wants">Wants</button><button type="button" data-v="marks">Jobs</button><button type="button" data-v="scent">Scent</button><button type="button" data-v="trace">Trace</button>
+      </div>
+    </div>
+    <form class="field" id="seedForm"><span>Seed</span>
+      <div class="seedrow"><input id="seed" inputmode="numeric" autocomplete="off" aria-label="Seed"><button type="submit">Start</button><button type="button" id="fresh">New seed</button></div>
+    </form>
+    <div class="row last"><button id="sound" type="button">Sound off</button><button id="whole" type="button">Whole tray</button></div>
+  </section>
+</aside>
+<output id="filmclock"></output>
+<div id="nogl" hidden>This page draws with WebGL2, which this browser did not provide. The simulation itself still runs: see window.__ants.</div>
+<script type="module" src="main.js"></script>
+</body>
+</html>

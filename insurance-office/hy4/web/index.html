@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Harbor &amp; Pine — Claims desk</title>
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/css.css">
+</head>
+<body>
+<div id="login" class="login">
+  <div class="login-brand">
+    <div class="mark"><svg viewBox="0 0 48 48" aria-hidden="true"><path d="M24 4 43 16v20L24 46 5 36V16z" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M12 29c5-4 8 4 12 0s7 4 12 0M12 35c5-4 8 4 12 0s7 4 12 0" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/><path d="M24 9v14m0 0 7-6m-7 6-7-6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg></div>
+    <div class="brand-name">Harbor <span>&amp;</span> Pine</div>
+    <div class="brand-sub">Mutual insurance since 1994</div>
+    <div class="brand-rule"></div>
+    <p class="brand-copy">The claims desk for 2,400 families around the lake. One claim, whole. The rules hold.</p>
+    <div class="brand-facts">
+      <div><b id="lg-claims">—</b><span>claims</span></div>
+      <div><b id="lg-customers">—</b><span>customers</span></div>
+      <div><b id="lg-policies">—</b><span>policies</span></div>
+    </div>
+    <div class="brand-foot">Data as of <span id="lg-asof">—</span> · North Shore · South Shore · Harbor</div>
+  </div>
+  <div class="login-pane">
+    <div class="login-head">
+      <div class="eyebrow">CLAIMS DESK · SIGN IN</div>
+      <h1>Who is at the desk?</h1>
+      <p>There are no passwords. Pick your name to start your morning.</p>
+    </div>
+    <div class="login-search"><input id="login-q" placeholder="Find your name or team…" autocomplete="off"><span class="kbd">/</span></div>
+    <div id="login-people" class="login-people"></div>
+    <div class="login-foot">Intake never sees payments · Adjusters work their own claims · Supervisors sign and move work · Auditors read everything</div>
+  </div>
+</div>
+
+<div id="app" class="app hidden">
+  <aside class="side">
+    <div class="side-brand">
+      <div class="mark small"><svg viewBox="0 0 48 48" aria-hidden="true"><path d="M24 4 43 16v20L24 46 5 36V16z" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M12 29c5-4 8 4 12 0s7 4 12 0M12 35c5-4 8 4 12 0s7 4 12 0" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/><path d="M24 9v14m0 0 7-6m-7 6-7-6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg></div>
+      <div><div class="side-name">Harbor <span>&amp;</span> Pine</div><div class="side-sub">Claims desk</div></div>
+    </div>
+    <nav id="nav"></nav>
+    <div class="side-spacer"></div>
+    <div class="side-asof">Morning of <b id="side-asof">—</b></div>
+    <div class="side-me">
+      <div class="avatar" id="side-avatar">—</div>
+      <div class="me-text"><b id="side-name">—</b><span id="side-role">—</span></div>
+      <button id="signout" title="Sign out" class="icon-btn">↗</button>
+    </div>
+  </aside>
+  <div class="main">
+    <header class="top">
+      <div class="top-left"><div class="crumb" id="crumb">Morning</div><div class="top-sub" id="top-sub"></div></div>
+      <div class="top-right">
+        <div class="global-search"><span class="search-ico">⌕</span><input id="global-q" placeholder="Search claims, customers, last 4 of a policy…" autocomplete="off"><span class="kbd">/</span></div>
+        <div class="chip" id="film-chip" hidden>Guided morning</div>
+        <button class="btn ghost" id="help-btn" title="Keyboard shortcuts">?</button>
+      </div>
+    </header>
+    <div id="banner" class="banner hidden"></div>
+    <main id="view" class="view"></main>
+    <footer class="status"><span id="status-left">Ready</span><span id="status-right"></span></footer>
+  </div>
+</div>
+
+<div id="help" class="modal hidden"><div class="modal-card"><h2>Keyboard</h2><div class="help-grid" id="help-grid"></div><button class="btn" id="help-close">Close</button></div></div>
+<div id="toast" class="toast hidden"></div>
+<div id="cursor" class="cursor hidden"></div>
+<script type="module" src="/app.js"></script>
+</body>
+</html>

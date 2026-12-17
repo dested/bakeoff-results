@@ -1,0 +1,34 @@
+#!/usr/bin/env bash
+# Harbor & Pine — build: install dependencies and export the app for the web.
+set -euo pipefail
+cd "$(dirname "$0")"
+
+if [ ! -d node_modules ]; then
+  echo "==> installing dependencies"
+  npm install --no-audit --no-fund
+fi
+
+echo "==> exporting web build"
+npx expo export -p web
+
+# Metro emits the @fontsource CSS with url("./files/…") references but does not
+# copy the .woff2/.woff binaries into the export, so the browser 404s on them.
+# Copy the latin fonts the CSS actually references into the export.
+FONT_DIR="dist/_expo/static/css/files"
+if [ -d "dist/_expo/static/css" ]; then
+  echo "==> bundling web fonts"
+  mkdir -p "$FONT_DIR"
+  copied=0
+  for pkg in fraunces nunito-sans; do
+    src="node_modules/@fontsource/$pkg/files"
+    [ -d "$src" ] || continue
+    for f in "$src"/*-latin-*normal.woff2 "$src"/*-latin-*normal.woff; do
+      [ -e "$f" ] || continue
+      cp -f "$f" "$FONT_DIR"/
+      copied=$((copied+1))
+    done
+  done
+  echo "    copied $copied font files"
+fi
+
+echo "==> done. Serve it with: ./run --port <n>"

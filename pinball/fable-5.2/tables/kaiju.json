@@ -1,0 +1,3848 @@
+{
+ "id": "kaiju",
+ "name": "RAMENAGEDDON",
+ "tagline": "He came. He saw. He slurped.",
+ "maker": "Tilt Foundry",
+ "year": "2026",
+ "order": 2,
+ "balls": 3,
+ "theme": {
+  "colors": {
+   "base": "#2a0d12",
+   "primary": "#e3261b",
+   "secondary": "#ffb800",
+   "accent": "#fff1c9",
+   "plastic": "#ffb800",
+   "rubber": "#1a1214",
+   "metal": "black",
+   "gi": "#ffd9a0",
+   "cabinet": "#8f120d",
+   "flipper": "#fff3d6",
+   "flipperRubber": "#e3261b"
+  },
+  "font": {
+   "title": "Bangers",
+   "label": "Bowlby One SC"
+  },
+  "art": {
+   "playfield": "kaiju.svg",
+   "plastics": "kaiju-plastics.svg",
+   "backglass": "kaiju-backglass.svg",
+   "cabinet": "kaiju-cabinet.svg",
+   "text": [
+    {
+     "text": "RAMENAGEDDON",
+     "at": [
+      238,
+      560
+     ],
+     "size": 47,
+     "color": "#ffe93b",
+     "arc": 520,
+     "spacing": 1,
+     "outline": "#1a0f12"
+    },
+    {
+     "text": "TAIL",
+     "at": [
+      374,
+      308
+     ],
+     "size": 25,
+     "color": "#e3261b",
+     "rotate": -8,
+     "spacing": 1,
+     "outline": "#1a0f12"
+    },
+    {
+     "text": "WHIP!",
+     "at": [
+      384,
+      332
+     ],
+     "size": 25,
+     "color": "#e3261b",
+     "rotate": -8,
+     "spacing": 1,
+     "outline": "#1a0f12"
+    },
+    {
+     "text": "NOODLE EXPRESS",
+     "at": [
+      165,
+      396
+     ],
+     "size": 10,
+     "color": "#fff1c9",
+     "rotate": -90,
+     "spacing": 1,
+     "outline": "#1a0f12"
+    },
+    {
+     "text": "TAXI",
+     "at": [
+      24,
+      505
+     ],
+     "size": 15,
+     "color": "#ffc21a",
+     "spacing": 1,
+     "outline": "#1a0f12"
+    },
+    {
+     "text": "TAKEOUT",
+     "at": [
+      312,
+      470
+     ],
+     "size": 12,
+     "color": "#fff1c9",
+     "spacing": 1,
+     "outline": "#1a0f12"
+    }
+   ]
+  },
+  "display": {
+   "style": "dmd",
+   "color": "#ff5a1f",
+   "color2": "#ffc400"
+  },
+  "sound": {
+   "kit": "arcade",
+   "music": "@kaiju"
+  },
+  "room": {
+   "color": "#ff3a1a",
+   "color2": "#ffb800"
+  }
+ },
+ "elements": [
+  {
+   "type": "wall",
+   "id": "orbitGuide",
+   "path": [
+    [
+     48,
+     478
+    ],
+    [
+     48,
+     225
+    ]
+   ],
+   "material": "metal"
+  },
+  {
+   "type": "wall",
+   "id": "orbitArc",
+   "arc": {
+    "at": [
+     225,
+     225
+    ],
+    "r": 177,
+    "from": 270,
+    "to": 300
+   },
+   "material": "metal"
+  },
+  {
+   "type": "wall",
+   "id": "shops",
+   "closed": true,
+   "material": "rubber",
+   "path": [
+    [
+     51,
+     228
+    ],
+    [
+     112,
+     262
+    ],
+    [
+     142,
+     288
+    ],
+    [
+     142,
+     452
+    ],
+    [
+     51,
+     438
+    ]
+   ]
+  },
+  {
+   "type": "wall",
+   "id": "stall",
+   "closed": true,
+   "material": "metal",
+   "path": [
+    [
+     189,
+     320
+    ],
+    [
+     222,
+     335
+    ],
+    [
+     222,
+     456
+    ],
+    [
+     189,
+     456
+    ]
+   ]
+  },
+  {
+   "type": "wall",
+   "id": "bar",
+   "closed": true,
+   "material": "rubber",
+   "path": [
+    [
+     277,
+     374
+    ],
+    [
+     347,
+     404
+    ],
+    [
+     347,
+     472
+    ],
+    [
+     336,
+     472
+    ],
+    [
+     334,
+     418,
+     12
+    ],
+    [
+     290,
+     418,
+     12
+    ],
+    [
+     288,
+     472
+    ],
+    [
+     277,
+     472
+    ]
+   ]
+  },
+  {
+   "type": "wall",
+   "id": "lizard",
+   "closed": true,
+   "material": "metal",
+   "path": [
+    [
+     252,
+     60
+    ],
+    [
+     312,
+     96
+    ],
+    [
+     318,
+     178
+    ],
+    [
+     286,
+     205
+    ],
+    [
+     220,
+     205
+    ],
+    [
+     192,
+     180
+    ],
+    [
+     192,
+     98
+    ]
+   ]
+  },
+  {
+   "type": "wall",
+   "id": "feed",
+   "closed": true,
+   "material": "metal",
+   "path": [
+    [
+     477,
+     316
+    ],
+    [
+     449,
+     378
+    ],
+    [
+     455,
+     394
+    ],
+    [
+     477,
+     402
+    ]
+   ]
+  },
+  {
+   "type": "gate",
+   "id": "orbitGate",
+   "a": [
+    150,
+    9
+   ],
+   "b": [
+    158,
+    72
+   ],
+   "heading": 90
+  },
+  {
+   "type": "flipper",
+   "id": "upperFlipper",
+   "at": [
+    452,
+    396
+   ],
+   "side": "right",
+   "length": 74,
+   "rest": 54,
+   "swing": 54
+  },
+  {
+   "type": "bumper",
+   "id": "stall1",
+   "at": [
+    110,
+    96
+   ],
+   "r": 22,
+   "label": "BAM",
+   "color": "#d9541a"
+  },
+  {
+   "type": "bumper",
+   "id": "stall2",
+   "at": [
+    132,
+    170
+   ],
+   "r": 22,
+   "label": "POW",
+   "color": "#c98a12"
+  },
+  {
+   "type": "bumper",
+   "id": "stall3",
+   "at": [
+    380,
+    175
+   ],
+   "r": 24,
+   "label": "SPLAT",
+   "color": "#d9541a"
+  },
+  {
+   "type": "ramp",
+   "id": "noodle",
+   "color": "#ffa51f",
+   "path": [
+    [
+     165,
+     482,
+     0
+    ],
+    [
+     165,
+     330,
+     54
+    ],
+    [
+     165,
+     250,
+     65
+    ],
+    [
+     165,
+     50,
+     66,
+     70
+    ],
+    [
+     440,
+     50,
+     60,
+     150
+    ],
+    [
+     440,
+     236,
+     38
+    ]
+   ],
+   "width": 40,
+   "mouth": 46,
+   "made": 0.35
+  },
+  {
+   "type": "ramp",
+   "id": "tail",
+   "color": "#ff5a1f",
+   "path": [
+    [
+     230,
+     297,
+     0
+    ],
+    [
+     172,
+     270,
+     13
+    ],
+    [
+     118,
+     245,
+     34
+    ],
+    [
+     60,
+     218,
+     40,
+     50
+    ],
+    [
+     60,
+     700,
+     32
+    ]
+   ],
+   "width": 40,
+   "mouth": 62,
+   "made": 0.3
+  },
+  {
+   "type": "spinner",
+   "id": "slurp",
+   "at": [
+    250,
+    432
+   ],
+   "heading": 0,
+   "width": 48,
+   "label": "SLURP",
+   "color": "#e3261b"
+  },
+  {
+   "type": "target",
+   "id": "belly",
+   "at": [
+    252,
+    213
+   ],
+   "facing": 180,
+   "width": 56,
+   "color": "#ffb800",
+   "label": "BASH"
+  },
+  {
+   "type": "kicker",
+   "id": "takeout",
+   "at": [
+    312,
+    440
+   ],
+   "eject": {
+    "heading": 190,
+    "speed": 900
+   },
+   "color": "#ffb800"
+  },
+  {
+   "type": "drops",
+   "id": "block",
+   "at": [
+    97,
+    458
+   ],
+   "facing": 171,
+   "count": 3,
+   "width": 26,
+   "resetAfter": -1,
+   "color": "#e3261b",
+   "labels": "EAT"
+  },
+  {
+   "type": "target",
+   "id": "hot1",
+   "at": [
+    470,
+    426
+   ],
+   "facing": 264,
+   "width": 23,
+   "color": "#ff7a00",
+   "label": "H"
+  },
+  {
+   "type": "target",
+   "id": "hot2",
+   "at": [
+    470,
+    452
+   ],
+   "facing": 264,
+   "width": 23,
+   "color": "#ff7a00",
+   "label": "O"
+  },
+  {
+   "type": "target",
+   "id": "hot3",
+   "at": [
+    470,
+    478
+   ],
+   "facing": 264,
+   "width": 23,
+   "color": "#ff7a00",
+   "label": "T"
+  },
+  {
+   "type": "rollover",
+   "id": "orbitL",
+   "at": [
+    24,
+    330
+   ],
+   "heading": 0
+  },
+  {
+   "type": "rollover",
+   "id": "upLane",
+   "at": [
+    452,
+    280
+   ],
+   "heading": 190
+  },
+  {
+   "type": "light",
+   "id": "a_orb",
+   "at": [
+    58,
+    516
+   ],
+   "shape": "arrow",
+   "heading": 342,
+   "size": 10,
+   "color": "#ffc400"
+  },
+  {
+   "type": "light",
+   "id": "l_order",
+   "at": [
+    313,
+    489
+   ],
+   "shape": "rect",
+   "size": 13,
+   "color": "#8dff3a",
+   "label": "ORDER"
+  },
+  {
+   "type": "light",
+   "id": "l_h",
+   "at": [
+    441,
+    466
+   ],
+   "size": 8.5,
+   "color": "#ff7a00",
+   "label": "H"
+  },
+  {
+   "type": "light",
+   "id": "l_o",
+   "at": [
+    437,
+    489
+   ],
+   "size": 8.5,
+   "color": "#ff7a00",
+   "label": "O"
+  },
+  {
+   "type": "light",
+   "id": "l_t",
+   "at": [
+    431,
+    512
+   ],
+   "size": 8.5,
+   "color": "#ff7a00",
+   "label": "T"
+  },
+  {
+   "type": "light",
+   "id": "l_super",
+   "at": [
+    262,
+    250
+   ],
+   "shape": "star",
+   "size": 14,
+   "color": "#ff2a1a"
+  },
+  {
+   "type": "light",
+   "id": "m1",
+   "at": [
+    164,
+    838
+   ],
+   "size": 11.5,
+   "color": "#ffb000",
+   "label": "1"
+  },
+  {
+   "type": "light",
+   "id": "m2",
+   "at": [
+    201,
+    850
+   ],
+   "size": 11.5,
+   "color": "#ff9500",
+   "label": "2"
+  },
+  {
+   "type": "light",
+   "id": "a_block",
+   "at": [
+    106,
+    500
+   ],
+   "shape": "arrow",
+   "heading": 350,
+   "size": 12,
+   "color": "#ffa000"
+  },
+  {
+   "type": "light",
+   "id": "m3",
+   "at": [
+    238,
+    854
+   ],
+   "size": 11.5,
+   "color": "#ff7a00",
+   "label": "3"
+  },
+  {
+   "type": "light",
+   "id": "m4",
+   "at": [
+    275,
+    850
+   ],
+   "size": 11.5,
+   "color": "#ff5000",
+   "label": "4"
+  },
+  {
+   "type": "light",
+   "id": "m5",
+   "at": [
+    312,
+    838
+   ],
+   "size": 11.5,
+   "color": "#ff2a1a",
+   "label": "5"
+  },
+  {
+   "type": "light",
+   "id": "l_g",
+   "at": [
+    18,
+    796
+   ],
+   "size": 9.5,
+   "color": "#8dff3a",
+   "label": "G"
+  },
+  {
+   "type": "light",
+   "id": "l_a",
+   "at": [
+    60,
+    796
+   ],
+   "size": 9.5,
+   "color": "#8dff3a",
+   "label": "A"
+  },
+  {
+   "type": "light",
+   "id": "l_r",
+   "at": [
+    416,
+    796
+   ],
+   "size": 9.5,
+   "color": "#8dff3a",
+   "label": "R"
+  },
+  {
+   "type": "light",
+   "id": "l_y",
+   "at": [
+    458,
+    796
+   ],
+   "size": 9.5,
+   "color": "#8dff3a",
+   "label": "Y"
+  },
+  {
+   "type": "light",
+   "id": "a_noodle",
+   "at": [
+    166,
+    518
+   ],
+   "shape": "arrow",
+   "heading": 346,
+   "size": 14,
+   "color": "#ffc400"
+  },
+  {
+   "type": "light",
+   "id": "a_slurp",
+   "at": [
+    250,
+    498
+   ],
+   "shape": "arrow",
+   "heading": 0,
+   "size": 15,
+   "color": "#ff9000"
+  },
+  {
+   "type": "light",
+   "id": "a_takeout",
+   "at": [
+    325,
+    520
+   ],
+   "shape": "arrow",
+   "heading": 20,
+   "size": 13,
+   "color": "#ffc400"
+  },
+  {
+   "type": "light",
+   "id": "a_hot",
+   "at": [
+    398,
+    524
+   ],
+   "shape": "arrow",
+   "heading": 30,
+   "size": 11,
+   "color": "#ff7a00"
+  },
+  {
+   "type": "light",
+   "id": "a_tail",
+   "at": [
+    268,
+    315
+   ],
+   "shape": "arrow",
+   "heading": 293,
+   "size": 12,
+   "color": "#ffc400"
+  },
+  {
+   "type": "light",
+   "id": "shootAgain",
+   "at": [
+    238,
+    915
+   ],
+   "shape": "rect",
+   "size": 14,
+   "color": "#ffc400",
+   "label": "MORE!"
+  },
+  {
+   "type": "flasher",
+   "id": "f1",
+   "at": [
+    34,
+    34
+   ],
+   "z": 36,
+   "size": 15,
+   "color": "#ff9a1a"
+  },
+  {
+   "type": "flasher",
+   "id": "f2",
+   "at": [
+    486,
+    34
+   ],
+   "z": 36,
+   "size": 15,
+   "color": "#ff9a1a"
+  },
+  {
+   "type": "flasher",
+   "id": "f3",
+   "at": [
+    120,
+    300
+   ],
+   "z": 30,
+   "size": 10,
+   "color": "#ffc400"
+  },
+  {
+   "type": "flasher",
+   "id": "f4",
+   "at": [
+    205,
+    444
+   ],
+   "z": 30,
+   "size": 8,
+   "color": "#ff9a1a"
+  },
+  {
+   "type": "prop",
+   "id": "gary",
+   "at": [
+    252,
+    130,
+    30
+   ],
+   "scale": 1.05,
+   "idle": "breathe",
+   "react": "lunge",
+   "parts": [
+    {
+     "shape": "sphere",
+     "r": 36,
+     "at": [
+      0,
+      -4,
+      18
+     ],
+     "scale": [
+      1.3,
+      1,
+      1
+     ],
+     "color": "#4f9a1e",
+     "rough": 0.5
+    },
+    {
+     "shape": "sphere",
+     "r": 40,
+     "at": [
+      0,
+      18,
+      56
+     ],
+     "scale": [
+      1.42,
+      1.0,
+      0.82
+     ],
+     "color": "#4f9a1e",
+     "rough": 0.38
+    },
+    {
+     "shape": "sphere",
+     "r": 27,
+     "at": [
+      0,
+      12,
+      84
+     ],
+     "scale": [
+      1.45,
+      0.95,
+      0.85
+     ],
+     "color": "#4f9a1e",
+     "rough": 0.38
+    },
+    {
+     "shape": "sphere",
+     "r": 20,
+     "at": [
+      0,
+      44,
+      66
+     ],
+     "scale": [
+      1.5,
+      0.8,
+      0.6
+     ],
+     "color": "#5cab26",
+     "rough": 0.35
+    },
+    {
+     "shape": "sphere",
+     "r": 15,
+     "at": [
+      -44,
+      36,
+      52
+     ],
+     "color": "#5cab26",
+     "rough": 0.35
+    },
+    {
+     "shape": "sphere",
+     "r": 8.5,
+     "at": [
+      -46,
+      46,
+      52
+     ],
+     "scale": [
+      1,
+      0.55,
+      0.8
+     ],
+     "color": "#ff5a2a",
+     "rough": 0.5,
+     "glow": 0.25
+    },
+    {
+     "shape": "sphere",
+     "r": 17.5,
+     "at": [
+      -22,
+      24,
+      100
+     ],
+     "color": "#4f9a1e",
+     "rough": 0.35
+    },
+    {
+     "shape": "sphere",
+     "r": 15,
+     "at": [
+      -22,
+      30,
+      101
+     ],
+     "color": "#fffdf2",
+     "rough": 0.12,
+     "glow": 0.35
+    },
+    {
+     "shape": "sphere",
+     "r": 6.4,
+     "at": [
+      -18.5,
+      43.2,
+      99
+     ],
+     "color": "#0d0709",
+     "rough": 0.1
+    },
+    {
+     "shape": "sphere",
+     "r": 1.9,
+     "at": [
+      -21.0,
+      49,
+      102
+     ],
+     "color": "#ffffff",
+     "glow": 1.5
+    },
+    {
+     "shape": "box",
+     "size": [
+      36,
+      12,
+      5
+     ],
+     "at": [
+      -22,
+      33,
+      114
+     ],
+     "rotate": [
+      18,
+      -12,
+      0
+     ],
+     "color": "#2c6b1c",
+     "rough": 0.5
+    },
+    {
+     "shape": "sphere",
+     "r": 3,
+     "at": [
+      -8,
+      59.5,
+      70
+     ],
+     "scale": [
+      1.3,
+      0.6,
+      0.8
+     ],
+     "color": "#14210c"
+    },
+    {
+     "shape": "cone",
+     "r": 4,
+     "h": 9,
+     "at": [
+      -18,
+      54.04,
+      47
+     ],
+     "rotate": [
+      180,
+      0,
+      0
+     ],
+     "color": "#fffbe6",
+     "rough": 0.2,
+     "glow": 0.12
+    },
+    {
+     "shape": "cone",
+     "r": 4,
+     "h": 12,
+     "at": [
+      -29,
+      51.62,
+      47
+     ],
+     "rotate": [
+      180,
+      0,
+      0
+     ],
+     "color": "#fffbe6",
+     "rough": 0.2,
+     "glow": 0.12
+    },
+    {
+     "shape": "cone",
+     "r": 4,
+     "h": 9,
+     "at": [
+      -39,
+      49.42,
+      47
+     ],
+     "rotate": [
+      180,
+      0,
+      0
+     ],
+     "color": "#fffbe6",
+     "rough": 0.2,
+     "glow": 0.12
+    },
+    {
+     "shape": "cone",
+     "r": 12,
+     "h": 34,
+     "at": [
+      -20,
+      2,
+      104
+     ],
+     "rotate": [
+      0,
+      -20,
+      0
+     ],
+     "scale": [
+      1,
+      0.4,
+      1
+     ],
+     "color": "#ff6a12",
+     "rough": 0.35,
+     "glow": 0.35,
+     "glowColor": "#ff3a00"
+    },
+    {
+     "shape": "cone",
+     "r": 11,
+     "h": 30,
+     "at": [
+      -40,
+      2,
+      92
+     ],
+     "rotate": [
+      0,
+      -46,
+      0
+     ],
+     "scale": [
+      1,
+      0.4,
+      1
+     ],
+     "color": "#ff6a12",
+     "rough": 0.35,
+     "glow": 0.35,
+     "glowColor": "#ff3a00"
+    },
+    {
+     "shape": "cone",
+     "r": 10,
+     "h": 26,
+     "at": [
+      -52,
+      2,
+      72
+     ],
+     "rotate": [
+      0,
+      -72,
+      0
+     ],
+     "scale": [
+      1,
+      0.4,
+      1
+     ],
+     "color": "#ff6a12",
+     "rough": 0.35,
+     "glow": 0.35,
+     "glowColor": "#ff3a00"
+    },
+    {
+     "shape": "tube",
+     "points": [
+      [
+       -42,
+       4,
+       40
+      ],
+      [
+       -64,
+       16,
+       46
+      ],
+      [
+       -68,
+       38,
+       38
+      ]
+     ],
+     "r": 10,
+     "r2": 9,
+     "color": "#4f9a1e",
+     "rough": 0.45
+    },
+    {
+     "shape": "sphere",
+     "r": 12,
+     "at": [
+      -68,
+      42,
+      36
+     ],
+     "color": "#5cab26",
+     "rough": 0.4
+    },
+    {
+     "shape": "cone",
+     "r": 3.6,
+     "h": 11,
+     "at": [
+      -75,
+      52,
+      36
+     ],
+     "rotate": [
+      -100,
+      0,
+      0
+     ],
+     "color": "#fffbe6",
+     "rough": 0.2,
+     "glow": 0.1
+    },
+    {
+     "shape": "cone",
+     "r": 3.6,
+     "h": 11,
+     "at": [
+      -68,
+      52,
+      36
+     ],
+     "rotate": [
+      -100,
+      0,
+      0
+     ],
+     "color": "#fffbe6",
+     "rough": 0.2,
+     "glow": 0.1
+    },
+    {
+     "shape": "cone",
+     "r": 3.6,
+     "h": 11,
+     "at": [
+      -61,
+      52,
+      36
+     ],
+     "rotate": [
+      -100,
+      0,
+      0
+     ],
+     "color": "#fffbe6",
+     "rough": 0.2,
+     "glow": 0.1
+    },
+    {
+     "shape": "sphere",
+     "r": 15,
+     "at": [
+      44,
+      36,
+      52
+     ],
+     "color": "#5cab26",
+     "rough": 0.35
+    },
+    {
+     "shape": "sphere",
+     "r": 8.5,
+     "at": [
+      46,
+      46,
+      52
+     ],
+     "scale": [
+      1,
+      0.55,
+      0.8
+     ],
+     "color": "#ff5a2a",
+     "rough": 0.5,
+     "glow": 0.25
+    },
+    {
+     "shape": "sphere",
+     "r": 17.5,
+     "at": [
+      22,
+      24,
+      100
+     ],
+     "color": "#4f9a1e",
+     "rough": 0.35
+    },
+    {
+     "shape": "sphere",
+     "r": 15,
+     "at": [
+      22,
+      30,
+      101
+     ],
+     "color": "#fffdf2",
+     "rough": 0.12,
+     "glow": 0.35
+    },
+    {
+     "shape": "sphere",
+     "r": 6.4,
+     "at": [
+      18.5,
+      43.2,
+      99
+     ],
+     "color": "#0d0709",
+     "rough": 0.1
+    },
+    {
+     "shape": "sphere",
+     "r": 1.9,
+     "at": [
+      16.0,
+      49,
+      102
+     ],
+     "color": "#ffffff",
+     "glow": 1.5
+    },
+    {
+     "shape": "box",
+     "size": [
+      36,
+      12,
+      5
+     ],
+     "at": [
+      22,
+      33,
+      114
+     ],
+     "rotate": [
+      18,
+      12,
+      0
+     ],
+     "color": "#2c6b1c",
+     "rough": 0.5
+    },
+    {
+     "shape": "sphere",
+     "r": 3,
+     "at": [
+      8,
+      59.5,
+      70
+     ],
+     "scale": [
+      1.3,
+      0.6,
+      0.8
+     ],
+     "color": "#14210c"
+    },
+    {
+     "shape": "cone",
+     "r": 4,
+     "h": 9,
+     "at": [
+      18,
+      54.04,
+      47
+     ],
+     "rotate": [
+      180,
+      0,
+      0
+     ],
+     "color": "#fffbe6",
+     "rough": 0.2,
+     "glow": 0.12
+    },
+    {
+     "shape": "cone",
+     "r": 4,
+     "h": 12,
+     "at": [
+      29,
+      51.62,
+      47
+     ],
+     "rotate": [
+      180,
+      0,
+      0
+     ],
+     "color": "#fffbe6",
+     "rough": 0.2,
+     "glow": 0.12
+    },
+    {
+     "shape": "cone",
+     "r": 4,
+     "h": 9,
+     "at": [
+      39,
+      49.42,
+      47
+     ],
+     "rotate": [
+      180,
+      0,
+      0
+     ],
+     "color": "#fffbe6",
+     "rough": 0.2,
+     "glow": 0.12
+    },
+    {
+     "shape": "cone",
+     "r": 12,
+     "h": 34,
+     "at": [
+      20,
+      2,
+      104
+     ],
+     "rotate": [
+      0,
+      20,
+      0
+     ],
+     "scale": [
+      1,
+      0.4,
+      1
+     ],
+     "color": "#ff6a12",
+     "rough": 0.35,
+     "glow": 0.35,
+     "glowColor": "#ff3a00"
+    },
+    {
+     "shape": "cone",
+     "r": 11,
+     "h": 30,
+     "at": [
+      40,
+      2,
+      92
+     ],
+     "rotate": [
+      0,
+      46,
+      0
+     ],
+     "scale": [
+      1,
+      0.4,
+      1
+     ],
+     "color": "#ff6a12",
+     "rough": 0.35,
+     "glow": 0.35,
+     "glowColor": "#ff3a00"
+    },
+    {
+     "shape": "cone",
+     "r": 10,
+     "h": 26,
+     "at": [
+      52,
+      2,
+      72
+     ],
+     "rotate": [
+      0,
+      72,
+      0
+     ],
+     "scale": [
+      1,
+      0.4,
+      1
+     ],
+     "color": "#ff6a12",
+     "rough": 0.35,
+     "glow": 0.35,
+     "glowColor": "#ff3a00"
+    },
+    {
+     "shape": "tube",
+     "points": [
+      [
+       42,
+       4,
+       40
+      ],
+      [
+       64,
+       16,
+       46
+      ],
+      [
+       68,
+       38,
+       38
+      ]
+     ],
+     "r": 10,
+     "r2": 9,
+     "color": "#4f9a1e",
+     "rough": 0.45
+    },
+    {
+     "shape": "sphere",
+     "r": 12,
+     "at": [
+      68,
+      42,
+      36
+     ],
+     "color": "#5cab26",
+     "rough": 0.4
+    },
+    {
+     "shape": "cone",
+     "r": 3.6,
+     "h": 11,
+     "at": [
+      61,
+      52,
+      36
+     ],
+     "rotate": [
+      -100,
+      0,
+      0
+     ],
+     "color": "#fffbe6",
+     "rough": 0.2,
+     "glow": 0.1
+    },
+    {
+     "shape": "cone",
+     "r": 3.6,
+     "h": 11,
+     "at": [
+      68,
+      52,
+      36
+     ],
+     "rotate": [
+      -100,
+      0,
+      0
+     ],
+     "color": "#fffbe6",
+     "rough": 0.2,
+     "glow": 0.1
+    },
+    {
+     "shape": "cone",
+     "r": 3.6,
+     "h": 11,
+     "at": [
+      75,
+      52,
+      36
+     ],
+     "rotate": [
+      -100,
+      0,
+      0
+     ],
+     "color": "#fffbe6",
+     "rough": 0.2,
+     "glow": 0.1
+    },
+    {
+     "shape": "cone",
+     "r": 13,
+     "h": 36,
+     "at": [
+      0,
+      0,
+      106
+     ],
+     "scale": [
+      1,
+      0.4,
+      1
+     ],
+     "color": "#ff6a12",
+     "rough": 0.35,
+     "glow": 0.35,
+     "glowColor": "#ff3a00"
+    },
+    {
+     "shape": "sphere",
+     "r": 16,
+     "at": [
+      0,
+      50,
+      45
+     ],
+     "scale": [
+      1.9,
+      0.7,
+      0.42
+     ],
+     "color": "#3a0508",
+     "rough": 0.6
+    },
+    {
+     "shape": "tube",
+     "points": [
+      [
+       -12.0,
+       59,
+       45
+      ],
+      [
+       -14.5,
+       64,
+       33
+      ],
+      [
+       -18.75,
+       65.0,
+       18
+      ],
+      [
+       -19.5,
+       67.25,
+       2
+      ]
+     ],
+     "r": 3,
+     "r2": 2.6,
+     "color": "#ffe28a",
+     "rough": 0.4,
+     "glow": 0.18,
+     "writhe": 1.6
+    },
+    {
+     "shape": "tube",
+     "points": [
+      [
+       -8.0,
+       59,
+       45
+      ],
+      [
+       -13.0,
+       64,
+       33
+      ],
+      [
+       -12.5,
+       66.0,
+       18
+      ],
+      [
+       -18.0,
+       68.5,
+       2
+      ]
+     ],
+     "r": 3,
+     "r2": 2.6,
+     "color": "#ffd25e",
+     "rough": 0.4,
+     "glow": 0.18,
+     "writhe": 1.6
+    },
+    {
+     "shape": "tube",
+     "points": [
+      [
+       -4.0,
+       59,
+       45
+      ],
+      [
+       -3.5,
+       64,
+       33
+      ],
+      [
+       -6.25,
+       67.0,
+       18
+      ],
+      [
+       -4.5,
+       69.75,
+       2
+      ]
+     ],
+     "r": 3,
+     "r2": 2.6,
+     "color": "#ffe28a",
+     "rough": 0.4,
+     "glow": 0.18,
+     "writhe": 1.6
+    },
+    {
+     "shape": "tube",
+     "points": [
+      [
+       0.0,
+       59,
+       45
+      ],
+      [
+       -2.0,
+       64,
+       33
+      ],
+      [
+       0.0,
+       68.0,
+       18
+      ],
+      [
+       -3.0,
+       71.0,
+       2
+      ]
+     ],
+     "r": 3,
+     "r2": 2.6,
+     "color": "#ffd25e",
+     "rough": 0.4,
+     "glow": 0.18,
+     "writhe": 1.6
+    },
+    {
+     "shape": "tube",
+     "points": [
+      [
+       4.0,
+       59,
+       45
+      ],
+      [
+       7.5,
+       64,
+       33
+      ],
+      [
+       6.25,
+       67.0,
+       18
+      ],
+      [
+       10.5,
+       69.75,
+       2
+      ]
+     ],
+     "r": 3,
+     "r2": 2.6,
+     "color": "#ffe28a",
+     "rough": 0.4,
+     "glow": 0.18,
+     "writhe": 1.6
+    },
+    {
+     "shape": "tube",
+     "points": [
+      [
+       8.0,
+       59,
+       45
+      ],
+      [
+       9.0,
+       64,
+       33
+      ],
+      [
+       12.5,
+       66.0,
+       18
+      ],
+      [
+       12.0,
+       68.5,
+       2
+      ]
+     ],
+     "r": 3,
+     "r2": 2.6,
+     "color": "#ffd25e",
+     "rough": 0.4,
+     "glow": 0.18,
+     "writhe": 1.6
+    },
+    {
+     "shape": "tube",
+     "points": [
+      [
+       12.0,
+       59,
+       45
+      ],
+      [
+       18.5,
+       64,
+       33
+      ],
+      [
+       18.75,
+       65.0,
+       18
+      ],
+      [
+       25.5,
+       67.25,
+       2
+      ]
+     ],
+     "r": 3,
+     "r2": 2.6,
+     "color": "#ffe28a",
+     "rough": 0.4,
+     "glow": 0.18,
+     "writhe": 1.6
+    },
+    {
+     "shape": "cylinder",
+     "r": 1.6,
+     "r2": 2.6,
+     "h": 92,
+     "at": [
+      -71,
+      44,
+      10
+     ],
+     "rotate": [
+      0,
+      -17.6,
+      0
+     ],
+     "color": "#c21a12",
+     "rough": 0.25,
+     "glow": 0.15
+    },
+    {
+     "shape": "cylinder",
+     "r": 1.6,
+     "r2": 2.6,
+     "h": 92,
+     "at": [
+      -65,
+      44,
+      10
+     ],
+     "rotate": [
+      0,
+      -10.4,
+      0
+     ],
+     "color": "#c21a12",
+     "rough": 0.25,
+     "glow": 0.15
+    },
+    {
+     "shape": "box",
+     "size": [
+      26,
+      20,
+      34
+     ],
+     "at": [
+      70,
+      44,
+      62
+     ],
+     "rotate": [
+      0,
+      10,
+      0
+     ],
+     "color": "#ffc21a",
+     "rough": 0.5,
+     "glow": 0.1
+    },
+    {
+     "shape": "box",
+     "size": [
+      30,
+      24,
+      5
+     ],
+     "at": [
+      73,
+      44,
+      80
+     ],
+     "rotate": [
+      0,
+      10,
+      0
+     ],
+     "color": "#c21a12",
+     "rough": 0.4,
+     "glow": 0.15
+    },
+    {
+     "shape": "box",
+     "size": [
+      7,
+      1.5,
+      7
+     ],
+     "at": [
+      62.64,
+      54.6,
+      54
+     ],
+     "rotate": [
+      0,
+      10,
+      0
+     ],
+     "color": "#fff3b0",
+     "glow": 1.3,
+     "glowColor": "#ffd060"
+    },
+    {
+     "shape": "box",
+     "size": [
+      7,
+      1.5,
+      7
+     ],
+     "at": [
+      64.68,
+      54.6,
+      66
+     ],
+     "rotate": [
+      0,
+      10,
+      0
+     ],
+     "color": "#fff3b0",
+     "glow": 1.3,
+     "glowColor": "#ffd060"
+    },
+    {
+     "shape": "box",
+     "size": [
+      7,
+      1.5,
+      7
+     ],
+     "at": [
+      74.64,
+      54.6,
+      54
+     ],
+     "rotate": [
+      0,
+      10,
+      0
+     ],
+     "color": "#fff3b0",
+     "glow": 1.3,
+     "glowColor": "#ffd060"
+    },
+    {
+     "shape": "box",
+     "size": [
+      7,
+      1.5,
+      7
+     ],
+     "at": [
+      76.68,
+      54.6,
+      66
+     ],
+     "rotate": [
+      0,
+      10,
+      0
+     ],
+     "color": "#fff3b0",
+     "glow": 1.3,
+     "glowColor": "#ffd060"
+    },
+    {
+     "shape": "tube",
+     "points": [
+      [
+       -24,
+       -30,
+       16
+      ],
+      [
+       -64,
+       -36,
+       40
+      ],
+      [
+       -84,
+       -24,
+       74
+      ],
+      [
+       -72,
+       -14,
+       100
+      ],
+      [
+       -88,
+       -12,
+       118
+      ]
+     ],
+     "r": 11,
+     "r2": 2,
+     "color": "#4f9a1e",
+     "rough": 0.45,
+     "writhe": 4
+    }
+   ]
+  },
+  {
+   "type": "prop",
+   "id": "shopToy",
+   "at": [
+    108,
+    392,
+    30
+   ],
+   "react": "shake",
+   "parts": [
+    {
+     "shape": "box",
+     "size": [
+      52,
+      44,
+      30
+     ],
+     "at": [
+      0,
+      0,
+      15
+     ],
+     "color": "#ffb81a",
+     "rough": 0.5
+    },
+    {
+     "shape": "box",
+     "size": [
+      60,
+      52,
+      5
+     ],
+     "at": [
+      0,
+      0,
+      32
+     ],
+     "color": "#b5150f",
+     "rough": 0.4,
+     "glow": 0.1
+    },
+    {
+     "shape": "box",
+     "size": [
+      40,
+      34,
+      6
+     ],
+     "at": [
+      0,
+      -2,
+      37
+     ],
+     "color": "#b5150f",
+     "rough": 0.4,
+     "glow": 0.1
+    },
+    {
+     "shape": "box",
+     "size": [
+      10,
+      13,
+      2.4
+     ],
+     "at": [
+      -25,
+      28,
+      23
+     ],
+     "rotate": [
+      -32,
+      0,
+      0
+     ],
+     "color": "#e3261b",
+     "rough": 0.5,
+     "glow": 0.1
+    },
+    {
+     "shape": "box",
+     "size": [
+      10,
+      13,
+      2.4
+     ],
+     "at": [
+      -15,
+      28,
+      23
+     ],
+     "rotate": [
+      -32,
+      0,
+      0
+     ],
+     "color": "#fff3d6",
+     "rough": 0.5,
+     "glow": 0.1
+    },
+    {
+     "shape": "box",
+     "size": [
+      10,
+      13,
+      2.4
+     ],
+     "at": [
+      -5,
+      28,
+      23
+     ],
+     "rotate": [
+      -32,
+      0,
+      0
+     ],
+     "color": "#e3261b",
+     "rough": 0.5,
+     "glow": 0.1
+    },
+    {
+     "shape": "box",
+     "size": [
+      10,
+      13,
+      2.4
+     ],
+     "at": [
+      5,
+      28,
+      23
+     ],
+     "rotate": [
+      -32,
+      0,
+      0
+     ],
+     "color": "#fff3d6",
+     "rough": 0.5,
+     "glow": 0.1
+    },
+    {
+     "shape": "box",
+     "size": [
+      10,
+      13,
+      2.4
+     ],
+     "at": [
+      15,
+      28,
+      23
+     ],
+     "rotate": [
+      -32,
+      0,
+      0
+     ],
+     "color": "#e3261b",
+     "rough": 0.5,
+     "glow": 0.1
+    },
+    {
+     "shape": "box",
+     "size": [
+      10,
+      13,
+      2.4
+     ],
+     "at": [
+      25,
+      28,
+      23
+     ],
+     "rotate": [
+      -32,
+      0,
+      0
+     ],
+     "color": "#fff3d6",
+     "rough": 0.5,
+     "glow": 0.1
+    },
+    {
+     "shape": "box",
+     "size": [
+      17,
+      1.5,
+      15
+     ],
+     "at": [
+      -13,
+      22.6,
+      10
+     ],
+     "color": "#fff0a8",
+     "glow": 1.6,
+     "glowColor": "#ffcf5a"
+    },
+    {
+     "shape": "box",
+     "size": [
+      15,
+      1.5,
+      18
+     ],
+     "at": [
+      12,
+      22.6,
+      9
+     ],
+     "color": "#2a1014"
+    },
+    {
+     "shape": "sphere",
+     "r": 6,
+     "at": [
+      -31,
+      28,
+      20
+     ],
+     "scale": [
+      1,
+      1,
+      1.2
+     ],
+     "color": "#ff3a1a",
+     "glow": 1.1,
+     "glowColor": "#ff3a1a"
+    },
+    {
+     "shape": "sphere",
+     "r": 6,
+     "at": [
+      31,
+      28,
+      20
+     ],
+     "scale": [
+      1,
+      1,
+      1.2
+     ],
+     "color": "#ff3a1a",
+     "glow": 1.1,
+     "glowColor": "#ff3a1a"
+    }
+   ]
+  },
+  {
+   "type": "prop",
+   "id": "bowlToy",
+   "at": [
+    311,
+    393,
+    30
+   ],
+   "scale": 0.95,
+   "react": "jump",
+   "parts": [
+    {
+     "shape": "lathe",
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       10,
+       0
+      ],
+      [
+       11,
+       3
+      ],
+      [
+       20,
+       9
+      ],
+      [
+       25,
+       18
+      ],
+      [
+       26,
+       21
+      ],
+      [
+       23.5,
+       21
+      ],
+      [
+       18,
+       11
+      ],
+      [
+       0,
+       7
+      ]
+     ],
+     "color": "#d01c14",
+     "rough": 0.2,
+     "glow": 0.12
+    },
+    {
+     "shape": "torus",
+     "r": 24.8,
+     "r2": 1.5,
+     "at": [
+      0,
+      0,
+      21
+     ],
+     "color": "#fff1c9",
+     "rough": 0.3,
+     "glow": 0.2
+    },
+    {
+     "shape": "cylinder",
+     "r": 23,
+     "h": 1,
+     "at": [
+      0,
+      0,
+      17
+     ],
+     "color": "#f08a24",
+     "rough": 0.25,
+     "glow": 0.25
+    },
+    {
+     "shape": "sphere",
+     "r": 7.5,
+     "at": [
+      -9,
+      6,
+      17
+     ],
+     "scale": [
+      1,
+      1,
+      0.5
+     ],
+     "color": "#fffdf2",
+     "glow": 0.2
+    },
+    {
+     "shape": "sphere",
+     "r": 4,
+     "at": [
+      -9,
+      7,
+      20.5
+     ],
+     "scale": [
+      1,
+      1,
+      0.5
+     ],
+     "color": "#ff9a1a",
+     "glow": 0.6
+    },
+    {
+     "shape": "tube",
+     "points": [
+      [
+       -4,
+       -12,
+       18
+      ],
+      [
+       2,
+       -4,
+       21
+      ],
+      [
+       0,
+       5,
+       20
+      ],
+      [
+       6,
+       12,
+       18
+      ]
+     ],
+     "r": 1.8,
+     "color": "#ffe28a",
+     "glow": 0.2
+    },
+    {
+     "shape": "tube",
+     "points": [
+      [
+       1,
+       -12,
+       18
+      ],
+      [
+       6,
+       -4,
+       21
+      ],
+      [
+       5,
+       5,
+       20
+      ],
+      [
+       10,
+       12,
+       18
+      ]
+     ],
+     "r": 1.8,
+     "color": "#ffe28a",
+     "glow": 0.2
+    },
+    {
+     "shape": "tube",
+     "points": [
+      [
+       6,
+       -12,
+       18
+      ],
+      [
+       10,
+       -4,
+       21
+      ],
+      [
+       10,
+       5,
+       20
+      ],
+      [
+       14,
+       12,
+       18
+      ]
+     ],
+     "r": 1.8,
+     "color": "#ffe28a",
+     "glow": 0.2
+    },
+    {
+     "shape": "tube",
+     "points": [
+      [
+       11,
+       -12,
+       18
+      ],
+      [
+       14,
+       -4,
+       21
+      ],
+      [
+       15,
+       5,
+       20
+      ],
+      [
+       18,
+       12,
+       18
+      ]
+     ],
+     "r": 1.8,
+     "color": "#ffe28a",
+     "glow": 0.2
+    },
+    {
+     "shape": "cylinder",
+     "r": 1.1,
+     "r2": 1.7,
+     "h": 44,
+     "at": [
+      8,
+      -6,
+      17
+     ],
+     "rotate": [
+      18,
+      38,
+      0
+     ],
+     "color": "#2a1014",
+     "rough": 0.3
+    },
+    {
+     "shape": "cylinder",
+     "r": 1.1,
+     "r2": 1.7,
+     "h": 44,
+     "at": [
+      14,
+      -6,
+      17
+     ],
+     "rotate": [
+      18,
+      44,
+      0
+     ],
+     "color": "#2a1014",
+     "rough": 0.3
+    }
+   ]
+  }
+ ],
+ "rules": {
+  "vars": {
+   "fed": 0,
+   "meal": 0,
+   "feet": 0,
+   "bams": 0,
+   "bashes": 0,
+   "ready": 0,
+   "orders": 0,
+   "jackpot": 60000,
+   "jps": 0,
+   "superLit": 0,
+   "whip": 0,
+   "combo": 0,
+   "saucy": 0,
+   "mult": 1
+  },
+  "perBall": [
+   "combo"
+  ],
+  "sets": {
+   "HOT": {
+    "members": [
+     "hot1",
+     "hot2",
+     "hot3"
+    ],
+    "lights": [
+     "l_h",
+     "l_o",
+     "l_t"
+    ]
+   },
+   "GARY": {
+    "members": [
+     "leftOutlane",
+     "leftInlane",
+     "rightInlane",
+     "rightOutlane"
+    ],
+    "lights": [
+     "l_g",
+     "l_a",
+     "l_r",
+     "l_y"
+    ],
+    "laneChange": true
+   }
+  },
+  "on": [
+   {
+    "on": "game.start",
+    "do": [
+     {
+      "light": "a_noodle",
+      "to": "blink"
+     },
+     {
+      "light": "a_slurp",
+      "to": "pulse"
+     },
+     {
+      "light": "a_block",
+      "to": "blink"
+     },
+     {
+      "light": [
+       "a_orb",
+       "a_tail",
+       "a_hot"
+      ],
+      "to": "on"
+     },
+     {
+      "say": "GARY IS HUNGRY",
+      "sub": "GARY IS ALWAYS HUNGRY",
+      "secs": 2.4
+     },
+     {
+      "prop": "gary"
+     }
+    ]
+   },
+   {
+    "on": "ball.start",
+    "do": [
+     {
+      "stop": "sauce"
+     },
+     {
+      "light": "a_hot",
+      "to": "on"
+     },
+     {
+      "if": "saucy",
+      "do": [
+       {
+        "set": {
+         "saucy": 0
+        }
+       },
+       {
+        "music": "main"
+       }
+      ]
+     },
+     {
+      "light": [
+       "l_h",
+       "l_o",
+       "l_t"
+      ],
+      "to": "off"
+     }
+    ]
+   },
+   {
+    "on": "ball.launch",
+    "do": [
+     {
+      "timer": "plunge",
+      "secs": 7
+     },
+     {
+      "sound": "rampEnter"
+     },
+     {
+      "light": "a_tail",
+      "to": "fast",
+      "for": 7
+     }
+    ]
+   },
+   {
+    "on": "feed_gary",
+    "do": [
+     {
+      "if": "meal == 0 && fed >= 10",
+      "do": [
+       {
+        "set": {
+         "meal": 1
+        }
+       },
+       {
+        "light": "m1",
+        "to": "on"
+       },
+       {
+        "if": "meal == 4",
+        "do": [
+         {
+          "light": "m5",
+          "to": "blink"
+         }
+        ]
+       },
+       {
+        "score": "25000"
+       },
+       {
+        "say": "SNACK EATEN",
+        "sub": "ONE (1) NOODLE CART",
+        "secs": 2
+       },
+       {
+        "sound": "modeStart"
+       },
+       {
+        "show": "sweep"
+       },
+       {
+        "flash": [
+         "f1",
+         "f2"
+        ],
+        "times": 4
+       },
+       {
+        "prop": "gary"
+       }
+      ]
+     },
+     {
+      "if": "meal == 1 && fed >= 28",
+      "do": [
+       {
+        "set": {
+         "meal": 2
+        }
+       },
+       {
+        "light": "m2",
+        "to": "on"
+       },
+       {
+        "if": "meal == 4",
+        "do": [
+         {
+          "light": "m5",
+          "to": "blink"
+         }
+        ]
+       },
+       {
+        "score": "50000"
+       },
+       {
+        "say": "LUNCH EATEN",
+        "sub": "THE WHOLE STREET",
+        "secs": 2
+       },
+       {
+        "sound": "modeStart"
+       },
+       {
+        "show": "sweep"
+       },
+       {
+        "flash": [
+         "f1",
+         "f2"
+        ],
+        "times": 4
+       },
+       {
+        "prop": "gary"
+       }
+      ]
+     },
+     {
+      "if": "meal == 2 && fed >= 55",
+      "do": [
+       {
+        "set": {
+         "meal": 3
+        }
+       },
+       {
+        "light": "m3",
+        "to": "on"
+       },
+       {
+        "if": "meal == 4",
+        "do": [
+         {
+          "light": "m5",
+          "to": "blink"
+         }
+        ]
+       },
+       {
+        "score": "75000"
+       },
+       {
+        "say": "DINNER EATEN",
+        "sub": "AND THE FOOD COURT",
+        "secs": 2
+       },
+       {
+        "sound": "modeStart"
+       },
+       {
+        "show": "sweep"
+       },
+       {
+        "flash": [
+         "f1",
+         "f2"
+        ],
+        "times": 4
+       },
+       {
+        "prop": "gary"
+       }
+      ]
+     },
+     {
+      "if": "meal == 3 && fed >= 90",
+      "do": [
+       {
+        "set": {
+         "meal": 4
+        }
+       },
+       {
+        "light": "m4",
+        "to": "on"
+       },
+       {
+        "if": "meal == 4",
+        "do": [
+         {
+          "light": "m5",
+          "to": "blink"
+         }
+        ]
+       },
+       {
+        "score": "100000"
+       },
+       {
+        "say": "DESSERT EATEN",
+        "sub": "IT WAS A BANK",
+        "secs": 2
+       },
+       {
+        "sound": "modeStart"
+       },
+       {
+        "show": "sweep"
+       },
+       {
+        "flash": [
+         "f1",
+         "f2"
+        ],
+        "times": 4
+       },
+       {
+        "prop": "gary"
+       }
+      ]
+     },
+     {
+      "if": "meal == 4 && fed >= 130",
+      "do": [
+       {
+        "set": {
+         "meal": 5
+        }
+       },
+       {
+        "light": [
+         "m1",
+         "m2",
+         "m3",
+         "m4",
+         "m5"
+        ],
+        "to": "pulse"
+       },
+       {
+        "score": 1000000
+       },
+       {
+        "say": "BUUUUURP",
+        "sub": "1,000,000 - EXCUSE YOU, GARY",
+        "secs": 3.4,
+        "big": true
+       },
+       {
+        "sound": "superJackpot"
+       },
+       {
+        "flash": "all",
+        "times": 10
+       },
+       {
+        "show": "swirl"
+       },
+       {
+        "shake": 1.6
+       },
+       {
+        "prop": "gary"
+       },
+       {
+        "multiball": 4,
+        "save": 15
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "on": "slurp.enter",
+    "do": [
+     {
+      "add": {
+       "fed": 1
+      }
+     },
+     {
+      "event": "feed_gary"
+     }
+    ]
+   },
+   {
+    "on": "slurp",
+    "do": [
+     {
+      "score": "100 + 50 * meal"
+     },
+     {
+      "add": {
+       "feet": 1
+      }
+     },
+     {
+      "if": "feet % 100 == 0",
+      "do": [
+       {
+        "score": 25000
+       },
+       {
+        "say": "{feet} FT NOODLE",
+        "sub": "STILL ONE NOODLE. 25,000",
+        "secs": 1.8
+       },
+       {
+        "sound": "complete"
+       },
+       {
+        "flash": [
+         "f3",
+         "f4"
+        ],
+        "times": 3
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "on": [
+     "stall1",
+     "stall2",
+     "stall3"
+    ],
+    "do": [
+     {
+      "score": "300 + 100 * meal"
+     },
+     {
+      "add": {
+       "bams": 1
+      }
+     },
+     {
+      "if": "bams % 30 == 0",
+      "do": [
+       {
+        "score": 20000
+       },
+       {
+        "say": "TANKS ARRIVE",
+        "sub": "GARY EATS THE TANKS. 20,000",
+        "secs": 1.8
+       },
+       {
+        "sound": "complete"
+       },
+       {
+        "flash": [
+         "f1",
+         "f2"
+        ],
+        "times": 3
+       },
+       {
+        "add": {
+         "fed": 3
+        }
+       },
+       {
+        "event": "feed_gary"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "on": [
+     "leftSling",
+     "rightSling"
+    ],
+    "do": [
+     {
+      "score": 50
+     }
+    ]
+   },
+   {
+    "on": "belly",
+    "do": [
+     {
+      "prop": "gary"
+     },
+     {
+      "add": {
+       "bashes": 1,
+       "fed": 1
+      }
+     },
+     {
+      "shake": 0.45
+     },
+     {
+      "if": "superLit && multiball",
+      "do": [
+       {
+        "score": "jackpot * 4"
+       },
+       {
+        "say": "SUPER JACKPOT",
+        "sub": "HE SNEEZED NOODLES. {jackpot * 4}",
+        "secs": 2.8,
+        "big": true
+       },
+       {
+        "sound": "superJackpot"
+       },
+       {
+        "flash": "all",
+        "times": 8
+       },
+       {
+        "show": "swirl"
+       },
+       {
+        "shake": 1.4
+       },
+       {
+        "set": {
+         "superLit": 0,
+         "jps": 0
+        }
+       },
+       {
+        "light": "l_super",
+        "to": "off"
+       },
+       {
+        "light": "a_slurp",
+        "to": "pulse"
+       }
+      ],
+      "else": [
+       {
+        "if": "timer.plunge > 0",
+        "do": [
+         {
+          "score": 50000
+         },
+         {
+          "stop": "plunge"
+         },
+         {
+          "say": "BELLY FLOP",
+          "sub": "SKILL SHOT 50,000",
+          "secs": 1.8
+         },
+         {
+          "sound": "skillShot"
+         },
+         {
+          "flash": [
+           "f4"
+          ],
+          "times": 2
+         },
+         {
+          "show": "sweep"
+         }
+        ],
+        "else": [
+         {
+          "if": "bashes % 5 == 0",
+          "do": [
+           {
+            "score": 50000
+           },
+           {
+            "say": "INDIGESTION",
+            "sub": "50,000. SORRY, GARY",
+            "secs": 2
+           },
+           {
+            "sound": "complete"
+           },
+           {
+            "flash": "all",
+            "times": 3
+           },
+           {
+            "show": "strobe"
+           }
+          ],
+          "else": [
+           {
+            "score": 5000
+           },
+           {
+            "say": "{bashes % 5} / 5  OOF",
+            "sub": "BELLY BASH 5,000",
+            "secs": 1
+           }
+          ]
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "event": "feed_gary"
+     }
+    ]
+   },
+   {
+    "on": "block",
+    "do": [
+     {
+      "score": 2000
+     },
+     {
+      "add": {
+       "fed": 1
+      }
+     },
+     {
+      "sound": "target"
+     },
+     {
+      "event": "feed_gary"
+     }
+    ]
+   },
+   {
+    "on": "block.complete",
+    "if": "!multiball",
+    "do": [
+     {
+      "score": 10000
+     },
+     {
+      "set": {
+       "ready": 1
+      }
+     },
+     {
+      "light": "l_order",
+      "to": "fast"
+     },
+     {
+      "light": "a_takeout",
+      "to": "fast"
+     },
+     {
+      "light": "a_block",
+      "to": "off"
+     },
+     {
+      "say": "BLOCK FLATTENED",
+      "sub": "ORDER IS READY: TAKEOUT",
+      "secs": 1.8
+     },
+     {
+      "sound": "complete"
+     },
+     {
+      "flash": [
+       "f3",
+       "f4"
+      ],
+      "times": 4
+     }
+    ],
+    "else": [
+     {
+      "score": 10000
+     },
+     {
+      "reset": "block"
+     }
+    ]
+   },
+   {
+    "on": "takeout",
+    "do": [
+     {
+      "if": "ready && !multiball",
+      "do": [
+       {
+        "add": {
+         "orders": 1,
+         "fed": 3
+        }
+       },
+       {
+        "set": {
+         "ready": 0
+        }
+       },
+       {
+        "light": "l_order",
+        "to": "off"
+       },
+       {
+        "light": "a_takeout",
+        "to": "off"
+       },
+       {
+        "if": "orders >= 2",
+        "do": [
+         {
+          "event": "ramenageddon"
+         }
+        ],
+        "else": [
+         {
+          "score": 20000
+         },
+         {
+          "say": "ORDER 1 OF 2",
+          "sub": "EXTRA BROTH. EXTRA STREET.",
+          "secs": 2
+         },
+         {
+          "sound": "lock"
+         },
+         {
+          "prop": "gary"
+         }
+        ]
+       }
+      ],
+      "else": [
+       {
+        "score": 7500
+       },
+       {
+        "add": {
+         "fed": 1
+        }
+       },
+       {
+        "say": "FREE GYOZA",
+        "sub": "7,500",
+        "secs": 1.1
+       }
+      ]
+     },
+     {
+      "event": "feed_gary"
+     }
+    ]
+   },
+   {
+    "on": "takeout.out",
+    "if": "down.block >= 3 && !ready",
+    "do": [
+     {
+      "reset": "block"
+     },
+     {
+      "light": "a_block",
+      "to": "blink"
+     }
+    ]
+   },
+   {
+    "on": "ramenageddon",
+    "do": [
+     {
+      "set": {
+       "orders": 0,
+       "jps": 0,
+       "superLit": 0,
+       "jackpot": "60000 + 10000 * meal"
+      }
+     },
+     {
+      "say": "RAMENAGEDDON",
+      "sub": "3-BALL MULTIBALL",
+      "secs": 3,
+      "big": true
+     },
+     {
+      "sound": "multiball"
+     },
+     {
+      "flash": "all",
+      "times": 8
+     },
+     {
+      "show": "strobe"
+     },
+     {
+      "prop": "gary"
+     },
+     {
+      "shake": 1.5
+     },
+     {
+      "multiball": 3,
+      "save": 14
+     },
+     {
+      "light": [
+       "a_noodle",
+       "a_tail"
+      ],
+      "to": "fast",
+      "color": "#ff2a1a"
+     }
+    ]
+   },
+   {
+    "on": "multiball.end",
+    "do": [
+     {
+      "light": "a_noodle",
+      "to": "blink",
+      "color": "#ffc400"
+     },
+     {
+      "light": "a_tail",
+      "to": "on",
+      "color": "#ffc400"
+     },
+     {
+      "light": "l_super",
+      "to": "off"
+     },
+     {
+      "light": "a_slurp",
+      "to": "pulse"
+     },
+     {
+      "light": "a_block",
+      "to": "blink"
+     },
+     {
+      "light": [
+       "l_order",
+       "a_takeout"
+      ],
+      "to": "off"
+     },
+     {
+      "set": {
+       "superLit": 0,
+       "ready": 0
+      }
+     },
+     {
+      "reset": "block"
+     },
+     {
+      "say": "GARY NEEDS A MINUTE",
+      "secs": 1.6
+     }
+    ]
+   },
+   {
+    "on": "jackpot",
+    "do": [
+     {
+      "score": "jackpot * (whip + 1)"
+     },
+     {
+      "say": "JACKPOT",
+      "sub": "{jackpot * (whip + 1)}",
+      "secs": 1.6,
+      "big": true
+     },
+     {
+      "add": {
+       "jps": 1,
+       "jackpot": 10000
+      }
+     },
+     {
+      "sound": "jackpot"
+     },
+     {
+      "flash": "all",
+      "times": 3
+     },
+     {
+      "show": "strobe"
+     },
+     {
+      "prop": "gary"
+     },
+     {
+      "if": "jps >= 3 && !superLit",
+      "do": [
+       {
+        "set": {
+         "superLit": 1
+        }
+       },
+       {
+        "light": "l_super",
+        "to": "fast"
+       },
+       {
+        "light": "a_slurp",
+        "to": "fast"
+       },
+       {
+        "say": "SUPER JACKPOT LIT",
+        "sub": "BASH THE BELLY",
+        "secs": 1.8
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "on": "noodle",
+    "do": [
+     {
+      "add": {
+       "fed": 3,
+       "combo": 1
+      }
+     },
+     {
+      "timer": "upstairs",
+      "secs": 6
+     },
+     {
+      "timer": "comboT",
+      "secs": 7
+     },
+     {
+      "if": "multiball",
+      "do": [
+       {
+        "set": {
+         "whip": 0
+        }
+       },
+       {
+        "event": "jackpot"
+       }
+      ],
+      "else": [
+       {
+        "score": "10000 * min(combo, 5)"
+       },
+       {
+        "light": "a_tail",
+        "to": "fast",
+        "for": 6
+       },
+       {
+        "if": "combo > 1",
+        "do": [
+         {
+          "say": "{combo}-COURSE COMBO",
+          "sub": "{10000 * min(combo, 5)}",
+          "secs": 1.3
+         },
+         {
+          "sound": "comboUp"
+         }
+        ],
+        "else": [
+         {
+          "say": "NOODLE EXPRESS",
+          "sub": "UPPER FLIPPER: TAIL WHIP",
+          "secs": 1.5
+         },
+         {
+          "sound": "rampMade"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "event": "feed_gary"
+     }
+    ]
+   },
+   {
+    "on": "tail",
+    "do": [
+     {
+      "add": {
+       "fed": 5,
+       "combo": 1
+      }
+     },
+     {
+      "timer": "comboT",
+      "secs": 7
+     },
+     {
+      "prop": "gary"
+     },
+     {
+      "if": "multiball",
+      "do": [
+       {
+        "set": {
+         "whip": 1
+        }
+       },
+       {
+        "event": "jackpot"
+       }
+      ],
+      "else": [
+       {
+        "if": "timer.plunge > 0",
+        "do": [
+         {
+          "score": 100000
+         },
+         {
+          "stop": "plunge"
+         },
+         {
+          "say": "TAIL WHIP SKILL SHOT",
+          "sub": "100,000",
+          "secs": 2,
+          "big": true
+         },
+         {
+          "sound": "skillShot"
+         },
+         {
+          "flash": "all",
+          "times": 5
+         }
+        ],
+        "else": [
+         {
+          "score": "timer.upstairs > 0 ? 60000 : 30000"
+         },
+         {
+          "say": "TAIL WHIP",
+          "sub": "{timer.upstairs > 0 ? 60000 : 30000}",
+          "secs": 1.6,
+          "big": true
+         },
+         {
+          "sound": "jackpot"
+         },
+         {
+          "flash": [
+           "f1",
+           "f2",
+           "f3"
+          ],
+          "times": 4
+         },
+         {
+          "show": "sweep"
+         },
+         {
+          "shake": 0.6
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "event": "feed_gary"
+     }
+    ]
+   },
+   {
+    "on": "comboT.end",
+    "do": [
+     {
+      "set": {
+       "combo": 0
+      }
+     }
+    ]
+   },
+   {
+    "on": "orbitL",
+    "if": "timer.plunge <= 0 && timer.taxi <= 0",
+    "do": [
+     {
+      "score": 8000
+     },
+     {
+      "add": {
+       "fed": 2
+      }
+     },
+     {
+      "timer": "upstairs",
+      "secs": 6
+     },
+     {
+      "say": "TAXI",
+      "sub": "GARY ATE IT. 8,000",
+      "secs": 1.1
+     },
+     {
+      "sound": "comboUp"
+     },
+     {
+      "event": "feed_gary"
+     }
+    ]
+   },
+   {
+    "on": "orbitL",
+    "do": [
+     {
+      "timer": "taxi",
+      "secs": 3
+     }
+    ]
+   },
+   {
+    "on": "upLane",
+    "do": [
+     {
+      "score": 500
+     },
+     {
+      "light": "a_tail",
+      "to": "fast",
+      "for": 3
+     }
+    ]
+   },
+   {
+    "on": "HOT",
+    "do": [
+     {
+      "score": 3000
+     },
+     {
+      "sound": "light"
+     }
+    ]
+   },
+   {
+    "on": "HOT.complete",
+    "do": [
+     {
+      "set": {
+       "mult": 2
+      }
+     },
+     {
+      "timer": "sauce",
+      "secs": 25
+     },
+     {
+      "add": {
+       "fed": 3
+      }
+     },
+     {
+      "light": "a_hot",
+      "to": "fast"
+     },
+     {
+      "say": "HOT SAUCE",
+      "sub": "EVERYTHING x2 FOR 25 SECONDS",
+      "secs": 2.2,
+      "big": true
+     },
+     {
+      "sound": "modeStart"
+     },
+     {
+      "show": "pulse"
+     },
+     {
+      "flash": "all",
+      "times": 4
+     },
+     {
+      "prop": "gary"
+     },
+     {
+      "event": "feed_gary"
+     },
+     {
+      "if": "!multiball",
+      "do": [
+       {
+        "set": {
+         "saucy": 1
+        }
+       },
+       {
+        "music": "mode"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "on": "sauce.end",
+    "do": [
+     {
+      "set": {
+       "mult": 1
+      }
+     },
+     {
+      "light": "a_hot",
+      "to": "on"
+     },
+     {
+      "sound": "modeEnd"
+     },
+     {
+      "set": {
+       "saucy": 0
+      }
+     },
+     {
+      "if": "!multiball",
+      "do": [
+       {
+        "music": "main"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "on": [
+     "leftInlane",
+     "rightInlane",
+     "leftOutlane",
+     "rightOutlane"
+    ],
+    "do": [
+     {
+      "score": 1000
+     }
+    ]
+   },
+   {
+    "on": "GARY",
+    "do": [
+     {
+      "sound": "light"
+     }
+    ]
+   },
+   {
+    "on": "GARY.complete",
+    "do": [
+     {
+      "score": 15000
+     },
+     {
+      "set": {
+       "bonusX": "min(5, bonusX + 1)"
+      }
+     },
+     {
+      "say": "GOOD BOY, GARY",
+      "sub": "BONUS {bonusX}X",
+      "secs": 1.8
+     },
+     {
+      "sound": "complete"
+     },
+     {
+      "prop": "gary"
+     }
+    ]
+   },
+   {
+    "on": "ball.saved",
+    "do": [
+     {
+      "sound": "ballSaved"
+     },
+     {
+      "say": "SECOND HELPING",
+      "sub": "BALL SAVED",
+      "secs": 1.6
+     }
+    ]
+   }
+  ],
+  "goals": [
+   {
+    "if": "superLit",
+    "text": "Bash the belly: SUPER JACKPOT"
+   },
+   {
+    "if": "multiball",
+    "text": "Ramps: jackpot {jackpot}, tail pays double"
+   },
+   {
+    "if": "ready",
+    "text": "Order up! Shoot TAKEOUT"
+   },
+   {
+    "if": "timer.sauce > 0",
+    "text": "Hot sauce! Everything doubled",
+    "progress": "timer.sauce / 25"
+   },
+   {
+    "if": "timer.upstairs > 0",
+    "text": "Third flipper: TAIL WHIP!"
+   },
+   {
+    "if": "down.block > 0",
+    "text": "Flatten the block",
+    "progress": "down.block / 3"
+   },
+   {
+    "text": "Feed Gary",
+    "progress": "fed / 130"
+   }
+  ],
+  "bonus": "fed * 500 + feet * 50",
+  "ballSave": 10
+ }
+}

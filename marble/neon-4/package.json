@@ -1,0 +1,10 @@
+{
+  "name": "cadence-marble",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "./build",
+    "verify:bot": "bun scripts/verify_bot.ts"
+  }
+}

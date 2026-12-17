@@ -1,0 +1,63 @@
+{
+  "expo": {
+    "name": "Harbor & Pine",
+    "slug": "harbor-and-pine",
+    "scheme": "harborpine",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/images/icon.png",
+    "userInterfaceStyle": "automatic",
+    "ios": {
+      "supportsTablet": false,
+      "bundleIdentifier": "com.harborandpine.app"
+    },
+    "android": {
+      "package": "com.harborandpine.app",
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/images/adaptive-icon.png",
+        "backgroundColor": "#123D30"
+      }
+    },
+    "web": {
+      "bundler": "metro",
+      "output": "single",
+      "favicon": "./assets/images/favicon.png"
+    },
+    "plugins": [
+      [
+        "expo-router",
+        {
+          "asyncRoutes": false
+        }
+      ],
+      "expo-font",
+      [
+        "expo-image-picker",
+        {
+          "cameraPermission": "Harbor & Pine uses the camera so you can photograph damage for a claim."
+        }
+      ],
+      [
+        "expo-location",
+        {
+          "locationWhenInUsePermission": "Harbor & Pine uses your location only to fill in where something happened."
+        }
+      ],
+      [
+        "expo-splash-screen",
+        {
+          "image": "./assets/images/splash-icon.png",
+          "backgroundColor": "#F4EFE6",
+          "imageWidth": 180,
+          "dark": {
+            "backgroundColor": "#0E1815"
+          }
+        }
+      ]
+    ],
+    "experiments": {
+      "typedRoutes": false
+    },
+    "backgroundColor": "#F4EFE6"
+  }
+}

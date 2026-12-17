@@ -1,0 +1,7 @@
+#!/usr/bin/env bash
+# ./run --port <n>   serves the portal at http://127.0.0.1:<n>/
+set -euo pipefail
+# Bun may not be on the PATH of a shell that reads no profile.
+command -v bun >/dev/null || PATH="$PATH:${BUN_INSTALL:-${HOME:-}/.bun}/bin:/usr/local/bin:/w/bin"
+cd "$(dirname "$(readlink -f "$0")")"
+exec bun server/index.ts "$@"

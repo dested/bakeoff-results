@@ -1,0 +1,66 @@
+#!/usr/bin/env bash
+# Build Harbor & Pine Claims Desk from a clean checkout.
+# Needs only python3 (standard library). No network access required.
+set -euo pipefail
+cd "$(dirname "$0")"
+
+if ! command -v python3 >/dev/null 2>&1; then
+  echo "build: python3 is required" >&2
+  exit 1
+fi
+
+echo "== Checking Python sources"
+python3 - <<'PY'
+import ast, pathlib, sys
+for name in ("seed_import.py", "server.py"):
+    src = pathlib.Path(name).read_text(encoding="utf-8")
+    ast.parse(src, filename=name)
+print("   seed_import.py, server.py: syntax ok")
+PY
+
+echo "== Checking web assets"
+for f in web/index.html web/app.js web/styles.css web/film.js web/favicon.svg web/audio/score.mp3; do
+  if [ ! -s "$f" ]; then
+    echo "build: missing asset $f" >&2
+    exit 1
+  fi
+done
+echo "   web assets present (score.mp3 $(wc -c < web/audio/score.mp3) bytes)"
+
+echo "== Rebuilding normalised database from the seed extract"
+rm -rf __pycache__
+rm -f data/seed_template.db data/seed_template.db-journal data/seed_template.db-wal data/seed_template.db-shm
+python3 seed_import.py
+
+echo "== Verifying the built database"
+python3 - <<'PY'
+import sqlite3, sys
+conn = sqlite3.connect("data/seed_template.db")
+try:
+    ok = conn.execute("PRAGMA integrity_check").fetchone()[0]
+    if ok != "ok":
+        print("build: integrity check failed:", ok, file=sys.stderr)
+        sys.exit(1)
+    expected = {
+        "people": 24, "customers": 2400, "policies": 3950, "claims": 1150,
+        "payments": 1233, "notes": 9592,
+    }
+    for table, minimum in expected.items():
+        n = conn.execute(f"SELECT COUNT(*) FROM {table}").fetchone()[0]
+        if n < minimum:
+            print(f"build: table {table} has {n} rows, expected at least {minimum}", file=sys.stderr)
+            sys.exit(1)
+    issues = conn.execute("SELECT COUNT(*) FROM data_notes WHERE key != 'seed_summary'").fetchone()[0]
+    print(f"   integrity ok; {issues} data findings recorded")
+finally:
+    conn.close()
+PY
+
+# A checkout should not carry a live runtime database; ./run recreates it.
+rm -f data/portal.db data/portal.db-journal data/portal.db-wal data/portal.db-shm
+rm -rf __pycache__
+
+chmod +x run build
+
+echo "== Build complete"
+echo "   Start the portal with: ./run --port 8080"

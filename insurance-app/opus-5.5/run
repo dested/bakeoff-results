@@ -1,0 +1,9 @@
+#!/usr/bin/env bash
+# Serves the exported app and its API: ./run --port <n>
+set -euo pipefail
+cd "$(dirname "$0")"
+if [ ! -f dist/index.html ]; then
+  echo "dist/ is missing; run ./build first" >&2
+  exit 1
+fi
+exec node server/index.mjs "$@"

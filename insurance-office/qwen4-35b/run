@@ -1,0 +1,34 @@
+#!/usr/bin/env bash
+# Serves the portal. Everything it needs is in this folder.
+#
+#   ./run --port 8080
+#
+# The data comes out of the export in this folder every time the server starts,
+# so it always opens on the same morning and nothing anybody does is kept between
+# runs. Pass --reset to force a fresh copy even if one is already running.
+set -euo pipefail
+cd "$(dirname "$0")"
+
+PORT=""
+HOST="127.0.0.1"
+EXTRA=()
+while [ $# -gt 0 ]; do
+  case "$1" in
+    --port) PORT="$2"; shift 2 ;;
+    --port=*) PORT="${1#*=}"; shift ;;
+    --host) HOST="$2"; shift 2 ;;
+    --host=*) HOST="${1#*=}"; shift ;;
+    *) EXTRA+=("$1"); shift ;;
+  esac
+done
+
+if [ -z "$PORT" ]; then
+  PORT="${PORT:-8080}"
+fi
+
+if ! command -v node >/dev/null 2>&1; then
+  echo "run: node is not installed." >&2
+  exit 1
+fi
+
+exec node server/index.mjs --port "$PORT" --host "$HOST" "${EXTRA[@]}"

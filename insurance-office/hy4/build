@@ -1,0 +1,10 @@
+#!/bin/sh
+set -e
+cd "$(dirname "$0")"
+BUN="$(command -v bun || true)"
+[ -n "$BUN" ] || BUN="$HOME/.bun/bin/bun"
+[ -x "$BUN" ] || { echo "bun is required (installed on this machine)"; exit 1; }
+echo "Harbor & Pine: building the portal from seed/ ..."
+"$BUN" import.ts
+chmod +x build run
+echo "Build done. Start with: ./run --port <n>"

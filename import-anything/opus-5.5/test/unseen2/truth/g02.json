@@ -1,0 +1,4663 @@
+{
+"file": "Petal and Stem.csv",
+"what": "florist: partner names, total spent before IOU, notes with emails/phones/dates/breaks",
+"rows": 120,
+"waiting": [
+{
+"line": 20,
+"fields": [
+"email"
+],
+"fix": {
+"email": "pablo.wexler82@orrinnet.example"
+},
+"n": 1
+},
+{
+"line": 53,
+"fields": [
+"email",
+"phone"
+],
+"fix": {
+"email": "racheldunlap97@shoreline.example",
+"phone": "5558633676"
+},
+"n": 1
+},
+{
+"line": 124,
+"fields": [
+"since"
+],
+"fix": {
+"since": "08/07/2019"
+},
+"n": 1
+}
+],
+"records": [
+{
+"line": 2,
+"rec": {
+"name": "Pablo Merriweather",
+"email": "pablo_merriweather@post.example",
+"phone": null,
+"street": "1720 Creamery Rd",
+"city": "Marl Bay",
+"postcode": "04219",
+"since": "2015-11-17",
+"owesCents": 7981,
+"mayEmail": null,
+"extra": {
+"Partner": null,
+"Anniversary": "03/10/1966",
+"Total spent": "644.68",
+"Notes": "White lilies only\nno roses"
+}
+},
+"waits": null
+},
+{
+"line": 4,
+"rec": {
+"name": "Eric MacAllister",
+"email": "eric_macallister@shoreline.example",
+"phone": "5556592243",
+"street": "37 Osprey Ct",
+"city": "Orrin Falls",
+"postcode": "04021",
+"since": "2010-08-03",
+"owesCents": 238921,
+"mayEmail": null,
+"extra": {
+"Partner": null,
+"Anniversary": "01/05/1976",
+"Total spent": "475.06",
+"Notes": "Sister of Dale Yoder"
+}
+},
+"waits": null
+},
+{
+"line": 5,
+"rec": {
+"name": "Keisha Marchetti",
+"email": "keisha_marchetti@shoreline.example",
+"phone": "5558780233",
+"street": "1676 Chapel Hill Rd",
+"city": "Harrow Landing",
+"postcode": "04163",
+"since": "2017-05-06",
+"owesCents": -8748,
+"mayEmail": null,
+"extra": {
+"Partner": "Wanda Engstrom",
+"Anniversary": "11/02/1963",
+"Total spent": "896.98",
+"Notes": "Moved from 14 Mill St, Birchmere 04107"
+}
+},
+"waits": null
+},
+{
+"line": 6,
+"rec": {
+"name": "Viola Alvarado",
+"email": null,
+"phone": "5558764812",
+"street": "555 Quarry Rd",
+"city": "Orrin Falls",
+"postcode": "04021",
+"since": "2021-02-04",
+"owesCents": 16831,
+"mayEmail": null,
+"extra": {
+"Partner": "Charlotte Radcliffe",
+"Anniversary": "20/11/1949",
+"Total spent": "357.56",
+"Notes": null
+}
+},
+"waits": null
+},
+{
+"line": 7,
+"rec": {
+"name": "Lillian Pacheco",
+"email": "lillian_pacheco@post.example",
+"phone": "5554232090",
+"street": "1014 Beaver Dam Rd",
+"city": "Cutter's Bend",
+"postcode": "04188",
+"since": "2023-04-10",
+"owesCents": 21041,
+"mayEmail": null,
+"extra": {
+"Partner": "Otis Castleton",
+"Anniversary": "16/10/1975",
+"Total spent": "126.90",
+"Notes": null
+}
+},
+"waits": null
+},
+{
+"line": 8,
+"rec": {
+"name": "Harold Vogel",
+"email": "haroldvogel@orrinnet.example",
+"phone": "5557859925",
+"street": "1525 Cattail Ln",
+"city": "Harrow Landing",
+"postcode": "04163",
+"since": "2015-10-21",
+"owesCents": 0,
+"mayEmail": null,
+"extra": {
+"Partner": "Andre Yoder",
+"Anniversary": "02/12/1965",
+"Total spent": "814.61",
+"Notes": "Order #5578, 3/4/2023\n\nleave at no. 12"
+}
+},
+"waits": null
+},
+{
+"line": 11,
+"rec": {
+"name": "Yvonne Wexler",
+"email": "yvonne.wexler48@orrinnet.example",
+"phone": "5555485733",
+"street": "307 Cedar St",
+"city": "Cutter's Bend",
+"postcode": "04188",
+"since": "2012-07-27",
+"owesCents": -1266,
+"mayEmail": false,
+"extra": {
+"Partner": null,
+"Anniversary": "02/02/1975",
+"Total spent": "715.22",
+"Notes": "New email: old.address22@lakemail.example"
+}
+},
+"waits": null
+},
+{
+"line": 12,
+"rec": {
+"name": "Quentin Whitaker",
+"email": "quentin_whitaker@post.example",
+"phone": "5554637146",
+"street": "1462 Dam Rd",
+"city": "Orrin Falls",
+"postcode": "04021",
+"since": "2024-06-20",
+"owesCents": 23372,
+"mayEmail": false,
+"extra": {
+"Partner": "Ben Duarte",
+"Anniversary": "15/11/1957",
+"Total spent": "766.93",
+"Notes": null
+}
+},
+"waits": null
+},
+{
+"line": 13,
+"rec": {
+"name": "Stella Osei",
+"email": "stellaosei4@orrinnet.example",
+"phone": "5555014376",
+"street": "745 Sedge Rd",
+"city": "Birchmere",
+"postcode": "04107",
+"since": "2019-11-13",
+"owesCents": 2737,
+"mayEmail": false,
+"extra": {
+"Partner": "Albert Bodine",
+"Anniversary": "24/06/1989",
+"Total spent": "500.83",
+"Notes": "New email: old.address20@lakemail.example"
+}
+},
+"waits": null
+},
+{
+"line": 14,
+"rec": {
+"name": "Zoë Hightower",
+"email": "zoe_hightower27@orrinnet.example",
+"phone": "5556054206",
+"street": "526 Chapel Hill Rd",
+"city": "Harrow Landing",
+"postcode": "04163",
+"since": "2024-06-30",
+"owesCents": 0,
+"mayEmail": null,
+"extra": {
+"Partner": "Hannah Quintero",
+"Anniversary": "04/11/1983",
+"Total spent": "337.08",
+"Notes": "Sister of Hannah Quintero"
+}
+},
+"waits": null
+},
+{
+"line": 15,
+"rec": {
+"name": "Viola O'Brien",
+"email": "viola.obrien@post.example",
+"phone": "5557305653",
+"street": "1411 Depot St",
+"city": "Birchmere",
+"postcode": "04107",
+"since": "2022-04-27",
+"owesCents": 12836,
+"mayEmail": null,
+"extra": {
+"Partner": "Stella Fairbanks",
+"Anniversary": "01/01/1979",
+"Total spent": "756.64",
+"Notes": "Sister of Stella Fairbanks"
+}
+},
+"waits": null
+},
+{
+"line": 16,
+"rec": {
+"name": "Otis Blanchard",
+"email": "otis.blanchard51@shoreline.example",
+"phone": "5558412726",
+"street": "8 Dam Rd",
+"city": "Harrow Landing",
+"postcode": "04163",
+"since": "2023-11-15",
+"owesCents": -4095,
+"mayEmail": false,
+"extra": {
+"Partner": "Agnes Wexler",
+"Anniversary": "03/07/1947",
+"Total spent": "178.27",
+"Notes": null
+}
+},
+"waits": null
+},
+{
+"line": 17,
+"rec": {
+"name": "Chloë Castellano",
+"email": "chloe_castellano@post.example",
+"phone": "5556732796",
+"street": "866 Pike Hollow Rd",
+"city": "Cutter's Bend",
+"postcode": "04188",
+"since": "2010-02-20",
+"owesCents": 10358,
+"mayEmail": null,
+"extra": {
+"Partner": "Isabel Sweeney",
+"Anniversary": "11/07/1992",
+"Total spent": "475.29",
+"Notes": null
+}
+},
+"waits": null
+},
+{
+"line": 18,
+"rec": {
+"name": "Vernon Slattery",
+"email": "vernon_slattery@lakemail.example",
+"phone": "5552576301",
+"street": "1825 Heron Way",
+"city": "Harrow Landing",
+"postcode": "04163",
+"since": "2017-02-14",
+"owesCents": 0,
+"mayEmail": false,
+"extra": {
+"Partner": "Yvonne Underhill",
+"Anniversary": "26/02/1974",
+"Total spent": "849.47",
+"Notes": "Paid 04/12/2024 in cash, \"thank you\""
+}
+},
+"waits": null
+},
+{
+"line": 19,
+"rec": {
+"name": "Wendell Bodine",
+"email": "wendell.bodine@shoreline.example",
+"phone": "5557869105",
+"street": "808 Cedar St",
+"city": "Orrin Falls",
+"postcode": "04021",
+"since": "2021-08-10",
+"owesCents": 10987,
+"mayEmail": null,
+"extra": {
+"Partner": null,
+"Anniversary": "24/03/1977",
+"Total spent": "514.28",
+"Notes": null
+}
+},
+"waits": null
+},
+{
+"line": 20,
+"rec": {
+"name": "Pablo Wexler",
+"email": "pablo.wexler82@orrinnet.example",
+"phone": "5552613721",
+"street": "571 Fiddler's Green",
+"city": "Birchmere",
+"postcode": "04107",
+"since": "2010-05-30",
+"owesCents": 0,
+"mayEmail": null,
+"extra": {
+"Partner": "Viola Cheung",
+"Anniversary": "13/03/1997",
+"Total spent": "264.68",
+"Notes": "Said \"never again\", came back"
+}
+},
+"waits": {
+"line": 20,
+"fields": [
+"email"
+],
+"fix": {
+"email": "pablo.wexler82@orrinnet.example"
+},
+"n": 1
+}
+},
+{
+"line": 21,
+"rec": {
+"name": "Joseph Grabowski",
+"email": "joseph_grabowski82@orrinnet.example",
+"phone": "5552063592",
+"street": "948 Ridge Rd",
+"city": "Harrow Landing",
+"postcode": "04163",
+"since": "2019-10-03",
+"owesCents": 270389,
+"mayEmail": null,
+"extra": {
+"Partner": null,
+"Anniversary": "20/02/1950",
+"Total spent": "655.51",
+"Notes": "White lilies only\nno roses"
+}
+},
+"waits": null
+},
+{
+"line": 23,
+"rec": {
+"name": "Cecil Kasprzak",
+"email": "cecilkasprzak90@shoreline.example",
+"phone": "5554152905",
+"street": "1129 Mill St",
+"city": "Marl Bay",
+"postcode": "04219",
+"since": "2011-08-31",
+"owesCents": 601,
+"mayEmail": null,
+"extra": {
+"Partner": "Isabel Merriweather",
+"Anniversary": "22/07/1974",
+"Total spent": "471.15",
+"Notes": null
+}
+},
+"waits": null
+},
+{
+"line": 24,
+"rec": {
+"name": "Karen Fairbanks",
+"email": "karen_fairbanks@orrinnet.example",
+"phone": "5555313028",
+"street": "1949 Cedar St",
+"city": "Cutter's Bend",
+"postcode": "04188",
+"since": "2010-08-26",
+"owesCents": 21260,
+"mayEmail": null,
+"extra": {
+"Partner": "Keisha Nakamura",
+"Anniversary": "24/06/1988",
+"Total spent": "309.57",
+"Notes": "try 555-325-1102 if no answer"
+}
+},
+"waits": null
+},
+{
+"line": 25,
+"rec": {
+"name": "Dana Arbogast",
+"email": "dana.arbogast@shoreline.example",
+"phone": "5553242891",
+"street": "1483 Sedge Rd",
+"city": "Orrin Falls",
+"postcode": "04021",
+"since": "2024-10-23",
+"owesCents": 3369,
+"mayEmail": null,
+"extra": {
+"Partner": null,
+"Anniversary": "06/11/1944",
+"Total spent": "617.29",
+"Notes": "Paid 04/12/2024 in cash, \"thank you\""
+}
+},
+"waits": null
+},
+{
+"line": 26,
+"rec": {
+"name": "Karen Bassett",
+"email": "karen_bassett39@lakemail.example",
+"phone": "5554425152",
+"street": "1708 Cedar St",
+"city": "Harrow Landing",
+"postcode": "04163",
+"since": null,
+"owesCents": 0,
+"mayEmail": null,
+"extra": {
+"Partner": "Lillian Tuttle",
+"Anniversary": "08/05/1951",
+"Total spent": "82.64",
+"Notes": "White lilies only\nno roses"
+}
+},
+"waits": null
+},
+{
+"line": 28,
+"rec": {
+"name": "Earl Fairbanks",
+"email": "earl_fairbanks8@post.example",
+"phone": "5558760463",
+"street": "1787 Heron Way",
+"city": "Marl Bay",
+"postcode": "04219",
+"since": "2013-08-19",
+"owesCents": -7040,
+"mayEmail": null,
+"extra": {
+"Partner": "Zach Drummond",
+"Anniversary": "21/05/1985",
+"Total spent": "251.07",
+"Notes": "Call before 9, not after"
+}
+},
+"waits": null
+},
+{
+"line": 29,
+"rec": {
+"name": "Steve O'Rourke",
+"email": "steve_orourke@lakemail.example",
+"phone": "5558124851",
+"street": "31 Ridge Rd",
+"city": "Marl Bay",
+"postcode": "04219",
+"since": "2018-07-01",
+"owesCents": 16738,
+"mayEmail": null,
+"extra": {
+"Partner": "Carl Cunningham",
+"Anniversary": "07/02/1957",
+"Total spent": "754.27",
+"Notes": "White lilies only\nno roses"
+}
+},
+"waits": null
+},
+{
+"line": 31,
+"rec": {
+"name": "Carl Kimball",
+"email": "carl_kimball83@lakemail.example",
+"phone": "5558640693",
+"street": "1694 Beaver Dam Rd",
+"city": "Birchmere",
+"postcode": "04107",
+"since": "2012-12-21",
+"owesCents": -2767,
+"mayEmail": false,
+"extra": {
+"Partner": null,
+"Anniversary": "11/12/1995",
+"Total spent": "256.27",
+"Notes": "Order #6183, 3/4/2023\n\nleave at no. 12"
+}
+},
+"waits": null
+},
+{
+"line": 34,
+"rec": {
+"name": "Rachel Rasmussen",
+"email": "rachel_rasmussen@post.example",
+"phone": "5555728997",
+"street": "1193 Shore Rd",
+"city": "Orrin Falls",
+"postcode": "04021",
+"since": "2024-02-08",
+"owesCents": 0,
+"mayEmail": false,
+"extra": {
+"Partner": null,
+"Anniversary": "18/04/1957",
+"Total spent": "208.82",
+"Notes": "Said \"never again\", came back"
+}
+},
+"waits": null
+},
+{
+"line": 35,
+"rec": {
+"name": "Yvonne Khoury",
+"email": "yvonne.khoury@lakemail.example",
+"phone": "5552489924",
+"street": "783 Osprey Ct",
+"city": "Harrow Landing",
+"postcode": "04163",
+"since": "2009-11-14",
+"owesCents": 0,
+"mayEmail": null,
+"extra": {
+"Partner": "Josephine Atwater",
+"Anniversary": "26/06/1991",
+"Total spent": "734.50",
+"Notes": "Moved from 14 Mill St, Birchmere 04107"
+}
+},
+"waits": null
+},
+{
+"line": 36,
+"rec": {
+"name": "Harold Merriweather",
+"email": null,
+"phone": "5553732759",
+"street": "131 Stone Bridge Rd",
+"city": "Harrow Landing",
+"postcode": "04163",
+"since": "2018-04-19",
+"owesCents": 0,
+"mayEmail": false,
+"extra": {
+"Partner": "Vernon Zapata",
+"Anniversary": "03/10/1968",
+"Total spent": "799.91",
+"Notes": "Sister of Vernon Zapata"
+}
+},
+"waits": null
+},
+{
+"line": 37,
+"rec": {
+"name": "Isaac Cheung",
+"email": "isaac_cheung98@lakemail.example",
+"phone": "5556534958",
+"street": "1112 Dam Rd",
+"city": "Cutter's Bend",
+"postcode": "04188",
+"since": "2025-09-13",
+"owesCents": 0,
+"mayEmail": null,
+"extra": {
+"Partner": "Otis Gundersen",
+"Anniversary": "11/12/1965",
+"Total spent": "97.86",
+"Notes": "Call before 9, not after"
+}
+},
+"waits": null
+},
+{
+"line": 38,
+"rec": {
+"name": "Zach Cunningham",
+"email": "zachcunningham62@shoreline.example",
+"phone": "5554739711",
+"street": "1933 Tamarack Dr",
+"city": "Marl Bay",
+"postcode": "04219",
+"since": "2011-09-05",
+"owesCents": 5867,
+"mayEmail": null,
+"extra": {
+"Partner": "Amy Leung",
+"Anniversary": "15/10/1973",
+"Total spent": "7.50",
+"Notes": "White lilies only\nno roses"
+}
+},
+"waits": null
+},
+{
+"line": 40,
+"rec": {
+"name": "Zach Hightower",
+"email": "zach_hightower89@post.example",
+"phone": null,
+"street": "989 Sawmill Rd",
+"city": "Cutter's Bend",
+"postcode": "04188",
+"since": "2017-06-08",
+"owesCents": 21691,
+"mayEmail": null,
+"extra": {
+"Partner": "Troy Engstrom",
+"Anniversary": "20/03/1943",
+"Total spent": "677.59",
+"Notes": "White lilies only\nno roses"
+}
+},
+"waits": null
+},
+{
+"line": 42,
+"rec": {
+"name": "Isabel Wexler",
+"email": "isabelwexler@orrinnet.example",
+"phone": "5554326588",
+"street": "907 Cedar St",
+"city": "Birchmere",
+"postcode": "04107",
+"since": "2019-03-27",
+"owesCents": 21633,
+"mayEmail": null,
+"extra": {
+"Partner": "Agnes Ouellette",
+"Anniversary": "07/12/1953",
+"Total spent": "386.54",
+"Notes": "Call before 9, not after"
+}
+},
+"waits": null
+},
+{
+"line": 43,
+"rec": {
+"name": "Priya Núñez",
+"email": "priya_nunez6@lakemail.example",
+"phone": "5557205624",
+"street": "1900 Cedar St",
+"city": "Harrow Landing",
+"postcode": "04163",
+"since": "2015-11-29",
+"owesCents": 0,
+"mayEmail": null,
+"extra": {
+"Partner": "Yvonne Dunlap",
+"Anniversary": "28/04/1976",
+"Total spent": "669.51",
+"Notes": "White lilies only\nno roses"
+}
+},
+"waits": null
+},
+{
+"line": 45,
+"rec": {
+"name": "Isabel Rasmussen",
+"email": "isabelrasmussen@post.example",
+"phone": "5555311174",
+"street": "1308 Alder Ct",
+"city": "Little Sedge",
+"postcode": "04033",
+"since": "2017-07-09",
+"owesCents": 0,
+"mayEmail": null,
+"extra": {
+"Partner": null,
+"Anniversary": "16/12/1950",
+"Total spent": "555.92",
+"Notes": "Call before 9, not after"
+}
+},
+"waits": null
+},
+{
+"line": 46,
+"rec": {
+"name": "Françoise Alvarado",
+"email": "francoisealvarado@post.example",
+"phone": "5555336973",
+"street": "584 Kettle Pond Rd",
+"city": "Birchmere",
+"postcode": "04107",
+"since": "2024-07-20",
+"owesCents": 0,
+"mayEmail": null,
+"extra": {
+"Partner": "Javier Halvorsen",
+"Anniversary": "18/05/1961",
+"Total spent": "739.31",
+"Notes": "White lilies only\nno roses"
+}
+},
+"waits": null
+},
+{
+"line": 48,
+"rec": {
+"name": "Derek O'Brien",
+"email": "derek.obrien@shoreline.example",
+"phone": "5556378732",
+"street": "489 Landing Rd",
+"city": "Birchmere",
+"postcode": "04107",
+"since": "2015-09-29",
+"owesCents": 21837,
+"mayEmail": false,
+"extra": {
+"Partner": "Zach Bodine",
+"Anniversary": "26/01/1981",
+"Total spent": "154.30",
+"Notes": "try 555-631-8836 if no answer"
+}
+},
+"waits": null
+},
+{
+"line": 49,
+"rec": {
+"name": "Earl Atwater",
+"email": "earlatwater72@orrinnet.example",
+"phone": "5552465988",
+"street": "356 Beaver Dam Rd",
+"city": "Harrow Landing",
+"postcode": "04163",
+"since": "2010-08-31",
+"owesCents": 0,
+"mayEmail": null,
+"extra": {
+"Partner": null,
+"Anniversary": "28/02/2004",
+"Total spent": "258.21",
+"Notes": "New email: old.address25@lakemail.example"
+}
+},
+"waits": null
+},
+{
+"line": 50,
+"rec": {
+"name": "Søren Merriweather",
+"email": "soren.merriweather1@shoreline.example",
+"phone": "5555956970",
+"street": "612 Whistler Ln",
+"city": "Orrin Falls",
+"postcode": "04021",
+"since": "2011-03-02",
+"owesCents": 0,
+"mayEmail": null,
+"extra": {
+"Partner": "Hannah Radcliffe",
+"Anniversary": "14/03/1963",
+"Total spent": "690.60",
+"Notes": null
+}
+},
+"waits": null
+},
+{
+"line": 51,
+"rec": {
+"name": "Duane O'Rourke",
+"email": "duaneorourke@shoreline.example",
+"phone": null,
+"street": "348 Sedge Rd",
+"city": "Birchmere",
+"postcode": "04107",
+"since": "2023-10-08",
+"owesCents": 0,
+"mayEmail": null,
+"extra": {
+"Partner": null,
+"Anniversary": "26/06/1957",
+"Total spent": "859.06",
+"Notes": "try 555-726-9277 if no answer"
+}
+},
+"waits": null
+},
+{
+"line": 52,
+"rec": {
+"name": "Jack Engstrom",
+"email": "jack_engstrom51@lakemail.example",
+"phone": "5554307964",
+"street": "1382 Loon Ln",
+"city": "Cutter's Bend",
+"postcode": "04188",
+"since": "2009-05-28",
+"owesCents": 0,
+"mayEmail": false,
+"extra": {
+"Partner": "Ida Marchetti",
+"Anniversary": "14/01/1980",
+"Total spent": "747.88",
+"Notes": null
+}
+},
+"waits": null
+},
+{
+"line": 53,
+"rec": {
+"name": "Rachel Dunlap",
+"email": "racheldunlap97@shoreline.example",
+"phone": null,
+"street": "1816 Fiddler's Green",
+"city": "Cutter's Bend",
+"postcode": "04188",
+"since": "2019-08-27",
+"owesCents": 0,
+"mayEmail": false,
+"extra": {
+"Partner": "Quentin Thackeray",
+"Anniversary": "08/01/1951",
+"Total spent": "433.23",
+"Notes": "try 555-844-4577 if no answer"
+}
+},
+"waits": {
+"line": 53,
+"fields": [
+"email",
+"phone"
+],
+"fix": {
+"email": "racheldunlap97@shoreline.example",
+"phone": "5558633676"
+},
+"n": 1
+}
+},
+{
+"line": 54,
+"rec": {
+"name": "Carl Amundsen",
+"email": "carl.amundsen88@orrinnet.example",
+"phone": "5558332632",
+"street": "1400 Cattail Ln",
+"city": "Marl Bay",
+"postcode": "04219",
+"since": "2018-02-11",
+"owesCents": 0,
+"mayEmail": null,
+"extra": {
+"Partner": "Melissa Kirkpatrick",
+"Anniversary": "20/01/1941",
+"Total spent": "368.77",
+"Notes": "Moved from 14 Mill St, Birchmere 04107"
+}
+},
+"waits": null
+},
+{
+"line": 55,
+"rec": {
+"name": "Doris McElroy",
+"email": "dorismcelroy80@lakemail.example",
+"phone": "5555014154",
+"street": "1827 Sawmill Rd",
+"city": "Orrin Falls",
+"postcode": "04021",
+"since": "2025-02-14",
+"owesCents": 18569,
+"mayEmail": null,
+"extra": {
+"Partner": null,
+"Anniversary": "11/07/1974",
+"Total spent": "255.58",
+"Notes": null
+}
+},
+"waits": null
+},
+{
+"line": 56,
+"rec": {
+"name": "Cecil Vogel",
+"email": "cecil_vogel@orrinnet.example",
+"phone": "5557386805",
+"street": "1368 Ridge Rd",
+"city": "Little Sedge",
+"postcode": "04033",
+"since": "2014-03-21",
+"owesCents": -5454,
+"mayEmail": false,
+"extra": {
+"Partner": null,
+"Anniversary": "27/04/1952",
+"Total spent": "554.22",
+"Notes": "White lilies only\nno roses"
+}
+},
+"waits": null
+},
+{
+"line": 58,
+"rec": {
+"name": "Lillian Dombrowski",
+"email": "lillian.dombrowski@lakemail.example",
+"phone": "5556468617",
+"street": "1392 Mill St",
+"city": "Cutter's Bend",
+"postcode": "04188",
+"since": "2009-06-14",
+"owesCents": 4540,
+"mayEmail": null,
+"extra": {
+"Partner": "Zach Kirkpatrick",
+"Anniversary": "03/03/1950",
+"Total spent": "503.59",
+"Notes": "Moved from 14 Mill St, Birchmere 04107"
+}
+},
+"waits": null
+},
+{
+"line": 59,
+"rec": {
+"name": "Cecil O'Rourke",
+"email": "cecil.orourke@orrinnet.example",
+"phone": "5559789793",
+"street": "1555 Perch Cove Rd",
+"city": "Orrin Falls",
+"postcode": "04021",
+"since": "2011-10-20",
+"owesCents": 0,
+"mayEmail": null,
+"extra": {
+"Partner": "Naomi Voss",
+"Anniversary": "25/04/1942",
+"Total spent": "195.26",
+"Notes": "Paid 04/12/2024 in cash, \"thank you\""
+}
+},
+"waits": null
+},
+{
+"line": 60,
+"rec": {
+"name": "Linda Brubaker",
+"email": "lindabrubaker@post.example",
+"phone": "5553825075",
+"street": "1539 Quarry Rd",
+"city": "Birchmere",
+"postcode": "04107",
+"since": "2023-02-22",
+"owesCents": 0,
+"mayEmail": null,
+"extra": {
+"Partner": "Samira Mulligan",
+"Anniversary": "26/03/1997",
+"Total spent": "245.34",
+"Notes": null
+}
+},
+"waits": null
+},
+{
+"line": 61,
+"rec": {
+"name": "Sean Pemberton",
+"email": "sean.pemberton@orrinnet.example",
+"phone": "5554698860",
+"street": "484 Ridge Rd",
+"city": "Harrow Landing",
+"postcode": "04163",
+"since": "2022-04-09",
+"owesCents": 0,
+"mayEmail": null,
+"extra": {
+"Partner": null,
+"Anniversary": "23/12/1978",
+"Total spent": "582.47",
+"Notes": "Paid 04/12/2024 in cash, \"thank you\""
+}
+},
+"waits": null
+},
+{
+"line": 62,
+"rec": {
+"name": "Yvonne Yoder",
+"email": "yvonne.yoder@post.example",
+"phone": "5555228289",
+"street": "413 Quarry Rd",
+"city": "Cutter's Bend",
+"postcode": "04188",
+"since": "2022-11-23",
+"owesCents": -4277,
+"mayEmail": false,
+"extra": {
+"Partner": "Josephine Achterberg",
+"Anniversary": "28/09/1954",
+"Total spent": "482.49",
+"Notes": null
+}
+},
+"waits": null
+},
+{
+"line": 63,
+"rec": {
+"name": "Noreen Thackeray",
+"email": "noreen_thackeray34@orrinnet.example",
+"phone": "5553108077",
+"street": "1245 Osprey Ct",
+"city": "Cutter's Bend",
+"postcode": "04188",
+"since": null,
+"owesCents": -6223,
+"mayEmail": false,
+"extra": {
+"Partner": "Edward Duarte",
+"Anniversary": "04/01/1965",
+"Total spent": "236.86",
+"Notes": "Said \"never again\", came back"
+}
+},
+"waits": null
+},
+{
+"line": 64,
+"rec": {
+"name": "Albert Dunlap",
+"email": "albert.dunlap20@lakemail.example",
+"phone": "5558786143",
+"street": "121 Perch Cove Rd",
+"city": "Marl Bay",
+"postcode": "04219",
+"since": "2025-01-07",
+"owesCents": 0,
+"mayEmail": null,
+"extra": {
+"Partner": "Odessa Blanchard",
+"Anniversary": "16/09/2001",
+"Total spent": "398.89",
+"Notes": "White lilies only\nno roses"
+}
+},
+"waits": null
+},
+{
+"line": 66,
+"rec": {
+"name": "Keisha Dahlberg",
+"email": "keisha.dahlberg@post.example",
+"phone": "5554619403",
+"street": "1392 Ridge Rd",
+"city": "Birchmere",
+"postcode": "04107",
+"since": "2019-11-22",
+"owesCents": -8186,
+"mayEmail": false,
+"extra": {
+"Partner": "Heidi Jarvis",
+"Anniversary": "11/09/1941",
+"Total spent": "795.63",
+"Notes": null
+}
+},
+"waits": null
+},
+{
+"line": 67,
+"rec": {
+"name": "Ramona Brubaker",
+"email": "ramonabrubaker@lakemail.example",
+"phone": "5557990240",
+"street": "798 Shore Rd",
+"city": "Little Sedge",
+"postcode": "04033",
+"since": "2022-01-31",
+"owesCents": 211469,
+"mayEmail": null,
+"extra": {
+"Partner": "Ramona Alvarado",
+"Anniversary": "26/12/1995",
+"Total spent": "638.11",
+"Notes": "Said \"never again\", came back"
+}
+},
+"waits": null
+},
+{
+"line": 68,
+"rec": {
+"name": "Derek Slattery",
+"email": "derek.slattery92@shoreline.example",
+"phone": "5559748221",
+"street": "1420 Loon Ln",
+"city": "Cutter's Bend",
+"postcode": "04188",
+"since": "2019-02-12",
+"owesCents": 0,
+"mayEmail": false,
+"extra": {
+"Partner": "Phyllis Drummond",
+"Anniversary": "27/01/1961",
+"Total spent": "881.87",
+"Notes": "Paid 04/12/2024 in cash, \"thank you\""
+}
+},
+"waits": null
+},
+{
+"line": 69,
+"rec": {
+"name": "Jürgen Kimball",
+"email": "jurgen.kimball@post.example",
+"phone": "5559259178",
+"street": "1624 Landing Rd",
+"city": "Marl Bay",
+"postcode": "04219",
+"since": "2025-05-25",
+"owesCents": 14137,
+"mayEmail": null,
+"extra": {
+"Partner": "Aaron Langford",
+"Anniversary": "20/07/1988",
+"Total spent": "464.30",
+"Notes": "Paid 04/12/2024 in cash, \"thank you\""
+}
+},
+"waits": null
+},
+{
+"line": 70,
+"rec": {
+"name": "Priya Van Dyke",
+"email": "priya_vandyke@orrinnet.example",
+"phone": "5554557465",
+"street": "739 Landing Rd",
+"city": "Cutter's Bend",
+"postcode": "04188",
+"since": "2020-11-05",
+"owesCents": 17634,
+"mayEmail": null,
+"extra": {
+"Partner": null,
+"Anniversary": "08/03/1986",
+"Total spent": "558.56",
+"Notes": "Said \"never again\", came back"
+}
+},
+"waits": null
+},
+{
+"line": 71,
+"rec": {
+"name": "Stanley Cunningham",
+"email": "stanley_cunningham@orrinnet.example",
+"phone": "5557898009",
+"street": "406 Chapel Hill Rd",
+"city": "Birchmere",
+"postcode": "04107",
+"since": "2022-10-06",
+"owesCents": -9573,
+"mayEmail": null,
+"extra": {
+"Partner": "Audrey Blanchard",
+"Anniversary": "27/04/1940",
+"Total spent": "256.06",
+"Notes": "Said \"never again\", came back"
+}
+},
+"waits": null
+},
+{
+"line": 72,
+"rec": {
+"name": "Sean St. Pierre",
+"email": "seanstpierre63@shoreline.example",
+"phone": null,
+"street": "483 Shore Rd",
+"city": "Little Sedge",
+"postcode": "04033",
+"since": "2025-06-17",
+"owesCents": 0,
+"mayEmail": null,
+"extra": {
+"Partner": "Mabel Halvorsen",
+"Anniversary": "27/11/2000",
+"Total spent": "277.24",
+"Notes": "Sister of Mabel Halvorsen"
+}
+},
+"waits": null
+},
+{
+"line": 73,
+"rec": {
+"name": "Jürgen Hightower",
+"email": "jurgen.hightower50@orrinnet.example",
+"phone": "5552907275",
+"street": "152 Sedge Rd",
+"city": "Cutter's Bend",
+"postcode": "04188",
+"since": "2009-06-09",
+"owesCents": 17567,
+"mayEmail": null,
+"extra": {
+"Partner": null,
+"Anniversary": "05/09/2003",
+"Total spent": "611.01",
+"Notes": "Moved from 14 Mill St, Birchmere 04107"
+}
+},
+"waits": null
+},
+{
+"line": 74,
+"rec": {
+"name": "Karen Peña",
+"email": "karen.pena@lakemail.example",
+"phone": "5557780451",
+"street": "98 Lantern Hill Rd",
+"city": "Little Sedge",
+"postcode": "04033",
+"since": "2020-03-17",
+"owesCents": 0,
+"mayEmail": null,
+"extra": {
+"Partner": "Troy Rasmussen",
+"Anniversary": "25/11/1995",
+"Total spent": "109.96",
+"Notes": "Said \"never again\", came back"
+}
+},
+"waits": null
+},
+{
+"line": 75,
+"rec": {
+"name": "Cecil Castleton",
+"email": "cecilcastleton@lakemail.example",
+"phone": "5554932494",
+"street": "1778 Loon Ln",
+"city": "Little Sedge",
+"postcode": "04033",
+"since": "2012-12-16",
+"owesCents": -4942,
+"mayEmail": false,
+"extra": {
+"Partner": "Cecil Yoder",
+"Anniversary": "15/10/1996",
+"Total spent": "276.73",
+"Notes": "Paid 04/12/2024 in cash, \"thank you\""
+}
+},
+"waits": null
+},
+{
+"line": 76,
+"rec": {
+"name": "Edward Atwater",
+"email": "edward_atwater26@shoreline.example",
+"phone": "5554620728",
+"street": "1989 Kettle Pond Rd",
+"city": "Birchmere",
+"postcode": "04107",
+"since": "2012-05-24",
+"owesCents": 0,
+"mayEmail": null,
+"extra": {
+"Partner": null,
+"Anniversary": "27/05/1992",
+"Total spent": "529.65",
+"Notes": "Moved from 14 Mill St, Birchmere 04107"
+}
+},
+"waits": null
+},
+{
+"line": 77,
+"rec": {
+"name": "Andre Vogel",
+"email": "andrevogel88@post.example",
+"phone": "5558432308",
+"street": "853 Lantern Hill Rd",
+"city": "Cutter's Bend",
+"postcode": "04188",
+"since": "2024-07-21",
+"owesCents": -603,
+"mayEmail": null,
+"extra": {
+"Partner": "Samira Strickland",
+"Anniversary": "04/06/1963",
+"Total spent": "791.68",
+"Notes": "Said \"never again\", came back"
+}
+},
+"waits": null
+},
+{
+"line": 78,
+"rec": {
+"name": "Charlotte Dunlap",
+"email": "charlotte.dunlap27@lakemail.example",
+"phone": "5553796036",
+"street": "1765 Ridge Rd",
+"city": "Orrin Falls",
+"postcode": "04021",
+"since": "2021-10-04",
+"owesCents": 0,
+"mayEmail": null,
+"extra": {
+"Partner": "Edward Wexler",
+"Anniversary": "17/11/1990",
+"Total spent": "891.90",
+"Notes": "New email: old.address75@lakemail.example"
+}
+},
+"waits": null
+},
+{
+"line": 79,
+"rec": {
+"name": "Gloria Ortega",
+"email": "gloria.ortega19@lakemail.example",
+"phone": "5557941691",
+"street": "309 Depot St",
+"city": "Cutter's Bend",
+"postcode": "04188",
+"since": "2018-09-04",
+"owesCents": 0,
+"mayEmail": false,
+"extra": {
+"Partner": "Hannah Jarvis",
+"Anniversary": "15/11/1974",
+"Total spent": "531.43",
+"Notes": "Moved from 14 Mill St, Birchmere 04107"
+}
+},
+"waits": null
+},
+{
+"line": 80,
+"rec": {
+"name": "Derek Tran",
+"email": "derektran80@lakemail.example",
+"phone": "5556020409",
+"street": "1520 Tamarack Dr",
+"city": "Little Sedge",
+"postcode": "04033",
+"since": "2012-07-22",
+"owesCents": 23054,
+"mayEmail": null,
+"extra": {
+"Partner": "Stanley Hightower",
+"Anniversary": "18/02/1979",
+"Total spent": "67.01",
+"Notes": "Sister of Stanley Hightower"
+}
+},
+"waits": null
+},
+{
+"line": 81,
+"rec": {
+"name": "Vernon Radcliffe",
+"email": "vernon_radcliffe@shoreline.example",
+"phone": "5552678875",
+"street": "947 Tamarack Dr",
+"city": "Orrin Falls",
+"postcode": "04021",
+"since": "2011-11-15",
+"owesCents": 296974,
+"mayEmail": false,
+"extra": {
+"Partner": null,
+"Anniversary": "07/01/1995",
+"Total spent": "459.46",
+"Notes": "Sister of Mohammed Pruitt"
+}
+},
+"waits": null
+},
+{
+"line": 82,
+"rec": {
+"name": "Fatima Nakamura",
+"email": "fatima_nakamura@post.example",
+"phone": "5555825414",
+"street": "910 Tamarack Dr",
+"city": "Marl Bay",
+"postcode": "04219",
+"since": "2023-06-11",
+"owesCents": -6511,
+"mayEmail": false,
+"extra": {
+"Partner": "Andre Neumann",
+"Anniversary": "20/09/1995",
+"Total spent": "867.33",
+"Notes": "Sister of Andre Neumann"
+}
+},
+"waits": null
+},
+{
+"line": 83,
+"rec": {
+"name": "Pablo Cunningham",
+"email": "pablocunningham32@post.example",
+"phone": null,
+"street": "845 Perch Cove Rd",
+"city": "Orrin Falls",
+"postcode": "04021",
+"since": "2020-08-28",
+"owesCents": 0,
+"mayEmail": null,
+"extra": {
+"Partner": null,
+"Anniversary": "25/11/1955",
+"Total spent": "724.67",
+"Notes": "Order #1899, 3/4/2023\n\nleave at no. 12"
+}
+},
+"waits": null
+},
+{
+"line": 86,
+"rec": {
+"name": "Nina Achterberg",
+"email": "nina_achterberg@shoreline.example",
+"phone": "5557890723",
+"street": "334 Sedge Rd",
+"city": "Birchmere",
+"postcode": "04107",
+"since": null,
+"owesCents": 23577,
+"mayEmail": false,
+"extra": {
+"Partner": "Steve Thackeray",
+"Anniversary": "27/11/1966",
+"Total spent": "42.68",
+"Notes": "try 555-635-1333 if no answer"
+}
+},
+"waits": null
+},
+{
+"line": 87,
+"rec": {
+"name": "Priya Marchetti",
+"email": "priyamarchetti@shoreline.example",
+"phone": "5553540094",
+"street": "486 Shore Rd",
+"city": "Little Sedge",
+"postcode": "04033",
+"since": "2017-11-16",
+"owesCents": 17137,
+"mayEmail": null,
+"extra": {
+"Partner": "Fatima Aguilar",
+"Anniversary": "12/02/2001",
+"Total spent": "617.24",
+"Notes": "Moved from 14 Mill St, Birchmere 04107"
+}
+},
+"waits": null
+},
+{
+"line": 88,
+"rec": {
+"name": "Priya Birdsall",
+"email": "priya_birdsall45@lakemail.example",
+"phone": "5558645686",
+"street": "169 Old Ferry Rd",
+"city": "Birchmere",
+"postcode": "04107",
+"since": "2009-10-24",
+"owesCents": 0,
+"mayEmail": null,
+"extra": {
+"Partner": "Carl Radcliffe",
+"Anniversary": "06/03/1988",
+"Total spent": "316.51",
+"Notes": "Paid 04/12/2024 in cash, \"thank you\""
+}
+},
+"waits": null
+},
+{
+"line": 89,
+"rec": {
+"name": "Yvonne Byrne",
+"email": "yvonne.byrne@shoreline.example",
+"phone": "5553263716",
+"street": "1988 Sedge Rd",
+"city": "Birchmere",
+"postcode": "04107",
+"since": "2013-02-22",
+"owesCents": 8349,
+"mayEmail": false,
+"extra": {
+"Partner": null,
+"Anniversary": "08/10/1941",
+"Total spent": "332.53",
+"Notes": "Call before 9, not after"
+}
+},
+"waits": null
+},
+{
+"line": 90,
+"rec": {
+"name": "Josephine Byrne",
+"email": "josephinebyrne@shoreline.example",
+"phone": "5558134919",
+"street": "441 Landing Rd",
+"city": "Birchmere",
+"postcode": "04107",
+"since": "2010-05-11",
+"owesCents": -8852,
+"mayEmail": null,
+"extra": {
+"Partner": "Doris Amundsen",
+"Anniversary": "21/05/1968",
+"Total spent": "741.71",
+"Notes": "Said \"never again\", came back"
+}
+},
+"waits": null
+},
+{
+"line": 91,
+"rec": {
+"name": "Carl Pemberton",
+"email": "carl_pemberton@shoreline.example",
+"phone": "5558951112",
+"street": "928 Pike Hollow Rd",
+"city": "Orrin Falls",
+"postcode": "04021",
+"since": "2024-10-27",
+"owesCents": -3403,
+"mayEmail": false,
+"extra": {
+"Partner": null,
+"Anniversary": "03/11/1991",
+"Total spent": "655.48",
+"Notes": "New email: old.address46@lakemail.example"
+}
+},
+"waits": null
+},
+{
+"line": 92,
+"rec": {
+"name": "Ida Dunlap",
+"email": "idadunlap@orrinnet.example",
+"phone": "5554280587",
+"street": "133 Alder Ct",
+"city": "Marl Bay",
+"postcode": "04219",
+"since": "2020-07-19",
+"owesCents": 15632,
+"mayEmail": false,
+"extra": {
+"Partner": "Otis Bassett",
+"Anniversary": "19/04/1986",
+"Total spent": "52.54",
+"Notes": "Order #8162, 3/4/2023\n\nleave at no. 12"
+}
+},
+"waits": null
+},
+{
+"line": 95,
+"rec": {
+"name": "Heidi Finnegan",
+"email": "heidifinnegan98@lakemail.example",
+"phone": "5559301124",
+"street": "1922 Boathouse Ln",
+"city": "Orrin Falls",
+"postcode": "04021",
+"since": "2023-03-05",
+"owesCents": 20067,
+"mayEmail": null,
+"extra": {
+"Partner": "Joseph Salazar",
+"Anniversary": "03/02/1942",
+"Total spent": "237.48",
+"Notes": "Order #6430, 3/4/2023\n\nleave at no. 12"
+}
+},
+"waits": null
+},
+{
+"line": 98,
+"rec": {
+"name": "Ted Dombrowski",
+"email": "teddombrowski16@shoreline.example",
+"phone": "5554405330",
+"street": "424 Pike Hollow Rd",
+"city": "Marl Bay",
+"postcode": "04219",
+"since": "2011-05-22",
+"owesCents": 0,
+"mayEmail": null,
+"extra": {
+"Partner": "Jack Tuttle",
+"Anniversary": "02/10/1978",
+"Total spent": "621.23",
+"Notes": "Order #456, 3/4/2023\n\nleave at no. 12"
+}
+},
+"waits": null
+},
+{
+"line": 101,
+"rec": {
+"name": "Dana Brubaker",
+"email": "dana_brubaker72@orrinnet.example",
+"phone": "5555402682",
+"street": "150 Chapel Hill Rd",
+"city": "Cutter's Bend",
+"postcode": "04188",
+"since": "2009-11-06",
+"owesCents": 17539,
+"mayEmail": null,
+"extra": {
+"Partner": "Carl Parkhurst",
+"Anniversary": "27/10/1969",
+"Total spent": "252.40",
+"Notes": "New email: old.address51@lakemail.example"
+}
+},
+"waits": null
+},
+{
+"line": 102,
+"rec": {
+"name": "Isaac Dahlberg",
+"email": "isaac_dahlberg@post.example",
+"phone": "5559088518",
+"street": "674 Stone Bridge Rd",
+"city": "Orrin Falls",
+"postcode": "04021",
+"since": "2023-09-05",
+"owesCents": 0,
+"mayEmail": false,
+"extra": {
+"Partner": "Hannah Achterberg",
+"Anniversary": "28/08/1974",
+"Total spent": "500.33",
+"Notes": "Call before 9, not after"
+}
+},
+"waits": null
+},
+{
+"line": 103,
+"rec": {
+"name": "Renée Mulligan",
+"email": "renee_mulligan@lakemail.example",
+"phone": "5555712886",
+"street": "18 Sawmill Rd",
+"city": "Orrin Falls",
+"postcode": "04021",
+"since": "2018-10-05",
+"owesCents": 15493,
+"mayEmail": null,
+"extra": {
+"Partner": null,
+"Anniversary": "11/02/1968",
+"Total spent": "800.90",
+"Notes": "New email: old.address13@lakemail.example"
+}
+},
+"waits": null
+},
+{
+"line": 104,
+"rec": {
+"name": "Frances Drummond",
+"email": "frances.drummond33@orrinnet.example",
+"phone": "5558568299",
+"street": "676 Quarry Rd",
+"city": "Orrin Falls",
+"postcode": "04021",
+"since": "2020-04-23",
+"owesCents": 105186,
+"mayEmail": false,
+"extra": {
+"Partner": null,
+"Anniversary": "09/09/1991",
+"Total spent": "68.75",
+"Notes": "try 555-768-0582 if no answer"
+}
+},
+"waits": null
+},
+{
+"line": 105,
+"rec": {
+"name": "Pete Fairbanks",
+"email": "pete_fairbanks@orrinnet.example",
+"phone": "5558889216",
+"street": "1481 Chapel Hill Rd",
+"city": "Marl Bay",
+"postcode": "04219",
+"since": "2019-06-15",
+"owesCents": 15277,
+"mayEmail": false,
+"extra": {
+"Partner": null,
+"Anniversary": "25/12/1955",
+"Total spent": "585.47",
+"Notes": "Order #3657, 3/4/2023\n\nleave at no. 12"
+}
+},
+"waits": null
+},
+{
+"line": 108,
+"rec": {
+"name": "Pete Strickland",
+"email": null,
+"phone": "5559941413",
+"street": "942 Cattail Ln",
+"city": "Birchmere",
+"postcode": "04107",
+"since": "2014-07-26",
+"owesCents": 265474,
+"mayEmail": null,
+"extra": {
+"Partner": null,
+"Anniversary": "17/02/1952",
+"Total spent": "476.80",
+"Notes": "Paid 04/12/2024 in cash, \"thank you\""
+}
+},
+"waits": null
+},
+{
+"line": 109,
+"rec": {
+"name": "Keisha MacAllister",
+"email": "keishamacallister59@post.example",
+"phone": "5552884799",
+"street": "1043 Pike Hollow Rd",
+"city": "Harrow Landing",
+"postcode": "04163",
+"since": "2010-07-18",
+"owesCents": 0,
+"mayEmail": null,
+"extra": {
+"Partner": null,
+"Anniversary": "21/11/1986",
+"Total spent": "153.02",
+"Notes": null
+}
+},
+"waits": null
+},
+{
+"line": 110,
+"rec": {
+"name": "Wanda Kirkpatrick",
+"email": "wanda_kirkpatrick@orrinnet.example",
+"phone": "5559173235",
+"street": "346 Creamery Rd",
+"city": "Cutter's Bend",
+"postcode": "04188",
+"since": "2013-03-12",
+"owesCents": 0,
+"mayEmail": null,
+"extra": {
+"Partner": "Dana Pacheco",
+"Anniversary": "05/07/1988",
+"Total spent": "497.52",
+"Notes": null
+}
+},
+"waits": null
+},
+{
+"line": 111,
+"rec": {
+"name": "Luther Kasprzak",
+"email": "lutherkasprzak@lakemail.example",
+"phone": null,
+"street": "899 Osprey Ct",
+"city": "Little Sedge",
+"postcode": "04033",
+"since": "2009-07-16",
+"owesCents": 0,
+"mayEmail": null,
+"extra": {
+"Partner": "Lillian Khoury",
+"Anniversary": "25/07/1949",
+"Total spent": "675.72",
+"Notes": null
+}
+},
+"waits": null
+},
+{
+"line": 112,
+"rec": {
+"name": "Samira Larkin",
+"email": "samiralarkin59@lakemail.example",
+"phone": "5553567952",
+"street": "936 Boathouse Ln",
+"city": "Orrin Falls",
+"postcode": "04021",
+"since": "2019-12-12",
+"owesCents": 8576,
+"mayEmail": null,
+"extra": {
+"Partner": "Rachel Pemberton",
+"Anniversary": "20/05/1989",
+"Total spent": "446.21",
+"Notes": "Sister of Rachel Pemberton"
+}
+},
+"waits": null
+},
+{
+"line": 113,
+"rec": {
+"name": "Lillian Quintero",
+"email": "lillian_quintero@orrinnet.example",
+"phone": "5557164809",
+"street": "1294 Chapel Hill Rd",
+"city": "Marl Bay",
+"postcode": "04219",
+"since": null,
+"owesCents": 0,
+"mayEmail": false,
+"extra": {
+"Partner": "Angela Underhill",
+"Anniversary": "27/11/1959",
+"Total spent": "814.76",
+"Notes": "Said \"never again\", came back"
+}
+},
+"waits": null
+},
+{
+"line": 114,
+"rec": {
+"name": "Renée Hightower",
+"email": "renee.hightower94@lakemail.example",
+"phone": "5555051102",
+"street": "1242 Cedar St",
+"city": "Little Sedge",
+"postcode": "04033",
+"since": "2018-01-21",
+"owesCents": 21716,
+"mayEmail": null,
+"extra": {
+"Partner": null,
+"Anniversary": "18/11/1961",
+"Total spent": "814.57",
+"Notes": "White lilies only\nno roses"
+}
+},
+"waits": null
+},
+{
+"line": 116,
+"rec": {
+"name": "Priya Rutledge",
+"email": "priya_rutledge@lakemail.example",
+"phone": "5552949126",
+"street": "97 Dam Rd",
+"city": "Little Sedge",
+"postcode": "04033",
+"since": "2010-06-20",
+"owesCents": 230921,
+"mayEmail": null,
+"extra": {
+"Partner": null,
+"Anniversary": "02/07/1987",
+"Total spent": "427.12",
+"Notes": "White lilies only\nno roses"
+}
+},
+"waits": null
+},
+{
+"line": 118,
+"rec": {
+"name": "Viola Müller",
+"email": "viola_muller@orrinnet.example",
+"phone": "5558515625",
+"street": "1966 Boathouse Ln",
+"city": "Birchmere",
+"postcode": "04107",
+"since": "2011-01-18",
+"owesCents": 0,
+"mayEmail": null,
+"extra": {
+"Partner": "Heidi Castellano",
+"Anniversary": "20/12/1998",
+"Total spent": "794.91",
+"Notes": "Sister of Heidi Castellano"
+}
+},
+"waits": null
+},
+{
+"line": 119,
+"rec": {
+"name": "Chloë Van Dyke",
+"email": "chloevandyke@shoreline.example",
+"phone": "5559458404",
+"street": "72 Creamery Rd",
+"city": "Cutter's Bend",
+"postcode": "04188",
+"since": "2021-12-11",
+"owesCents": 0,
+"mayEmail": false,
+"extra": {
+"Partner": null,
+"Anniversary": "02/06/1953",
+"Total spent": "394.05",
+"Notes": "Moved from 14 Mill St, Birchmere 04107"
+}
+},
+"waits": null
+},
+{
+"line": 120,
+"rec": {
+"name": "Greg Van Dyke",
+"email": "greg.vandyke@lakemail.example",
+"phone": "5556140682",
+"street": "1526 Tamarack Dr",
+"city": "Cutter's Bend",
+"postcode": "04188",
+"since": "2021-02-12",
+"owesCents": 248212,
+"mayEmail": null,
+"extra": {
+"Partner": null,
+"Anniversary": "28/05/1988",
+"Total spent": "24.77",
+"Notes": "New email: old.address80@lakemail.example"
+}
+},
+"waits": null
+},
+{
+"line": 121,
+"rec": {
+"name": "Mohammed Sandoval",
+"email": "mohammed_sandoval@post.example",
+"phone": "5557045518",
+"street": "449 Heron Way",
+"city": "Marl Bay",
+"postcode": "04219",
+"since": "2010-12-14",
+"owesCents": 166659,
+"mayEmail": false,
+"extra": {
+"Partner": null,
+"Anniversary": "21/01/2003",
+"Total spent": "460.97",
+"Notes": "Order #2752, 3/4/2023\n\nleave at no. 12"
+}
+},
+"waits": null
+},
+{
+"line": 124,
+"rec": {
+"name": "Hannah Blanchard",
+"email": "hannah_blanchard41@post.example",
+"phone": "5558606696",
+"street": "1253 Loon Ln",
+"city": "Little Sedge",
+"postcode": "04033",
+"since": "2019-07-08",
+"owesCents": 16686,
+"mayEmail": false,
+"extra": {
+"Partner": "Dana Cheung",
+"Anniversary": "15/07/1979",
+"Total spent": "292.04",
+"Notes": "Sister of Dana Cheung"
+}
+},
+"waits": {
+"line": 124,
+"fields": [
+"since"
+],
+"fix": {
+"since": "08/07/2019"
+},
+"n": 1
+}
+},
+{
+"line": 125,
+"rec": {
+"name": "Amy Engstrom",
+"email": "amyengstrom@orrinnet.example",
+"phone": "5557691825",
+"street": "1597 Depot St",
+"city": "Orrin Falls",
+"postcode": "04021",
+"since": "2015-02-25",
+"owesCents": 20113,
+"mayEmail": false,
+"extra": {
+"Partner": null,
+"Anniversary": "24/03/1958",
+"Total spent": "107.19",
+"Notes": "Order #7846, 3/4/2023\n\nleave at no. 12"
+}
+},
+"waits": null
+},
+{
+"line": 128,
+"rec": {
+"name": "Hannah Kirkpatrick",
+"email": "hannahkirkpatrick43@post.example",
+"phone": "5552794711",
+"street": "587 Sedge Rd",
+"city": "Cutter's Bend",
+"postcode": "04188",
+"since": "2023-04-07",
+"owesCents": 13704,
+"mayEmail": null,
+"extra": {
+"Partner": "Phyllis Tuttle",
+"Anniversary": "06/02/1990",
+"Total spent": "662.33",
+"Notes": "try 555-417-2778 if no answer"
+}
+},
+"waits": null
+},
+{
+"line": 129,
+"rec": {
+"name": "Mohammed Marchetti",
+"email": "mohammed_marchetti@orrinnet.example",
+"phone": "5553348632",
+"street": "1180 Perch Cove Rd",
+"city": "Little Sedge",
+"postcode": "04033",
+"since": "2016-01-30",
+"owesCents": 0,
+"mayEmail": null,
+"extra": {
+"Partner": null,
+"Anniversary": "09/05/1963",
+"Total spent": "701.89",
+"Notes": "New email: old.address14@lakemail.example"
+}
+},
+"waits": null
+},
+{
+"line": 130,
+"rec": {
+"name": "Irene Slattery",
+"email": "irene.slattery6@shoreline.example",
+"phone": "5553268923",
+"street": "1940 Cedar St",
+"city": "Harrow Landing",
+"postcode": "04163",
+"since": "2012-02-10",
+"owesCents": 22168,
+"mayEmail": false,
+"extra": {
+"Partner": null,
+"Anniversary": "05/11/1963",
+"Total spent": "339.77",
+"Notes": "Order #1553, 3/4/2023\n\nleave at no. 12"
+}
+},
+"waits": null
+},
+{
+"line": 133,
+"rec": {
+"name": "Isabel Smith-Jones",
+"email": "isabelsmithjones21@post.example",
+"phone": "5558024188",
+"street": "1281 Quarry Rd",
+"city": "Cutter's Bend",
+"postcode": "04188",
+"since": "2012-12-08",
+"owesCents": 0,
+"mayEmail": null,
+"extra": {
+"Partner": "Odessa Aguilar",
+"Anniversary": "28/09/1973",
+"Total spent": "464.47",
+"Notes": "Order #9549, 3/4/2023\n\nleave at no. 12"
+}
+},
+"waits": null
+},
+{
+"line": 136,
+"rec": {
+"name": "Josephine Quintero",
+"email": null,
+"phone": "5556397114",
+"street": "1312 Church St",
+"city": "Orrin Falls",
+"postcode": "04021",
+"since": "2021-03-02",
+"owesCents": 0,
+"mayEmail": false,
+"extra": {
+"Partner": null,
+"Anniversary": "15/04/1997",
+"Total spent": "474.17",
+"Notes": null
+}
+},
+"waits": null
+},
+{
+"line": 137,
+"rec": {
+"name": "Sylvia Van Dyke",
+"email": "sylviavandyke@lakemail.example",
+"phone": "5559149763",
+"street": "1439 Lantern Hill Rd",
+"city": "Harrow Landing",
+"postcode": "04163",
+"since": "2024-12-14",
+"owesCents": 0,
+"mayEmail": false,
+"extra": {
+"Partner": null,
+"Anniversary": "28/09/1958",
+"Total spent": "133.60",
+"Notes": "Moved from 14 Mill St, Birchmere 04107"
+}
+},
+"waits": null
+},
+{
+"line": 138,
+"rec": {
+"name": "Albert Pruitt",
+"email": "albert_pruitt11@shoreline.example",
+"phone": "5553502619",
+"street": "468 Boathouse Ln",
+"city": "Cutter's Bend",
+"postcode": "04188",
+"since": "2019-01-13",
+"owesCents": 0,
+"mayEmail": null,
+"extra": {
+"Partner": "Derek Dombrowski",
+"Anniversary": "20/11/1947",
+"Total spent": "805.60",
+"Notes": null
+}
+},
+"waits": null
+},
+{
+"line": 139,
+"rec": {
+"name": "Naomi Eastman",
+"email": null,
+"phone": "5559229409",
+"street": "928 Pike Hollow Rd",
+"city": "Cutter's Bend",
+"postcode": "04188",
+"since": "2009-12-15",
+"owesCents": -5675,
+"mayEmail": null,
+"extra": {
+"Partner": "Fatima Aguilar",
+"Anniversary": "18/11/2002",
+"Total spent": "100.23",
+"Notes": null
+}
+},
+"waits": null
+},
+{
+"line": 140,
+"rec": {
+"name": "Jean-Luc Dunlap",
+"email": null,
+"phone": "5553345950",
+"street": "22 Boathouse Ln",
+"city": "Little Sedge",
+"postcode": "04033",
+"since": "2021-10-03",
+"owesCents": 16914,
+"mayEmail": null,
+"extra": {
+"Partner": null,
+"Anniversary": "06/09/1952",
+"Total spent": "535.98",
+"Notes": null
+}
+},
+"waits": null
+},
+{
+"line": 141,
+"rec": {
+"name": "Doris Pemberton",
+"email": "doris_pemberton@post.example",
+"phone": "5553205350",
+"street": "1657 Pike Hollow Rd",
+"city": "Little Sedge",
+"postcode": "04033",
+"since": "2010-07-28",
+"owesCents": 0,
+"mayEmail": null,
+"extra": {
+"Partner": "Hannah Dunlap",
+"Anniversary": "05/11/1989",
+"Total spent": "157.38",
+"Notes": null
+}
+},
+"waits": null
+},
+{
+"line": 142,
+"rec": {
+"name": "Jean-Luc Cardenas",
+"email": "jeanluccardenas36@shoreline.example",
+"phone": "5555889722",
+"street": "833 Loon Ln",
+"city": "Orrin Falls",
+"postcode": "04021",
+"since": "2021-07-14",
+"owesCents": 4296,
+"mayEmail": false,
+"extra": {
+"Partner": null,
+"Anniversary": "22/10/1981",
+"Total spent": "179.33",
+"Notes": "White lilies only\nno roses"
+}
+},
+"waits": null
+},
+{
+"line": 144,
+"rec": {
+"name": "Carol Neumann",
+"email": "carol.neumann@orrinnet.example",
+"phone": "5556899102",
+"street": "657 Perch Cove Rd",
+"city": "Orrin Falls",
+"postcode": "04021",
+"since": "2011-11-11",
+"owesCents": 16755,
+"mayEmail": false,
+"extra": {
+"Partner": "Josephine Aguilar",
+"Anniversary": "21/05/1958",
+"Total spent": "858.48",
+"Notes": "try 555-449-4084 if no answer"
+}
+},
+"waits": null
+},
+{
+"line": 145,
+"rec": {
+"name": "Rita Cheung",
+"email": "rita.cheung13@shoreline.example",
+"phone": "5559291153",
+"street": "1626 Creamery Rd",
+"city": "Orrin Falls",
+"postcode": "04021",
+"since": "2013-09-21",
+"owesCents": 0,
+"mayEmail": null,
+"extra": {
+"Partner": "Fatima Halvorsen",
+"Anniversary": "26/12/2002",
+"Total spent": "643.74",
+"Notes": "Order #2133, 3/4/2023\n\nleave at no. 12"
+}
+},
+"waits": null
+},
+{
+"line": 148,
+"rec": {
+"name": "Mary Ann Lindqvist",
+"email": "maryannlindqvist@shoreline.example",
+"phone": "5552668713",
+"street": "450 Creamery Rd",
+"city": "Orrin Falls",
+"postcode": "04021",
+"since": "2016-02-07",
+"owesCents": 0,
+"mayEmail": null,
+"extra": {
+"Partner": null,
+"Anniversary": "10/04/2000",
+"Total spent": "499.28",
+"Notes": "New email: old.address86@lakemail.example"
+}
+},
+"waits": null
+},
+{
+"line": 149,
+"rec": {
+"name": "Audrey Bodine",
+"email": "audrey_bodine@lakemail.example",
+"phone": "5558087199",
+"street": "1590 Chapel Hill Rd",
+"city": "Little Sedge",
+"postcode": "04033",
+"since": "2016-05-25",
+"owesCents": 13324,
+"mayEmail": false,
+"extra": {
+"Partner": null,
+"Anniversary": "06/12/1958",
+"Total spent": "256.26",
+"Notes": null
+}
+},
+"waits": null
+},
+{
+"line": 150,
+"rec": {
+"name": "Aaron Rutledge",
+"email": null,
+"phone": "5552999977",
+"street": "586 Old Ferry Rd",
+"city": "Harrow Landing",
+"postcode": "04163",
+"since": "2015-06-06",
+"owesCents": 0,
+"mayEmail": null,
+"extra": {
+"Partner": "Joseph Lockhart",
+"Anniversary": "21/05/1960",
+"Total spent": "799.41",
+"Notes": null
+}
+},
+"waits": null
+},
+{
+"line": 151,
+"rec": {
+"name": "Aaron Fairbanks",
+"email": "aaron.fairbanks40@lakemail.example",
+"phone": "5557718530",
+"street": "1864 Loon Ln",
+"city": "Harrow Landing",
+"postcode": "04163",
+"since": "2010-04-20",
+"owesCents": 0,
+"mayEmail": false,
+"extra": {
+"Partner": "Stanley Whitaker",
+"Anniversary": "15/10/1970",
+"Total spent": "671.50",
+"Notes": "White lilies only\nno roses"
+}
+},
+"waits": null
+},
+{
+"line": 153,
+"rec": {
+"name": "André Jarvis",
+"email": "andrejarvis5@lakemail.example",
+"phone": "5553074616",
+"street": "881 Cattail Ln",
+"city": "Birchmere",
+"postcode": "04107",
+"since": "2022-06-11",
+"owesCents": 0,
+"mayEmail": null,
+"extra": {
+"Partner": "Alan Castleton",
+"Anniversary": "08/05/1973",
+"Total spent": "494.05",
+"Notes": "White lilies only\nno roses"
+}
+},
+"waits": null
+},
+{
+"line": 155,
+"rec": {
+"name": "Sean De la Cruz",
+"email": "sean_delacruz47@orrinnet.example",
+"phone": "5554364281",
+"street": "515 Sawmill Rd",
+"city": "Cutter's Bend",
+"postcode": "04188",
+"since": "2017-11-29",
+"owesCents": 4527,
+"mayEmail": false,
+"extra": {
+"Partner": "Lois Osei",
+"Anniversary": "13/12/1981",
+"Total spent": "2.81",
+"Notes": "Said \"never again\", came back"
+}
+},
+"waits": null
+},
+{
+"line": 156,
+"rec": {
+"name": "Stanley Kirkpatrick",
+"email": "stanley_kirkpatrick@lakemail.example",
+"phone": "5558770644",
+"street": "94 Church St",
+"city": "Marl Bay",
+"postcode": "04219",
+"since": "2020-02-29",
+"owesCents": 0,
+"mayEmail": null,
+"extra": {
+"Partner": "Lois Fairbanks",
+"Anniversary": "11/04/1974",
+"Total spent": "622.17",
+"Notes": "White lilies only\nno roses"
+}
+},
+"waits": null
+},
+{
+"line": 158,
+"rec": {
+"name": "Sean Pruitt",
+"email": "seanpruitt65@orrinnet.example",
+"phone": "5553058747",
+"street": "989 Boathouse Ln",
+"city": "Cutter's Bend",
+"postcode": "04188",
+"since": "2013-09-17",
+"owesCents": 0,
+"mayEmail": false,
+"extra": {
+"Partner": "Earl Bassett",
+"Anniversary": "06/11/1945",
+"Total spent": "20.72",
+"Notes": "Call before 9, not after"
+}
+},
+"waits": null
+},
+{
+"line": 159,
+"rec": {
+"name": "Troy Gundersen",
+"email": "troygundersen@orrinnet.example",
+"phone": null,
+"street": "892 Kettle Pond Rd",
+"city": "Cutter's Bend",
+"postcode": "04188",
+"since": "2022-12-29",
+"owesCents": 5942,
+"mayEmail": null,
+"extra": {
+"Partner": "Mohammed Tuttle",
+"Anniversary": "22/06/1995",
+"Total spent": "183.71",
+"Notes": "Call before 9, not after"
+}
+},
+"waits": null
+},
+{
+"line": 160,
+"rec": {
+"name": "Hannah Byrne",
+"email": "hannah.byrne@lakemail.example",
+"phone": "5559386563",
+"street": "876 Lantern Hill Rd",
+"city": "Orrin Falls",
+"postcode": "04021",
+"since": "2017-08-17",
+"owesCents": -1489,
+"mayEmail": null,
+"extra": {
+"Partner": null,
+"Anniversary": "06/11/1941",
+"Total spent": "604.80",
+"Notes": null
+}
+},
+"waits": null
+},
+{
+"line": 161,
+"rec": {
+"name": "Pete Alvarado",
+"email": "petealvarado@lakemail.example",
+"phone": "5556279662",
+"street": "669 Boathouse Ln",
+"city": "Harrow Landing",
+"postcode": "04163",
+"since": "2022-05-10",
+"owesCents": 230488,
+"mayEmail": null,
+"extra": {
+"Partner": "Curtis Thackeray",
+"Anniversary": "10/10/1971",
+"Total spent": "897.04",
+"Notes": "try 555-569-1197 if no answer"
+}
+},
+"waits": null
+}
+],
+"columns": [
+[
+"Who",
+[
+"name"
+]
+],
+[
+"Partner",
+[
+"x"
+]
+],
+[
+"Their number",
+[
+"phone"
+]
+],
+[
+"Email",
+[
+"email"
+]
+],
+[
+"Where",
+[
+"street"
+]
+],
+[
+"Town",
+[
+"city"
+]
+],
+[
+"Zip",
+[
+"postcode"
+]
+],
+[
+"Been coming since",
+[
+"since"
+]
+],
+[
+"Anniversary",
+[
+"x"
+]
+],
+[
+"Total spent",
+[
+"x"
+]
+],
+[
+"IOU",
+[
+"owesCents"
+]
+],
+[
+"No mailings",
+[
+"mayEmail"
+]
+],
+[
+"Notes",
+[
+"x"
+]
+]
+],
+"headless": false,
+"id": "g02",
+"customers": [
+{
+"name": "Pablo Merriweather",
+"email": "pablo_merriweather@post.example",
+"phone": null,
+"street": "1720 Creamery Rd",
+"city": "Marl Bay",
+"postcode": "04219",
+"since": "2015-11-17",
+"owesCents": 7981,
+"mayEmail": null,
+"extra": {
+"Partner": null,
+"Anniversary": "03/10/1966",
+"Total spent": "644.68",
+"Notes": "White lilies only\nno roses"
+}
+},
+{
+"name": "Eric MacAllister",
+"email": "eric_macallister@shoreline.example",
+"phone": "5556592243",
+"street": "37 Osprey Ct",
+"city": "Orrin Falls",
+"postcode": "04021",
+"since": "2010-08-03",
+"owesCents": 238921,
+"mayEmail": null,
+"extra": {
+"Partner": null,
+"Anniversary": "01/05/1976",
+"Total spent": "475.06",
+"Notes": "Sister of Dale Yoder"
+}
+},
+{
+"name": "Keisha Marchetti",
+"email": "keisha_marchetti@shoreline.example",
+"phone": "5558780233",
+"street": "1676 Chapel Hill Rd",
+"city": "Harrow Landing",
+"postcode": "04163",
+"since": "2017-05-06",
+"owesCents": -8748,
+"mayEmail": null,
+"extra": {
+"Partner": "Wanda Engstrom",
+"Anniversary": "11/02/1963",
+"Total spent": "896.98",
+"Notes": "Moved from 14 Mill St, Birchmere 04107"
+}
+},
+{
+"name": "Viola Alvarado",
+"email": null,
+"phone": "5558764812",
+"street": "555 Quarry Rd",
+"city": "Orrin Falls",
+"postcode": "04021",
+"since": "2021-02-04",
+"owesCents": 16831,
+"mayEmail": null,
+"extra": {
+"Partner": "Charlotte Radcliffe",
+"Anniversary": "20/11/1949",
+"Total spent": "357.56",
+"Notes": null
+}
+},
+{
+"name": "Lillian Pacheco",
+"email": "lillian_pacheco@post.example",
+"phone": "5554232090",
+"street": "1014 Beaver Dam Rd",
+"city": "Cutter's Bend",
+"postcode": "04188",
+"since": "2023-04-10",
+"owesCents": 21041,
+"mayEmail": null,
+"extra": {
+"Partner": "Otis Castleton",
+"Anniversary": "16/10/1975",
+"Total spent": "126.90",
+"Notes": null
+}
+},
+{
+"name": "Harold Vogel",
+"email": "haroldvogel@orrinnet.example",
+"phone": "5557859925",
+"street": "1525 Cattail Ln",
+"city": "Harrow Landing",
+"postcode": "04163",
+"since": "2015-10-21",
+"owesCents": 0,
+"mayEmail": null,
+"extra": {
+"Partner": "Andre Yoder",
+"Anniversary": "02/12/1965",
+"Total spent": "814.61",
+"Notes": "Order #5578, 3/4/2023\n\nleave at no. 12"
+}
+},
+{
+"name": "Yvonne Wexler",
+"email": "yvonne.wexler48@orrinnet.example",
+"phone": "5555485733",
+"street": "307 Cedar St",
+"city": "Cutter's Bend",
+"postcode": "04188",
+"since": "2012-07-27",
+"owesCents": -1266,
+"mayEmail": false,
+"extra": {
+"Partner": null,
+"Anniversary": "02/02/1975",
+"Total spent": "715.22",
+"Notes": "New email: old.address22@lakemail.example"
+}
+},
+{
+"name": "Quentin Whitaker",
+"email": "quentin_whitaker@post.example",
+"phone": "5554637146",
+"street": "1462 Dam Rd",
+"city": "Orrin Falls",
+"postcode": "04021",
+"since": "2024-06-20",
+"owesCents": 23372,
+"mayEmail": false,
+"extra": {
+"Partner": "Ben Duarte",
+"Anniversary": "15/11/1957",
+"Total spent": "766.93",
+"Notes": null
+}
+},
+{
+"name": "Stella Osei",
+"email": "stellaosei4@orrinnet.example",
+"phone": "5555014376",
+"street": "745 Sedge Rd",
+"city": "Birchmere",
+"postcode": "04107",
+"since": "2019-11-13",
+"owesCents": 2737,
+"mayEmail": false,
+"extra": {
+"Partner": "Albert Bodine",
+"Anniversary": "24/06/1989",
+"Total spent": "500.83",
+"Notes": "New email: old.address20@lakemail.example"
+}
+},
+{
+"name": "Zoë Hightower",
+"email": "zoe_hightower27@orrinnet.example",
+"phone": "5556054206",
+"street": "526 Chapel Hill Rd",
+"city": "Harrow Landing",
+"postcode": "04163",
+"since": "2024-06-30",
+"owesCents": 0,
+"mayEmail": null,
+"extra": {
+"Partner": "Hannah Quintero",
+"Anniversary": "04/11/1983",
+"Total spent": "337.08",
+"Notes": "Sister of Hannah Quintero"
+}
+},
+{
+"name": "Viola O'Brien",
+"email": "viola.obrien@post.example",
+"phone": "5557305653",
+"street": "1411 Depot St",
+"city": "Birchmere",
+"postcode": "04107",
+"since": "2022-04-27",
+"owesCents": 12836,
+"mayEmail": null,
+"extra": {
+"Partner": "Stella Fairbanks",
+"Anniversary": "01/01/1979",
+"Total spent": "756.64",
+"Notes": "Sister of Stella Fairbanks"
+}
+},
+{
+"name": "Otis Blanchard",
+"email": "otis.blanchard51@shoreline.example",
+"phone": "5558412726",
+"street": "8 Dam Rd",
+"city": "Harrow Landing",
+"postcode": "04163",
+"since": "2023-11-15",
+"owesCents": -4095,
+"mayEmail": false,
+"extra": {
+"Partner": "Agnes Wexler",
+"Anniversary": "03/07/1947",
+"Total spent": "178.27",
+"Notes": null
+}
+},
+{
+"name": "Chloë Castellano",
+"email": "chloe_castellano@post.example",
+"phone": "5556732796",
+"street": "866 Pike Hollow Rd",
+"city": "Cutter's Bend",
+"postcode": "04188",
+"since": "2010-02-20",
+"owesCents": 10358,
+"mayEmail": null,
+"extra": {
+"Partner": "Isabel Sweeney",
+"Anniversary": "11/07/1992",
+"Total spent": "475.29",
+"Notes": null
+}
+},
+{
+"name": "Vernon Slattery",
+"email": "vernon_slattery@lakemail.example",
+"phone": "5552576301",
+"street": "1825 Heron Way",
+"city": "Harrow Landing",
+"postcode": "04163",
+"since": "2017-02-14",
+"owesCents": 0,
+"mayEmail": false,
+"extra": {
+"Partner": "Yvonne Underhill",
+"Anniversary": "26/02/1974",
+"Total spent": "849.47",
+"Notes": "Paid 04/12/2024 in cash, \"thank you\""
+}
+},
+{
+"name": "Wendell Bodine",
+"email": "wendell.bodine@shoreline.example",
+"phone": "5557869105",
+"street": "808 Cedar St",
+"city": "Orrin Falls",
+"postcode": "04021",
+"since": "2021-08-10",
+"owesCents": 10987,
+"mayEmail": null,
+"extra": {
+"Partner": null,
+"Anniversary": "24/03/1977",
+"Total spent": "514.28",
+"Notes": null
+}
+},
+{
+"name": "Joseph Grabowski",
+"email": "joseph_grabowski82@orrinnet.example",
+"phone": "5552063592",
+"street": "948 Ridge Rd",
+"city": "Harrow Landing",
+"postcode": "04163",
+"since": "2019-10-03",
+"owesCents": 270389,
+"mayEmail": null,
+"extra": {
+"Partner": null,
+"Anniversary": "20/02/1950",
+"Total spent": "655.51",
+"Notes": "White lilies only\nno roses"
+}
+},
+{
+"name": "Cecil Kasprzak",
+"email": "cecilkasprzak90@shoreline.example",
+"phone": "5554152905",
+"street": "1129 Mill St",
+"city": "Marl Bay",
+"postcode": "04219",
+"since": "2011-08-31",
+"owesCents": 601,
+"mayEmail": null,
+"extra": {
+"Partner": "Isabel Merriweather",
+"Anniversary": "22/07/1974",
+"Total spent": "471.15",
+"Notes": null
+}
+},
+{
+"name": "Karen Fairbanks",
+"email": "karen_fairbanks@orrinnet.example",
+"phone": "5555313028",
+"street": "1949 Cedar St",
+"city": "Cutter's Bend",
+"postcode": "04188",
+"since": "2010-08-26",
+"owesCents": 21260,
+"mayEmail": null,
+"extra": {
+"Partner": "Keisha Nakamura",
+"Anniversary": "24/06/1988",
+"Total spent": "309.57",
+"Notes": "try 555-325-1102 if no answer"
+}
+},
+{
+"name": "Dana Arbogast",
+"email": "dana.arbogast@shoreline.example",
+"phone": "5553242891",
+"street": "1483 Sedge Rd",
+"city": "Orrin Falls",
+"postcode": "04021",
+"since": "2024-10-23",
+"owesCents": 3369,
+"mayEmail": null,
+"extra": {
+"Partner": null,
+"Anniversary": "06/11/1944",
+"Total spent": "617.29",
+"Notes": "Paid 04/12/2024 in cash, \"thank you\""
+}
+},
+{
+"name": "Karen Bassett",
+"email": "karen_bassett39@lakemail.example",
+"phone": "5554425152",
+"street": "1708 Cedar St",
+"city": "Harrow Landing",
+"postcode": "04163",
+"since": null,
+"owesCents": 0,
+"mayEmail": null,
+"extra": {
+"Partner": "Lillian Tuttle",
+"Anniversary": "08/05/1951",
+"Total spent": "82.64",
+"Notes": "White lilies only\nno roses"
+}
+},
+{
+"name": "Earl Fairbanks",
+"email": "earl_fairbanks8@post.example",
+"phone": "5558760463",
+"street": "1787 Heron Way",
+"city": "Marl Bay",
+"postcode": "04219",
+"since": "2013-08-19",
+"owesCents": -7040,
+"mayEmail": null,
+"extra": {
+"Partner": "Zach Drummond",
+"Anniversary": "21/05/1985",
+"Total spent": "251.07",
+"Notes": "Call before 9, not after"
+}
+},
+{
+"name": "Steve O'Rourke",
+"email": "steve_orourke@lakemail.example",
+"phone": "5558124851",
+"street": "31 Ridge Rd",
+"city": "Marl Bay",
+"postcode": "04219",
+"since": "2018-07-01",
+"owesCents": 16738,
+"mayEmail": null,
+"extra": {
+"Partner": "Carl Cunningham",
+"Anniversary": "07/02/1957",
+"Total spent": "754.27",
+"Notes": "White lilies only\nno roses"
+}
+},
+{
+"name": "Carl Kimball",
+"email": "carl_kimball83@lakemail.example",
+"phone": "5558640693",
+"street": "1694 Beaver Dam Rd",
+"city": "Birchmere",
+"postcode": "04107",
+"since": "2012-12-21",
+"owesCents": -2767,
+"mayEmail": false,
+"extra": {
+"Partner": null,
+"Anniversary": "11/12/1995",
+"Total spent": "256.27",
+"Notes": "Order #6183, 3/4/2023\n\nleave at no. 12"
+}
+},
+{
+"name": "Rachel Rasmussen",
+"email": "rachel_rasmussen@post.example",
+"phone": "5555728997",
+"street": "1193 Shore Rd",
+"city": "Orrin Falls",
+"postcode": "04021",
+"since": "2024-02-08",
+"owesCents": 0,
+"mayEmail": false,
+"extra": {
+"Partner": null,
+"Anniversary": "18/04/1957",
+"Total spent": "208.82",
+"Notes": "Said \"never again\", came back"
+}
+},
+{
+"name": "Yvonne Khoury",
+"email": "yvonne.khoury@lakemail.example",
+"phone": "5552489924",
+"street": "783 Osprey Ct",
+"city": "Harrow Landing",
+"postcode": "04163",
+"since": "2009-11-14",
+"owesCents": 0,
+"mayEmail": null,
+"extra": {
+"Partner": "Josephine Atwater",
+"Anniversary": "26/06/1991",
+"Total spent": "734.50",
+"Notes": "Moved from 14 Mill St, Birchmere 04107"
+}
+},
+{
+"name": "Harold Merriweather",
+"email": null,
+"phone": "5553732759",
+"street": "131 Stone Bridge Rd",
+"city": "Harrow Landing",
+"postcode": "04163",
+"since": "2018-04-19",
+"owesCents": 0,
+"mayEmail": false,
+"extra": {
+"Partner": "Vernon Zapata",
+"Anniversary": "03/10/1968",
+"Total spent": "799.91",
+"Notes": "Sister of Vernon Zapata"
+}
+},
+{
+"name": "Isaac Cheung",
+"email": "isaac_cheung98@lakemail.example",
+"phone": "5556534958",
+"street": "1112 Dam Rd",
+"city": "Cutter's Bend",
+"postcode": "04188",
+"since": "2025-09-13",
+"owesCents": 0,
+"mayEmail": null,
+"extra": {
+"Partner": "Otis Gundersen",
+"Anniversary": "11/12/1965",
+"Total spent": "97.86",
+"Notes": "Call before 9, not after"
+}
+},
+{
+"name": "Zach Cunningham",
+"email": "zachcunningham62@shoreline.example",
+"phone": "5554739711",
+"street": "1933 Tamarack Dr",
+"city": "Marl Bay",
+"postcode": "04219",
+"since": "2011-09-05",
+"owesCents": 5867,
+"mayEmail": null,
+"extra": {
+"Partner": "Amy Leung",
+"Anniversary": "15/10/1973",
+"Total spent": "7.50",
+"Notes": "White lilies only\nno roses"
+}
+},
+{
+"name": "Zach Hightower",
+"email": "zach_hightower89@post.example",
+"phone": null,
+"street": "989 Sawmill Rd",
+"city": "Cutter's Bend",
+"postcode": "04188",
+"since": "2017-06-08",
+"owesCents": 21691,
+"mayEmail": null,
+"extra": {
+"Partner": "Troy Engstrom",
+"Anniversary": "20/03/1943",
+"Total spent": "677.59",
+"Notes": "White lilies only\nno roses"
+}
+},
+{
+"name": "Isabel Wexler",
+"email": "isabelwexler@orrinnet.example",
+"phone": "5554326588",
+"street": "907 Cedar St",
+"city": "Birchmere",
+"postcode": "04107",
+"since": "2019-03-27",
+"owesCents": 21633,
+"mayEmail": null,
+"extra": {
+"Partner": "Agnes Ouellette",
+"Anniversary": "07/12/1953",
+"Total spent": "386.54",
+"Notes": "Call before 9, not after"
+}
+},
+{
+"name": "Priya Núñez",
+"email": "priya_nunez6@lakemail.example",
+"phone": "5557205624",
+"street": "1900 Cedar St",
+"city": "Harrow Landing",
+"postcode": "04163",
+"since": "2015-11-29",
+"owesCents": 0,
+"mayEmail": null,
+"extra": {
+"Partner": "Yvonne Dunlap",
+"Anniversary": "28/04/1976",
+"Total spent": "669.51",
+"Notes": "White lilies only\nno roses"
+}
+},
+{
+"name": "Isabel Rasmussen",
+"email": "isabelrasmussen@post.example",
+"phone": "5555311174",
+"street": "1308 Alder Ct",
+"city": "Little Sedge",
+"postcode": "04033",
+"since": "2017-07-09",
+"owesCents": 0,
+"mayEmail": null,
+"extra": {
+"Partner": null,
+"Anniversary": "16/12/1950",
+"Total spent": "555.92",
+"Notes": "Call before 9, not after"
+}
+},
+{
+"name": "Françoise Alvarado",
+"email": "francoisealvarado@post.example",
+"phone": "5555336973",
+"street": "584 Kettle Pond Rd",
+"city": "Birchmere",
+"postcode": "04107",
+"since": "2024-07-20",
+"owesCents": 0,
+"mayEmail": null,
+"extra": {
+"Partner": "Javier Halvorsen",
+"Anniversary": "18/05/1961",
+"Total spent": "739.31",
+"Notes": "White lilies only\nno roses"
+}
+},
+{
+"name": "Derek O'Brien",
+"email": "derek.obrien@shoreline.example",
+"phone": "5556378732",
+"street": "489 Landing Rd",
+"city": "Birchmere",
+"postcode": "04107",
+"since": "2015-09-29",
+"owesCents": 21837,
+"mayEmail": false,
+"extra": {
+"Partner": "Zach Bodine",
+"Anniversary": "26/01/1981",
+"Total spent": "154.30",
+"Notes": "try 555-631-8836 if no answer"
+}
+},
+{
+"name": "Earl Atwater",
+"email": "earlatwater72@orrinnet.example",
+"phone": "5552465988",
+"street": "356 Beaver Dam Rd",
+"city": "Harrow Landing",
+"postcode": "04163",
+"since": "2010-08-31",
+"owesCents": 0,
+"mayEmail": null,
+"extra": {
+"Partner": null,
+"Anniversary": "28/02/2004",
+"Total spent": "258.21",
+"Notes": "New email: old.address25@lakemail.example"
+}
+},
+{
+"name": "Søren Merriweather",
+"email": "soren.merriweather1@shoreline.example",
+"phone": "5555956970",
+"street": "612 Whistler Ln",
+"city": "Orrin Falls",
+"postcode": "04021",
+"since": "2011-03-02",
+"owesCents": 0,
+"mayEmail": null,
+"extra": {
+"Partner": "Hannah Radcliffe",
+"Anniversary": "14/03/1963",
+"Total spent": "690.60",
+"Notes": null
+}
+},
+{
+"name": "Duane O'Rourke",
+"email": "duaneorourke@shoreline.example",
+"phone": null,
+"street": "348 Sedge Rd",
+"city": "Birchmere",
+"postcode": "04107",
+"since": "2023-10-08",
+"owesCents": 0,
+"mayEmail": null,
+"extra": {
+"Partner": null,
+"Anniversary": "26/06/1957",
+"Total spent": "859.06",
+"Notes": "try 555-726-9277 if no answer"
+}
+},
+{
+"name": "Jack Engstrom",
+"email": "jack_engstrom51@lakemail.example",
+"phone": "5554307964",
+"street": "1382 Loon Ln",
+"city": "Cutter's Bend",
+"postcode": "04188",
+"since": "2009-05-28",
+"owesCents": 0,
+"mayEmail": false,
+"extra": {
+"Partner": "Ida Marchetti",
+"Anniversary": "14/01/1980",
+"Total spent": "747.88",
+"Notes": null
+}
+},
+{
+"name": "Carl Amundsen",
+"email": "carl.amundsen88@orrinnet.example",
+"phone": "5558332632",
+"street": "1400 Cattail Ln",
+"city": "Marl Bay",
+"postcode": "04219",
+"since": "2018-02-11",
+"owesCents": 0,
+"mayEmail": null,
+"extra": {
+"Partner": "Melissa Kirkpatrick",
+"Anniversary": "20/01/1941",
+"Total spent": "368.77",
+"Notes": "Moved from 14 Mill St, Birchmere 04107"
+}
+},
+{
+"name": "Doris McElroy",
+"email": "dorismcelroy80@lakemail.example",
+"phone": "5555014154",
+"street": "1827 Sawmill Rd",
+"city": "Orrin Falls",
+"postcode": "04021",
+"since": "2025-02-14",
+"owesCents": 18569,
+"mayEmail": null,
+"extra": {
+"Partner": null,
+"Anniversary": "11/07/1974",
+"Total spent": "255.58",
+"Notes": null
+}
+},
+{
+"name": "Cecil Vogel",
+"email": "cecil_vogel@orrinnet.example",
+"phone": "5557386805",
+"street": "1368 Ridge Rd",
+"city": "Little Sedge",
+"postcode": "04033",
+"since": "2014-03-21",
+"owesCents": -5454,
+"mayEmail": false,
+"extra": {
+"Partner": null,
+"Anniversary": "27/04/1952",
+"Total spent": "554.22",
+"Notes": "White lilies only\nno roses"
+}
+},
+{
+"name": "Lillian Dombrowski",
+"email": "lillian.dombrowski@lakemail.example",
+"phone": "5556468617",
+"street": "1392 Mill St",
+"city": "Cutter's Bend",
+"postcode": "04188",
+"since": "2009-06-14",
+"owesCents": 4540,
+"mayEmail": null,
+"extra": {
+"Partner": "Zach Kirkpatrick",
+"Anniversary": "03/03/1950",
+"Total spent": "503.59",
+"Notes": "Moved from 14 Mill St, Birchmere 04107"
+}
+},
+{
+"name": "Cecil O'Rourke",
+"email": "cecil.orourke@orrinnet.example",
+"phone": "5559789793",
+"street": "1555 Perch Cove Rd",
+"city": "Orrin Falls",
+"postcode": "04021",
+"since": "2011-10-20",
+"owesCents": 0,
+"mayEmail": null,
+"extra": {
+"Partner": "Naomi Voss",
+"Anniversary": "25/04/1942",
+"Total spent": "195.26",
+"Notes": "Paid 04/12/2024 in cash, \"thank you\""
+}
+},
+{
+"name": "Linda Brubaker",
+"email": "lindabrubaker@post.example",
+"phone": "5553825075",
+"street": "1539 Quarry Rd",
+"city": "Birchmere",
+"postcode": "04107",
+"since": "2023-02-22",
+"owesCents": 0,
+"mayEmail": null,
+"extra": {
+"Partner": "Samira Mulligan",
+"Anniversary": "26/03/1997",
+"Total spent": "245.34",
+"Notes": null
+}
+},
+{
+"name": "Sean Pemberton",
+"email": "sean.pemberton@orrinnet.example",
+"phone": "5554698860",
+"street": "484 Ridge Rd",
+"city": "Harrow Landing",
+"postcode": "04163",
+"since": "2022-04-09",
+"owesCents": 0,
+"mayEmail": null,
+"extra": {
+"Partner": null,
+"Anniversary": "23/12/1978",
+"Total spent": "582.47",
+"Notes": "Paid 04/12/2024 in cash, \"thank you\""
+}
+},
+{
+"name": "Yvonne Yoder",
+"email": "yvonne.yoder@post.example",
+"phone": "5555228289",
+"street": "413 Quarry Rd",
+"city": "Cutter's Bend",
+"postcode": "04188",
+"since": "2022-11-23",
+"owesCents": -4277,
+"mayEmail": false,
+"extra": {
+"Partner": "Josephine Achterberg",
+"Anniversary": "28/09/1954",
+"Total spent": "482.49",
+"Notes": null
+}
+},
+{
+"name": "Noreen Thackeray",
+"email": "noreen_thackeray34@orrinnet.example",
+"phone": "5553108077",
+"street": "1245 Osprey Ct",
+"city": "Cutter's Bend",
+"postcode": "04188",
+"since": null,
+"owesCents": -6223,
+"mayEmail": false,
+"extra": {
+"Partner": "Edward Duarte",
+"Anniversary": "04/01/1965",
+"Total spent": "236.86",
+"Notes": "Said \"never again\", came back"
+}
+},
+{
+"name": "Albert Dunlap",
+"email": "albert.dunlap20@lakemail.example",
+"phone": "5558786143",
+"street": "121 Perch Cove Rd",
+"city": "Marl Bay",
+"postcode": "04219",
+"since": "2025-01-07",
+"owesCents": 0,
+"mayEmail": null,
+"extra": {
+"Partner": "Odessa Blanchard",
+"Anniversary": "16/09/2001",
+"Total spent": "398.89",
+"Notes": "White lilies only\nno roses"
+}
+},
+{
+"name": "Keisha Dahlberg",
+"email": "keisha.dahlberg@post.example",
+"phone": "5554619403",
+"street": "1392 Ridge Rd",
+"city": "Birchmere",
+"postcode": "04107",
+"since": "2019-11-22",
+"owesCents": -8186,
+"mayEmail": false,
+"extra": {
+"Partner": "Heidi Jarvis",
+"Anniversary": "11/09/1941",
+"Total spent": "795.63",
+"Notes": null
+}
+},
+{
+"name": "Ramona Brubaker",
+"email": "ramonabrubaker@lakemail.example",
+"phone": "5557990240",
+"street": "798 Shore Rd",
+"city": "Little Sedge",
+"postcode": "04033",
+"since": "2022-01-31",
+"owesCents": 211469,
+"mayEmail": null,
+"extra": {
+"Partner": "Ramona Alvarado",
+"Anniversary": "26/12/1995",
+"Total spent": "638.11",
+"Notes": "Said \"never again\", came back"
+}
+},
+{
+"name": "Derek Slattery",
+"email": "derek.slattery92@shoreline.example",
+"phone": "5559748221",
+"street": "1420 Loon Ln",
+"city": "Cutter's Bend",
+"postcode": "04188",
+"since": "2019-02-12",
+"owesCents": 0,
+"mayEmail": false,
+"extra": {
+"Partner": "Phyllis Drummond",
+"Anniversary": "27/01/1961",
+"Total spent": "881.87",
+"Notes": "Paid 04/12/2024 in cash, \"thank you\""
+}
+},
+{
+"name": "Jürgen Kimball",
+"email": "jurgen.kimball@post.example",
+"phone": "5559259178",
+"street": "1624 Landing Rd",
+"city": "Marl Bay",
+"postcode": "04219",
+"since": "2025-05-25",
+"owesCents": 14137,
+"mayEmail": null,
+"extra": {
+"Partner": "Aaron Langford",
+"Anniversary": "20/07/1988",
+"Total spent": "464.30",
+"Notes": "Paid 04/12/2024 in cash, \"thank you\""
+}
+},
+{
+"name": "Priya Van Dyke",
+"email": "priya_vandyke@orrinnet.example",
+"phone": "5554557465",
+"street": "739 Landing Rd",
+"city": "Cutter's Bend",
+"postcode": "04188",
+"since": "2020-11-05",
+"owesCents": 17634,
+"mayEmail": null,
+"extra": {
+"Partner": null,
+"Anniversary": "08/03/1986",
+"Total spent": "558.56",
+"Notes": "Said \"never again\", came back"
+}
+},
+{
+"name": "Stanley Cunningham",
+"email": "stanley_cunningham@orrinnet.example",
+"phone": "5557898009",
+"street": "406 Chapel Hill Rd",
+"city": "Birchmere",
+"postcode": "04107",
+"since": "2022-10-06",
+"owesCents": -9573,
+"mayEmail": null,
+"extra": {
+"Partner": "Audrey Blanchard",
+"Anniversary": "27/04/1940",
+"Total spent": "256.06",
+"Notes": "Said \"never again\", came back"
+}
+},
+{
+"name": "Sean St. Pierre",
+"email": "seanstpierre63@shoreline.example",
+"phone": null,
+"street": "483 Shore Rd",
+"city": "Little Sedge",
+"postcode": "04033",
+"since": "2025-06-17",
+"owesCents": 0,
+"mayEmail": null,
+"extra": {
+"Partner": "Mabel Halvorsen",
+"Anniversary": "27/11/2000",
+"Total spent": "277.24",
+"Notes": "Sister of Mabel Halvorsen"
+}
+},
+{
+"name": "Jürgen Hightower",
+"email": "jurgen.hightower50@orrinnet.example",
+"phone": "5552907275",
+"street": "152 Sedge Rd",
+"city": "Cutter's Bend",
+"postcode": "04188",
+"since": "2009-06-09",
+"owesCents": 17567,
+"mayEmail": null,
+"extra": {
+"Partner": null,
+"Anniversary": "05/09/2003",
+"Total spent": "611.01",
+"Notes": "Moved from 14 Mill St, Birchmere 04107"
+}
+},
+{
+"name": "Karen Peña",
+"email": "karen.pena@lakemail.example",
+"phone": "5557780451",
+"street": "98 Lantern Hill Rd",
+"city": "Little Sedge",
+"postcode": "04033",
+"since": "2020-03-17",
+"owesCents": 0,
+"mayEmail": null,
+"extra": {
+"Partner": "Troy Rasmussen",
+"Anniversary": "25/11/1995",
+"Total spent": "109.96",
+"Notes": "Said \"never again\", came back"
+}
+},
+{
+"name": "Cecil Castleton",
+"email": "cecilcastleton@lakemail.example",
+"phone": "5554932494",
+"street": "1778 Loon Ln",
+"city": "Little Sedge",
+"postcode": "04033",
+"since": "2012-12-16",
+"owesCents": -4942,
+"mayEmail": false,
+"extra": {
+"Partner": "Cecil Yoder",
+"Anniversary": "15/10/1996",
+"Total spent": "276.73",
+"Notes": "Paid 04/12/2024 in cash, \"thank you\""
+}
+},
+{
+"name": "Edward Atwater",
+"email": "edward_atwater26@shoreline.example",
+"phone": "5554620728",
+"street": "1989 Kettle Pond Rd",
+"city": "Birchmere",
+"postcode": "04107",
+"since": "2012-05-24",
+"owesCents": 0,
+"mayEmail": null,
+"extra": {
+"Partner": null,
+"Anniversary": "27/05/1992",
+"Total spent": "529.65",
+"Notes": "Moved from 14 Mill St, Birchmere 04107"
+}
+},
+{
+"name": "Andre Vogel",
+"email": "andrevogel88@post.example",
+"phone": "5558432308",
+"street": "853 Lantern Hill Rd",
+"city": "Cutter's Bend",
+"postcode": "04188",
+"since": "2024-07-21",
+"owesCents": -603,
+"mayEmail": null,
+"extra": {
+"Partner": "Samira Strickland",
+"Anniversary": "04/06/1963",
+"Total spent": "791.68",
+"Notes": "Said \"never again\", came back"
+}
+},
+{
+"name": "Charlotte Dunlap",
+"email": "charlotte.dunlap27@lakemail.example",
+"phone": "5553796036",
+"street": "1765 Ridge Rd",
+"city": "Orrin Falls",
+"postcode": "04021",
+"since": "2021-10-04",
+"owesCents": 0,
+"mayEmail": null,
+"extra": {
+"Partner": "Edward Wexler",
+"Anniversary": "17/11/1990",
+"Total spent": "891.90",
+"Notes": "New email: old.address75@lakemail.example"
+}
+},
+{
+"name": "Gloria Ortega",
+"email": "gloria.ortega19@lakemail.example",
+"phone": "5557941691",
+"street": "309 Depot St",
+"city": "Cutter's Bend",
+"postcode": "04188",
+"since": "2018-09-04",
+"owesCents": 0,
+"mayEmail": false,
+"extra": {
+"Partner": "Hannah Jarvis",
+"Anniversary": "15/11/1974",
+"Total spent": "531.43",
+"Notes": "Moved from 14 Mill St, Birchmere 04107"
+}
+},
+{
+"name": "Derek Tran",
+"email": "derektran80@lakemail.example",
+"phone": "5556020409",
+"street": "1520 Tamarack Dr",
+"city": "Little Sedge",
+"postcode": "04033",
+"since": "2012-07-22",
+"owesCents": 23054,
+"mayEmail": null,
+"extra": {
+"Partner": "Stanley Hightower",
+"Anniversary": "18/02/1979",
+"Total spent": "67.01",
+"Notes": "Sister of Stanley Hightower"
+}
+},
+{
+"name": "Vernon Radcliffe",
+"email": "vernon_radcliffe@shoreline.example",
+"phone": "5552678875",
+"street": "947 Tamarack Dr",
+"city": "Orrin Falls",
+"postcode": "04021",
+"since": "2011-11-15",
+"owesCents": 296974,
+"mayEmail": false,
+"extra": {
+"Partner": null,
+"Anniversary": "07/01/1995",
+"Total spent": "459.46",
+"Notes": "Sister of Mohammed Pruitt"
+}
+},
+{
+"name": "Fatima Nakamura",
+"email": "fatima_nakamura@post.example",
+"phone": "5555825414",
+"street": "910 Tamarack Dr",
+"city": "Marl Bay",
+"postcode": "04219",
+"since": "2023-06-11",
+"owesCents": -6511,
+"mayEmail": false,
+"extra": {
+"Partner": "Andre Neumann",
+"Anniversary": "20/09/1995",
+"Total spent": "867.33",
+"Notes": "Sister of Andre Neumann"
+}
+},
+{
+"name": "Pablo Cunningham",
+"email": "pablocunningham32@post.example",
+"phone": null,
+"street": "845 Perch Cove Rd",
+"city": "Orrin Falls",
+"postcode": "04021",
+"since": "2020-08-28",
+"owesCents": 0,
+"mayEmail": null,
+"extra": {
+"Partner": null,
+"Anniversary": "25/11/1955",
+"Total spent": "724.67",
+"Notes": "Order #1899, 3/4/2023\n\nleave at no. 12"
+}
+},
+{
+"name": "Nina Achterberg",
+"email": "nina_achterberg@shoreline.example",
+"phone": "5557890723",
+"street": "334 Sedge Rd",
+"city": "Birchmere",
+"postcode": "04107",
+"since": null,
+"owesCents": 23577,
+"mayEmail": false,
+"extra": {
+"Partner": "Steve Thackeray",
+"Anniversary": "27/11/1966",
+"Total spent": "42.68",
+"Notes": "try 555-635-1333 if no answer"
+}
+},
+{
+"name": "Priya Marchetti",
+"email": "priyamarchetti@shoreline.example",
+"phone": "5553540094",
+"street": "486 Shore Rd",
+"city": "Little Sedge",
+"postcode": "04033",
+"since": "2017-11-16",
+"owesCents": 17137,
+"mayEmail": null,
+"extra": {
+"Partner": "Fatima Aguilar",
+"Anniversary": "12/02/2001",
+"Total spent": "617.24",
+"Notes": "Moved from 14 Mill St, Birchmere 04107"
+}
+},
+{
+"name": "Priya Birdsall",
+"email": "priya_birdsall45@lakemail.example",
+"phone": "5558645686",
+"street": "169 Old Ferry Rd",
+"city": "Birchmere",
+"postcode": "04107",
+"since": "2009-10-24",
+"owesCents": 0,
+"mayEmail": null,
+"extra": {
+"Partner": "Carl Radcliffe",
+"Anniversary": "06/03/1988",
+"Total spent": "316.51",
+"Notes": "Paid 04/12/2024 in cash, \"thank you\""
+}
+},
+{
+"name": "Yvonne Byrne",
+"email": "yvonne.byrne@shoreline.example",
+"phone": "5553263716",
+"street": "1988 Sedge Rd",
+"city": "Birchmere",
+"postcode": "04107",
+"since": "2013-02-22",
+"owesCents": 8349,
+"mayEmail": false,
+"extra": {
+"Partner": null,
+"Anniversary": "08/10/1941",
+"Total spent": "332.53",
+"Notes": "Call before 9, not after"
+}
+},
+{
+"name": "Josephine Byrne",
+"email": "josephinebyrne@shoreline.example",
+"phone": "5558134919",
+"street": "441 Landing Rd",
+"city": "Birchmere",
+"postcode": "04107",
+"since": "2010-05-11",
+"owesCents": -8852,
+"mayEmail": null,
+"extra": {
+"Partner": "Doris Amundsen",
+"Anniversary": "21/05/1968",
+"Total spent": "741.71",
+"Notes": "Said \"never again\", came back"
+}
+},
+{
+"name": "Carl Pemberton",
+"email": "carl_pemberton@shoreline.example",
+"phone": "5558951112",
+"street": "928 Pike Hollow Rd",
+"city": "Orrin Falls",
+"postcode": "04021",
+"since": "2024-10-27",
+"owesCents": -3403,
+"mayEmail": false,
+"extra": {
+"Partner": null,
+"Anniversary": "03/11/1991",
+"Total spent": "655.48",
+"Notes": "New email: old.address46@lakemail.example"
+}
+},
+{
+"name": "Ida Dunlap",
+"email": "idadunlap@orrinnet.example",
+"phone": "5554280587",
+"street": "133 Alder Ct",
+"city": "Marl Bay",
+"postcode": "04219",
+"since": "2020-07-19",
+"owesCents": 15632,
+"mayEmail": false,
+"extra": {
+"Partner": "Otis Bassett",
+"Anniversary": "19/04/1986",
+"Total spent": "52.54",
+"Notes": "Order #8162, 3/4/2023\n\nleave at no. 12"
+}
+},
+{
+"name": "Heidi Finnegan",
+"email": "heidifinnegan98@lakemail.example",
+"phone": "5559301124",
+"street": "1922 Boathouse Ln",
+"city": "Orrin Falls",
+"postcode": "04021",
+"since": "2023-03-05",
+"owesCents": 20067,
+"mayEmail": null,
+"extra": {
+"Partner": "Joseph Salazar",
+"Anniversary": "03/02/1942",
+"Total spent": "237.48",
+"Notes": "Order #6430, 3/4/2023\n\nleave at no. 12"
+}
+},
+{
+"name": "Ted Dombrowski",
+"email": "teddombrowski16@shoreline.example",
+"phone": "5554405330",
+"street": "424 Pike Hollow Rd",
+"city": "Marl Bay",
+"postcode": "04219",
+"since": "2011-05-22",
+"owesCents": 0,
+"mayEmail": null,
+"extra": {
+"Partner": "Jack Tuttle",
+"Anniversary": "02/10/1978",
+"Total spent": "621.23",
+"Notes": "Order #456, 3/4/2023\n\nleave at no. 12"
+}
+},
+{
+"name": "Dana Brubaker",
+"email": "dana_brubaker72@orrinnet.example",
+"phone": "5555402682",
+"street": "150 Chapel Hill Rd",
+"city": "Cutter's Bend",
+"postcode": "04188",
+"since": "2009-11-06",
+"owesCents": 17539,
+"mayEmail": null,
+"extra": {
+"Partner": "Carl Parkhurst",
+"Anniversary": "27/10/1969",
+"Total spent": "252.40",
+"Notes": "New email: old.address51@lakemail.example"
+}
+},
+{
+"name": "Isaac Dahlberg",
+"email": "isaac_dahlberg@post.example",
+"phone": "5559088518",
+"street": "674 Stone Bridge Rd",
+"city": "Orrin Falls",
+"postcode": "04021",
+"since": "2023-09-05",
+"owesCents": 0,
+"mayEmail": false,
+"extra": {
+"Partner": "Hannah Achterberg",
+"Anniversary": "28/08/1974",
+"Total spent": "500.33",
+"Notes": "Call before 9, not after"
+}
+},
+{
+"name": "Renée Mulligan",
+"email": "renee_mulligan@lakemail.example",
+"phone": "5555712886",
+"street": "18 Sawmill Rd",
+"city": "Orrin Falls",
+"postcode": "04021",
+"since": "2018-10-05",
+"owesCents": 15493,
+"mayEmail": null,
+"extra": {
+"Partner": null,
+"Anniversary": "11/02/1968",
+"Total spent": "800.90",
+"Notes": "New email: old.address13@lakemail.example"
+}
+},
+{
+"name": "Frances Drummond",
+"email": "frances.drummond33@orrinnet.example",
+"phone": "5558568299",
+"street": "676 Quarry Rd",
+"city": "Orrin Falls",
+"postcode": "04021",
+"since": "2020-04-23",
+"owesCents": 105186,
+"mayEmail": false,
+"extra": {
+"Partner": null,
+"Anniversary": "09/09/1991",
+"Total spent": "68.75",
+"Notes": "try 555-768-0582 if no answer"
+}
+},
+{
+"name": "Pete Fairbanks",
+"email": "pete_fairbanks@orrinnet.example",
+"phone": "5558889216",
+"street": "1481 Chapel Hill Rd",
+"city": "Marl Bay",
+"postcode": "04219",
+"since": "2019-06-15",
+"owesCents": 15277,
+"mayEmail": false,
+"extra": {
+"Partner": null,
+"Anniversary": "25/12/1955",
+"Total spent": "585.47",
+"Notes": "Order #3657, 3/4/2023\n\nleave at no. 12"
+}
+},
+{
+"name": "Pete Strickland",
+"email": null,
+"phone": "5559941413",
+"street": "942 Cattail Ln",
+"city": "Birchmere",
+"postcode": "04107",
+"since": "2014-07-26",
+"owesCents": 265474,
+"mayEmail": null,
+"extra": {
+"Partner": null,
+"Anniversary": "17/02/1952",
+"Total spent": "476.80",
+"Notes": "Paid 04/12/2024 in cash, \"thank you\""
+}
+},
+{
+"name": "Keisha MacAllister",
+"email": "keishamacallister59@post.example",
+"phone": "5552884799",
+"street": "1043 Pike Hollow Rd",
+"city": "Harrow Landing",
+"postcode": "04163",
+"since": "2010-07-18",
+"owesCents": 0,
+"mayEmail": null,
+"extra": {
+"Partner": null,
+"Anniversary": "21/11/1986",
+"Total spent": "153.02",
+"Notes": null
+}
+},
+{
+"name": "Wanda Kirkpatrick",
+"email": "wanda_kirkpatrick@orrinnet.example",
+"phone": "5559173235",
+"street": "346 Creamery Rd",
+"city": "Cutter's Bend",
+"postcode": "04188",
+"since": "2013-03-12",
+"owesCents": 0,
+"mayEmail": null,
+"extra": {
+"Partner": "Dana Pacheco",
+"Anniversary": "05/07/1988",
+"Total spent": "497.52",
+"Notes": null
+}
+},
+{
+"name": "Luther Kasprzak",
+"email": "lutherkasprzak@lakemail.example",
+"phone": null,
+"street": "899 Osprey Ct",
+"city": "Little Sedge",
+"postcode": "04033",
+"since": "2009-07-16",
+"owesCents": 0,
+"mayEmail": null,
+"extra": {
+"Partner": "Lillian Khoury",
+"Anniversary": "25/07/1949",
+"Total spent": "675.72",
+"Notes": null
+}
+},
+{
+"name": "Samira Larkin",
+"email": "samiralarkin59@lakemail.example",
+"phone": "5553567952",
+"street": "936 Boathouse Ln",
+"city": "Orrin Falls",
+"postcode": "04021",
+"since": "2019-12-12",
+"owesCents": 8576,
+"mayEmail": null,
+"extra": {
+"Partner": "Rachel Pemberton",
+"Anniversary": "20/05/1989",
+"Total spent": "446.21",
+"Notes": "Sister of Rachel Pemberton"
+}
+},
+{
+"name": "Lillian Quintero",
+"email": "lillian_quintero@orrinnet.example",
+"phone": "5557164809",
+"street": "1294 Chapel Hill Rd",
+"city": "Marl Bay",
+"postcode": "04219",
+"since": null,
+"owesCents": 0,
+"mayEmail": false,
+"extra": {
+"Partner": "Angela Underhill",
+"Anniversary": "27/11/1959",
+"Total spent": "814.76",
+"Notes": "Said \"never again\", came back"
+}
+},
+{
+"name": "Renée Hightower",
+"email": "renee.hightower94@lakemail.example",
+"phone": "5555051102",
+"street": "1242 Cedar St",
+"city": "Little Sedge",
+"postcode": "04033",
+"since": "2018-01-21",
+"owesCents": 21716,
+"mayEmail": null,
+"extra": {
+"Partner": null,
+"Anniversary": "18/11/1961",
+"Total spent": "814.57",
+"Notes": "White lilies only\nno roses"
+}
+},
+{
+"name": "Priya Rutledge",
+"email": "priya_rutledge@lakemail.example",
+"phone": "5552949126",
+"street": "97 Dam Rd",
+"city": "Little Sedge",
+"postcode": "04033",
+"since": "2010-06-20",
+"owesCents": 230921,
+"mayEmail": null,
+"extra": {
+"Partner": null,
+"Anniversary": "02/07/1987",
+"Total spent": "427.12",
+"Notes": "White lilies only\nno roses"
+}
+},
+{
+"name": "Viola Müller",
+"email": "viola_muller@orrinnet.example",
+"phone": "5558515625",
+"street": "1966 Boathouse Ln",
+"city": "Birchmere",
+"postcode": "04107",
+"since": "2011-01-18",
+"owesCents": 0,
+"mayEmail": null,
+"extra": {
+"Partner": "Heidi Castellano",
+"Anniversary": "20/12/1998",
+"Total spent": "794.91",
+"Notes": "Sister of Heidi Castellano"
+}
+},
+{
+"name": "Chloë Van Dyke",
+"email": "chloevandyke@shoreline.example",
+"phone": "5559458404",
+"street": "72 Creamery Rd",
+"city": "Cutter's Bend",
+"postcode": "04188",
+"since": "2021-12-11",
+"owesCents": 0,
+"mayEmail": false,
+"extra": {
+"Partner": null,
+"Anniversary": "02/06/1953",
+"Total spent": "394.05",
+"Notes": "Moved from 14 Mill St, Birchmere 04107"
+}
+},
+{
+"name": "Greg Van Dyke",
+"email": "greg.vandyke@lakemail.example",
+"phone": "5556140682",
+"street": "1526 Tamarack Dr",
+"city": "Cutter's Bend",
+"postcode": "04188",
+"since": "2021-02-12",
+"owesCents": 248212,
+"mayEmail": null,
+"extra": {
+"Partner": null,
+"Anniversary": "28/05/1988",
+"Total spent": "24.77",
+"Notes": "New email: old.address80@lakemail.example"
+}
+},
+{
+"name": "Mohammed Sandoval",
+"email": "mohammed_sandoval@post.example",
+"phone": "5557045518",
+"street": "449 Heron Way",
+"city": "Marl Bay",
+"postcode": "04219",
+"since": "2010-12-14",
+"owesCents": 166659,
+"mayEmail": false,
+"extra": {
+"Partner": null,
+"Anniversary": "21/01/2003",
+"Total spent": "460.97",
+"Notes": "Order #2752, 3/4/2023\n\nleave at no. 12"
+}
+},
+{
+"name": "Amy Engstrom",
+"email": "amyengstrom@orrinnet.example",
+"phone": "5557691825",
+"street": "1597 Depot St",
+"city": "Orrin Falls",
+"postcode": "04021",
+"since": "2015-02-25",
+"owesCents": 20113,
+"mayEmail": false,
+"extra": {
+"Partner": null,
+"Anniversary": "24/03/1958",
+"Total spent": "107.19",
+"Notes": "Order #7846, 3/4/2023\n\nleave at no. 12"
+}
+},
+{
+"name": "Hannah Kirkpatrick",
+"email": "hannahkirkpatrick43@post.example",
+"phone": "5552794711",
+"street": "587 Sedge Rd",
+"city": "Cutter's Bend",
+"postcode": "04188",
+"since": "2023-04-07",
+"owesCents": 13704,
+"mayEmail": null,
+"extra": {
+"Partner": "Phyllis Tuttle",
+"Anniversary": "06/02/1990",
+"Total spent": "662.33",
+"Notes": "try 555-417-2778 if no answer"
+}
+},
+{
+"name": "Mohammed Marchetti",
+"email": "mohammed_marchetti@orrinnet.example",
+"phone": "5553348632",
+"street": "1180 Perch Cove Rd",
+"city": "Little Sedge",
+"postcode": "04033",
+"since": "2016-01-30",
+"owesCents": 0,
+"mayEmail": null,
+"extra": {
+"Partner": null,
+"Anniversary": "09/05/1963",
+"Total spent": "701.89",
+"Notes": "New email: old.address14@lakemail.example"
+}
+},
+{
+"name": "Irene Slattery",
+"email": "irene.slattery6@shoreline.example",
+"phone": "5553268923",
+"street": "1940 Cedar St",
+"city": "Harrow Landing",
+"postcode": "04163",
+"since": "2012-02-10",
+"owesCents": 22168,
+"mayEmail": false,
+"extra": {
+"Partner": null,
+"Anniversary": "05/11/1963",
+"Total spent": "339.77",
+"Notes": "Order #1553, 3/4/2023\n\nleave at no. 12"
+}
+},
+{
+"name": "Isabel Smith-Jones",
+"email": "isabelsmithjones21@post.example",
+"phone": "5558024188",
+"street": "1281 Quarry Rd",
+"city": "Cutter's Bend",
+"postcode": "04188",
+"since": "2012-12-08",
+"owesCents": 0,
+"mayEmail": null,
+"extra": {
+"Partner": "Odessa Aguilar",
+"Anniversary": "28/09/1973",
+"Total spent": "464.47",
+"Notes": "Order #9549, 3/4/2023\n\nleave at no. 12"
+}
+},
+{
+"name": "Josephine Quintero",
+"email": null,
+"phone": "5556397114",
+"street": "1312 Church St",
+"city": "Orrin Falls",
+"postcode": "04021",
+"since": "2021-03-02",
+"owesCents": 0,
+"mayEmail": false,
+"extra": {
+"Partner": null,
+"Anniversary": "15/04/1997",
+"Total spent": "474.17",
+"Notes": null
+}
+},
+{
+"name": "Sylvia Van Dyke",
+"email": "sylviavandyke@lakemail.example",
+"phone": "5559149763",
+"street": "1439 Lantern Hill Rd",
+"city": "Harrow Landing",
+"postcode": "04163",
+"since": "2024-12-14",
+"owesCents": 0,
+"mayEmail": false,
+"extra": {
+"Partner": null,
+"Anniversary": "28/09/1958",
+"Total spent": "133.60",
+"Notes": "Moved from 14 Mill St, Birchmere 04107"
+}
+},
+{
+"name": "Albert Pruitt",
+"email": "albert_pruitt11@shoreline.example",
+"phone": "5553502619",
+"street": "468 Boathouse Ln",
+"city": "Cutter's Bend",
+"postcode": "04188",
+"since": "2019-01-13",
+"owesCents": 0,
+"mayEmail": null,
+"extra": {
+"Partner": "Derek Dombrowski",
+"Anniversary": "20/11/1947",
+"Total spent": "805.60",
+"Notes": null
+}
+},
+{
+"name": "Naomi Eastman",
+"email": null,
+"phone": "5559229409",
+"street": "928 Pike Hollow Rd",
+"city": "Cutter's Bend",
+"postcode": "04188",
+"since": "2009-12-15",
+"owesCents": -5675,
+"mayEmail": null,
+"extra": {
+"Partner": "Fatima Aguilar",
+"Anniversary": "18/11/2002",
+"Total spent": "100.23",
+"Notes": null
+}
+},
+{
+"name": "Jean-Luc Dunlap",
+"email": null,
+"phone": "5553345950",
+"street": "22 Boathouse Ln",
+"city": "Little Sedge",
+"postcode": "04033",
+"since": "2021-10-03",
+"owesCents": 16914,
+"mayEmail": null,
+"extra": {
+"Partner": null,
+"Anniversary": "06/09/1952",
+"Total spent": "535.98",
+"Notes": null
+}
+},
+{
+"name": "Doris Pemberton",
+"email": "doris_pemberton@post.example",
+"phone": "5553205350",
+"street": "1657 Pike Hollow Rd",
+"city": "Little Sedge",
+"postcode": "04033",
+"since": "2010-07-28",
+"owesCents": 0,
+"mayEmail": null,
+"extra": {
+"Partner": "Hannah Dunlap",
+"Anniversary": "05/11/1989",
+"Total spent": "157.38",
+"Notes": null
+}
+},
+{
+"name": "Jean-Luc Cardenas",
+"email": "jeanluccardenas36@shoreline.example",
+"phone": "5555889722",
+"street": "833 Loon Ln",
+"city": "Orrin Falls",
+"postcode": "04021",
+"since": "2021-07-14",
+"owesCents": 4296,
+"mayEmail": false,
+"extra": {
+"Partner": null,
+"Anniversary": "22/10/1981",
+"Total spent": "179.33",
+"Notes": "White lilies only\nno roses"
+}
+},
+{
+"name": "Carol Neumann",
+"email": "carol.neumann@orrinnet.example",
+"phone": "5556899102",
+"street": "657 Perch Cove Rd",
+"city": "Orrin Falls",
+"postcode": "04021",
+"since": "2011-11-11",
+"owesCents": 16755,
+"mayEmail": false,
+"extra": {
+"Partner": "Josephine Aguilar",
+"Anniversary": "21/05/1958",
+"Total spent": "858.48",
+"Notes": "try 555-449-4084 if no answer"
+}
+},
+{
+"name": "Rita Cheung",
+"email": "rita.cheung13@shoreline.example",
+"phone": "5559291153",
+"street": "1626 Creamery Rd",
+"city": "Orrin Falls",
+"postcode": "04021",
+"since": "2013-09-21",
+"owesCents": 0,
+"mayEmail": null,
+"extra": {
+"Partner": "Fatima Halvorsen",
+"Anniversary": "26/12/2002",
+"Total spent": "643.74",
+"Notes": "Order #2133, 3/4/2023\n\nleave at no. 12"
+}
+},
+{
+"name": "Mary Ann Lindqvist",
+"email": "maryannlindqvist@shoreline.example",
+"phone": "5552668713",
+"street": "450 Creamery Rd",
+"city": "Orrin Falls",
+"postcode": "04021",
+"since": "2016-02-07",
+"owesCents": 0,
+"mayEmail": null,
+"extra": {
+"Partner": null,
+"Anniversary": "10/04/2000",
+"Total spent": "499.28",
+"Notes": "New email: old.address86@lakemail.example"
+}
+},
+{
+"name": "Audrey Bodine",
+"email": "audrey_bodine@lakemail.example",
+"phone": "5558087199",
+"street": "1590 Chapel Hill Rd",
+"city": "Little Sedge",
+"postcode": "04033",
+"since": "2016-05-25",
+"owesCents": 13324,
+"mayEmail": false,
+"extra": {
+"Partner": null,
+"Anniversary": "06/12/1958",
+"Total spent": "256.26",
+"Notes": null
+}
+},
+{
+"name": "Aaron Rutledge",
+"email": null,
+"phone": "5552999977",
+"street": "586 Old Ferry Rd",
+"city": "Harrow Landing",
+"postcode": "04163",
+"since": "2015-06-06",
+"owesCents": 0,
+"mayEmail": null,
+"extra": {
+"Partner": "Joseph Lockhart",
+"Anniversary": "21/05/1960",
+"Total spent": "799.41",
+"Notes": null
+}
+},
+{
+"name": "Aaron Fairbanks",
+"email": "aaron.fairbanks40@lakemail.example",
+"phone": "5557718530",
+"street": "1864 Loon Ln",
+"city": "Harrow Landing",
+"postcode": "04163",
+"since": "2010-04-20",
+"owesCents": 0,
+"mayEmail": false,
+"extra": {
+"Partner": "Stanley Whitaker",
+"Anniversary": "15/10/1970",
+"Total spent": "671.50",
+"Notes": "White lilies only\nno roses"
+}
+},
+{
+"name": "André Jarvis",
+"email": "andrejarvis5@lakemail.example",
+"phone": "5553074616",
+"street": "881 Cattail Ln",
+"city": "Birchmere",
+"postcode": "04107",
+"since": "2022-06-11",
+"owesCents": 0,
+"mayEmail": null,
+"extra": {
+"Partner": "Alan Castleton",
+"Anniversary": "08/05/1973",
+"Total spent": "494.05",
+"Notes": "White lilies only\nno roses"
+}
+},
+{
+"name": "Sean De la Cruz",
+"email": "sean_delacruz47@orrinnet.example",
+"phone": "5554364281",
+"street": "515 Sawmill Rd",
+"city": "Cutter's Bend",
+"postcode": "04188",
+"since": "2017-11-29",
+"owesCents": 4527,
+"mayEmail": false,
+"extra": {
+"Partner": "Lois Osei",
+"Anniversary": "13/12/1981",
+"Total spent": "2.81",
+"Notes": "Said \"never again\", came back"
+}
+},
+{
+"name": "Stanley Kirkpatrick",
+"email": "stanley_kirkpatrick@lakemail.example",
+"phone": "5558770644",
+"street": "94 Church St",
+"city": "Marl Bay",
+"postcode": "04219",
+"since": "2020-02-29",
+"owesCents": 0,
+"mayEmail": null,
+"extra": {
+"Partner": "Lois Fairbanks",
+"Anniversary": "11/04/1974",
+"Total spent": "622.17",
+"Notes": "White lilies only\nno roses"
+}
+},
+{
+"name": "Sean Pruitt",
+"email": "seanpruitt65@orrinnet.example",
+"phone": "5553058747",
+"street": "989 Boathouse Ln",
+"city": "Cutter's Bend",
+"postcode": "04188",
+"since": "2013-09-17",
+"owesCents": 0,
+"mayEmail": false,
+"extra": {
+"Partner": "Earl Bassett",
+"Anniversary": "06/11/1945",
+"Total spent": "20.72",
+"Notes": "Call before 9, not after"
+}
+},
+{
+"name": "Troy Gundersen",
+"email": "troygundersen@orrinnet.example",
+"phone": null,
+"street": "892 Kettle Pond Rd",
+"city": "Cutter's Bend",
+"postcode": "04188",
+"since": "2022-12-29",
+"owesCents": 5942,
+"mayEmail": null,
+"extra": {
+"Partner": "Mohammed Tuttle",
+"Anniversary": "22/06/1995",
+"Total spent": "183.71",
+"Notes": "Call before 9, not after"
+}
+},
+{
+"name": "Hannah Byrne",
+"email": "hannah.byrne@lakemail.example",
+"phone": "5559386563",
+"street": "876 Lantern Hill Rd",
+"city": "Orrin Falls",
+"postcode": "04021",
+"since": "2017-08-17",
+"owesCents": -1489,
+"mayEmail": null,
+"extra": {
+"Partner": null,
+"Anniversary": "06/11/1941",
+"Total spent": "604.80",
+"Notes": null
+}
+},
+{
+"name": "Pete Alvarado",
+"email": "petealvarado@lakemail.example",
+"phone": "5556279662",
+"street": "669 Boathouse Ln",
+"city": "Harrow Landing",
+"postcode": "04163",
+"since": "2022-05-10",
+"owesCents": 230488,
+"mayEmail": null,
+"extra": {
+"Partner": "Curtis Thackeray",
+"Anniversary": "10/10/1971",
+"Total spent": "897.04",
+"Notes": "try 555-569-1197 if no answer"
+}
+}
+]
+}

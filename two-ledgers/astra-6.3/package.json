@@ -1,0 +1,14 @@
+{
+  "private": true,
+  "scripts": {
+    "bundle":"esbuild web/main.jsx --bundle --minify --legal-comments=eof --loader:.woff2=file --loader:.svg=file --outdir=dist"
+  },
+  "dependencies": {
+    "@fontsource-variable/dm-sans": "^5.3.1",
+    "@fontsource-variable/source-serif-4": "^5.3.2",
+    "lucide-react": "^1.93.0",
+    "react": "^19.2.0",
+    "react-dom": "^19.2.0",
+    "esbuild": "^0.27.0"
+  }
+}

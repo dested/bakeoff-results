@@ -1,0 +1,10 @@
+#!/usr/bin/env bash
+set -euo pipefail
+cd "$(dirname "$0")"
+
+if [ ! -d dist ]; then
+  echo "dist/ missing - running build first"
+  ./build
+fi
+
+exec node server.js "$@"

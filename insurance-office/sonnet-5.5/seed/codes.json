@@ -1,0 +1,33 @@
+{
+  "products": {
+    "HOME": "Home",
+    "CAR": "Car",
+    "BOAT": "Boat"
+  },
+  "losses": {
+    "FIR": "Fire, smoke and lightning",
+    "STM": "Wind and storm",
+    "WTR": "Water from inside: pipes, tanks, appliances",
+    "FRZ": "Frozen pipes",
+    "FLD": "Water from outside: the lake, streams, ground water",
+    "THF": "Theft and break-ins",
+    "LIA": "Harm to other people or their things",
+    "COL": "Collision",
+    "GLS": "Glass",
+    "ANM": "Animals",
+    "WTH": "Hail and weather",
+    "SNK": "Sinking and taking on water",
+    "ICE": "Ice and winter lay-up"
+  },
+  "claim_status": {
+    "NEW": "Reported, nobody has started on it",
+    "OPEN": "Being worked on",
+    "DECIDED": "Decided, not finished",
+    "CLOSED": "Finished"
+  },
+  "payment_status": {
+    "ISSUED": "Went out, or came in",
+    "HELD": "Waiting for a second signature",
+    "VOID": "Stopped before it went out"
+  }
+}

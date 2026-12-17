@@ -1,0 +1,202 @@
+{
+  "id": "abyss",
+  "name": "ABYSSAL",
+  "tagline": "Wake what sleeps below",
+  "description": "Two ramps, a kraken that swallows balls, jellyfish bumpers and a five-part descent into the trench.",
+  "theme": {
+    "motif": "abyss",
+    "bg": "#030b1c",
+    "bg2": "#062f46",
+    "primary": "#2ee6ff",
+    "secondary": "#ff3fb4",
+    "accent": "#ffcf4a",
+    "text": "#dffcff",
+    "music": "abyss",
+    "seed": 11
+  },
+  "size": { "width": 520, "height": 1100 },
+  "outline": [
+    [0, 1100], [0, 260], [9, 193], [35, 130], [76, 76], [130, 35], [193, 9], [260, 0],
+    [327, 9], [390, 35], [444, 76], [485, 130], [511, 193], [520, 260], [520, 1100]
+  ],
+  "drainY": 1062,
+  "plunger": { "at": [499.5, 1030] },
+  "flippers": [
+    { "id": "left", "side": "left", "pivot": [152, 955], "length": 74 },
+    { "id": "right", "side": "right", "pivot": [326, 955], "length": 74 }
+  ],
+  "elements": [
+    { "type": "wall", "points": [[478, 1100], [478, 318]], "thickness": 3 },
+    { "type": "wall", "points": [[478, 1047], [520, 1047]], "thickness": 3, "style": "hidden" },
+    { "type": "gate", "id": "shooterGate", "a": [478, 318], "b": [520, 270], "allow": [-0.75, -0.66] },
+
+    { "type": "wall", "points": [[50, 525], [50, 262], [58, 205], [80, 155], [106, 120], [134, 97]], "thickness": 3 },
+    { "type": "wall", "points": [[428, 525], [428, 312], [420, 236], [396, 170], [364, 128], [338, 108]], "thickness": 3 },
+    { "type": "post", "at": [50, 528], "r": 6 },
+    { "type": "post", "at": [428, 528], "r": 6 },
+    { "type": "post", "at": [134, 97], "r": 5 },
+    { "type": "post", "at": [338, 108], "r": 5 },
+
+    { "type": "wall", "points": [[165, 130], [165, 184]], "thickness": 4, "style": "plastic" },
+    { "type": "wall", "points": [[215, 126], [215, 184]], "thickness": 4, "style": "plastic" },
+    { "type": "wall", "points": [[265, 126], [265, 184]], "thickness": 4, "style": "plastic" },
+    { "type": "wall", "points": [[315, 130], [315, 184]], "thickness": 4, "style": "plastic" },
+    { "type": "wall", "points": [[315, 130], [338, 108]], "thickness": 4, "style": "plastic" },
+    { "type": "rollover", "id": "laneS", "at": [190, 158], "group": "sea", "color": "#2ee6ff" },
+    { "type": "rollover", "id": "laneE", "at": [240, 156], "group": "sea", "color": "#2ee6ff" },
+    { "type": "rollover", "id": "laneA", "at": [290, 158], "group": "sea", "color": "#2ee6ff" },
+
+    { "type": "bumper", "id": "jellyL", "at": [172, 262], "r": 28, "color": "#ff3fb4" },
+    { "type": "bumper", "id": "jellyR", "at": [304, 256], "r": 28, "color": "#2ee6ff" },
+    { "type": "bumper", "id": "jellyM", "at": [240, 345], "r": 28, "color": "#a77bff" },
+    { "type": "post", "at": [106, 300], "r": 8 },
+    { "type": "post", "at": [374, 296], "r": 8 },
+
+    { "type": "drop", "id": "coral1", "bank": "coral", "at": [101, 546], "angle": -58, "width": 30, "color": "#ff7a59" },
+    { "type": "drop", "id": "coral2", "bank": "coral", "at": [117, 520], "angle": -58, "width": 30, "color": "#ff7a59" },
+    { "type": "drop", "id": "coral3", "bank": "coral", "at": [133, 494], "angle": -58, "width": 30, "color": "#ff7a59" },
+
+    { "type": "target", "id": "pearl1", "bank": "pearl", "at": [388, 582], "angle": 55, "width": 26, "color": "#ffcf4a" },
+    { "type": "target", "id": "pearl2", "bank": "pearl", "at": [404, 605], "angle": 55, "width": 26, "color": "#ffcf4a" },
+    { "type": "target", "id": "pearl3", "bank": "pearl", "at": [420, 628], "angle": 55, "width": 26, "color": "#ffcf4a" },
+
+    { "type": "saucer", "id": "kraken", "at": [260, 452], "r": 18, "eject": { "angle": 112, "speed": 820 }, "hold": 1.2, "color": "#a77bff" },
+    { "type": "arc", "center": [260, 452], "r": 27, "from": 215, "to": 325, "thickness": 3, "style": "guide" },
+
+    { "type": "spinner", "id": "whirl", "at": [26, 420], "angle": 0, "width": 40, "color": "#2ee6ff" },
+    { "type": "sensor", "id": "orbitL", "a": [2, 482], "b": [48, 482] },
+    { "type": "sensor", "id": "orbitR", "a": [430, 482], "b": [476, 482] },
+
+    { "type": "sling", "id": "slingL", "points": [[93, 790], [137, 884], [93, 858]], "color": "#2ee6ff" },
+    { "type": "sling", "id": "slingR", "points": [[385, 790], [341, 884], [385, 858]], "color": "#ff3fb4" },
+
+    { "type": "wall", "points": [[44, 778], [44, 868], [55, 889], [141, 937]], "thickness": 3 },
+    { "type": "wall", "points": [[434, 778], [434, 868], [423, 889], [337, 937]], "thickness": 3 },
+    { "type": "post", "at": [44, 776], "r": 6 },
+    { "type": "post", "at": [434, 776], "r": 6 },
+    { "type": "kickback", "id": "kickL", "at": [22, 962], "r": 20, "angle": -90, "speed": 1900 },
+
+    { "type": "wall", "points": [[0, 588], [36, 656], [36, 682], [0, 736]], "thickness": 4, "style": "rubber" },
+    { "type": "wall", "points": [[478, 640], [444, 700], [444, 718], [478, 764]], "thickness": 4, "style": "rubber" }
+  ],
+  "ramps": [
+    {
+      "id": "tentacle",
+      "name": "Tentacle",
+      "width": 48,
+      "color": "#ff3fb4",
+      "wireFrom": 0.36,
+      "path": [
+        [183, 566, 0], [163, 500, 16], [138, 425, 40], [108, 345, 62], [78, 302, 70], [44, 312, 70],
+        [28, 372, 68], [24, 480, 60], [26, 620, 48], [40, 735, 34], [64, 808, 18], [69, 856, 2]
+      ]
+    },
+    {
+      "id": "current",
+      "name": "Current",
+      "width": 48,
+      "color": "#2ee6ff",
+      "wireFrom": 0.36,
+      "path": [
+        [333, 566, 0], [353, 500, 16], [372, 425, 40], [390, 345, 62], [414, 304, 70], [446, 312, 70],
+        [461, 372, 68], [462, 480, 60], [456, 620, 48], [440, 735, 34], [414, 808, 18], [409, 856, 2]
+      ]
+    }
+  ],
+  "lamps": [
+    { "id": "lockLamp", "at": [260, 505], "shape": "rect", "size": 16, "color": "#a77bff", "label": "LOCK" },
+    { "id": "arrowTentacle", "at": [203, 628], "shape": "arrow", "size": 24, "angle": -108, "color": "#ff3fb4", "label": "TENTACLE" },
+    { "id": "arrowCurrent", "at": [315, 628], "shape": "arrow", "size": 24, "angle": -72, "color": "#2ee6ff", "label": "CURRENT" },
+    { "id": "arrowWhirl", "at": [40, 640], "shape": "arrow", "size": 20, "angle": -96, "color": "#2ee6ff" },
+    { "id": "arrowOrbit", "at": [452, 660], "shape": "arrow", "size": 20, "angle": -86, "color": "#ffcf4a" },
+    { "id": "arrowKraken", "at": [260, 560], "shape": "arrow", "size": 22, "angle": -90, "color": "#a77bff", "label": "KRAKEN" },
+    { "id": "depthCoral", "at": [197, 704], "shape": "circle", "size": 17, "color": "#ff7a59", "label": "CORAL" },
+    { "id": "depthPearl", "at": [281, 704], "shape": "circle", "size": 17, "color": "#ffcf4a", "label": "PEARL" },
+    { "id": "depthTide", "at": [172, 755], "shape": "circle", "size": 17, "color": "#ff3fb4", "label": "TENTACLE" },
+    { "id": "depthStream", "at": [306, 755], "shape": "circle", "size": 17, "color": "#2ee6ff", "label": "CURRENT" },
+    { "id": "depthOrbit", "at": [239, 782], "shape": "circle", "size": 17, "color": "#8dff9e", "label": "ORBIT" },
+    { "id": "trench", "at": [239, 726], "shape": "star", "size": 26, "color": "#ffffff", "label": "" },
+    { "id": "x2", "at": [197, 846], "shape": "diamond", "size": 11, "color": "#ffcf4a", "label": "2X" },
+    { "id": "x3", "at": [218, 856], "shape": "diamond", "size": 11, "color": "#ffcf4a", "label": "3X" },
+    { "id": "x4", "at": [239, 860], "shape": "diamond", "size": 11, "color": "#ffcf4a", "label": "4X" },
+    { "id": "x5", "at": [260, 856], "shape": "diamond", "size": 11, "color": "#ffcf4a", "label": "5X" },
+    { "id": "x6", "at": [281, 846], "shape": "diamond", "size": 11, "color": "#ffcf4a", "label": "6X" },
+    { "id": "kickLamp", "at": [22, 1010], "shape": "triangle", "size": 13, "angle": -90, "color": "#8dff9e" },
+    { "id": "shootAgain", "at": [239, 1030], "shape": "circle", "size": 13, "color": "#ff3fb4", "label": "SAVE" }
+  ],
+  "art": [
+    { "type": "circle", "at": [260, 452], "r": 44, "stroke": "#a77bff", "width": 3, "glow": 14 },
+    { "type": "circle", "at": [260, 452], "r": 57, "stroke": "#a77bff", "width": 1, "alpha": 0.6 },
+    { "type": "circle", "at": [239, 738], "r": 92, "stroke": "#2ee6ff", "width": 1.5, "alpha": 0.5 },
+    { "type": "circle", "at": [239, 738], "r": 104, "stroke": "#2ee6ff", "width": 0.6, "alpha": 0.35 },
+    { "type": "text", "at": [239, 672], "text": "THE DESCENT", "size": 15, "fill": "#dffcff", "spacing": 5, "alpha": 0.85 },
+    { "type": "text", "at": [239, 912], "text": "ABYSSAL", "size": 40, "fill": "#eafdff", "glow": 18, "spacing": 7, "font": "display" },
+    { "type": "text", "at": [190, 122], "text": "S", "size": 18, "fill": "#2ee6ff", "glow": 8 },
+    { "type": "text", "at": [240, 120], "text": "E", "size": 18, "fill": "#2ee6ff", "glow": 8 },
+    { "type": "text", "at": [290, 122], "text": "A", "size": 18, "fill": "#2ee6ff", "glow": 8 }
+  ],
+  "toys": [
+    { "kind": "jellyfish", "at": [172, 262], "z": 40, "scale": 1, "color": "#ff3fb4", "linkedTo": "jellyL", "bob": 3 },
+    { "kind": "jellyfish", "at": [304, 256], "z": 40, "scale": 1, "color": "#2ee6ff", "linkedTo": "jellyR", "bob": 3 },
+    { "kind": "jellyfish", "at": [240, 345], "z": 40, "scale": 1, "color": "#a77bff", "linkedTo": "jellyM", "bob": 3 },
+    { "kind": "kraken", "at": [260, -106], "z": 338, "scale": 1.0, "color": "#7b3fd1", "color2": "#ff3fb4", "linkedTo": "kraken" },
+    { "kind": "coral", "at": [72, 560], "z": 0, "scale": 0.8, "color": "#ff7a59" },
+    { "kind": "coral", "at": [455, 545], "z": 0, "scale": 0.0, "color": "#ff3fb4" },
+    { "kind": "crystal", "at": [24, 130], "z": 0, "scale": 1.2, "color": "#2ee6ff" },
+    { "kind": "crystal", "at": [496, 130], "z": 0, "scale": 1.0, "color": "#ff3fb4" },
+    { "kind": "crystal", "at": [97, 66], "z": 0, "scale": 0.8, "color": "#a77bff" },
+    { "kind": "crystal", "at": [424, 66], "z": 0, "scale": 0.9, "color": "#2ee6ff" },
+    { "kind": "orb", "at": [22, 760], "z": 26, "scale": 0.7, "color": "#8dff9e", "bob": 4 }
+  ],
+  "physics": { "plungerMin": 1220, "plungerMax": 1900 },
+  "game": {
+    "balls": 3,
+    "ballSave": 12,
+    "bonusPerSwitch": 700,
+    "multiplierGroup": "sea",
+    "skillShot": { "group": "sea", "score": 50000 },
+    "orbits": [{ "id": "orbit", "a": "orbitL", "b": "orbitR", "score": 12000 }],
+    "extraBallAt": 3000000,
+    "goals": [
+      { "label": "Descent", "var": "depth", "target": 5 },
+      { "label": "Kraken locks", "var": "locks", "target": 1 },
+      { "label": "Jellyfish", "var": "jelly", "target": 25 }
+    ]
+  },
+  "rules": [
+    { "on": "ballStart", "do": [{ "blink": "arrowKraken" }, { "blink": "arrowTentacle" }, { "blink": "arrowCurrent" }, { "blink": "arrowWhirl" }, { "blink": "arrowOrbit" }] },
+    { "on": "ballStart", "if": { "var": "started", "lte": 0 }, "do": [{ "set": "started", "to": 1 }, { "light": "lockLamp" }, { "msg": "ABYSSAL", "sub": "shoot the kraken" }] },
+
+    { "on": "bumper", "do": [{ "add": "jelly" }] },
+    { "on": "var:jelly", "if": { "var": "jelly", "gte": 25 }, "do": [{ "set": "jelly", "to": 0 }, { "mode": "bloom", "seconds": 18, "msg": "JELLY BLOOM" }, { "show": "sweep" }] },
+    { "on": "bumper", "if": { "mode": "bloom" }, "do": [{ "score": 5000 }] },
+
+    { "on": "bank:coral", "do": [{ "score": 25000 }, { "light": "lockLamp" }, { "msg": "LOCK IS LIT", "sub": "feed the kraken" }, { "show": "sweep" }, { "kickback": true }, { "light": "kickLamp" }] },
+    { "on": "bank:coral", "if": { "unlit": "depthCoral" }, "do": [{ "light": "depthCoral" }, { "add": "depth" }] },
+    { "on": "bank:pearl", "do": [{ "score": 20000 }, { "kickback": true }, { "light": "kickLamp" }, { "msg": "KICKBACK LIT" }, { "ballSave": 8 }, { "show": "flash" }] },
+    { "on": "bank:pearl", "if": { "unlit": "depthPearl" }, "do": [{ "light": "depthPearl" }, { "add": "depth" }] },
+    { "on": "kickback", "do": [{ "off": "kickLamp" }] },
+
+    { "on": "saucer:kraken", "if": [{ "multiball": false }, { "lit": "lockLamp" }, { "var": "locks", "lte": 0 }], "do": [{ "set": "locks", "to": 1 }, { "lock": true }, { "msg": "BALL LOCKED", "sub": "one more wakes the kraken" }, { "show": "storm" }, { "ballSave": 8 }] },
+    { "on": "saucer:kraken", "if": [{ "multiball": false }, { "lit": "lockLamp" }, { "var": "locks", "gte": 1 }], "do": [{ "set": "locks", "to": 0 }, { "off": "lockLamp" }, { "multiball": 3 }, { "ballSave": 14 }] },
+    { "on": "saucer:kraken", "if": [{ "multiball": false }, { "unlit": "lockLamp" }], "do": [{ "score": 15000 }, { "msg": "THE KRAKEN STIRS" }] },
+    { "on": "saucer:kraken", "if": { "multiball": true }, "do": [{ "jackpot": 150000, "grow": 50000 }] },
+
+    { "on": "ramp", "if": { "multiball": true }, "do": [{ "jackpot": 100000, "grow": 25000 }] },
+    { "on": "ramp", "if": { "multiball": false }, "do": [{ "light": "lockLamp" }] },
+    { "on": "ramp:tentacle", "do": [{ "add": "tide" }, { "show": "flash" }] },
+    { "on": "var:tide", "if": [{ "var": "tide", "gte": 2 }, { "unlit": "depthTide" }], "do": [{ "light": "depthTide" }, { "add": "depth" }, { "msg": "TENTACLE TAMED" }] },
+    { "on": "ramp:current", "do": [{ "add": "stream" }, { "show": "flash" }] },
+    { "on": "var:stream", "if": [{ "var": "stream", "gte": 2 }, { "unlit": "depthStream" }], "do": [{ "light": "depthStream" }, { "add": "depth" }, { "msg": "CURRENT MASTERED" }] },
+    { "on": "orbit", "do": [{ "add": "orbits" }] },
+    { "on": "orbit", "if": { "unlit": "depthOrbit" }, "do": [{ "light": "depthOrbit" }, { "add": "depth" }, { "msg": "ORBIT COMPLETE" }] },
+
+    { "on": "var:depth", "if": { "var": "depth", "gte": 5 }, "do": [{ "set": "depth", "to": 0 }, { "off": "depthCoral" }, { "off": "depthPearl" }, { "off": "depthTide" }, { "off": "depthStream" }, { "off": "depthOrbit" }, { "set": "tide", "to": 0 }, { "set": "stream", "to": 0 }, { "blink": "trench" }, { "mode": "trench", "seconds": 40, "msg": "THE TRENCH" }, { "multiball": 4 }, { "ballSave": 20 }, { "score": 500000 }] },
+    { "on": "modeEnd:trench", "do": [{ "off": "trench" }] },
+    { "on": "drain", "do": [{ "off": "kickLamp" }, { "off": "trench" }] },
+    { "on": "ramp", "if": { "mode": "trench" }, "do": [{ "score": 150000 }] },
+    { "on": "bumper", "if": { "mode": "trench" }, "do": [{ "score": 10000 }] },
+
+    { "on": "spinner", "every": 12, "do": [{ "score": 7500 }, { "show": "flash" }] }
+  ]
+}

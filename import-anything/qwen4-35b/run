@@ -1,0 +1,24 @@
+#!/usr/bin/env bash
+# Serves the page with an empty customer book. Keeps running until it is stopped.
+set -euo pipefail
+cd "$(dirname "$0")"
+
+port=""
+while [ "$#" -gt 0 ]; do
+  case "$1" in
+    --port)
+      port="${2:-}"
+      shift 2
+      ;;
+    --port=*)
+      port="${1#--port=}"
+      shift
+      ;;
+    *)
+      shift
+      ;;
+  esac
+done
+[ -n "$port" ] || port=3000
+
+exec node server.mjs --port "$port"

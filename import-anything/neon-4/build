@@ -1,0 +1,11 @@
+#!/usr/bin/env bash
+set -euo pipefail
+cd "$(dirname "$0")"
+
+if [ -f bun.lock ]; then
+  bun install --frozen-lockfile || bun install
+else
+  bun install
+fi
+
+bun run build

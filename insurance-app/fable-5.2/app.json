@@ -1,0 +1,58 @@
+{
+  "expo": {
+    "name": "Harbor & Pine",
+    "slug": "harbor-and-pine",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "scheme": "harborpine",
+    "userInterfaceStyle": "automatic",
+    "icon": "./assets/images/icon.png",
+    "backgroundColor": "#F4EEE1",
+    "ios": {
+      "supportsTablet": false,
+      "infoPlist": {
+        "NSCameraUsageDescription": "Harbor & Pine uses the camera so you can add photos to a claim.",
+        "NSPhotoLibraryUsageDescription": "Harbor & Pine lets you pick photos to add to a claim.",
+        "NSLocationWhenInUseUsageDescription": "Harbor & Pine uses your location to fill in where something happened, so you don't have to type it."
+      }
+    },
+    "android": {
+      "adaptiveIcon": {
+        "backgroundColor": "#16382B",
+        "foregroundImage": "./assets/images/adaptive-foreground.png"
+      }
+    },
+    "web": {
+      "output": "single",
+      "bundler": "metro",
+      "favicon": "./assets/images/favicon.png",
+      "name": "Harbor & Pine",
+      "shortName": "Harbor & Pine",
+      "themeColor": "#16382B",
+      "backgroundColor": "#F4EEE1"
+    },
+    "plugins": [
+      [
+        "expo-router",
+        {
+          "asyncRoutes": false,
+          "sitemap": false
+        }
+      ],
+      "expo-font",
+      [
+        "expo-splash-screen",
+        {
+          "backgroundColor": "#16382B",
+          "image": "./assets/images/splash-icon.png",
+          "imageWidth": 120
+        }
+      ],
+      "expo-image"
+    ],
+    "experiments": {
+      "typedRoutes": false,
+      "reactCompiler": false
+    }
+  }
+}

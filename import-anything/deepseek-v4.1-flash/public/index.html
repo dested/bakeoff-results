@@ -1,0 +1,133 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Foxglove — Bring your customers with you</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%2323332a'/%3E%3Cpath d='M32 54V22' stroke='%23a9c0a1' stroke-width='4' stroke-linecap='round'/%3E%3Cpath d='M32 26c-8 0-12-5-12-10 6 0 12 3 12 10zm0 10c8 0 12-5 12-10-6 0-12 3-12 10zm0-22c-5-2-7-7-5-12 5 2 7 7 5 12z' fill='%23d98aa6'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+  <canvas id="ambient" aria-hidden="true"></canvas>
+  <div class="paper-grain" aria-hidden="true"></div>
+  <svg class="bg-botanical bg-botanical-left" viewBox="0 0 420 900" aria-hidden="true">
+    <defs>
+      <linearGradient id="bgBellA" x1="0" y1="0" x2="0" y2="1">
+        <stop offset="0" stop-color="#d78ba6"/><stop offset="1" stop-color="#7b3b6d"/>
+      </linearGradient>
+    </defs>
+    <g fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round">
+      <path d="M120 900C130 700 90 520 150 300c20-75 66-160 120-230"/>
+      <path d="M92 900c20-180-10-360 42-520" opacity=".6"/>
+      <path d="M210 900c-18-210 30-390 8-600" opacity=".45"/>
+    </g>
+    <g fill="url(#bgBellA)" opacity=".75">
+      <path d="M214 208c-24-4-38-22-34-44 22 2 38 18 34 44z"/>
+      <path d="M242 164c24-4 40-20 38-42-22 0-40 16-38 42z"/>
+      <path d="M186 250c-23-2-36-18-34-38 20 1 36 16 34 38z"/>
+      <path d="M260 112c20-3 34-16 34-34-18 0-34 12-34 34z"/>
+      <path d="M224 292c-20-1-32-15-30-32 17 1 31 13 30 32z"/>
+      <path d="M166 336c-19 0-30-13-30-29 16 0 30 11 30 29z"/>
+    </g>
+    <g fill="none" stroke="currentColor" stroke-width="2" opacity=".6">
+      <path d="M170 540c36-18 62-12 96 12-34 10-68 8-96-12z"/>
+      <path d="M112 650c-38-12-58-4-86 12 30 10 60 6 86-12z"/>
+    </g>
+  </svg>
+  <svg class="bg-botanical bg-botanical-right" viewBox="0 0 420 900" aria-hidden="true">
+    <defs>
+      <linearGradient id="bgBellB" x1="0" y1="0" x2="0" y2="1">
+        <stop offset="0" stop-color="#e3a5b8"/><stop offset="1" stop-color="#9a4b80"/>
+      </linearGradient>
+    </defs>
+    <g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+      <path d="M300 900c-16-190-4-380-78-560-24-58-52-112-92-162"/>
+      <path d="M350 900c-4-200 6-370 42-540" opacity=".5"/>
+    </g>
+    <g fill="url(#bgBellB)" opacity=".7">
+      <path d="M128 188c-22-4-36-20-34-42 20 2 36 18 34 42z"/>
+      <path d="M178 224c-22-2-38-16-38-38 22 0 38 14 38 38z"/>
+      <path d="M100 242c-18-4-28-16-28-34 16 2 28 14 28 34z"/>
+      <path d="M214 292c-20-2-34-14-34-34 20 0 34 12 34 34z"/>
+      <path d="M152 326c-18-2-30-14-30-30 18 0 30 12 30 30z"/>
+    </g>
+    <g fill="none" stroke="currentColor" stroke-width="2" opacity=".55">
+      <path d="M326 520c-36-10-64 0-88 24 34 8 66 0 88-24z"/>
+      <path d="M348 660c38-12 62-4 86 14-32 10-62 4-86-14z"/>
+    </g>
+  </svg>
+
+  <div class="app">
+    <header class="topbar">
+      <button class="brand" id="brandBtn" aria-label="Foxglove home">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 44 44">
+            <path d="M22 39V17" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/>
+            <path d="M22 21c-6.5 0-10-4-10-8.5 5.4 0 10 2.6 10 8.5z" fill="#d98aa6"/>
+            <path d="M22 27c6.5 0 10-4 10-8.5-5.4 0-10 2.6-10 8.5z" fill="#8d3f78"/>
+            <path d="M22 17c-4.2-1.9-5.7-6-4.1-10 4.2 1.9 5.7 6 4.1 10z" fill="#e6a8bd"/>
+            <path d="M30 36c-4.5-1.5-7.5-1-10.5 1.5 4 1 8 .5 10.5-1.5z" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+          </svg>
+        </span>
+        <span class="brand-text">
+          <span class="brand-name">Foxglove</span>
+          <span class="brand-sub">customer book</span>
+        </span>
+      </button>
+
+      <nav class="topnav" aria-label="Main">
+        <button class="nav-btn" data-nav="home" id="navImport">
+          <span class="nav-ico" aria-hidden="true">＋</span> Import
+        </button>
+        <button class="nav-btn" data-nav="book" id="navBook">
+          <span class="nav-ico" aria-hidden="true">◈</span> Customer book
+          <span class="nav-count" id="navBookCount">0</span>
+        </button>
+      </nav>
+
+      <div class="topbar-right">
+        <div class="book-status" id="bookStatus">
+          <span class="status-dot"></span>
+          <span id="bookStatusText">Your book is empty</span>
+        </div>
+        <button class="btn btn-soft btn-small" id="topImportBtn">
+          <span aria-hidden="true">↑</span> Add a file
+        </button>
+      </div>
+    </header>
+
+    <main class="screen" id="screen" aria-live="polite"></main>
+  </div>
+
+  <div class="toast-root" id="toastRoot" aria-live="polite"></div>
+
+  <div class="reading-overlay" id="readingOverlay" hidden>
+    <div class="reading-card">
+      <div class="reading-flower">
+        <svg viewBox="0 0 80 80" aria-hidden="true">
+          <circle class="orbit orbit-1" cx="40" cy="40" r="30" fill="none" stroke="rgba(141,63,120,.28)" stroke-width="2" stroke-dasharray="6 7"/>
+          <circle class="orbit orbit-2" cx="40" cy="40" r="20" fill="none" stroke="rgba(125,155,122,.4)" stroke-width="2" stroke-dasharray="4 6"/>
+          <path d="M40 59V31" stroke="#2e3d33" stroke-width="2.6" stroke-linecap="round"/>
+          <path d="M40 35c-6 0-9-4-9-8 5 0 9 2.5 9 8zm0 8c6 0 9-4 9-8-5 0-9 2.5-9 8zm0-13c-4-2-5-6-3.5-9 4 1.5 5 5.5 3.5 9z" fill="#c56d8e"/>
+        </svg>
+      </div>
+      <div class="reading-file" id="readingFile">your file</div>
+      <div class="reading-title">Reading your customers…</div>
+      <div class="reading-sub" id="readingSub">Working out the encoding, layout and columns by itself.</div>
+      <div class="reading-steps">
+        <span class="rstep" data-step="1">Encoding</span>
+        <span class="rstep" data-step="2">Columns</span>
+        <span class="rstep" data-step="3">People</span>
+      </div>
+      <div class="reading-bar"><span id="readingBarFill"></span></div>
+    </div>
+  </div>
+
+  <div class="film-cursor" id="filmCursor" hidden>
+    <svg viewBox="0 0 32 32"><path d="M5 3l20 12-9 2.2L12.5 27z" fill="#fffdf8" stroke="#23332a" stroke-width="2" stroke-linejoin="round"/></svg>
+  </div>
+  <div class="film-ghost" id="filmGhost" hidden></div>
+
+  <script type="module" src="/app.js"></script>
+</body>
+</html>

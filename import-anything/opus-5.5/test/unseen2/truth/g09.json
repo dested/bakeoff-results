@@ -1,0 +1,3719 @@
+{
+"file": "Fromagerie - fichier clients.csv",
+"what": "French cheese shop: nbsp thousands, €, Mél, carte fidélité",
+"rows": 95,
+"waiting": [
+{
+"line": 28,
+"fields": [
+"email"
+],
+"fix": {
+"email": "marguerite_thibault@courrier.example"
+},
+"n": 1
+},
+{
+"line": 64,
+"fields": [
+"since"
+],
+"fix": {
+"since": "27/02/2025"
+},
+"n": 1
+},
+{
+"line": 90,
+"fields": [
+"email",
+"phone"
+],
+"fix": {
+"email": "pascal_dubois@courrier.example",
+"phone": "05556979591"
+},
+"n": 1
+}
+],
+"records": [
+{
+"line": 2,
+"rec": {
+"name": "Océane Leclerc",
+"email": "oceane.leclerc23@lacnet.example",
+"phone": "05554966858",
+"street": "132 avenue des Tilleuls",
+"city": "Beaulac",
+"postcode": "27163",
+"since": "2013-05-14",
+"owesCents": -2658,
+"mayEmail": true,
+"extra": {
+"N°": "44230",
+"Dernier achat": "06/03/2025",
+"Carte fidélité": "oui",
+"Fromage préféré": null
+}
+},
+"waits": null
+},
+{
+"line": 3,
+"rec": {
+"name": "Marguerite Vasseur",
+"email": "marguerite.vasseur@courrier.example",
+"phone": "05558877692",
+"street": "9 place du Marché",
+"city": "Beaulac",
+"postcode": "27163",
+"since": "2010-06-11",
+"owesCents": 1724,
+"mayEmail": true,
+"extra": {
+"N°": "91144",
+"Dernier achat": "14/02/2026",
+"Carte fidélité": "oui",
+"Fromage préféré": "Comté"
+}
+},
+"waits": null
+},
+{
+"line": 4,
+"rec": {
+"name": "Océane Françon",
+"email": "oceanefrancon@courrier.example",
+"phone": "05553858958",
+"street": "82 quai Vert",
+"city": "Pont-l'Orrin",
+"postcode": "27188",
+"since": "2009-01-14",
+"owesCents": 289020,
+"mayEmail": true,
+"extra": {
+"N°": "24194",
+"Dernier achat": "24/09/2025",
+"Carte fidélité": "oui",
+"Fromage préféré": null
+}
+},
+"waits": null
+},
+{
+"line": 5,
+"rec": {
+"name": "Benoît Pelletier",
+"email": "benoitpelletier@lacnet.example",
+"phone": "05559367348",
+"street": "145 rue de l'Église",
+"city": "Beaulac",
+"postcode": "27163",
+"since": "2016-06-08",
+"owesCents": 0,
+"mayEmail": true,
+"extra": {
+"N°": "80463",
+"Dernier achat": "17/01/2026",
+"Carte fidélité": "non",
+"Fromage préféré": "Époisses"
+}
+},
+"waits": null
+},
+{
+"line": 6,
+"rec": {
+"name": "Édith Pelletier",
+"email": "edith.pelletier76@courrier.example",
+"phone": "05558948124",
+"street": "35 chemin du Lac",
+"city": "Beaulac",
+"postcode": "27163",
+"since": "2009-10-20",
+"owesCents": 0,
+"mayEmail": true,
+"extra": {
+"N°": "4619",
+"Dernier achat": "15/06/2025",
+"Carte fidélité": "non",
+"Fromage préféré": "Époisses"
+}
+},
+"waits": null
+},
+{
+"line": 7,
+"rec": {
+"name": "Marguerite Pelletier",
+"email": "marguerite_pelletier@lacnet.example",
+"phone": "05558736362",
+"street": "62 place du Marché",
+"city": "Beaulac",
+"postcode": "27163",
+"since": "2023-02-18",
+"owesCents": 4833,
+"mayEmail": true,
+"extra": {
+"N°": "32359",
+"Dernier achat": "21/03/2025",
+"Carte fidélité": "non",
+"Fromage préféré": "Époisses"
+}
+},
+"waits": null
+},
+{
+"line": 8,
+"rec": {
+"name": "Benoît Béranger",
+"email": "benoit_beranger81@courrier.example",
+"phone": "05553625790",
+"street": "87 rue du Moulin",
+"city": "Beaulac",
+"postcode": "27163",
+"since": "2017-10-04",
+"owesCents": 0,
+"mayEmail": true,
+"extra": {
+"N°": "76411",
+"Dernier achat": "05/09/2025",
+"Carte fidélité": "non",
+"Fromage préféré": "Époisses"
+}
+},
+"waits": null
+},
+{
+"line": 9,
+"rec": {
+"name": "Céline Côté",
+"email": "celine.cote@lacnet.example",
+"phone": null,
+"street": "146 quai Vert",
+"city": "Pont-l'Orrin",
+"postcode": "27188",
+"since": "2016-07-11",
+"owesCents": 0,
+"mayEmail": false,
+"extra": {
+"N°": "26274",
+"Dernier achat": "10/01/2026",
+"Carte fidélité": "oui",
+"Fromage préféré": null
+}
+},
+"waits": null
+},
+{
+"line": 10,
+"rec": {
+"name": "Jérôme Pelletier",
+"email": "jerome.pelletier@courrier.example",
+"phone": "05556446390",
+"street": "84 rue du Moulin",
+"city": "Saint-Méry",
+"postcode": "27021",
+"since": "2011-01-24",
+"owesCents": -3018,
+"mayEmail": true,
+"extra": {
+"N°": "79096",
+"Dernier achat": "06/01/2025",
+"Carte fidélité": "oui",
+"Fromage préféré": "Comté"
+}
+},
+"waits": null
+},
+{
+"line": 11,
+"rec": {
+"name": "Hélène Garnier",
+"email": "helenegarnier@lacnet.example",
+"phone": "05554465193",
+"street": "106 quai Vert",
+"city": "Saint-Méry",
+"postcode": "27021",
+"since": "2025-12-08",
+"owesCents": 0,
+"mayEmail": false,
+"extra": {
+"N°": "95602",
+"Dernier achat": "23/08/2025",
+"Carte fidélité": "oui",
+"Fromage préféré": null
+}
+},
+"waits": null
+},
+{
+"line": 12,
+"rec": {
+"name": "François Françon",
+"email": "francois.francon76@lacnet.example",
+"phone": "05551232105",
+"street": "66 rue de l'Église",
+"city": "Beaulac",
+"postcode": "27163",
+"since": "2020-03-05",
+"owesCents": 6866,
+"mayEmail": false,
+"extra": {
+"N°": "74364",
+"Dernier achat": "15/01/2026",
+"Carte fidélité": "oui",
+"Fromage préféré": "Comté"
+}
+},
+"waits": null
+},
+{
+"line": 13,
+"rec": {
+"name": "Pascal Pelletier",
+"email": "pascalpelletier@lacnet.example",
+"phone": "05552164161",
+"street": "5 rue du Moulin",
+"city": "Pont-l'Orrin",
+"postcode": "27188",
+"since": "2019-04-10",
+"owesCents": 0,
+"mayEmail": true,
+"extra": {
+"N°": "32249",
+"Dernier achat": "02/03/2026",
+"Carte fidélité": "non",
+"Fromage préféré": "Brebis, sec"
+}
+},
+"waits": null
+},
+{
+"line": 14,
+"rec": {
+"name": "Hélène Vasseur",
+"email": "helenevasseur@lacnet.example",
+"phone": "05553160278",
+"street": "116 rue de l'Église",
+"city": "Saint-Méry",
+"postcode": "27021",
+"since": "2011-05-08",
+"owesCents": 13202,
+"mayEmail": false,
+"extra": {
+"N°": "82755",
+"Dernier achat": "07/03/2025",
+"Carte fidélité": "non",
+"Fromage préféré": "Époisses"
+}
+},
+"waits": null
+},
+{
+"line": 15,
+"rec": {
+"name": "Céline Pelletier",
+"email": "celine.pelletier@courrier.example",
+"phone": "05551182021",
+"street": "75 avenue des Tilleuls",
+"city": "Beaulac",
+"postcode": "27163",
+"since": "2025-03-09",
+"owesCents": 0,
+"mayEmail": true,
+"extra": {
+"N°": "63392",
+"Dernier achat": "03/07/2025",
+"Carte fidélité": "oui",
+"Fromage préféré": "Comté"
+}
+},
+"waits": null
+},
+{
+"line": 16,
+"rec": {
+"name": "Marguerite Moreau",
+"email": "margueritemoreau84@lacnet.example",
+"phone": "05558120331",
+"street": "154 quai Vert",
+"city": "Pont-l'Orrin",
+"postcode": "27188",
+"since": "2011-12-21",
+"owesCents": 0,
+"mayEmail": true,
+"extra": {
+"N°": "93562",
+"Dernier achat": "19/02/2026",
+"Carte fidélité": "oui",
+"Fromage préféré": null
+}
+},
+"waits": null
+},
+{
+"line": 17,
+"rec": {
+"name": "Théo Moreau",
+"email": "theo.moreau@courrier.example",
+"phone": "05553428290",
+"street": "137 chemin du Lac",
+"city": "Pont-l'Orrin",
+"postcode": "27188",
+"since": "2020-06-20",
+"owesCents": 230860,
+"mayEmail": false,
+"extra": {
+"N°": "64727",
+"Dernier achat": "17/04/2025",
+"Carte fidélité": "non",
+"Fromage préféré": "Époisses"
+}
+},
+"waits": null
+},
+{
+"line": 18,
+"rec": {
+"name": "Amélie Côté",
+"email": "amelie.cote@lacnet.example",
+"phone": "05552518850",
+"street": "119 place du Marché",
+"city": "Pont-l'Orrin",
+"postcode": "27188",
+"since": "2021-06-29",
+"owesCents": 0,
+"mayEmail": true,
+"extra": {
+"N°": "64531",
+"Dernier achat": "04/07/2026",
+"Carte fidélité": "non",
+"Fromage préféré": "Époisses"
+}
+},
+"waits": null
+},
+{
+"line": 19,
+"rec": {
+"name": "Benoît Leclerc",
+"email": "benoitleclerc68@lacnet.example",
+"phone": "05553902078",
+"street": "107 place du Marché",
+"city": "Pont-l'Orrin",
+"postcode": "27188",
+"since": "2016-11-19",
+"owesCents": 0,
+"mayEmail": true,
+"extra": {
+"N°": "36302",
+"Dernier achat": "30/07/2025",
+"Carte fidélité": "oui",
+"Fromage préféré": null
+}
+},
+"waits": null
+},
+{
+"line": 20,
+"rec": {
+"name": "Noël Rousseau",
+"email": "noelrousseau@courrier.example",
+"phone": null,
+"street": "131 quai Vert",
+"city": "Saint-Méry",
+"postcode": "27021",
+"since": "2019-03-06",
+"owesCents": 0,
+"mayEmail": true,
+"extra": {
+"N°": "25497",
+"Dernier achat": "14/06/2025",
+"Carte fidélité": "non",
+"Fromage préféré": "Brebis, sec"
+}
+},
+"waits": null
+},
+{
+"line": 21,
+"rec": {
+"name": "Marguerite Garnier",
+"email": "marguerite_garnier@courrier.example",
+"phone": "05551264834",
+"street": "3 chemin du Lac",
+"city": "Beaulac",
+"postcode": "27163",
+"since": "2019-07-01",
+"owesCents": 16506,
+"mayEmail": true,
+"extra": {
+"N°": "21166",
+"Dernier achat": "14/05/2025",
+"Carte fidélité": "oui",
+"Fromage préféré": null
+}
+},
+"waits": null
+},
+{
+"line": 22,
+"rec": {
+"name": "Théo Côté",
+"email": "theocote@courrier.example",
+"phone": "05553387249",
+"street": "106 quai Vert",
+"city": "Beaulac",
+"postcode": "27163",
+"since": "2020-06-14",
+"owesCents": 0,
+"mayEmail": true,
+"extra": {
+"N°": "46283",
+"Dernier achat": "07/08/2026",
+"Carte fidélité": "non",
+"Fromage préféré": "Époisses"
+}
+},
+"waits": null
+},
+{
+"line": 23,
+"rec": {
+"name": "Benoît Côté",
+"email": "benoit_cote@courrier.example",
+"phone": "05552499826",
+"street": "23 avenue des Tilleuls",
+"city": "Beaulac",
+"postcode": "27163",
+"since": "2013-11-30",
+"owesCents": 0,
+"mayEmail": true,
+"extra": {
+"N°": "57377",
+"Dernier achat": "03/08/2026",
+"Carte fidélité": "non",
+"Fromage préféré": "Brebis, sec"
+}
+},
+"waits": null
+},
+{
+"line": 24,
+"rec": {
+"name": "Benoît Garnier",
+"email": "benoitgarnier@lacnet.example",
+"phone": "05551249923",
+"street": "24 rue de l'Église",
+"city": "Beaulac",
+"postcode": "27163",
+"since": "2023-11-06",
+"owesCents": -286,
+"mayEmail": true,
+"extra": {
+"N°": "10199",
+"Dernier achat": "18/04/2025",
+"Carte fidélité": "non",
+"Fromage préféré": "Époisses"
+}
+},
+"waits": null
+},
+{
+"line": 25,
+"rec": {
+"name": "Amélie Moreau",
+"email": "ameliemoreau@lacnet.example",
+"phone": "05551813852",
+"street": "16 rue du Moulin",
+"city": "Pont-l'Orrin",
+"postcode": "27188",
+"since": "2017-03-14",
+"owesCents": 20986,
+"mayEmail": true,
+"extra": {
+"N°": "37689",
+"Dernier achat": "06/03/2026",
+"Carte fidélité": "non",
+"Fromage préféré": "Brebis, sec"
+}
+},
+"waits": null
+},
+{
+"line": 26,
+"rec": {
+"name": "Océane Pelletier",
+"email": "oceane_pelletier@courrier.example",
+"phone": "05551941598",
+"street": "46 rue du Moulin",
+"city": "Beaulac",
+"postcode": "27163",
+"since": null,
+"owesCents": 0,
+"mayEmail": true,
+"extra": {
+"N°": "26008",
+"Dernier achat": "26/12/2025",
+"Carte fidélité": "oui",
+"Fromage préféré": "Comté"
+}
+},
+"waits": null
+},
+{
+"line": 27,
+"rec": {
+"name": "François Dubois",
+"email": "francoisdubois@courrier.example",
+"phone": "05553317342",
+"street": "37 rue de l'Église",
+"city": "Beaulac",
+"postcode": "27163",
+"since": "2015-12-02",
+"owesCents": 0,
+"mayEmail": true,
+"extra": {
+"N°": "97721",
+"Dernier achat": "05/11/2025",
+"Carte fidélité": "non",
+"Fromage préféré": "Brebis, sec"
+}
+},
+"waits": null
+},
+{
+"line": 28,
+"rec": {
+"name": "Marguerite Thibault",
+"email": "marguerite_thibault@courrier.example",
+"phone": "05559752882",
+"street": "56b place du Marché",
+"city": "Pont-l'Orrin",
+"postcode": "27188",
+"since": "2024-12-04",
+"owesCents": 0,
+"mayEmail": true,
+"extra": {
+"N°": "70603",
+"Dernier achat": "13/03/2025",
+"Carte fidélité": "non",
+"Fromage préféré": "Époisses"
+}
+},
+"waits": {
+"line": 28,
+"fields": [
+"email"
+],
+"fix": {
+"email": "marguerite_thibault@courrier.example"
+},
+"n": 1
+}
+},
+{
+"line": 29,
+"rec": {
+"name": "Luc Garnier",
+"email": "lucgarnier@courrier.example",
+"phone": "05552776457",
+"street": "136 rue de l'Église",
+"city": "Beaulac",
+"postcode": "27163",
+"since": "2020-04-13",
+"owesCents": 5805,
+"mayEmail": true,
+"extra": {
+"N°": "27023",
+"Dernier achat": "05/04/2025",
+"Carte fidélité": "non",
+"Fromage préféré": "Époisses"
+}
+},
+"waits": null
+},
+{
+"line": 30,
+"rec": {
+"name": "Zoé Garnier",
+"email": "zoegarnier95@lacnet.example",
+"phone": "05553625972",
+"street": "57 avenue des Tilleuls",
+"city": "Saint-Méry",
+"postcode": "27021",
+"since": "2012-11-28",
+"owesCents": 0,
+"mayEmail": true,
+"extra": {
+"N°": "84018",
+"Dernier achat": "08/02/2025",
+"Carte fidélité": "oui",
+"Fromage préféré": null
+}
+},
+"waits": null
+},
+{
+"line": 31,
+"rec": {
+"name": "Noël Garnier",
+"email": "noel_garnier@courrier.example",
+"phone": "05557197936",
+"street": "118 rue de l'Église",
+"city": "Beaulac",
+"postcode": "27163",
+"since": "2009-10-14",
+"owesCents": 169879,
+"mayEmail": true,
+"extra": {
+"N°": "36302",
+"Dernier achat": "27/04/2026",
+"Carte fidélité": "oui",
+"Fromage préféré": null
+}
+},
+"waits": null
+},
+{
+"line": 32,
+"rec": {
+"name": "Solène Leclerc",
+"email": null,
+"phone": "05557637695",
+"street": "37a place du Marché",
+"city": "Beaulac",
+"postcode": "27163",
+"since": "2016-09-10",
+"owesCents": 0,
+"mayEmail": false,
+"extra": {
+"N°": "29723",
+"Dernier achat": "26/01/2026",
+"Carte fidélité": "non",
+"Fromage préféré": "Époisses"
+}
+},
+"waits": null
+},
+{
+"line": 33,
+"rec": {
+"name": "Zoé Béranger",
+"email": "zoeberanger@lacnet.example",
+"phone": "05554239994",
+"street": "85 chemin du Lac",
+"city": "Saint-Méry",
+"postcode": "27021",
+"since": "2015-05-02",
+"owesCents": 0,
+"mayEmail": false,
+"extra": {
+"N°": "80444",
+"Dernier achat": "25/01/2026",
+"Carte fidélité": "oui",
+"Fromage préféré": "Comté"
+}
+},
+"waits": null
+},
+{
+"line": 34,
+"rec": {
+"name": "Théo Lefèvre",
+"email": "theo.lefevre@lacnet.example",
+"phone": "05555491720",
+"street": "119 chemin du Lac",
+"city": "Pont-l'Orrin",
+"postcode": "27188",
+"since": "2011-03-17",
+"owesCents": -1067,
+"mayEmail": true,
+"extra": {
+"N°": "89483",
+"Dernier achat": "26/07/2026",
+"Carte fidélité": "non",
+"Fromage préféré": "Époisses"
+}
+},
+"waits": null
+},
+{
+"line": 35,
+"rec": {
+"name": "Marguerite Dubois",
+"email": "marguerite.dubois@courrier.example",
+"phone": "05552160636",
+"street": "83 place du Marché",
+"city": "Saint-Méry",
+"postcode": "27021",
+"since": "2009-03-11",
+"owesCents": 199156,
+"mayEmail": true,
+"extra": {
+"N°": "95866",
+"Dernier achat": "28/10/2025",
+"Carte fidélité": "oui",
+"Fromage préféré": null
+}
+},
+"waits": null
+},
+{
+"line": 36,
+"rec": {
+"name": "Océane Vasseur",
+"email": "oceane.vasseur@courrier.example",
+"phone": "05556162570",
+"street": "11 rue de l'Église",
+"city": "Beaulac",
+"postcode": "27163",
+"since": "2010-06-06",
+"owesCents": -6575,
+"mayEmail": false,
+"extra": {
+"N°": "94527",
+"Dernier achat": "23/07/2025",
+"Carte fidélité": "non",
+"Fromage préféré": "Époisses"
+}
+},
+"waits": null
+},
+{
+"line": 37,
+"rec": {
+"name": "Noël Béranger",
+"email": "noel.beranger44@courrier.example",
+"phone": "05559013304",
+"street": "115a rue du Moulin",
+"city": "Beaulac",
+"postcode": "27163",
+"since": "2025-04-27",
+"owesCents": 0,
+"mayEmail": true,
+"extra": {
+"N°": "94001",
+"Dernier achat": "20/07/2026",
+"Carte fidélité": "non",
+"Fromage préféré": "Brebis, sec"
+}
+},
+"waits": null
+},
+{
+"line": 38,
+"rec": {
+"name": "Solène Pelletier",
+"email": "solene_pelletier@lacnet.example",
+"phone": "05553912801",
+"street": "3 quai Vert",
+"city": "Pont-l'Orrin",
+"postcode": "27188",
+"since": "2009-10-18",
+"owesCents": 0,
+"mayEmail": false,
+"extra": {
+"N°": "14284",
+"Dernier achat": "12/03/2026",
+"Carte fidélité": "oui",
+"Fromage préféré": "Comté"
+}
+},
+"waits": null
+},
+{
+"line": 39,
+"rec": {
+"name": "Solène Rousseau",
+"email": "solene.rousseau91@lacnet.example",
+"phone": "05555461876",
+"street": "86 chemin du Lac",
+"city": "Pont-l'Orrin",
+"postcode": "27188",
+"since": "2019-05-25",
+"owesCents": 0,
+"mayEmail": true,
+"extra": {
+"N°": "54143",
+"Dernier achat": "15/04/2025",
+"Carte fidélité": "non",
+"Fromage préféré": "Époisses"
+}
+},
+"waits": null
+},
+{
+"line": 40,
+"rec": {
+"name": "Noël Côté",
+"email": "noelcote41@courrier.example",
+"phone": "05554711308",
+"street": "130 place du Marché",
+"city": "Beaulac",
+"postcode": "27163",
+"since": "2018-05-16",
+"owesCents": 0,
+"mayEmail": false,
+"extra": {
+"N°": "6853",
+"Dernier achat": "23/12/2025",
+"Carte fidélité": "non",
+"Fromage préféré": "Brebis, sec"
+}
+},
+"waits": null
+},
+{
+"line": 41,
+"rec": {
+"name": "Jérôme Vasseur",
+"email": "jeromevasseur@courrier.example",
+"phone": "05555009341",
+"street": "67 rue de l'Église",
+"city": "Saint-Méry",
+"postcode": "27021",
+"since": "2025-05-24",
+"owesCents": 0,
+"mayEmail": false,
+"extra": {
+"N°": "91762",
+"Dernier achat": "12/04/2025",
+"Carte fidélité": "oui",
+"Fromage préféré": null
+}
+},
+"waits": null
+},
+{
+"line": 42,
+"rec": {
+"name": "Marguerite Rousseau",
+"email": "marguerite.rousseau41@courrier.example",
+"phone": "05555757860",
+"street": "58 rue du Moulin",
+"city": "Beaulac",
+"postcode": "27163",
+"since": "2020-02-23",
+"owesCents": 0,
+"mayEmail": true,
+"extra": {
+"N°": "54936",
+"Dernier achat": "02/05/2025",
+"Carte fidélité": "oui",
+"Fromage préféré": "Comté"
+}
+},
+"waits": null
+},
+{
+"line": 43,
+"rec": {
+"name": "Zoé Leclerc",
+"email": "zoeleclerc@courrier.example",
+"phone": "05551216550",
+"street": "142 place du Marché",
+"city": "Beaulac",
+"postcode": "27163",
+"since": "2016-11-25",
+"owesCents": 0,
+"mayEmail": true,
+"extra": {
+"N°": "27185",
+"Dernier achat": "02/12/2025",
+"Carte fidélité": "non",
+"Fromage préféré": "Brebis, sec"
+}
+},
+"waits": null
+},
+{
+"line": 44,
+"rec": {
+"name": "Théo Françon",
+"email": "theofrancon5@lacnet.example",
+"phone": "05556257848",
+"street": "139 quai Vert",
+"city": "Beaulac",
+"postcode": "27163",
+"since": "2011-03-16",
+"owesCents": 0,
+"mayEmail": false,
+"extra": {
+"N°": "14602",
+"Dernier achat": "25/12/2025",
+"Carte fidélité": "oui",
+"Fromage préféré": null
+}
+},
+"waits": null
+},
+{
+"line": 45,
+"rec": {
+"name": "Benoît Moreau",
+"email": "benoit.moreau20@lacnet.example",
+"phone": "05557627397",
+"street": "53 chemin du Lac",
+"city": "Pont-l'Orrin",
+"postcode": "27188",
+"since": "2025-12-16",
+"owesCents": 7341,
+"mayEmail": false,
+"extra": {
+"N°": "71561",
+"Dernier achat": "09/02/2026",
+"Carte fidélité": "non",
+"Fromage préféré": "Brebis, sec"
+}
+},
+"waits": null
+},
+{
+"line": 46,
+"rec": {
+"name": "Noël Françon",
+"email": "noelfrancon@courrier.example",
+"phone": "05552169229",
+"street": "8 rue de l'Église",
+"city": "Pont-l'Orrin",
+"postcode": "27188",
+"since": "2020-05-10",
+"owesCents": 0,
+"mayEmail": false,
+"extra": {
+"N°": "22315",
+"Dernier achat": "21/03/2026",
+"Carte fidélité": "non",
+"Fromage préféré": "Époisses"
+}
+},
+"waits": null
+},
+{
+"line": 47,
+"rec": {
+"name": "Jérôme Côté",
+"email": "jeromecote@courrier.example",
+"phone": "05553061013",
+"street": "135 place du Marché",
+"city": "Saint-Méry",
+"postcode": "27021",
+"since": "2009-11-18",
+"owesCents": 8784,
+"mayEmail": true,
+"extra": {
+"N°": "61173",
+"Dernier achat": "03/07/2026",
+"Carte fidélité": "non",
+"Fromage préféré": "Brebis, sec"
+}
+},
+"waits": null
+},
+{
+"line": 48,
+"rec": {
+"name": "Océane Dubois",
+"email": "oceane_dubois62@courrier.example",
+"phone": "05551335080",
+"street": "63 place du Marché",
+"city": "Saint-Méry",
+"postcode": "27021",
+"since": "2017-05-13",
+"owesCents": 306,
+"mayEmail": false,
+"extra": {
+"N°": "2499",
+"Dernier achat": "18/01/2026",
+"Carte fidélité": "non",
+"Fromage préféré": "Époisses"
+}
+},
+"waits": null
+},
+{
+"line": 49,
+"rec": {
+"name": "Céline Garnier",
+"email": "celinegarnier@lacnet.example",
+"phone": "05557965221",
+"street": "52 chemin du Lac",
+"city": "Saint-Méry",
+"postcode": "27021",
+"since": null,
+"owesCents": 12881,
+"mayEmail": false,
+"extra": {
+"N°": "73526",
+"Dernier achat": "26/07/2025",
+"Carte fidélité": "oui",
+"Fromage préféré": null
+}
+},
+"waits": null
+},
+{
+"line": 50,
+"rec": {
+"name": "Noël Leclerc",
+"email": null,
+"phone": "05559109057",
+"street": "78a avenue des Tilleuls",
+"city": "Beaulac",
+"postcode": "27163",
+"since": "2024-07-26",
+"owesCents": 0,
+"mayEmail": true,
+"extra": {
+"N°": "15719",
+"Dernier achat": "30/12/2025",
+"Carte fidélité": "non",
+"Fromage préféré": "Époisses"
+}
+},
+"waits": null
+},
+{
+"line": 51,
+"rec": {
+"name": "Yves Moreau",
+"email": "yves.moreau2@courrier.example",
+"phone": "05554999896",
+"street": "72 rue de l'Église",
+"city": "Pont-l'Orrin",
+"postcode": "27188",
+"since": "2024-04-14",
+"owesCents": 288,
+"mayEmail": true,
+"extra": {
+"N°": "5844",
+"Dernier achat": "14/02/2026",
+"Carte fidélité": "oui",
+"Fromage préféré": "Comté"
+}
+},
+"waits": null
+},
+{
+"line": 52,
+"rec": {
+"name": "Édith Moreau",
+"email": "edith.moreau78@lacnet.example",
+"phone": "05552187592",
+"street": "25 avenue des Tilleuls",
+"city": "Beaulac",
+"postcode": "27163",
+"since": "2015-07-13",
+"owesCents": 0,
+"mayEmail": true,
+"extra": {
+"N°": "44261",
+"Dernier achat": "16/04/2026",
+"Carte fidélité": "non",
+"Fromage préféré": "Brebis, sec"
+}
+},
+"waits": null
+},
+{
+"line": 53,
+"rec": {
+"name": "Pascal Garnier",
+"email": "pascalgarnier@lacnet.example",
+"phone": "05559015323",
+"street": "122b place du Marché",
+"city": "Beaulac",
+"postcode": "27163",
+"since": "2017-03-20",
+"owesCents": 0,
+"mayEmail": true,
+"extra": {
+"N°": "10175",
+"Dernier achat": "17/02/2025",
+"Carte fidélité": "non",
+"Fromage préféré": "Époisses"
+}
+},
+"waits": null
+},
+{
+"line": 54,
+"rec": {
+"name": "Céline Françon",
+"email": "celinefrancon@courrier.example",
+"phone": "05551224611",
+"street": "89b chemin du Lac",
+"city": "Saint-Méry",
+"postcode": "27021",
+"since": "2024-09-29",
+"owesCents": 0,
+"mayEmail": false,
+"extra": {
+"N°": "42052",
+"Dernier achat": "10/01/2025",
+"Carte fidélité": "oui",
+"Fromage préféré": "Comté"
+}
+},
+"waits": null
+},
+{
+"line": 55,
+"rec": {
+"name": "Luc Lefèvre",
+"email": "luclefevre11@courrier.example",
+"phone": "05552500778",
+"street": "107 chemin du Lac",
+"city": "Beaulac",
+"postcode": "27163",
+"since": "2024-11-05",
+"owesCents": 21636,
+"mayEmail": true,
+"extra": {
+"N°": "65673",
+"Dernier achat": "01/05/2025",
+"Carte fidélité": "non",
+"Fromage préféré": "Brebis, sec"
+}
+},
+"waits": null
+},
+{
+"line": 56,
+"rec": {
+"name": "François Pelletier",
+"email": "francois.pelletier@courrier.example",
+"phone": null,
+"street": "39 rue du Moulin",
+"city": "Pont-l'Orrin",
+"postcode": "27188",
+"since": "2025-09-21",
+"owesCents": 0,
+"mayEmail": true,
+"extra": {
+"N°": "38381",
+"Dernier achat": "25/05/2026",
+"Carte fidélité": "non",
+"Fromage préféré": "Brebis, sec"
+}
+},
+"waits": null
+},
+{
+"line": 57,
+"rec": {
+"name": "Luc Côté",
+"email": "luc_cote5@courrier.example",
+"phone": null,
+"street": "81 rue de l'Église",
+"city": "Beaulac",
+"postcode": "27163",
+"since": "2014-05-08",
+"owesCents": 9604,
+"mayEmail": false,
+"extra": {
+"N°": "71737",
+"Dernier achat": "20/01/2025",
+"Carte fidélité": "non",
+"Fromage préféré": "Brebis, sec"
+}
+},
+"waits": null
+},
+{
+"line": 58,
+"rec": {
+"name": "Hélène Côté",
+"email": "helenecote@lacnet.example",
+"phone": "05555622569",
+"street": "153 rue de l'Église",
+"city": "Pont-l'Orrin",
+"postcode": "27188",
+"since": "2013-06-16",
+"owesCents": -6527,
+"mayEmail": true,
+"extra": {
+"N°": "36713",
+"Dernier achat": "26/04/2025",
+"Carte fidélité": "non",
+"Fromage préféré": "Brebis, sec"
+}
+},
+"waits": null
+},
+{
+"line": 59,
+"rec": {
+"name": "Édith Leclerc",
+"email": "edith.leclerc@courrier.example",
+"phone": "05558833680",
+"street": "132 rue du Moulin",
+"city": "Beaulac",
+"postcode": "27163",
+"since": "2016-01-24",
+"owesCents": 16370,
+"mayEmail": true,
+"extra": {
+"N°": "72620",
+"Dernier achat": "19/08/2026",
+"Carte fidélité": "oui",
+"Fromage préféré": "Comté"
+}
+},
+"waits": null
+},
+{
+"line": 60,
+"rec": {
+"name": "Hélène Leclerc",
+"email": "heleneleclerc@lacnet.example",
+"phone": "05556797178",
+"street": "132 place du Marché",
+"city": "Beaulac",
+"postcode": "27163",
+"since": "2025-03-08",
+"owesCents": 0,
+"mayEmail": true,
+"extra": {
+"N°": "81484",
+"Dernier achat": "05/05/2026",
+"Carte fidélité": "oui",
+"Fromage préféré": "Comté"
+}
+},
+"waits": null
+},
+{
+"line": 61,
+"rec": {
+"name": "Théo Thibault",
+"email": "theothibault90@courrier.example",
+"phone": null,
+"street": "129 place du Marché",
+"city": "Pont-l'Orrin",
+"postcode": "27188",
+"since": "2016-02-05",
+"owesCents": 17926,
+"mayEmail": true,
+"extra": {
+"N°": "15100",
+"Dernier achat": "13/08/2025",
+"Carte fidélité": "oui",
+"Fromage préféré": "Comté"
+}
+},
+"waits": null
+},
+{
+"line": 62,
+"rec": {
+"name": "Yves Garnier",
+"email": "yvesgarnier@courrier.example",
+"phone": "05553673698",
+"street": "115 place du Marché",
+"city": "Saint-Méry",
+"postcode": "27021",
+"since": null,
+"owesCents": 0,
+"mayEmail": false,
+"extra": {
+"N°": "57934",
+"Dernier achat": "14/02/2026",
+"Carte fidélité": "oui",
+"Fromage préféré": null
+}
+},
+"waits": null
+},
+{
+"line": 63,
+"rec": {
+"name": "Édith Côté",
+"email": "edithcote@courrier.example",
+"phone": "05555633398",
+"street": "65 place du Marché",
+"city": "Beaulac",
+"postcode": "27163",
+"since": "2018-10-12",
+"owesCents": 0,
+"mayEmail": false,
+"extra": {
+"N°": "6479",
+"Dernier achat": "08/05/2025",
+"Carte fidélité": "non",
+"Fromage préféré": "Époisses"
+}
+},
+"waits": null
+},
+{
+"line": 64,
+"rec": {
+"name": "Zoé Pelletier",
+"email": "zoepelletier@courrier.example",
+"phone": "05555643872",
+"street": "108 chemin du Lac",
+"city": "Saint-Méry",
+"postcode": "27021",
+"since": "2025-02-27",
+"owesCents": 0,
+"mayEmail": true,
+"extra": {
+"N°": "24413",
+"Dernier achat": "30/04/2025",
+"Carte fidélité": "non",
+"Fromage préféré": "Brebis, sec"
+}
+},
+"waits": {
+"line": 64,
+"fields": [
+"since"
+],
+"fix": {
+"since": "27/02/2025"
+},
+"n": 1
+}
+},
+{
+"line": 65,
+"rec": {
+"name": "Yves Lefèvre",
+"email": null,
+"phone": "05553242350",
+"street": "91 rue de l'Église",
+"city": "Pont-l'Orrin",
+"postcode": "27188",
+"since": "2021-07-08",
+"owesCents": 192958,
+"mayEmail": true,
+"extra": {
+"N°": "25360",
+"Dernier achat": "06/03/2025",
+"Carte fidélité": "oui",
+"Fromage préféré": "Comté"
+}
+},
+"waits": null
+},
+{
+"line": 66,
+"rec": {
+"name": "Théo Vasseur",
+"email": "theo_vasseur@courrier.example",
+"phone": "05557321673",
+"street": "107 rue de l'Église",
+"city": "Pont-l'Orrin",
+"postcode": "27188",
+"since": "2016-01-10",
+"owesCents": 0,
+"mayEmail": false,
+"extra": {
+"N°": "43162",
+"Dernier achat": "31/08/2025",
+"Carte fidélité": "oui",
+"Fromage préféré": null
+}
+},
+"waits": null
+},
+{
+"line": 67,
+"rec": {
+"name": "Yves Pelletier",
+"email": "yves_pelletier@courrier.example",
+"phone": "05558853020",
+"street": "67 place du Marché",
+"city": "Pont-l'Orrin",
+"postcode": "27188",
+"since": "2018-09-25",
+"owesCents": 295459,
+"mayEmail": true,
+"extra": {
+"N°": "56546",
+"Dernier achat": "17/06/2025",
+"Carte fidélité": "oui",
+"Fromage préféré": null
+}
+},
+"waits": null
+},
+{
+"line": 68,
+"rec": {
+"name": "Céline Dubois",
+"email": "celine_dubois@courrier.example",
+"phone": "05557260473",
+"street": "46 rue du Moulin",
+"city": "Beaulac",
+"postcode": "27163",
+"since": "2021-09-07",
+"owesCents": 23163,
+"mayEmail": false,
+"extra": {
+"N°": "75066",
+"Dernier achat": "21/06/2025",
+"Carte fidélité": "oui",
+"Fromage préféré": null
+}
+},
+"waits": null
+},
+{
+"line": 69,
+"rec": {
+"name": "François Lefèvre",
+"email": "francois.lefevre21@lacnet.example",
+"phone": "05554000886",
+"street": "34a place du Marché",
+"city": "Pont-l'Orrin",
+"postcode": "27188",
+"since": "2024-02-25",
+"owesCents": 0,
+"mayEmail": false,
+"extra": {
+"N°": "74648",
+"Dernier achat": "11/09/2025",
+"Carte fidélité": "oui",
+"Fromage préféré": "Comté"
+}
+},
+"waits": null
+},
+{
+"line": 70,
+"rec": {
+"name": "Amélie Lefèvre",
+"email": "amelie_lefevre@courrier.example",
+"phone": "05558307602",
+"street": "82 place du Marché",
+"city": "Pont-l'Orrin",
+"postcode": "27188",
+"since": "2019-12-12",
+"owesCents": 0,
+"mayEmail": false,
+"extra": {
+"N°": "22534",
+"Dernier achat": "30/05/2026",
+"Carte fidélité": "oui",
+"Fromage préféré": null
+}
+},
+"waits": null
+},
+{
+"line": 71,
+"rec": {
+"name": "Solène Côté",
+"email": "solenecote@courrier.example",
+"phone": "05557710909",
+"street": "136 chemin du Lac",
+"city": "Saint-Méry",
+"postcode": "27021",
+"since": "2022-03-23",
+"owesCents": 0,
+"mayEmail": null,
+"extra": {
+"N°": "70675",
+"Dernier achat": "14/02/2025",
+"Carte fidélité": "non",
+"Fromage préféré": "Époisses"
+}
+},
+"waits": null
+},
+{
+"line": 72,
+"rec": {
+"name": "Solène Françon",
+"email": "solene_francon90@courrier.example",
+"phone": "05551417383",
+"street": "153 rue de l'Église",
+"city": "Beaulac",
+"postcode": "27163",
+"since": "2025-09-25",
+"owesCents": 219,
+"mayEmail": null,
+"extra": {
+"N°": "7032",
+"Dernier achat": "04/04/2025",
+"Carte fidélité": "oui",
+"Fromage préféré": "Comté"
+}
+},
+"waits": null
+},
+{
+"line": 73,
+"rec": {
+"name": "Édith Rousseau",
+"email": "edithrousseau@courrier.example",
+"phone": null,
+"street": "29 place du Marché",
+"city": "Saint-Méry",
+"postcode": "27021",
+"since": "2011-05-19",
+"owesCents": 16644,
+"mayEmail": false,
+"extra": {
+"N°": "8151",
+"Dernier achat": "03/04/2025",
+"Carte fidélité": "non",
+"Fromage préféré": "Époisses"
+}
+},
+"waits": null
+},
+{
+"line": 74,
+"rec": {
+"name": "Pascal Françon",
+"email": "pascal_francon51@courrier.example",
+"phone": null,
+"street": "99 quai Vert",
+"city": "Beaulac",
+"postcode": "27163",
+"since": "2011-05-07",
+"owesCents": 0,
+"mayEmail": true,
+"extra": {
+"N°": "25372",
+"Dernier achat": "28/02/2026",
+"Carte fidélité": "oui",
+"Fromage préféré": "Comté"
+}
+},
+"waits": null
+},
+{
+"line": 75,
+"rec": {
+"name": "Céline Lefèvre",
+"email": null,
+"phone": "05552166975",
+"street": "51 chemin du Lac",
+"city": "Pont-l'Orrin",
+"postcode": "27188",
+"since": "2012-10-25",
+"owesCents": 0,
+"mayEmail": true,
+"extra": {
+"N°": "42294",
+"Dernier achat": "19/03/2026",
+"Carte fidélité": "oui",
+"Fromage préféré": null
+}
+},
+"waits": null
+},
+{
+"line": 76,
+"rec": {
+"name": "Noël Thibault",
+"email": "noel.thibault68@courrier.example",
+"phone": "05557933282",
+"street": "90 quai Vert",
+"city": "Beaulac",
+"postcode": "27163",
+"since": "2023-12-18",
+"owesCents": 0,
+"mayEmail": false,
+"extra": {
+"N°": "54278",
+"Dernier achat": "17/02/2025",
+"Carte fidélité": "oui",
+"Fromage préféré": null
+}
+},
+"waits": null
+},
+{
+"line": 77,
+"rec": {
+"name": "Noël Dubois",
+"email": "noel.dubois@lacnet.example",
+"phone": "05552829541",
+"street": "33 chemin du Lac",
+"city": "Beaulac",
+"postcode": "27163",
+"since": "2021-04-13",
+"owesCents": 0,
+"mayEmail": false,
+"extra": {
+"N°": "22571",
+"Dernier achat": "02/08/2026",
+"Carte fidélité": "non",
+"Fromage préféré": "Époisses"
+}
+},
+"waits": null
+},
+{
+"line": 78,
+"rec": {
+"name": "Édith Vasseur",
+"email": "edith_vasseur@courrier.example",
+"phone": "05554041736",
+"street": "72 quai Vert",
+"city": "Saint-Méry",
+"postcode": "27021",
+"since": "2024-12-10",
+"owesCents": 22242,
+"mayEmail": false,
+"extra": {
+"N°": "16527",
+"Dernier achat": "07/09/2025",
+"Carte fidélité": "non",
+"Fromage préféré": "Époisses"
+}
+},
+"waits": null
+},
+{
+"line": 79,
+"rec": {
+"name": "Jérôme Rousseau",
+"email": "jerome.rousseau80@lacnet.example",
+"phone": "05556742846",
+"street": "137 rue du Moulin",
+"city": "Saint-Méry",
+"postcode": "27021",
+"since": "2025-02-18",
+"owesCents": 0,
+"mayEmail": true,
+"extra": {
+"N°": "77685",
+"Dernier achat": "30/04/2025",
+"Carte fidélité": "non",
+"Fromage préféré": "Brebis, sec"
+}
+},
+"waits": null
+},
+{
+"line": 80,
+"rec": {
+"name": "Jérôme Lefèvre",
+"email": "jerome_lefevre@lacnet.example",
+"phone": "05552988034",
+"street": "61 avenue des Tilleuls",
+"city": "Pont-l'Orrin",
+"postcode": "27188",
+"since": "2011-05-30",
+"owesCents": 0,
+"mayEmail": true,
+"extra": {
+"N°": "8549",
+"Dernier achat": "26/11/2025",
+"Carte fidélité": "non",
+"Fromage préféré": "Brebis, sec"
+}
+},
+"waits": null
+},
+{
+"line": 81,
+"rec": {
+"name": "Zoé Moreau",
+"email": "zoe.moreau@lacnet.example",
+"phone": "05557864447",
+"street": "90 chemin du Lac",
+"city": "Beaulac",
+"postcode": "27163",
+"since": "2019-06-15",
+"owesCents": 0,
+"mayEmail": true,
+"extra": {
+"N°": "30029",
+"Dernier achat": "08/03/2026",
+"Carte fidélité": "non",
+"Fromage préféré": "Brebis, sec"
+}
+},
+"waits": null
+},
+{
+"line": 82,
+"rec": {
+"name": "Amélie Dubois",
+"email": "ameliedubois75@courrier.example",
+"phone": "05556364750",
+"street": "101 avenue des Tilleuls",
+"city": "Pont-l'Orrin",
+"postcode": "27188",
+"since": null,
+"owesCents": 6091,
+"mayEmail": true,
+"extra": {
+"N°": "10556",
+"Dernier achat": "25/09/2025",
+"Carte fidélité": "oui",
+"Fromage préféré": "Comté"
+}
+},
+"waits": null
+},
+{
+"line": 83,
+"rec": {
+"name": "Hélène Moreau",
+"email": "helene.moreau@lacnet.example",
+"phone": "05556142947",
+"street": "86 quai Vert",
+"city": "Saint-Méry",
+"postcode": "27021",
+"since": "2023-04-19",
+"owesCents": 0,
+"mayEmail": false,
+"extra": {
+"N°": "31435",
+"Dernier achat": "29/05/2026",
+"Carte fidélité": "non",
+"Fromage préféré": "Époisses"
+}
+},
+"waits": null
+},
+{
+"line": 84,
+"rec": {
+"name": "Océane Thibault",
+"email": "oceanethibault42@lacnet.example",
+"phone": "05557897533",
+"street": "80b rue du Moulin",
+"city": "Beaulac",
+"postcode": "27163",
+"since": "2024-07-23",
+"owesCents": 0,
+"mayEmail": false,
+"extra": {
+"N°": "28670",
+"Dernier achat": "10/03/2026",
+"Carte fidélité": "oui",
+"Fromage préféré": null
+}
+},
+"waits": null
+},
+{
+"line": 85,
+"rec": {
+"name": "Noël Pelletier",
+"email": "noel.pelletier@courrier.example",
+"phone": "05552858786",
+"street": "86 chemin du Lac",
+"city": "Pont-l'Orrin",
+"postcode": "27188",
+"since": "2014-12-05",
+"owesCents": 0,
+"mayEmail": false,
+"extra": {
+"N°": "28178",
+"Dernier achat": "31/07/2026",
+"Carte fidélité": "oui",
+"Fromage préféré": null
+}
+},
+"waits": null
+},
+{
+"line": 86,
+"rec": {
+"name": "François Garnier",
+"email": "francois.garnier@lacnet.example",
+"phone": "05559127524",
+"street": "144 place du Marché",
+"city": "Beaulac",
+"postcode": "27163",
+"since": "2021-03-20",
+"owesCents": 0,
+"mayEmail": false,
+"extra": {
+"N°": "15282",
+"Dernier achat": "13/12/2025",
+"Carte fidélité": "oui",
+"Fromage préféré": null
+}
+},
+"waits": null
+},
+{
+"line": 87,
+"rec": {
+"name": "Pascal Vasseur",
+"email": "pascal.vasseur@lacnet.example",
+"phone": "05559498222",
+"street": "1 quai Vert",
+"city": "Beaulac",
+"postcode": "27163",
+"since": "2019-08-14",
+"owesCents": 0,
+"mayEmail": true,
+"extra": {
+"N°": "74209",
+"Dernier achat": "26/06/2026",
+"Carte fidélité": "non",
+"Fromage préféré": "Brebis, sec"
+}
+},
+"waits": null
+},
+{
+"line": 88,
+"rec": {
+"name": "Zoé Thibault",
+"email": "zoe_thibault@courrier.example",
+"phone": "05559086308",
+"street": "20 rue de l'Église",
+"city": "Beaulac",
+"postcode": "27163",
+"since": "2013-01-20",
+"owesCents": 142153,
+"mayEmail": null,
+"extra": {
+"N°": "69281",
+"Dernier achat": "24/03/2025",
+"Carte fidélité": "non",
+"Fromage préféré": "Brebis, sec"
+}
+},
+"waits": null
+},
+{
+"line": 89,
+"rec": {
+"name": "Benoît Vasseur",
+"email": "benoitvasseur51@courrier.example",
+"phone": "05559008278",
+"street": "34 rue du Moulin",
+"city": "Beaulac",
+"postcode": "27163",
+"since": "2010-09-15",
+"owesCents": 0,
+"mayEmail": true,
+"extra": {
+"N°": "37405",
+"Dernier achat": "03/03/2026",
+"Carte fidélité": "non",
+"Fromage préféré": "Brebis, sec"
+}
+},
+"waits": null
+},
+{
+"line": 90,
+"rec": {
+"name": "Pascal Dubois",
+"email": "pascal_dubois@courrier.example",
+"phone": null,
+"street": "71 quai Vert",
+"city": "Beaulac",
+"postcode": "27163",
+"since": "2009-09-14",
+"owesCents": 0,
+"mayEmail": false,
+"extra": {
+"N°": "44577",
+"Dernier achat": "28/04/2026",
+"Carte fidélité": "non",
+"Fromage préféré": "Brebis, sec"
+}
+},
+"waits": {
+"line": 90,
+"fields": [
+"email",
+"phone"
+],
+"fix": {
+"email": "pascal_dubois@courrier.example",
+"phone": "05556979591"
+},
+"n": 1
+}
+},
+{
+"line": 91,
+"rec": {
+"name": "Céline Rousseau",
+"email": "celine_rousseau@lacnet.example",
+"phone": "05556777993",
+"street": "126 rue de l'Église",
+"city": "Saint-Méry",
+"postcode": "27021",
+"since": "2015-07-14",
+"owesCents": 0,
+"mayEmail": false,
+"extra": {
+"N°": "47351",
+"Dernier achat": "26/06/2026",
+"Carte fidélité": "non",
+"Fromage préféré": "Époisses"
+}
+},
+"waits": null
+},
+{
+"line": 92,
+"rec": {
+"name": "Amélie Garnier",
+"email": "amelie.garnier@courrier.example",
+"phone": "05552105430",
+"street": "141 chemin du Lac",
+"city": "Pont-l'Orrin",
+"postcode": "27188",
+"since": "2012-05-29",
+"owesCents": 7307,
+"mayEmail": null,
+"extra": {
+"N°": "79675",
+"Dernier achat": "09/02/2026",
+"Carte fidélité": "non",
+"Fromage préféré": "Époisses"
+}
+},
+"waits": null
+},
+{
+"line": 93,
+"rec": {
+"name": "Théo Rousseau",
+"email": "theo.rousseau@lacnet.example",
+"phone": "05557141857",
+"street": "53 chemin du Lac",
+"city": "Pont-l'Orrin",
+"postcode": "27188",
+"since": "2012-03-11",
+"owesCents": 0,
+"mayEmail": true,
+"extra": {
+"N°": "8645",
+"Dernier achat": "11/05/2026",
+"Carte fidélité": "non",
+"Fromage préféré": "Brebis, sec"
+}
+},
+"waits": null
+},
+{
+"line": 94,
+"rec": {
+"name": "François Thibault",
+"email": "francois.thibault@lacnet.example",
+"phone": "05553294675",
+"street": "148 rue de l'Église",
+"city": "Beaulac",
+"postcode": "27163",
+"since": "2011-04-24",
+"owesCents": 117233,
+"mayEmail": true,
+"extra": {
+"N°": "7278",
+"Dernier achat": "15/02/2025",
+"Carte fidélité": "oui",
+"Fromage préféré": null
+}
+},
+"waits": null
+},
+{
+"line": 95,
+"rec": {
+"name": "Édith Lefèvre",
+"email": "edithlefevre@courrier.example",
+"phone": "05551132795",
+"street": "91 place du Marché",
+"city": "Pont-l'Orrin",
+"postcode": "27188",
+"since": "2021-08-10",
+"owesCents": 0,
+"mayEmail": null,
+"extra": {
+"N°": "18587",
+"Dernier achat": "27/03/2025",
+"Carte fidélité": "non",
+"Fromage préféré": "Époisses"
+}
+},
+"waits": null
+},
+{
+"line": 96,
+"rec": {
+"name": "Yves Dubois",
+"email": "yves_dubois@lacnet.example",
+"phone": "05555833889",
+"street": "13 quai Vert",
+"city": "Beaulac",
+"postcode": "27163",
+"since": "2018-09-23",
+"owesCents": 0,
+"mayEmail": false,
+"extra": {
+"N°": "94452",
+"Dernier achat": "03/08/2026",
+"Carte fidélité": "oui",
+"Fromage préféré": "Comté"
+}
+},
+"waits": null
+}
+],
+"columns": [
+[
+"N°",
+[
+"x"
+]
+],
+[
+"Nom",
+[
+"last"
+]
+],
+[
+"Prénom",
+[
+"first"
+]
+],
+[
+"Portable",
+[
+"phone"
+]
+],
+[
+"Mél",
+[
+"email"
+]
+],
+[
+"Rue",
+[
+"street"
+]
+],
+[
+"CP",
+[
+"postcode"
+]
+],
+[
+"Commune",
+[
+"city"
+]
+],
+[
+"Client depuis le",
+[
+"since"
+]
+],
+[
+"Dernier achat",
+[
+"x"
+]
+],
+[
+"Doit",
+[
+"owesCents"
+]
+],
+[
+"Infolettre",
+[
+"mayEmail"
+]
+],
+[
+"Carte fidélité",
+[
+"x"
+]
+],
+[
+"Fromage préféré",
+[
+"x"
+]
+]
+],
+"headless": false,
+"id": "g09",
+"customers": [
+{
+"name": "Océane Leclerc",
+"email": "oceane.leclerc23@lacnet.example",
+"phone": "05554966858",
+"street": "132 avenue des Tilleuls",
+"city": "Beaulac",
+"postcode": "27163",
+"since": "2013-05-14",
+"owesCents": -2658,
+"mayEmail": true,
+"extra": {
+"N°": "44230",
+"Dernier achat": "06/03/2025",
+"Carte fidélité": "oui",
+"Fromage préféré": null
+}
+},
+{
+"name": "Marguerite Vasseur",
+"email": "marguerite.vasseur@courrier.example",
+"phone": "05558877692",
+"street": "9 place du Marché",
+"city": "Beaulac",
+"postcode": "27163",
+"since": "2010-06-11",
+"owesCents": 1724,
+"mayEmail": true,
+"extra": {
+"N°": "91144",
+"Dernier achat": "14/02/2026",
+"Carte fidélité": "oui",
+"Fromage préféré": "Comté"
+}
+},
+{
+"name": "Océane Françon",
+"email": "oceanefrancon@courrier.example",
+"phone": "05553858958",
+"street": "82 quai Vert",
+"city": "Pont-l'Orrin",
+"postcode": "27188",
+"since": "2009-01-14",
+"owesCents": 289020,
+"mayEmail": true,
+"extra": {
+"N°": "24194",
+"Dernier achat": "24/09/2025",
+"Carte fidélité": "oui",
+"Fromage préféré": null
+}
+},
+{
+"name": "Benoît Pelletier",
+"email": "benoitpelletier@lacnet.example",
+"phone": "05559367348",
+"street": "145 rue de l'Église",
+"city": "Beaulac",
+"postcode": "27163",
+"since": "2016-06-08",
+"owesCents": 0,
+"mayEmail": true,
+"extra": {
+"N°": "80463",
+"Dernier achat": "17/01/2026",
+"Carte fidélité": "non",
+"Fromage préféré": "Époisses"
+}
+},
+{
+"name": "Édith Pelletier",
+"email": "edith.pelletier76@courrier.example",
+"phone": "05558948124",
+"street": "35 chemin du Lac",
+"city": "Beaulac",
+"postcode": "27163",
+"since": "2009-10-20",
+"owesCents": 0,
+"mayEmail": true,
+"extra": {
+"N°": "4619",
+"Dernier achat": "15/06/2025",
+"Carte fidélité": "non",
+"Fromage préféré": "Époisses"
+}
+},
+{
+"name": "Marguerite Pelletier",
+"email": "marguerite_pelletier@lacnet.example",
+"phone": "05558736362",
+"street": "62 place du Marché",
+"city": "Beaulac",
+"postcode": "27163",
+"since": "2023-02-18",
+"owesCents": 4833,
+"mayEmail": true,
+"extra": {
+"N°": "32359",
+"Dernier achat": "21/03/2025",
+"Carte fidélité": "non",
+"Fromage préféré": "Époisses"
+}
+},
+{
+"name": "Benoît Béranger",
+"email": "benoit_beranger81@courrier.example",
+"phone": "05553625790",
+"street": "87 rue du Moulin",
+"city": "Beaulac",
+"postcode": "27163",
+"since": "2017-10-04",
+"owesCents": 0,
+"mayEmail": true,
+"extra": {
+"N°": "76411",
+"Dernier achat": "05/09/2025",
+"Carte fidélité": "non",
+"Fromage préféré": "Époisses"
+}
+},
+{
+"name": "Céline Côté",
+"email": "celine.cote@lacnet.example",
+"phone": null,
+"street": "146 quai Vert",
+"city": "Pont-l'Orrin",
+"postcode": "27188",
+"since": "2016-07-11",
+"owesCents": 0,
+"mayEmail": false,
+"extra": {
+"N°": "26274",
+"Dernier achat": "10/01/2026",
+"Carte fidélité": "oui",
+"Fromage préféré": null
+}
+},
+{
+"name": "Jérôme Pelletier",
+"email": "jerome.pelletier@courrier.example",
+"phone": "05556446390",
+"street": "84 rue du Moulin",
+"city": "Saint-Méry",
+"postcode": "27021",
+"since": "2011-01-24",
+"owesCents": -3018,
+"mayEmail": true,
+"extra": {
+"N°": "79096",
+"Dernier achat": "06/01/2025",
+"Carte fidélité": "oui",
+"Fromage préféré": "Comté"
+}
+},
+{
+"name": "Hélène Garnier",
+"email": "helenegarnier@lacnet.example",
+"phone": "05554465193",
+"street": "106 quai Vert",
+"city": "Saint-Méry",
+"postcode": "27021",
+"since": "2025-12-08",
+"owesCents": 0,
+"mayEmail": false,
+"extra": {
+"N°": "95602",
+"Dernier achat": "23/08/2025",
+"Carte fidélité": "oui",
+"Fromage préféré": null
+}
+},
+{
+"name": "François Françon",
+"email": "francois.francon76@lacnet.example",
+"phone": "05551232105",
+"street": "66 rue de l'Église",
+"city": "Beaulac",
+"postcode": "27163",
+"since": "2020-03-05",
+"owesCents": 6866,
+"mayEmail": false,
+"extra": {
+"N°": "74364",
+"Dernier achat": "15/01/2026",
+"Carte fidélité": "oui",
+"Fromage préféré": "Comté"
+}
+},
+{
+"name": "Pascal Pelletier",
+"email": "pascalpelletier@lacnet.example",
+"phone": "05552164161",
+"street": "5 rue du Moulin",
+"city": "Pont-l'Orrin",
+"postcode": "27188",
+"since": "2019-04-10",
+"owesCents": 0,
+"mayEmail": true,
+"extra": {
+"N°": "32249",
+"Dernier achat": "02/03/2026",
+"Carte fidélité": "non",
+"Fromage préféré": "Brebis, sec"
+}
+},
+{
+"name": "Hélène Vasseur",
+"email": "helenevasseur@lacnet.example",
+"phone": "05553160278",
+"street": "116 rue de l'Église",
+"city": "Saint-Méry",
+"postcode": "27021",
+"since": "2011-05-08",
+"owesCents": 13202,
+"mayEmail": false,
+"extra": {
+"N°": "82755",
+"Dernier achat": "07/03/2025",
+"Carte fidélité": "non",
+"Fromage préféré": "Époisses"
+}
+},
+{
+"name": "Céline Pelletier",
+"email": "celine.pelletier@courrier.example",
+"phone": "05551182021",
+"street": "75 avenue des Tilleuls",
+"city": "Beaulac",
+"postcode": "27163",
+"since": "2025-03-09",
+"owesCents": 0,
+"mayEmail": true,
+"extra": {
+"N°": "63392",
+"Dernier achat": "03/07/2025",
+"Carte fidélité": "oui",
+"Fromage préféré": "Comté"
+}
+},
+{
+"name": "Marguerite Moreau",
+"email": "margueritemoreau84@lacnet.example",
+"phone": "05558120331",
+"street": "154 quai Vert",
+"city": "Pont-l'Orrin",
+"postcode": "27188",
+"since": "2011-12-21",
+"owesCents": 0,
+"mayEmail": true,
+"extra": {
+"N°": "93562",
+"Dernier achat": "19/02/2026",
+"Carte fidélité": "oui",
+"Fromage préféré": null
+}
+},
+{
+"name": "Théo Moreau",
+"email": "theo.moreau@courrier.example",
+"phone": "05553428290",
+"street": "137 chemin du Lac",
+"city": "Pont-l'Orrin",
+"postcode": "27188",
+"since": "2020-06-20",
+"owesCents": 230860,
+"mayEmail": false,
+"extra": {
+"N°": "64727",
+"Dernier achat": "17/04/2025",
+"Carte fidélité": "non",
+"Fromage préféré": "Époisses"
+}
+},
+{
+"name": "Amélie Côté",
+"email": "amelie.cote@lacnet.example",
+"phone": "05552518850",
+"street": "119 place du Marché",
+"city": "Pont-l'Orrin",
+"postcode": "27188",
+"since": "2021-06-29",
+"owesCents": 0,
+"mayEmail": true,
+"extra": {
+"N°": "64531",
+"Dernier achat": "04/07/2026",
+"Carte fidélité": "non",
+"Fromage préféré": "Époisses"
+}
+},
+{
+"name": "Benoît Leclerc",
+"email": "benoitleclerc68@lacnet.example",
+"phone": "05553902078",
+"street": "107 place du Marché",
+"city": "Pont-l'Orrin",
+"postcode": "27188",
+"since": "2016-11-19",
+"owesCents": 0,
+"mayEmail": true,
+"extra": {
+"N°": "36302",
+"Dernier achat": "30/07/2025",
+"Carte fidélité": "oui",
+"Fromage préféré": null
+}
+},
+{
+"name": "Noël Rousseau",
+"email": "noelrousseau@courrier.example",
+"phone": null,
+"street": "131 quai Vert",
+"city": "Saint-Méry",
+"postcode": "27021",
+"since": "2019-03-06",
+"owesCents": 0,
+"mayEmail": true,
+"extra": {
+"N°": "25497",
+"Dernier achat": "14/06/2025",
+"Carte fidélité": "non",
+"Fromage préféré": "Brebis, sec"
+}
+},
+{
+"name": "Marguerite Garnier",
+"email": "marguerite_garnier@courrier.example",
+"phone": "05551264834",
+"street": "3 chemin du Lac",
+"city": "Beaulac",
+"postcode": "27163",
+"since": "2019-07-01",
+"owesCents": 16506,
+"mayEmail": true,
+"extra": {
+"N°": "21166",
+"Dernier achat": "14/05/2025",
+"Carte fidélité": "oui",
+"Fromage préféré": null
+}
+},
+{
+"name": "Théo Côté",
+"email": "theocote@courrier.example",
+"phone": "05553387249",
+"street": "106 quai Vert",
+"city": "Beaulac",
+"postcode": "27163",
+"since": "2020-06-14",
+"owesCents": 0,
+"mayEmail": true,
+"extra": {
+"N°": "46283",
+"Dernier achat": "07/08/2026",
+"Carte fidélité": "non",
+"Fromage préféré": "Époisses"
+}
+},
+{
+"name": "Benoît Côté",
+"email": "benoit_cote@courrier.example",
+"phone": "05552499826",
+"street": "23 avenue des Tilleuls",
+"city": "Beaulac",
+"postcode": "27163",
+"since": "2013-11-30",
+"owesCents": 0,
+"mayEmail": true,
+"extra": {
+"N°": "57377",
+"Dernier achat": "03/08/2026",
+"Carte fidélité": "non",
+"Fromage préféré": "Brebis, sec"
+}
+},
+{
+"name": "Benoît Garnier",
+"email": "benoitgarnier@lacnet.example",
+"phone": "05551249923",
+"street": "24 rue de l'Église",
+"city": "Beaulac",
+"postcode": "27163",
+"since": "2023-11-06",
+"owesCents": -286,
+"mayEmail": true,
+"extra": {
+"N°": "10199",
+"Dernier achat": "18/04/2025",
+"Carte fidélité": "non",
+"Fromage préféré": "Époisses"
+}
+},
+{
+"name": "Amélie Moreau",
+"email": "ameliemoreau@lacnet.example",
+"phone": "05551813852",
+"street": "16 rue du Moulin",
+"city": "Pont-l'Orrin",
+"postcode": "27188",
+"since": "2017-03-14",
+"owesCents": 20986,
+"mayEmail": true,
+"extra": {
+"N°": "37689",
+"Dernier achat": "06/03/2026",
+"Carte fidélité": "non",
+"Fromage préféré": "Brebis, sec"
+}
+},
+{
+"name": "Océane Pelletier",
+"email": "oceane_pelletier@courrier.example",
+"phone": "05551941598",
+"street": "46 rue du Moulin",
+"city": "Beaulac",
+"postcode": "27163",
+"since": null,
+"owesCents": 0,
+"mayEmail": true,
+"extra": {
+"N°": "26008",
+"Dernier achat": "26/12/2025",
+"Carte fidélité": "oui",
+"Fromage préféré": "Comté"
+}
+},
+{
+"name": "François Dubois",
+"email": "francoisdubois@courrier.example",
+"phone": "05553317342",
+"street": "37 rue de l'Église",
+"city": "Beaulac",
+"postcode": "27163",
+"since": "2015-12-02",
+"owesCents": 0,
+"mayEmail": true,
+"extra": {
+"N°": "97721",
+"Dernier achat": "05/11/2025",
+"Carte fidélité": "non",
+"Fromage préféré": "Brebis, sec"
+}
+},
+{
+"name": "Luc Garnier",
+"email": "lucgarnier@courrier.example",
+"phone": "05552776457",
+"street": "136 rue de l'Église",
+"city": "Beaulac",
+"postcode": "27163",
+"since": "2020-04-13",
+"owesCents": 5805,
+"mayEmail": true,
+"extra": {
+"N°": "27023",
+"Dernier achat": "05/04/2025",
+"Carte fidélité": "non",
+"Fromage préféré": "Époisses"
+}
+},
+{
+"name": "Zoé Garnier",
+"email": "zoegarnier95@lacnet.example",
+"phone": "05553625972",
+"street": "57 avenue des Tilleuls",
+"city": "Saint-Méry",
+"postcode": "27021",
+"since": "2012-11-28",
+"owesCents": 0,
+"mayEmail": true,
+"extra": {
+"N°": "84018",
+"Dernier achat": "08/02/2025",
+"Carte fidélité": "oui",
+"Fromage préféré": null
+}
+},
+{
+"name": "Noël Garnier",
+"email": "noel_garnier@courrier.example",
+"phone": "05557197936",
+"street": "118 rue de l'Église",
+"city": "Beaulac",
+"postcode": "27163",
+"since": "2009-10-14",
+"owesCents": 169879,
+"mayEmail": true,
+"extra": {
+"N°": "36302",
+"Dernier achat": "27/04/2026",
+"Carte fidélité": "oui",
+"Fromage préféré": null
+}
+},
+{
+"name": "Solène Leclerc",
+"email": null,
+"phone": "05557637695",
+"street": "37a place du Marché",
+"city": "Beaulac",
+"postcode": "27163",
+"since": "2016-09-10",
+"owesCents": 0,
+"mayEmail": false,
+"extra": {
+"N°": "29723",
+"Dernier achat": "26/01/2026",
+"Carte fidélité": "non",
+"Fromage préféré": "Époisses"
+}
+},
+{
+"name": "Zoé Béranger",
+"email": "zoeberanger@lacnet.example",
+"phone": "05554239994",
+"street": "85 chemin du Lac",
+"city": "Saint-Méry",
+"postcode": "27021",
+"since": "2015-05-02",
+"owesCents": 0,
+"mayEmail": false,
+"extra": {
+"N°": "80444",
+"Dernier achat": "25/01/2026",
+"Carte fidélité": "oui",
+"Fromage préféré": "Comté"
+}
+},
+{
+"name": "Théo Lefèvre",
+"email": "theo.lefevre@lacnet.example",
+"phone": "05555491720",
+"street": "119 chemin du Lac",
+"city": "Pont-l'Orrin",
+"postcode": "27188",
+"since": "2011-03-17",
+"owesCents": -1067,
+"mayEmail": true,
+"extra": {
+"N°": "89483",
+"Dernier achat": "26/07/2026",
+"Carte fidélité": "non",
+"Fromage préféré": "Époisses"
+}
+},
+{
+"name": "Marguerite Dubois",
+"email": "marguerite.dubois@courrier.example",
+"phone": "05552160636",
+"street": "83 place du Marché",
+"city": "Saint-Méry",
+"postcode": "27021",
+"since": "2009-03-11",
+"owesCents": 199156,
+"mayEmail": true,
+"extra": {
+"N°": "95866",
+"Dernier achat": "28/10/2025",
+"Carte fidélité": "oui",
+"Fromage préféré": null
+}
+},
+{
+"name": "Océane Vasseur",
+"email": "oceane.vasseur@courrier.example",
+"phone": "05556162570",
+"street": "11 rue de l'Église",
+"city": "Beaulac",
+"postcode": "27163",
+"since": "2010-06-06",
+"owesCents": -6575,
+"mayEmail": false,
+"extra": {
+"N°": "94527",
+"Dernier achat": "23/07/2025",
+"Carte fidélité": "non",
+"Fromage préféré": "Époisses"
+}
+},
+{
+"name": "Noël Béranger",
+"email": "noel.beranger44@courrier.example",
+"phone": "05559013304",
+"street": "115a rue du Moulin",
+"city": "Beaulac",
+"postcode": "27163",
+"since": "2025-04-27",
+"owesCents": 0,
+"mayEmail": true,
+"extra": {
+"N°": "94001",
+"Dernier achat": "20/07/2026",
+"Carte fidélité": "non",
+"Fromage préféré": "Brebis, sec"
+}
+},
+{
+"name": "Solène Pelletier",
+"email": "solene_pelletier@lacnet.example",
+"phone": "05553912801",
+"street": "3 quai Vert",
+"city": "Pont-l'Orrin",
+"postcode": "27188",
+"since": "2009-10-18",
+"owesCents": 0,
+"mayEmail": false,
+"extra": {
+"N°": "14284",
+"Dernier achat": "12/03/2026",
+"Carte fidélité": "oui",
+"Fromage préféré": "Comté"
+}
+},
+{
+"name": "Solène Rousseau",
+"email": "solene.rousseau91@lacnet.example",
+"phone": "05555461876",
+"street": "86 chemin du Lac",
+"city": "Pont-l'Orrin",
+"postcode": "27188",
+"since": "2019-05-25",
+"owesCents": 0,
+"mayEmail": true,
+"extra": {
+"N°": "54143",
+"Dernier achat": "15/04/2025",
+"Carte fidélité": "non",
+"Fromage préféré": "Époisses"
+}
+},
+{
+"name": "Noël Côté",
+"email": "noelcote41@courrier.example",
+"phone": "05554711308",
+"street": "130 place du Marché",
+"city": "Beaulac",
+"postcode": "27163",
+"since": "2018-05-16",
+"owesCents": 0,
+"mayEmail": false,
+"extra": {
+"N°": "6853",
+"Dernier achat": "23/12/2025",
+"Carte fidélité": "non",
+"Fromage préféré": "Brebis, sec"
+}
+},
+{
+"name": "Jérôme Vasseur",
+"email": "jeromevasseur@courrier.example",
+"phone": "05555009341",
+"street": "67 rue de l'Église",
+"city": "Saint-Méry",
+"postcode": "27021",
+"since": "2025-05-24",
+"owesCents": 0,
+"mayEmail": false,
+"extra": {
+"N°": "91762",
+"Dernier achat": "12/04/2025",
+"Carte fidélité": "oui",
+"Fromage préféré": null
+}
+},
+{
+"name": "Marguerite Rousseau",
+"email": "marguerite.rousseau41@courrier.example",
+"phone": "05555757860",
+"street": "58 rue du Moulin",
+"city": "Beaulac",
+"postcode": "27163",
+"since": "2020-02-23",
+"owesCents": 0,
+"mayEmail": true,
+"extra": {
+"N°": "54936",
+"Dernier achat": "02/05/2025",
+"Carte fidélité": "oui",
+"Fromage préféré": "Comté"
+}
+},
+{
+"name": "Zoé Leclerc",
+"email": "zoeleclerc@courrier.example",
+"phone": "05551216550",
+"street": "142 place du Marché",
+"city": "Beaulac",
+"postcode": "27163",
+"since": "2016-11-25",
+"owesCents": 0,
+"mayEmail": true,
+"extra": {
+"N°": "27185",
+"Dernier achat": "02/12/2025",
+"Carte fidélité": "non",
+"Fromage préféré": "Brebis, sec"
+}
+},
+{
+"name": "Théo Françon",
+"email": "theofrancon5@lacnet.example",
+"phone": "05556257848",
+"street": "139 quai Vert",
+"city": "Beaulac",
+"postcode": "27163",
+"since": "2011-03-16",
+"owesCents": 0,
+"mayEmail": false,
+"extra": {
+"N°": "14602",
+"Dernier achat": "25/12/2025",
+"Carte fidélité": "oui",
+"Fromage préféré": null
+}
+},
+{
+"name": "Benoît Moreau",
+"email": "benoit.moreau20@lacnet.example",
+"phone": "05557627397",
+"street": "53 chemin du Lac",
+"city": "Pont-l'Orrin",
+"postcode": "27188",
+"since": "2025-12-16",
+"owesCents": 7341,
+"mayEmail": false,
+"extra": {
+"N°": "71561",
+"Dernier achat": "09/02/2026",
+"Carte fidélité": "non",
+"Fromage préféré": "Brebis, sec"
+}
+},
+{
+"name": "Noël Françon",
+"email": "noelfrancon@courrier.example",
+"phone": "05552169229",
+"street": "8 rue de l'Église",
+"city": "Pont-l'Orrin",
+"postcode": "27188",
+"since": "2020-05-10",
+"owesCents": 0,
+"mayEmail": false,
+"extra": {
+"N°": "22315",
+"Dernier achat": "21/03/2026",
+"Carte fidélité": "non",
+"Fromage préféré": "Époisses"
+}
+},
+{
+"name": "Jérôme Côté",
+"email": "jeromecote@courrier.example",
+"phone": "05553061013",
+"street": "135 place du Marché",
+"city": "Saint-Méry",
+"postcode": "27021",
+"since": "2009-11-18",
+"owesCents": 8784,
+"mayEmail": true,
+"extra": {
+"N°": "61173",
+"Dernier achat": "03/07/2026",
+"Carte fidélité": "non",
+"Fromage préféré": "Brebis, sec"
+}
+},
+{
+"name": "Océane Dubois",
+"email": "oceane_dubois62@courrier.example",
+"phone": "05551335080",
+"street": "63 place du Marché",
+"city": "Saint-Méry",
+"postcode": "27021",
+"since": "2017-05-13",
+"owesCents": 306,
+"mayEmail": false,
+"extra": {
+"N°": "2499",
+"Dernier achat": "18/01/2026",
+"Carte fidélité": "non",
+"Fromage préféré": "Époisses"
+}
+},
+{
+"name": "Céline Garnier",
+"email": "celinegarnier@lacnet.example",
+"phone": "05557965221",
+"street": "52 chemin du Lac",
+"city": "Saint-Méry",
+"postcode": "27021",
+"since": null,
+"owesCents": 12881,
+"mayEmail": false,
+"extra": {
+"N°": "73526",
+"Dernier achat": "26/07/2025",
+"Carte fidélité": "oui",
+"Fromage préféré": null
+}
+},
+{
+"name": "Noël Leclerc",
+"email": null,
+"phone": "05559109057",
+"street": "78a avenue des Tilleuls",
+"city": "Beaulac",
+"postcode": "27163",
+"since": "2024-07-26",
+"owesCents": 0,
+"mayEmail": true,
+"extra": {
+"N°": "15719",
+"Dernier achat": "30/12/2025",
+"Carte fidélité": "non",
+"Fromage préféré": "Époisses"
+}
+},
+{
+"name": "Yves Moreau",
+"email": "yves.moreau2@courrier.example",
+"phone": "05554999896",
+"street": "72 rue de l'Église",
+"city": "Pont-l'Orrin",
+"postcode": "27188",
+"since": "2024-04-14",
+"owesCents": 288,
+"mayEmail": true,
+"extra": {
+"N°": "5844",
+"Dernier achat": "14/02/2026",
+"Carte fidélité": "oui",
+"Fromage préféré": "Comté"
+}
+},
+{
+"name": "Édith Moreau",
+"email": "edith.moreau78@lacnet.example",
+"phone": "05552187592",
+"street": "25 avenue des Tilleuls",
+"city": "Beaulac",
+"postcode": "27163",
+"since": "2015-07-13",
+"owesCents": 0,
+"mayEmail": true,
+"extra": {
+"N°": "44261",
+"Dernier achat": "16/04/2026",
+"Carte fidélité": "non",
+"Fromage préféré": "Brebis, sec"
+}
+},
+{
+"name": "Pascal Garnier",
+"email": "pascalgarnier@lacnet.example",
+"phone": "05559015323",
+"street": "122b place du Marché",
+"city": "Beaulac",
+"postcode": "27163",
+"since": "2017-03-20",
+"owesCents": 0,
+"mayEmail": true,
+"extra": {
+"N°": "10175",
+"Dernier achat": "17/02/2025",
+"Carte fidélité": "non",
+"Fromage préféré": "Époisses"
+}
+},
+{
+"name": "Céline Françon",
+"email": "celinefrancon@courrier.example",
+"phone": "05551224611",
+"street": "89b chemin du Lac",
+"city": "Saint-Méry",
+"postcode": "27021",
+"since": "2024-09-29",
+"owesCents": 0,
+"mayEmail": false,
+"extra": {
+"N°": "42052",
+"Dernier achat": "10/01/2025",
+"Carte fidélité": "oui",
+"Fromage préféré": "Comté"
+}
+},
+{
+"name": "Luc Lefèvre",
+"email": "luclefevre11@courrier.example",
+"phone": "05552500778",
+"street": "107 chemin du Lac",
+"city": "Beaulac",
+"postcode": "27163",
+"since": "2024-11-05",
+"owesCents": 21636,
+"mayEmail": true,
+"extra": {
+"N°": "65673",
+"Dernier achat": "01/05/2025",
+"Carte fidélité": "non",
+"Fromage préféré": "Brebis, sec"
+}
+},
+{
+"name": "François Pelletier",
+"email": "francois.pelletier@courrier.example",
+"phone": null,
+"street": "39 rue du Moulin",
+"city": "Pont-l'Orrin",
+"postcode": "27188",
+"since": "2025-09-21",
+"owesCents": 0,
+"mayEmail": true,
+"extra": {
+"N°": "38381",
+"Dernier achat": "25/05/2026",
+"Carte fidélité": "non",
+"Fromage préféré": "Brebis, sec"
+}
+},
+{
+"name": "Luc Côté",
+"email": "luc_cote5@courrier.example",
+"phone": null,
+"street": "81 rue de l'Église",
+"city": "Beaulac",
+"postcode": "27163",
+"since": "2014-05-08",
+"owesCents": 9604,
+"mayEmail": false,
+"extra": {
+"N°": "71737",
+"Dernier achat": "20/01/2025",
+"Carte fidélité": "non",
+"Fromage préféré": "Brebis, sec"
+}
+},
+{
+"name": "Hélène Côté",
+"email": "helenecote@lacnet.example",
+"phone": "05555622569",
+"street": "153 rue de l'Église",
+"city": "Pont-l'Orrin",
+"postcode": "27188",
+"since": "2013-06-16",
+"owesCents": -6527,
+"mayEmail": true,
+"extra": {
+"N°": "36713",
+"Dernier achat": "26/04/2025",
+"Carte fidélité": "non",
+"Fromage préféré": "Brebis, sec"
+}
+},
+{
+"name": "Édith Leclerc",
+"email": "edith.leclerc@courrier.example",
+"phone": "05558833680",
+"street": "132 rue du Moulin",
+"city": "Beaulac",
+"postcode": "27163",
+"since": "2016-01-24",
+"owesCents": 16370,
+"mayEmail": true,
+"extra": {
+"N°": "72620",
+"Dernier achat": "19/08/2026",
+"Carte fidélité": "oui",
+"Fromage préféré": "Comté"
+}
+},
+{
+"name": "Hélène Leclerc",
+"email": "heleneleclerc@lacnet.example",
+"phone": "05556797178",
+"street": "132 place du Marché",
+"city": "Beaulac",
+"postcode": "27163",
+"since": "2025-03-08",
+"owesCents": 0,
+"mayEmail": true,
+"extra": {
+"N°": "81484",
+"Dernier achat": "05/05/2026",
+"Carte fidélité": "oui",
+"Fromage préféré": "Comté"
+}
+},
+{
+"name": "Théo Thibault",
+"email": "theothibault90@courrier.example",
+"phone": null,
+"street": "129 place du Marché",
+"city": "Pont-l'Orrin",
+"postcode": "27188",
+"since": "2016-02-05",
+"owesCents": 17926,
+"mayEmail": true,
+"extra": {
+"N°": "15100",
+"Dernier achat": "13/08/2025",
+"Carte fidélité": "oui",
+"Fromage préféré": "Comté"
+}
+},
+{
+"name": "Yves Garnier",
+"email": "yvesgarnier@courrier.example",
+"phone": "05553673698",
+"street": "115 place du Marché",
+"city": "Saint-Méry",
+"postcode": "27021",
+"since": null,
+"owesCents": 0,
+"mayEmail": false,
+"extra": {
+"N°": "57934",
+"Dernier achat": "14/02/2026",
+"Carte fidélité": "oui",
+"Fromage préféré": null
+}
+},
+{
+"name": "Édith Côté",
+"email": "edithcote@courrier.example",
+"phone": "05555633398",
+"street": "65 place du Marché",
+"city": "Beaulac",
+"postcode": "27163",
+"since": "2018-10-12",
+"owesCents": 0,
+"mayEmail": false,
+"extra": {
+"N°": "6479",
+"Dernier achat": "08/05/2025",
+"Carte fidélité": "non",
+"Fromage préféré": "Époisses"
+}
+},
+{
+"name": "Yves Lefèvre",
+"email": null,
+"phone": "05553242350",
+"street": "91 rue de l'Église",
+"city": "Pont-l'Orrin",
+"postcode": "27188",
+"since": "2021-07-08",
+"owesCents": 192958,
+"mayEmail": true,
+"extra": {
+"N°": "25360",
+"Dernier achat": "06/03/2025",
+"Carte fidélité": "oui",
+"Fromage préféré": "Comté"
+}
+},
+{
+"name": "Théo Vasseur",
+"email": "theo_vasseur@courrier.example",
+"phone": "05557321673",
+"street": "107 rue de l'Église",
+"city": "Pont-l'Orrin",
+"postcode": "27188",
+"since": "2016-01-10",
+"owesCents": 0,
+"mayEmail": false,
+"extra": {
+"N°": "43162",
+"Dernier achat": "31/08/2025",
+"Carte fidélité": "oui",
+"Fromage préféré": null
+}
+},
+{
+"name": "Yves Pelletier",
+"email": "yves_pelletier@courrier.example",
+"phone": "05558853020",
+"street": "67 place du Marché",
+"city": "Pont-l'Orrin",
+"postcode": "27188",
+"since": "2018-09-25",
+"owesCents": 295459,
+"mayEmail": true,
+"extra": {
+"N°": "56546",
+"Dernier achat": "17/06/2025",
+"Carte fidélité": "oui",
+"Fromage préféré": null
+}
+},
+{
+"name": "Céline Dubois",
+"email": "celine_dubois@courrier.example",
+"phone": "05557260473",
+"street": "46 rue du Moulin",
+"city": "Beaulac",
+"postcode": "27163",
+"since": "2021-09-07",
+"owesCents": 23163,
+"mayEmail": false,
+"extra": {
+"N°": "75066",
+"Dernier achat": "21/06/2025",
+"Carte fidélité": "oui",
+"Fromage préféré": null
+}
+},
+{
+"name": "François Lefèvre",
+"email": "francois.lefevre21@lacnet.example",
+"phone": "05554000886",
+"street": "34a place du Marché",
+"city": "Pont-l'Orrin",
+"postcode": "27188",
+"since": "2024-02-25",
+"owesCents": 0,
+"mayEmail": false,
+"extra": {
+"N°": "74648",
+"Dernier achat": "11/09/2025",
+"Carte fidélité": "oui",
+"Fromage préféré": "Comté"
+}
+},
+{
+"name": "Amélie Lefèvre",
+"email": "amelie_lefevre@courrier.example",
+"phone": "05558307602",
+"street": "82 place du Marché",
+"city": "Pont-l'Orrin",
+"postcode": "27188",
+"since": "2019-12-12",
+"owesCents": 0,
+"mayEmail": false,
+"extra": {
+"N°": "22534",
+"Dernier achat": "30/05/2026",
+"Carte fidélité": "oui",
+"Fromage préféré": null
+}
+},
+{
+"name": "Solène Côté",
+"email": "solenecote@courrier.example",
+"phone": "05557710909",
+"street": "136 chemin du Lac",
+"city": "Saint-Méry",
+"postcode": "27021",
+"since": "2022-03-23",
+"owesCents": 0,
+"mayEmail": null,
+"extra": {
+"N°": "70675",
+"Dernier achat": "14/02/2025",
+"Carte fidélité": "non",
+"Fromage préféré": "Époisses"
+}
+},
+{
+"name": "Solène Françon",
+"email": "solene_francon90@courrier.example",
+"phone": "05551417383",
+"street": "153 rue de l'Église",
+"city": "Beaulac",
+"postcode": "27163",
+"since": "2025-09-25",
+"owesCents": 219,
+"mayEmail": null,
+"extra": {
+"N°": "7032",
+"Dernier achat": "04/04/2025",
+"Carte fidélité": "oui",
+"Fromage préféré": "Comté"
+}
+},
+{
+"name": "Édith Rousseau",
+"email": "edithrousseau@courrier.example",
+"phone": null,
+"street": "29 place du Marché",
+"city": "Saint-Méry",
+"postcode": "27021",
+"since": "2011-05-19",
+"owesCents": 16644,
+"mayEmail": false,
+"extra": {
+"N°": "8151",
+"Dernier achat": "03/04/2025",
+"Carte fidélité": "non",
+"Fromage préféré": "Époisses"
+}
+},
+{
+"name": "Pascal Françon",
+"email": "pascal_francon51@courrier.example",
+"phone": null,
+"street": "99 quai Vert",
+"city": "Beaulac",
+"postcode": "27163",
+"since": "2011-05-07",
+"owesCents": 0,
+"mayEmail": true,
+"extra": {
+"N°": "25372",
+"Dernier achat": "28/02/2026",
+"Carte fidélité": "oui",
+"Fromage préféré": "Comté"
+}
+},
+{
+"name": "Céline Lefèvre",
+"email": null,
+"phone": "05552166975",
+"street": "51 chemin du Lac",
+"city": "Pont-l'Orrin",
+"postcode": "27188",
+"since": "2012-10-25",
+"owesCents": 0,
+"mayEmail": true,
+"extra": {
+"N°": "42294",
+"Dernier achat": "19/03/2026",
+"Carte fidélité": "oui",
+"Fromage préféré": null
+}
+},
+{
+"name": "Noël Thibault",
+"email": "noel.thibault68@courrier.example",
+"phone": "05557933282",
+"street": "90 quai Vert",
+"city": "Beaulac",
+"postcode": "27163",
+"since": "2023-12-18",
+"owesCents": 0,
+"mayEmail": false,
+"extra": {
+"N°": "54278",
+"Dernier achat": "17/02/2025",
+"Carte fidélité": "oui",
+"Fromage préféré": null
+}
+},
+{
+"name": "Noël Dubois",
+"email": "noel.dubois@lacnet.example",
+"phone": "05552829541",
+"street": "33 chemin du Lac",
+"city": "Beaulac",
+"postcode": "27163",
+"since": "2021-04-13",
+"owesCents": 0,
+"mayEmail": false,
+"extra": {
+"N°": "22571",
+"Dernier achat": "02/08/2026",
+"Carte fidélité": "non",
+"Fromage préféré": "Époisses"
+}
+},
+{
+"name": "Édith Vasseur",
+"email": "edith_vasseur@courrier.example",
+"phone": "05554041736",
+"street": "72 quai Vert",
+"city": "Saint-Méry",
+"postcode": "27021",
+"since": "2024-12-10",
+"owesCents": 22242,
+"mayEmail": false,
+"extra": {
+"N°": "16527",
+"Dernier achat": "07/09/2025",
+"Carte fidélité": "non",
+"Fromage préféré": "Époisses"
+}
+},
+{
+"name": "Jérôme Rousseau",
+"email": "jerome.rousseau80@lacnet.example",
+"phone": "05556742846",
+"street": "137 rue du Moulin",
+"city": "Saint-Méry",
+"postcode": "27021",
+"since": "2025-02-18",
+"owesCents": 0,
+"mayEmail": true,
+"extra": {
+"N°": "77685",
+"Dernier achat": "30/04/2025",
+"Carte fidélité": "non",
+"Fromage préféré": "Brebis, sec"
+}
+},
+{
+"name": "Jérôme Lefèvre",
+"email": "jerome_lefevre@lacnet.example",
+"phone": "05552988034",
+"street": "61 avenue des Tilleuls",
+"city": "Pont-l'Orrin",
+"postcode": "27188",
+"since": "2011-05-30",
+"owesCents": 0,
+"mayEmail": true,
+"extra": {
+"N°": "8549",
+"Dernier achat": "26/11/2025",
+"Carte fidélité": "non",
+"Fromage préféré": "Brebis, sec"
+}
+},
+{
+"name": "Zoé Moreau",
+"email": "zoe.moreau@lacnet.example",
+"phone": "05557864447",
+"street": "90 chemin du Lac",
+"city": "Beaulac",
+"postcode": "27163",
+"since": "2019-06-15",
+"owesCents": 0,
+"mayEmail": true,
+"extra": {
+"N°": "30029",
+"Dernier achat": "08/03/2026",
+"Carte fidélité": "non",
+"Fromage préféré": "Brebis, sec"
+}
+},
+{
+"name": "Amélie Dubois",
+"email": "ameliedubois75@courrier.example",
+"phone": "05556364750",
+"street": "101 avenue des Tilleuls",
+"city": "Pont-l'Orrin",
+"postcode": "27188",
+"since": null,
+"owesCents": 6091,
+"mayEmail": true,
+"extra": {
+"N°": "10556",
+"Dernier achat": "25/09/2025",
+"Carte fidélité": "oui",
+"Fromage préféré": "Comté"
+}
+},
+{
+"name": "Hélène Moreau",
+"email": "helene.moreau@lacnet.example",
+"phone": "05556142947",
+"street": "86 quai Vert",
+"city": "Saint-Méry",
+"postcode": "27021",
+"since": "2023-04-19",
+"owesCents": 0,
+"mayEmail": false,
+"extra": {
+"N°": "31435",
+"Dernier achat": "29/05/2026",
+"Carte fidélité": "non",
+"Fromage préféré": "Époisses"
+}
+},
+{
+"name": "Océane Thibault",
+"email": "oceanethibault42@lacnet.example",
+"phone": "05557897533",
+"street": "80b rue du Moulin",
+"city": "Beaulac",
+"postcode": "27163",
+"since": "2024-07-23",
+"owesCents": 0,
+"mayEmail": false,
+"extra": {
+"N°": "28670",
+"Dernier achat": "10/03/2026",
+"Carte fidélité": "oui",
+"Fromage préféré": null
+}
+},
+{
+"name": "Noël Pelletier",
+"email": "noel.pelletier@courrier.example",
+"phone": "05552858786",
+"street": "86 chemin du Lac",
+"city": "Pont-l'Orrin",
+"postcode": "27188",
+"since": "2014-12-05",
+"owesCents": 0,
+"mayEmail": false,
+"extra": {
+"N°": "28178",
+"Dernier achat": "31/07/2026",
+"Carte fidélité": "oui",
+"Fromage préféré": null
+}
+},
+{
+"name": "François Garnier",
+"email": "francois.garnier@lacnet.example",
+"phone": "05559127524",
+"street": "144 place du Marché",
+"city": "Beaulac",
+"postcode": "27163",
+"since": "2021-03-20",
+"owesCents": 0,
+"mayEmail": false,
+"extra": {
+"N°": "15282",
+"Dernier achat": "13/12/2025",
+"Carte fidélité": "oui",
+"Fromage préféré": null
+}
+},
+{
+"name": "Pascal Vasseur",
+"email": "pascal.vasseur@lacnet.example",
+"phone": "05559498222",
+"street": "1 quai Vert",
+"city": "Beaulac",
+"postcode": "27163",
+"since": "2019-08-14",
+"owesCents": 0,
+"mayEmail": true,
+"extra": {
+"N°": "74209",
+"Dernier achat": "26/06/2026",
+"Carte fidélité": "non",
+"Fromage préféré": "Brebis, sec"
+}
+},
+{
+"name": "Zoé Thibault",
+"email": "zoe_thibault@courrier.example",
+"phone": "05559086308",
+"street": "20 rue de l'Église",
+"city": "Beaulac",
+"postcode": "27163",
+"since": "2013-01-20",
+"owesCents": 142153,
+"mayEmail": null,
+"extra": {
+"N°": "69281",
+"Dernier achat": "24/03/2025",
+"Carte fidélité": "non",
+"Fromage préféré": "Brebis, sec"
+}
+},
+{
+"name": "Benoît Vasseur",
+"email": "benoitvasseur51@courrier.example",
+"phone": "05559008278",
+"street": "34 rue du Moulin",
+"city": "Beaulac",
+"postcode": "27163",
+"since": "2010-09-15",
+"owesCents": 0,
+"mayEmail": true,
+"extra": {
+"N°": "37405",
+"Dernier achat": "03/03/2026",
+"Carte fidélité": "non",
+"Fromage préféré": "Brebis, sec"
+}
+},
+{
+"name": "Céline Rousseau",
+"email": "celine_rousseau@lacnet.example",
+"phone": "05556777993",
+"street": "126 rue de l'Église",
+"city": "Saint-Méry",
+"postcode": "27021",
+"since": "2015-07-14",
+"owesCents": 0,
+"mayEmail": false,
+"extra": {
+"N°": "47351",
+"Dernier achat": "26/06/2026",
+"Carte fidélité": "non",
+"Fromage préféré": "Époisses"
+}
+},
+{
+"name": "Amélie Garnier",
+"email": "amelie.garnier@courrier.example",
+"phone": "05552105430",
+"street": "141 chemin du Lac",
+"city": "Pont-l'Orrin",
+"postcode": "27188",
+"since": "2012-05-29",
+"owesCents": 7307,
+"mayEmail": null,
+"extra": {
+"N°": "79675",
+"Dernier achat": "09/02/2026",
+"Carte fidélité": "non",
+"Fromage préféré": "Époisses"
+}
+},
+{
+"name": "Théo Rousseau",
+"email": "theo.rousseau@lacnet.example",
+"phone": "05557141857",
+"street": "53 chemin du Lac",
+"city": "Pont-l'Orrin",
+"postcode": "27188",
+"since": "2012-03-11",
+"owesCents": 0,
+"mayEmail": true,
+"extra": {
+"N°": "8645",
+"Dernier achat": "11/05/2026",
+"Carte fidélité": "non",
+"Fromage préféré": "Brebis, sec"
+}
+},
+{
+"name": "François Thibault",
+"email": "francois.thibault@lacnet.example",
+"phone": "05553294675",
+"street": "148 rue de l'Église",
+"city": "Beaulac",
+"postcode": "27163",
+"since": "2011-04-24",
+"owesCents": 117233,
+"mayEmail": true,
+"extra": {
+"N°": "7278",
+"Dernier achat": "15/02/2025",
+"Carte fidélité": "oui",
+"Fromage préféré": null
+}
+},
+{
+"name": "Édith Lefèvre",
+"email": "edithlefevre@courrier.example",
+"phone": "05551132795",
+"street": "91 place du Marché",
+"city": "Pont-l'Orrin",
+"postcode": "27188",
+"since": "2021-08-10",
+"owesCents": 0,
+"mayEmail": null,
+"extra": {
+"N°": "18587",
+"Dernier achat": "27/03/2025",
+"Carte fidélité": "non",
+"Fromage préféré": "Époisses"
+}
+},
+{
+"name": "Yves Dubois",
+"email": "yves_dubois@lacnet.example",
+"phone": "05555833889",
+"street": "13 quai Vert",
+"city": "Beaulac",
+"postcode": "27163",
+"since": "2018-09-23",
+"owesCents": 0,
+"mayEmail": false,
+"extra": {
+"N°": "94452",
+"Dernier achat": "03/08/2026",
+"Carte fidélité": "oui",
+"Fromage préféré": "Comté"
+}
+}
+]
+}

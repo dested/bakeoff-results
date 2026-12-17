@@ -1,0 +1,539 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Porchlight — A small brass lamp by your front door</title>
+    <meta
+      name="description"
+      content="Porchlight is a small brass lamp that sits by your front door. One switch for each person in the family. No app, no account, and no internet. Made in Duluth, Minnesota."
+    />
+    <meta name="theme-color" content="#141210" />
+    <link
+      rel="icon"
+      type="image/svg+xml"
+      href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%23141210'/%3E%3Cpath d='M10 17v-5a6 6 0 0 1 12 0v5z' fill='%23f5b44e'/%3E%3Crect x='6' y='17' width='20' height='8' rx='2' fill='%23c8984c'/%3E%3C/svg%3E"
+    />
+  </head>
+  <body>
+    <a class="skip-link" href="#main-content">Skip to main content</a>
+
+    <header class="site-header" id="top">
+      <div class="container header-inner">
+        <a class="brand" href="#top" aria-label="Porchlight home">
+          <span class="brand-pip" id="brand-pip" aria-hidden="true"></span>
+          <span class="brand-name">Porchlight</span>
+        </a>
+        <nav class="site-nav" aria-label="Primary">
+          <a href="#how-it-works">How it works</a>
+          <a href="#two-streets-away">Two lamps</a>
+          <a href="#inside">Inside</a>
+          <a href="#the-story">The story</a>
+          <a class="nav-cta" href="#reserve">Reserve</a>
+        </nav>
+      </div>
+    </header>
+
+    <main id="main-content">
+      <!-- ==================== HERO ==================== -->
+      <section class="hero" aria-labelledby="hero-heading">
+        <div class="container hero-grid">
+          <div class="hero-title-block">
+            <p class="eyebrow eyebrow-dark">Duluth, Minnesota &middot; Ships next month</p>
+            <h1 id="hero-heading" class="hero-title">
+              A small brass lamp by your front door.
+            </h1>
+          </div>
+
+          <div class="hero-body-block">
+            <p class="hero-lead">
+              Everybody in the family has one switch on it. When you get home, you press yours, and
+              it glows. When you leave, you press it again. That is all it does. No app, no account,
+              and no internet.
+            </p>
+            <div class="hero-actions">
+              <a class="btn btn-primary" href="#reserve">Leave your email</a>
+              <p class="hero-price">
+                <strong>$140</strong> for one &middot; <strong>$250</strong> for two
+              </p>
+            </div>
+            <p class="hero-open-note">
+              Orders open on the first of the month. Brass or black, for up to six people.
+            </p>
+          </div>
+
+          <div class="hero-stage-col">
+            <div class="lamp-stage-wrap">
+              <div
+                id="lamp-3d-canvas"
+                class="lamp-3d-canvas"
+                aria-label="Interactive three-dimensional model of Porchlight"
+              >
+                <!-- Crisp lightweight SVG painted immediately before WebGL mounts (zero layout shift) -->
+                <div class="lamp-fallback" aria-hidden="true">
+                  <svg viewBox="0 0 640 420" xmlns="http://www.w3.org/2000/svg">
+                    <defs>
+                      <radialGradient id="fb-glow" cx="50%" cy="50%" r="50%">
+                        <stop offset="0%" stop-color="#ffd582" stop-opacity="0.72" />
+                        <stop offset="48%" stop-color="#f29b38" stop-opacity="0.24" />
+                        <stop offset="100%" stop-color="#f29b38" stop-opacity="0" />
+                      </radialGradient>
+                      <linearGradient id="fb-brass" x1="0%" y1="0%" x2="0%" y2="100%">
+                        <stop offset="0%" stop-color="#d4a558" />
+                        <stop offset="55%" stop-color="#a87933" />
+                        <stop offset="100%" stop-color="#6e4b1c" />
+                      </linearGradient>
+                    </defs>
+                    <rect width="640" height="420" fill="#141210" />
+                    <ellipse cx="320" cy="296" rx="236" ry="30" fill="#090807" opacity="0.82" />
+                    <circle cx="155" cy="176" r="56" fill="url(#fb-glow)" />
+                    <circle cx="287" cy="176" r="56" fill="url(#fb-glow)" />
+                    <circle cx="353" cy="176" r="56" fill="url(#fb-glow)" />
+                    <path d="M139 206v-30a16 16 0 0 1 32 0v30z" fill="#ffcf75" />
+                    <path d="M205 206v-30a16 16 0 0 1 32 0v30z" fill="#3b3733" />
+                    <path d="M271 206v-30a16 16 0 0 1 32 0v30z" fill="#ffcf75" />
+                    <path d="M337 206v-30a16 16 0 0 1 32 0v30z" fill="#ffcf75" />
+                    <path d="M403 206v-30a16 16 0 0 1 32 0v30z" fill="#3b3733" />
+                    <path d="M469 206v-30a16 16 0 0 1 32 0v30z" fill="#3b3733" />
+                    <rect x="108" y="206" width="424" height="76" rx="10" fill="url(#fb-brass)" />
+                    <rect x="132" y="282" width="376" height="8" rx="2" fill="#191613" />
+                  </svg>
+                </div>
+              </div>
+              <div class="stage-overlay-top">
+                <span class="stage-status" id="hero-lit-count" aria-live="polite">
+                  3 of 6 glowing
+                </span>
+                <button
+                  type="button"
+                  class="stage-reset-btn"
+                  id="reset-view-btn"
+                  title="Reset camera angle"
+                >
+                  Reset view
+                </button>
+              </div>
+            </div>
+
+            <div class="lamp-dock" aria-label="Lamp controls">
+              <div class="switch-strip" role="group" aria-label="Six family switches">
+                <span class="dock-label">Switches</span>
+                <div class="switch-buttons" id="hero-switch-buttons"></div>
+              </div>
+
+              <div class="dock-controls">
+                <div class="segmented" role="group" aria-label="Lamp finish">
+                  <button
+                    type="button"
+                    class="seg-btn is-active"
+                    data-finish-btn="brass"
+                    aria-pressed="true"
+                  >
+                    <span class="swatch-dot swatch-brass" aria-hidden="true"></span>
+                    Brass
+                  </button>
+                  <button
+                    type="button"
+                    class="seg-btn"
+                    data-finish-btn="black"
+                    aria-pressed="false"
+                  >
+                    <span class="swatch-dot swatch-black" aria-hidden="true"></span>
+                    Black
+                  </button>
+                </div>
+
+                <div class="segmented" role="group" aria-label="Room lighting">
+                  <button
+                    type="button"
+                    class="seg-btn is-active"
+                    data-ambience-btn="evening"
+                    aria-pressed="true"
+                  >
+                    Evening
+                  </button>
+                  <button
+                    type="button"
+                    class="seg-btn"
+                    data-ambience-btn="daylight"
+                    aria-pressed="false"
+                  >
+                    Daylight
+                  </button>
+                </div>
+
+                <button
+                  type="button"
+                  class="sound-btn"
+                  id="sound-toggle-btn"
+                  aria-pressed="true"
+                >
+                  Click: On
+                </button>
+              </div>
+
+              <p class="dock-hint">
+                Click a switch on the lamp, press keys <kbd>1</kbd>&ndash;<kbd>6</kbd>, or drag to
+                turn it.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ==================== HOW IT WORKS ==================== -->
+      <section class="section section-linen" id="how-it-works" aria-labelledby="how-heading">
+        <div class="container">
+          <div class="section-intro">
+            <p class="eyebrow eyebrow-light">That is all it does</p>
+            <h2 id="how-heading" class="section-title">
+              One switch for everyone who lives there.
+            </h2>
+          </div>
+
+          <ol class="ritual-grid">
+            <li class="ritual-item">
+              <div class="ritual-mark" aria-hidden="true">
+                <svg viewBox="0 0 44 44" fill="none" xmlns="http://www.w3.org/2000/svg">
+                  <circle cx="22" cy="18" r="9" fill="#f3c46c" fill-opacity="0.32" />
+                  <path
+                    d="M15 24v-6a7 7 0 0 1 14 0v6"
+                    stroke="#1c1915"
+                    stroke-width="1.5"
+                    fill="#f8dca0"
+                  />
+                  <rect
+                    x="10"
+                    y="24"
+                    width="24"
+                    height="10"
+                    rx="2"
+                    stroke="#1c1915"
+                    stroke-width="1.5"
+                  />
+                  <circle cx="22" cy="29" r="2.2" fill="#9a6b2f" />
+                </svg>
+              </div>
+              <h3 class="ritual-title">Press yours when you get home</h3>
+              <p class="ritual-text">
+                Your glass dome warms into a steady glow you can see from the top of the stairs.
+                Up to six people, each with their own switch.
+              </p>
+            </li>
+
+            <li class="ritual-item">
+              <div class="ritual-mark" aria-hidden="true">
+                <svg viewBox="0 0 44 44" fill="none" xmlns="http://www.w3.org/2000/svg">
+                  <path d="M15 24v-6a7 7 0 0 1 14 0v6" stroke="#1c1915" stroke-width="1.5" />
+                  <rect
+                    x="10"
+                    y="24"
+                    width="24"
+                    height="10"
+                    rx="2"
+                    stroke="#1c1915"
+                    stroke-width="1.5"
+                  />
+                  <circle cx="22" cy="29" r="2.2" stroke="#1c1915" stroke-width="1.3" />
+                </svg>
+              </div>
+              <h3 class="ritual-title">Press it again when you leave</h3>
+              <p class="ritual-text">
+                The light goes out. Nobody has to unlock a phone, open an app, or knock on a closed
+                bedroom door just to know who is in.
+              </p>
+            </li>
+
+            <li class="ritual-item">
+              <div class="ritual-mark" aria-hidden="true">
+                <svg viewBox="0 0 44 44" fill="none" xmlns="http://www.w3.org/2000/svg">
+                  <rect
+                    x="8"
+                    y="15"
+                    width="28"
+                    height="14"
+                    rx="2"
+                    stroke="#1c1915"
+                    stroke-width="1.5"
+                  />
+                  <line x1="15" y1="15" x2="15" y2="29" stroke="#1c1915" stroke-width="1.2" />
+                  <line x1="22" y1="15" x2="22" y2="29" stroke="#1c1915" stroke-width="1.2" />
+                  <line x1="29" y1="15" x2="29" y2="29" stroke="#1c1915" stroke-width="1.2" />
+                  <line x1="36" y1="19" x2="38" y2="19" stroke="#9a6b2f" stroke-width="2" />
+                  <line x1="36" y1="25" x2="38" y2="25" stroke="#9a6b2f" stroke-width="2" />
+                </svg>
+              </div>
+              <h3 class="ritual-title">Four AA batteries, no internet</h3>
+              <p class="ritual-text">
+                No account to make, no Wi-Fi password to type, and no charger cord across the hall
+                table. It runs for a year on four AA batteries.
+              </p>
+            </li>
+          </ol>
+        </div>
+      </section>
+
+      <!-- ==================== TWO STREETS AWAY ==================== -->
+      <section class="section section-dusk" id="two-streets-away" aria-labelledby="radio-heading">
+        <div class="container">
+          <div class="section-intro section-intro-narrow">
+            <p class="eyebrow eyebrow-dark">Up to three kilometres</p>
+            <h2 id="radio-heading" class="section-title section-title-dark">
+              Two streets away, grandma sees the same lights.
+            </h2>
+            <p class="section-lead section-lead-dark">
+              Put a second Porchlight in her hall, and both lamps show the same row of lights over
+              their own radio, up to three kilometres apart. Press any switch on either lamp below.
+            </p>
+          </div>
+
+          <div id="radio-demo-host" class="radio-demo-host"></div>
+        </div>
+      </section>
+
+      <!-- ==================== INSIDE & FINISHES ==================== -->
+      <section class="section section-linen" id="inside" aria-labelledby="inside-heading">
+        <div class="container">
+          <div class="section-intro">
+            <p class="eyebrow eyebrow-light">Inside &amp; out</p>
+            <h2 id="inside-heading" class="section-title">
+              Solid metal, warm glass, four AA batteries.
+            </h2>
+          </div>
+
+          <div id="blueprint-host" class="blueprint-host"></div>
+
+          <div class="details-split">
+            <div class="finishes-panel">
+              <h3 class="sub-heading">Two finishes</h3>
+              <p class="sub-copy">
+                Choose solid brass or matte black. Click either finish to see it on the lamp above.
+              </p>
+              <div class="finish-cards" role="group" aria-label="Preview lamp finish">
+                <button
+                  type="button"
+                  class="finish-card is-selected"
+                  data-finish-card="brass"
+                  aria-pressed="true"
+                >
+                  <span class="finish-plate finish-plate-brass" aria-hidden="true"></span>
+                  <span class="finish-card-body">
+                    <span class="finish-card-name">Brass</span>
+                    <span class="finish-card-desc">Warm brushed brass body and switches</span>
+                  </span>
+                </button>
+                <button
+                  type="button"
+                  class="finish-card"
+                  data-finish-card="black"
+                  aria-pressed="false"
+                >
+                  <span class="finish-plate finish-plate-black" aria-hidden="true"></span>
+                  <span class="finish-card-body">
+                    <span class="finish-card-name">Black</span>
+                    <span class="finish-card-desc">Matte black housing with brass detail rings</span>
+                  </span>
+                </button>
+              </div>
+            </div>
+
+            <div class="spec-panel">
+              <h3 class="sub-heading">The honest list</h3>
+              <dl class="spec-list">
+                <div class="spec-row">
+                  <dt>People</dt>
+                  <dd>Up to six, one switch each</dd>
+                </div>
+                <div class="spec-row">
+                  <dt>Finishes</dt>
+                  <dd>Brass, and black</dd>
+                </div>
+                <div class="spec-row">
+                  <dt>Power</dt>
+                  <dd>Four AA batteries, runs for a year</dd>
+                </div>
+                <div class="spec-row">
+                  <dt>Second lamp</dt>
+                  <dd>Over its own radio, up to three kilometres</dd>
+                </div>
+                <div class="spec-row">
+                  <dt>Software</dt>
+                  <dd>No app, no account, no internet</dd>
+                </div>
+                <div class="spec-row">
+                  <dt>Workshop</dt>
+                  <dd>Eleven people in Duluth, Minnesota</dd>
+                </div>
+                <div class="spec-row">
+                  <dt>Price</dt>
+                  <dd>$140 for one &middot; $250 for two</dd>
+                </div>
+              </dl>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ==================== THE STORY ==================== -->
+      <section class="section section-stone" id="the-story" aria-labelledby="story-heading">
+        <div class="container story-grid">
+          <div class="story-copy">
+            <p class="eyebrow eyebrow-light">Duluth, Minnesota</p>
+            <h2 id="story-heading" class="section-title">
+              Made by a nurse on night shifts.
+            </h2>
+            <p class="story-para">
+              Porchlight was made by <strong>Ines Okafor</strong>, a nurse on night shifts, because
+              her kids wanted to know whether she was home without waking her up.
+            </p>
+            <p class="story-para">
+              Instead of checking a phone or opening a door, they could look down from the top of
+              the stairs and see the warm glow by the front door. One switch pressed when she came
+              in, pressed again when she left for a shift.
+            </p>
+            <p class="story-para">
+              Today Porchlight is made in a workshop of eleven people in Duluth, Minnesota. It still
+              does that one thing, and nothing else.
+            </p>
+          </div>
+
+          <figure class="stairwell-figure">
+            <div class="stairwell-canvas-wrap">
+              <canvas
+                id="stairwell-canvas"
+                class="stairwell-canvas"
+                aria-label="Illustration looking down a dark wooden staircase toward a glowing Porchlight in the front hall"
+              ></canvas>
+              <span class="stairwell-badge" id="stairwell-status">3 lights glowing below</span>
+            </div>
+            <figcaption class="stairwell-caption">
+              <span>From the top of the stairs &mdash; live with the switches above.</span>
+              <span class="stairwell-quick" role="group" aria-label="Try hallway light levels">
+                <button type="button" class="quick-btn" data-stair-preset="0">All off</button>
+                <button type="button" class="quick-btn" data-stair-preset="1">1 home</button>
+                <button type="button" class="quick-btn" data-stair-preset="3">3 home</button>
+              </span>
+            </figcaption>
+          </figure>
+        </div>
+      </section>
+
+      <!-- ==================== PRICING & RESERVATION ==================== -->
+      <section class="section section-linen" id="reserve" aria-labelledby="reserve-heading">
+        <div class="container">
+          <div class="reserve-card">
+            <div class="reserve-top">
+              <div>
+                <p class="eyebrow eyebrow-dark">Orders open on the first of the month</p>
+                <h2 id="reserve-heading" class="section-title section-title-dark">
+                  Ships next month. Leave your email.
+                </h2>
+                <p class="reserve-sub">
+                  Pick the set you have in mind so we know what to set aside when orders open on
+                  the first.
+                </p>
+              </div>
+            </div>
+
+            <div class="plan-grid" role="radiogroup" aria-label="Choose one lamp or two">
+              <button
+                type="button"
+                class="plan-option is-selected"
+                role="radio"
+                aria-checked="true"
+                data-plan="single"
+              >
+                <span class="plan-head">
+                  <span class="plan-name">One Porchlight</span>
+                  <span class="plan-price">$140</span>
+                </span>
+                <span class="plan-desc">
+                  For your front door. Up to six switches, warm glow, four AA batteries for a year.
+                </span>
+              </button>
+
+              <button
+                type="button"
+                class="plan-option"
+                role="radio"
+                aria-checked="false"
+                data-plan="pair"
+              >
+                <span class="plan-head">
+                  <span class="plan-name">Two Porchlights</span>
+                  <span class="plan-price">$250</span>
+                </span>
+                <span class="plan-desc">
+                  For your front door and a second hall up to three kilometres away, over their own
+                  radio.
+                </span>
+              </button>
+            </div>
+
+            <div class="reserve-finish-row">
+              <span class="reserve-finish-label" id="reserve-finish-label">Finish</span>
+              <div
+                class="reserve-finish-options"
+                id="reserve-finish-options"
+                role="radiogroup"
+                aria-labelledby="reserve-finish-label"
+              ></div>
+            </div>
+
+            <form id="reserve-form" class="reserve-form" novalidate>
+              <div class="form-field">
+                <label class="form-label" for="reserve-email">Email address</label>
+                <div class="form-input-row">
+                  <input
+                    id="reserve-email"
+                    name="email"
+                    type="email"
+                    autocomplete="email"
+                    inputmode="email"
+                    placeholder="you@example.com"
+                    aria-describedby="reserve-helper reserve-feedback"
+                    required
+                  />
+                  <button type="submit" class="btn btn-primary form-submit">
+                    Notify me on the first
+                  </button>
+                </div>
+                <p id="reserve-helper" class="form-helper">
+                  We will only write once orders open on the first of the month.
+                </p>
+              </div>
+
+              <div
+                id="reserve-feedback"
+                class="form-feedback"
+                role="status"
+                aria-live="polite"
+              ></div>
+            </form>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <div class="footer-brand">
+          <span class="footer-wordmark">Porchlight</span>
+          <p class="footer-origin">
+            Made in a workshop of eleven people in Duluth, Minnesota.
+          </p>
+        </div>
+        <nav class="footer-nav" aria-label="Footer">
+          <a href="#top">Top</a>
+          <a href="#how-it-works">How it works</a>
+          <a href="#two-streets-away">Two lamps</a>
+          <a href="#inside">Inside</a>
+          <a href="#the-story">The story</a>
+          <a href="#reserve">Reserve</a>
+        </nav>
+      </div>
+    </footer>
+
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>

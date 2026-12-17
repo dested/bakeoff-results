@@ -1,0 +1,307 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover"
+    />
+    <meta name="theme-color" content="#e9dfd0" />
+    <title>Cadence — A Marble, Bouncing For Ever</title>
+    <style>
+      *,
+      *::before,
+      *::after {
+        box-sizing: border-box;
+        -webkit-tap-highlight-color: transparent;
+      }
+
+      html,
+      body {
+        margin: 0;
+        padding: 0;
+        width: 100%;
+        height: 100%;
+        overflow: hidden;
+        background: #e9dfd0;
+        touch-action: none;
+        user-select: none;
+        -webkit-user-select: none;
+        font-family: ui-serif, Georgia, 'Times New Roman', serif;
+      }
+
+      #game-canvas {
+        display: block;
+        width: 100%;
+        height: 100%;
+        cursor: grab;
+      }
+
+      #game-canvas:active {
+        cursor: grabbing;
+      }
+
+      /* Ultra-minimal wordless ceramic & brass HUD */
+      .hud-root {
+        position: fixed;
+        inset: 0;
+        pointer-events: none;
+        z-index: 10;
+      }
+
+      .hud-top {
+        position: absolute;
+        top: max(18px, env(safe-area-inset-top));
+        left: 50%;
+        transform: translateX(-50%);
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 6px;
+      }
+
+      .hud-score {
+        font-size: clamp(2.1rem, 4.4vw, 3.1rem);
+        font-weight: 500;
+        letter-spacing: 0.04em;
+        line-height: 1;
+        color: rgba(40, 31, 24, 0.90);
+        text-shadow:
+          0 2px 14px rgba(255, 250, 240, 0.80),
+          0 0 2px rgba(255, 250, 242, 0.72);
+        font-variant-numeric: tabular-nums;
+        transition: transform 0.14s cubic-bezier(0.2, 1.6, 0.4, 1);
+      }
+
+      .hud-score.pop {
+        animation: scorePop 0.19s cubic-bezier(0.2, 1.6, 0.4, 1);
+      }
+
+      @keyframes scorePop {
+        0% {
+          transform: scale(1);
+        }
+        45% {
+          transform: scale(1.13);
+        }
+        100% {
+          transform: scale(1);
+        }
+      }
+
+      .hud-streak {
+        display: flex;
+        align-items: center;
+        gap: 6px;
+        opacity: 0;
+        transition: opacity 0.25s ease;
+      }
+
+      .hud-pip {
+        width: 6px;
+        height: 6px;
+        border-radius: 50%;
+        background: rgba(65, 52, 38, 0.18);
+        border: 1px solid rgba(255, 250, 240, 0.45);
+        transition:
+          transform 0.2s cubic-bezier(0.2, 1.6, 0.4, 1),
+          background 0.2s ease,
+          box-shadow 0.2s ease;
+      }
+
+      .hud-pip.lit {
+        background: #d8a238;
+        transform: scale(1.32);
+        box-shadow: 0 0 8px rgba(216, 162, 56, 0.72);
+      }
+
+      .hud-best {
+        display: inline-flex;
+        align-items: center;
+        gap: 5px;
+        font-size: 0.85rem;
+        letter-spacing: 0.06em;
+        color: rgba(62, 48, 34, 0.68);
+        text-shadow: 0 1px 6px rgba(255, 250, 240, 0.6);
+        font-variant-numeric: tabular-nums;
+        transition: opacity 0.3s ease;
+      }
+
+      .hud-best svg {
+        color: #c8942d;
+      }
+
+      .hud-mute {
+        position: absolute;
+        top: max(18px, env(safe-area-inset-top));
+        right: max(18px, env(safe-area-inset-right));
+        width: 40px;
+        height: 40px;
+        border-radius: 50%;
+        border: 1px solid rgba(110, 90, 66, 0.24);
+        background: rgba(250, 244, 234, 0.54);
+        backdrop-filter: blur(8px);
+        -webkit-backdrop-filter: blur(8px);
+        color: rgba(54, 42, 30, 0.82);
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        pointer-events: auto;
+        cursor: pointer;
+        transition:
+          transform 0.15s ease,
+          background 0.2s ease,
+          opacity 0.25s ease;
+      }
+
+      .hud-mute:hover {
+        background: rgba(252, 248, 240, 0.78);
+        transform: scale(1.06);
+      }
+
+      .hud-mute.is-muted {
+        opacity: 0.72;
+      }
+
+      /* Wordless animated steer cue (vanishes on first gesture) */
+      .hud-steer-cue {
+        position: absolute;
+        bottom: max(38px, env(safe-area-inset-bottom) + 24px);
+        left: 50%;
+        transform: translateX(-50%);
+        color: rgba(56, 44, 32, 0.68);
+        filter: drop-shadow(0 2px 8px rgba(255, 248, 236, 0.7));
+        transition: opacity 0.4s ease;
+      }
+
+      .hud-steer-cue.fade-out {
+        opacity: 0;
+        pointer-events: none;
+      }
+
+      .hud-steer-cue .cue-orb {
+        animation: steerGlide 1.9s ease-in-out infinite;
+      }
+
+      @keyframes steerGlide {
+        0%,
+        100% {
+          transform: translateX(-28px);
+        }
+        50% {
+          transform: translateX(28px);
+        }
+      }
+
+      /* Air-light wordless instant-restart emblem */
+      .hud-restart {
+        position: fixed;
+        inset: 0;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        background: rgba(240, 231, 218, 0.16);
+        backdrop-filter: blur(3px);
+        -webkit-backdrop-filter: blur(3px);
+        pointer-events: auto;
+        cursor: pointer;
+        opacity: 1;
+        transition: opacity 0.18s ease;
+      }
+
+      .hud-restart.hidden {
+        opacity: 0;
+        pointer-events: none;
+      }
+
+      .hud-restart-card {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 14px;
+        padding: 30px 44px;
+        border-radius: 28px;
+        background: rgba(252, 247, 239, 0.78);
+        border: 1.5px solid rgba(202, 162, 86, 0.45);
+        box-shadow:
+          0 20px 48px rgba(56, 42, 28, 0.16),
+          inset 0 1px 0 rgba(255, 255, 255, 0.8);
+        backdrop-filter: blur(14px);
+        -webkit-backdrop-filter: blur(14px);
+        animation: cardPop 0.22s cubic-bezier(0.2, 1.35, 0.4, 1);
+      }
+
+      @keyframes cardPop {
+        from {
+          opacity: 0;
+          transform: translateY(10px) scale(0.94);
+        }
+        to {
+          opacity: 1;
+          transform: translateY(0) scale(1);
+        }
+      }
+
+      .hud-final-score {
+        font-size: clamp(2.8rem, 7vw, 4rem);
+        font-weight: 500;
+        line-height: 1;
+        color: #2c231b;
+        font-variant-numeric: tabular-nums;
+      }
+
+      .hud-final-best {
+        display: inline-flex;
+        align-items: center;
+        gap: 7px;
+        font-size: 1.05rem;
+        color: rgba(68, 53, 38, 0.75);
+        font-variant-numeric: tabular-nums;
+      }
+
+      .hud-crown-wrap {
+        display: inline-flex;
+        color: #c8942d;
+      }
+
+      .hud-crown-wrap.new-record {
+        color: #dfa324;
+        transform: scale(1.22);
+        filter: drop-shadow(0 0 8px rgba(223, 163, 36, 0.65));
+      }
+
+      .hud-replay-btn {
+        margin-top: 6px;
+        width: 68px;
+        height: 68px;
+        border-radius: 50%;
+        border: 2px solid rgba(202, 162, 86, 0.7);
+        background: linear-gradient(145deg, #274878, #18325a);
+        color: #f6e4bc;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        cursor: pointer;
+        box-shadow:
+          0 10px 26px rgba(24, 50, 90, 0.34),
+          inset 0 1px 2px rgba(255, 240, 200, 0.35);
+        transition:
+          transform 0.14s cubic-bezier(0.2, 1.5, 0.4, 1),
+          box-shadow 0.14s ease;
+      }
+
+      .hud-replay-btn:hover {
+        transform: scale(1.08);
+        box-shadow: 0 14px 32px rgba(24, 50, 90, 0.42);
+      }
+
+      .hud-replay-btn:active {
+        transform: scale(0.95);
+      }
+    </style>
+  </head>
+  <body>
+    <canvas id="game-canvas"></canvas>
+    <script type="module" src="./main.js"></script>
+  </body>
+</html>

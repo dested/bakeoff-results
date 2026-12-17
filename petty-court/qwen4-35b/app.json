@@ -1,0 +1,38 @@
+{
+  "expo": {
+    "name": "Petty Court",
+    "slug": "petty-court",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "scheme": "pettycourt",
+    "userInterfaceStyle": "light",
+    "backgroundColor": "#F2ECDF",
+    "ios": {
+      "supportsTablet": false,
+      "bundleIdentifier": "court.petty.pettycourt"
+    },
+    "android": {
+      "package": "court.petty.pettycourt",
+      "adaptiveIcon": {
+        "backgroundColor": "#F2ECDF",
+        "foregroundImage": "./assets/icon.png"
+      },
+      "predictiveBackGestureEnabled": false
+    },
+    "web": {
+      "bundler": "metro",
+      "output": "static",
+      "favicon": "./assets/favicon.png"
+    },
+    "plugins": [
+      "expo-router",
+      [
+        "expo-camera",
+        {
+          "cameraPermission": "Petty Court uses the camera to photograph evidence of your friends' crimes."
+        }
+      ]
+    ]
+  }
+}

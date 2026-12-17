@@ -1,0 +1,7 @@
+#!/usr/bin/env bash
+# Builds everything from a clean checkout. Needs Node and the npm registry.
+set -euo pipefail
+cd "$(dirname "$0")"
+npm ci --no-audit --no-fund
+npm run build
+echo "Built. Now: ./run --port 8080"

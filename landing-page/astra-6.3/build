@@ -1,0 +1,6 @@
+#!/bin/sh
+set -eu
+cd "$(dirname "$0")"
+mkdir -p dist
+cp -R site/. dist/
+echo 'Porchlight is ready.'

@@ -1,0 +1,3284 @@
+{
+"file": "corner cafe.csv",
+"what": "money as 5, 5.5, -0.00, $ 12.00, 12.00-, $12 all mixed; #VALUE! in the money",
+"rows": 100,
+"waiting": [
+{
+"line": 10,
+"fields": [
+"email"
+],
+"fix": {
+"email": "denise.fassbinder@shoreline.example"
+},
+"n": 1
+},
+{
+"line": 31,
+"fields": [
+"owesCents"
+],
+"fix": {
+"owesCents": "96.10"
+},
+"n": 1
+},
+{
+"line": 87,
+"fields": [
+"owesCents"
+],
+"fix": {
+"owesCents": "118.56"
+},
+"n": 1
+}
+],
+"records": [
+{
+"line": 2,
+"rec": {
+"name": "Darnell Ibarra",
+"email": "darnell_ibarra91@post.example",
+"phone": "5553406987",
+"street": "446 Cedar St",
+"city": "Birchmere",
+"postcode": "04107",
+"since": "2018-08-24",
+"owesCents": 0,
+"mayEmail": null,
+"extra": {
+"Usual": null
+}
+},
+"waits": null
+},
+{
+"line": 3,
+"rec": {
+"name": "Troy Babcock",
+"email": "troy_babcock96@shoreline.example",
+"phone": "5558361553",
+"street": "295 Chapel Hill Rd",
+"city": "Marl Bay",
+"postcode": "04219",
+"since": "2010-07-23",
+"owesCents": 7150,
+"mayEmail": null,
+"extra": {
+"Usual": null
+}
+},
+"waits": null
+},
+{
+"line": 4,
+"rec": {
+"name": "Cynthia Koenig",
+"email": "cynthia_koenig80@lakemail.example",
+"phone": "5555100297",
+"street": "901 Tamarack Dr",
+"city": "Little Sedge",
+"postcode": "04033",
+"since": "2017-05-29",
+"owesCents": 0,
+"mayEmail": null,
+"extra": {
+"Usual": "Tea"
+}
+},
+"waits": null
+},
+{
+"line": 5,
+"rec": {
+"name": "Wayne Knudsen",
+"email": "wayne_knudsen@post.example",
+"phone": "5558228728",
+"street": "1626 Alder Ct",
+"city": "Marl Bay",
+"postcode": "04219",
+"since": "2020-09-07",
+"owesCents": 10826,
+"mayEmail": null,
+"extra": {
+"Usual": "Tea"
+}
+},
+"waits": null
+},
+{
+"line": 6,
+"rec": {
+"name": "Pablo Sorensen",
+"email": "pablosorensen94@shoreline.example",
+"phone": "5553633249",
+"street": "1211 Shore Rd",
+"city": "Birchmere",
+"postcode": "04107",
+"since": "2017-06-13",
+"owesCents": 0,
+"mayEmail": null,
+"extra": {
+"Usual": null
+}
+},
+"waits": null
+},
+{
+"line": 7,
+"rec": {
+"name": "James Palmquist",
+"email": "jamespalmquist@lakemail.example",
+"phone": null,
+"street": "121 Stone Bridge Rd",
+"city": "Harrow Landing",
+"postcode": "04163",
+"since": "2009-07-08",
+"owesCents": -1523,
+"mayEmail": null,
+"extra": {
+"Usual": "Tea"
+}
+},
+"waits": null
+},
+{
+"line": 8,
+"rec": {
+"name": "Mabel Gillespie",
+"email": "mabel_gillespie16@orrinnet.example",
+"phone": "5553600350",
+"street": "1100 Pike Hollow Rd",
+"city": "Little Sedge",
+"postcode": "04033",
+"since": "2022-05-31",
+"owesCents": 0,
+"mayEmail": null,
+"extra": {
+"Usual": "Two scones"
+}
+},
+"waits": null
+},
+{
+"line": 9,
+"rec": {
+"name": "Terrence Dinsmore",
+"email": "terrence_dinsmore@lakemail.example",
+"phone": "5557869445",
+"street": "1848 Creamery Rd",
+"city": "Little Sedge",
+"postcode": "04033",
+"since": "2016-07-09",
+"owesCents": 17200,
+"mayEmail": null,
+"extra": {
+"Usual": null
+}
+},
+"waits": null
+},
+{
+"line": 10,
+"rec": {
+"name": "Denise Fassbinder",
+"email": "denise.fassbinder@shoreline.example",
+"phone": "5555674270",
+"street": "1772 Pike Hollow Rd",
+"city": "Cutter's Bend",
+"postcode": "04188",
+"since": "2015-03-18",
+"owesCents": 0,
+"mayEmail": null,
+"extra": {
+"Usual": "Two scones"
+}
+},
+"waits": {
+"line": 10,
+"fields": [
+"email"
+],
+"fix": {
+"email": "denise.fassbinder@shoreline.example"
+},
+"n": 1
+}
+},
+{
+"line": 11,
+"rec": {
+"name": "Zoë D'Amico",
+"email": "zoedamico@lakemail.example",
+"phone": "5559885249",
+"street": "1269 Heron Way",
+"city": "Marl Bay",
+"postcode": "04219",
+"since": "2022-01-27",
+"owesCents": 0,
+"mayEmail": null,
+"extra": {
+"Usual": "Flat white"
+}
+},
+"waits": null
+},
+{
+"line": 12,
+"rec": {
+"name": "Carl Crabtree",
+"email": "carl_crabtree@lakemail.example",
+"phone": "5556702868",
+"street": "1031 Loon Ln",
+"city": "Harrow Landing",
+"postcode": "04163",
+"since": "2021-08-11",
+"owesCents": 0,
+"mayEmail": null,
+"extra": {
+"Usual": "Two scones"
+}
+},
+"waits": null
+},
+{
+"line": 13,
+"rec": {
+"name": "Albert Harlow",
+"email": "albert.harlow62@shoreline.example",
+"phone": "5554036660",
+"street": "1867 Chapel Hill Rd",
+"city": "Birchmere",
+"postcode": "04107",
+"since": "2012-08-25",
+"owesCents": 6382,
+"mayEmail": null,
+"extra": {
+"Usual": "Flat white"
+}
+},
+"waits": null
+},
+{
+"line": 14,
+"rec": {
+"name": "Gerald Magnusson",
+"email": "gerald.magnusson@orrinnet.example",
+"phone": "5552610394",
+"street": "272 Whistler Ln",
+"city": "Orrin Falls",
+"postcode": "04021",
+"since": "2012-01-14",
+"owesCents": 18176,
+"mayEmail": null,
+"extra": {
+"Usual": "Two scones"
+}
+},
+"waits": null
+},
+{
+"line": 15,
+"rec": {
+"name": "Elaine Reinhardt",
+"email": "elaine.reinhardt@orrinnet.example",
+"phone": "5556195140",
+"street": "1936 Mill St",
+"city": "Harrow Landing",
+"postcode": "04163",
+"since": "2009-07-12",
+"owesCents": 0,
+"mayEmail": null,
+"extra": {
+"Usual": "Tea"
+}
+},
+"waits": null
+},
+{
+"line": 16,
+"rec": {
+"name": "Harold O'Brien",
+"email": "harold_obrien74@post.example",
+"phone": "5556555313",
+"street": "1873 Cedar St",
+"city": "Cutter's Bend",
+"postcode": "04188",
+"since": "2013-05-21",
+"owesCents": -23948,
+"mayEmail": null,
+"extra": {
+"Usual": "Tea"
+}
+},
+"waits": null
+},
+{
+"line": 17,
+"rec": {
+"name": "Richard Odom",
+"email": "richardodom10@orrinnet.example",
+"phone": "5555123179",
+"street": "831 Beaver Dam Rd",
+"city": "Harrow Landing",
+"postcode": "04163",
+"since": "2018-03-07",
+"owesCents": -21508,
+"mayEmail": null,
+"extra": {
+"Usual": "Two scones"
+}
+},
+"waits": null
+},
+{
+"line": 18,
+"rec": {
+"name": "Denise Nguyen",
+"email": "denisenguyen20@post.example",
+"phone": "5556808088",
+"street": "1790 Heron Way",
+"city": "Cutter's Bend",
+"postcode": "04188",
+"since": "2015-03-14",
+"owesCents": 7100,
+"mayEmail": null,
+"extra": {
+"Usual": null
+}
+},
+"waits": null
+},
+{
+"line": 19,
+"rec": {
+"name": "Carlos Hightower",
+"email": "carlos.hightower12@post.example",
+"phone": "5552158543",
+"street": "249 Church St",
+"city": "Orrin Falls",
+"postcode": "04021",
+"since": "2018-11-30",
+"owesCents": 0,
+"mayEmail": null,
+"extra": {
+"Usual": "Flat white"
+}
+},
+"waits": null
+},
+{
+"line": 20,
+"rec": {
+"name": "Melvin Okafor",
+"email": "melvinokafor@lakemail.example",
+"phone": "5554350227",
+"street": "465 Osprey Ct",
+"city": "Marl Bay",
+"postcode": "04219",
+"since": "2020-03-24",
+"owesCents": 16800,
+"mayEmail": null,
+"extra": {
+"Usual": null
+}
+},
+"waits": null
+},
+{
+"line": 21,
+"rec": {
+"name": "Maria Bondarenko",
+"email": "maria.bondarenko@lakemail.example",
+"phone": "5553078273",
+"street": "151 Osprey Ct",
+"city": "Marl Bay",
+"postcode": "04219",
+"since": "2020-05-31",
+"owesCents": 360,
+"mayEmail": null,
+"extra": {
+"Usual": "Flat white"
+}
+},
+"waits": null
+},
+{
+"line": 22,
+"rec": {
+"name": "Agnes Montoya",
+"email": "agnesmontoya65@post.example",
+"phone": "5557650570",
+"street": "626 Chapel Hill Rd",
+"city": "Little Sedge",
+"postcode": "04033",
+"since": "2020-08-25",
+"owesCents": 0,
+"mayEmail": null,
+"extra": {
+"Usual": "Flat white"
+}
+},
+"waits": null
+},
+{
+"line": 23,
+"rec": {
+"name": "Sylvia Castellano",
+"email": "sylvia_castellano77@lakemail.example",
+"phone": "5554952925",
+"street": "980 Sawmill Rd",
+"city": "Harrow Landing",
+"postcode": "04163",
+"since": "2024-05-29",
+"owesCents": 0,
+"mayEmail": null,
+"extra": {
+"Usual": "Two scones"
+}
+},
+"waits": null
+},
+{
+"line": 24,
+"rec": {
+"name": "Evelyn Anselmo",
+"email": "evelynanselmo@orrinnet.example",
+"phone": "5556062173",
+"street": "1856 Whistler Ln",
+"city": "Harrow Landing",
+"postcode": "04163",
+"since": "2021-10-09",
+"owesCents": 13314,
+"mayEmail": null,
+"extra": {
+"Usual": "Tea"
+}
+},
+"waits": null
+},
+{
+"line": 25,
+"rec": {
+"name": "Paul Dunlap",
+"email": "paul.dunlap@shoreline.example",
+"phone": null,
+"street": "1556 Old Ferry Rd",
+"city": "Birchmere",
+"postcode": "04107",
+"since": "2021-11-16",
+"owesCents": -16254,
+"mayEmail": null,
+"extra": {
+"Usual": null
+}
+},
+"waits": null
+},
+{
+"line": 26,
+"rec": {
+"name": "Kenneth Chaudhry",
+"email": "kennethchaudhry98@shoreline.example",
+"phone": "5556772352",
+"street": "1547 Depot St",
+"city": "Little Sedge",
+"postcode": "04033",
+"since": "2024-05-14",
+"owesCents": -2291,
+"mayEmail": null,
+"extra": {
+"Usual": "Flat white"
+}
+},
+"waits": null
+},
+{
+"line": 27,
+"rec": {
+"name": "Andre Neumann",
+"email": "andreneumann@post.example",
+"phone": "5556041288",
+"street": "562 Dam Rd",
+"city": "Cutter's Bend",
+"postcode": "04188",
+"since": "2012-10-17",
+"owesCents": 0,
+"mayEmail": null,
+"extra": {
+"Usual": "Two scones"
+}
+},
+"waits": null
+},
+{
+"line": 28,
+"rec": {
+"name": "Nadia Colfax",
+"email": "nadia.colfax@shoreline.example",
+"phone": "5558961131",
+"street": "211 Stone Bridge Rd",
+"city": "Marl Bay",
+"postcode": "04219",
+"since": null,
+"owesCents": 0,
+"mayEmail": null,
+"extra": {
+"Usual": "Flat white"
+}
+},
+"waits": null
+},
+{
+"line": 29,
+"rec": {
+"name": "Nancy Mackey",
+"email": "nancy_mackey@shoreline.example",
+"phone": "5552673215",
+"street": "665 Whistler Ln",
+"city": "Little Sedge",
+"postcode": "04033",
+"since": "2015-05-17",
+"owesCents": 0,
+"mayEmail": null,
+"extra": {
+"Usual": "Two scones"
+}
+},
+"waits": null
+},
+{
+"line": 30,
+"rec": {
+"name": "Randy Sundberg",
+"email": "randy.sundberg79@shoreline.example",
+"phone": null,
+"street": "116 Creamery Rd",
+"city": "Little Sedge",
+"postcode": "04033",
+"since": null,
+"owesCents": 0,
+"mayEmail": null,
+"extra": {
+"Usual": "Two scones"
+}
+},
+"waits": null
+},
+{
+"line": 31,
+"rec": {
+"name": "Josephine Boateng",
+"email": null,
+"phone": "5554928171",
+"street": "1424 Creamery Rd",
+"city": "Marl Bay",
+"postcode": "04219",
+"since": "2019-01-22",
+"owesCents": 9610,
+"mayEmail": null,
+"extra": {
+"Usual": "Tea"
+}
+},
+"waits": {
+"line": 31,
+"fields": [
+"owesCents"
+],
+"fix": {
+"owesCents": "96.10"
+},
+"n": 1
+}
+},
+{
+"line": 32,
+"rec": {
+"name": "Paula Ibarra",
+"email": "paulaibarra@orrinnet.example",
+"phone": "5555868411",
+"street": "666 Osprey Ct",
+"city": "Harrow Landing",
+"postcode": "04163",
+"since": "2016-11-07",
+"owesCents": 0,
+"mayEmail": null,
+"extra": {
+"Usual": "Tea"
+}
+},
+"waits": null
+},
+{
+"line": 33,
+"rec": {
+"name": "Elizabeth Carmody",
+"email": "elizabeth.carmody@shoreline.example",
+"phone": "5554136175",
+"street": "843 Sedge Rd",
+"city": "Little Sedge",
+"postcode": "04033",
+"since": "2018-01-26",
+"owesCents": 0,
+"mayEmail": null,
+"extra": {
+"Usual": "Flat white"
+}
+},
+"waits": null
+},
+{
+"line": 34,
+"rec": {
+"name": "Henry Robichaud",
+"email": "henryrobichaud@lakemail.example",
+"phone": "5556181463",
+"street": "185 Sedge Rd",
+"city": "Cutter's Bend",
+"postcode": "04188",
+"since": "2022-01-28",
+"owesCents": 0,
+"mayEmail": null,
+"extra": {
+"Usual": "Flat white"
+}
+},
+"waits": null
+},
+{
+"line": 35,
+"rec": {
+"name": "Gail Duarte",
+"email": "gailduarte@lakemail.example",
+"phone": "5555877354",
+"street": "734 Tamarack Dr",
+"city": "Little Sedge",
+"postcode": "04033",
+"since": "2022-09-19",
+"owesCents": 0,
+"mayEmail": null,
+"extra": {
+"Usual": "Flat white"
+}
+},
+"waits": null
+},
+{
+"line": 36,
+"rec": {
+"name": "Morris Harlow",
+"email": "morris_harlow@lakemail.example",
+"phone": "5553591634",
+"street": "1186 Ridge Rd",
+"city": "Harrow Landing",
+"postcode": "04163",
+"since": "2020-03-25",
+"owesCents": 0,
+"mayEmail": null,
+"extra": {
+"Usual": null
+}
+},
+"waits": null
+},
+{
+"line": 37,
+"rec": {
+"name": "Felix Cunningham",
+"email": "felix_cunningham61@shoreline.example",
+"phone": "5554912517",
+"street": "951 Landing Rd",
+"city": "Orrin Falls",
+"postcode": "04021",
+"since": "2012-03-16",
+"owesCents": 0,
+"mayEmail": null,
+"extra": {
+"Usual": "Two scones"
+}
+},
+"waits": null
+},
+{
+"line": 38,
+"rec": {
+"name": "Victor Everhart",
+"email": "victoreverhart@orrinnet.example",
+"phone": null,
+"street": "877 Kettle Pond Rd",
+"city": "Orrin Falls",
+"postcode": "04021",
+"since": "2016-09-20",
+"owesCents": 15500,
+"mayEmail": null,
+"extra": {
+"Usual": null
+}
+},
+"waits": null
+},
+{
+"line": 39,
+"rec": {
+"name": "Marjorie Weiss",
+"email": "marjorieweiss@shoreline.example",
+"phone": "5553599115",
+"street": "30 Landing Rd",
+"city": "Harrow Landing",
+"postcode": "04163",
+"since": null,
+"owesCents": 0,
+"mayEmail": null,
+"extra": {
+"Usual": "Tea"
+}
+},
+"waits": null
+},
+{
+"line": 40,
+"rec": {
+"name": "Melissa Reinhardt",
+"email": "melissareinhardt@post.example",
+"phone": "5558359360",
+"street": "324 Alder Ct",
+"city": "Orrin Falls",
+"postcode": "04021",
+"since": "2016-04-18",
+"owesCents": 0,
+"mayEmail": null,
+"extra": {
+"Usual": "Tea"
+}
+},
+"waits": null
+},
+{
+"line": 41,
+"rec": {
+"name": "Seth Gillespie",
+"email": "sethgillespie@shoreline.example",
+"phone": "5559275375",
+"street": "354 Lantern Hill Rd",
+"city": "Cutter's Bend",
+"postcode": "04188",
+"since": "2024-04-21",
+"owesCents": 0,
+"mayEmail": null,
+"extra": {
+"Usual": "Two scones"
+}
+},
+"waits": null
+},
+{
+"line": 42,
+"rec": {
+"name": "Tina Sheridan",
+"email": "tina.sheridan@shoreline.example",
+"phone": "5559564012",
+"street": "115 Dam Rd",
+"city": "Birchmere",
+"postcode": "04107",
+"since": "2012-03-18",
+"owesCents": 19237,
+"mayEmail": null,
+"extra": {
+"Usual": "Two scones"
+}
+},
+"waits": null
+},
+{
+"line": 43,
+"rec": {
+"name": "George Yamada",
+"email": "george_yamada@post.example",
+"phone": "5557791945",
+"street": "1371 Sedge Rd",
+"city": "Little Sedge",
+"postcode": "04033",
+"since": "2024-09-13",
+"owesCents": 0,
+"mayEmail": null,
+"extra": {
+"Usual": "Flat white"
+}
+},
+"waits": null
+},
+{
+"line": 44,
+"rec": {
+"name": "Matthew Mercier",
+"email": null,
+"phone": "5556526311",
+"street": "1177 Cedar St",
+"city": "Birchmere",
+"postcode": "04107",
+"since": "2016-09-03",
+"owesCents": -195315,
+"mayEmail": null,
+"extra": {
+"Usual": "Tea"
+}
+},
+"waits": null
+},
+{
+"line": 45,
+"rec": {
+"name": "Keith Arsenault",
+"email": "keith_arsenault@post.example",
+"phone": null,
+"street": "881 Kettle Pond Rd",
+"city": "Cutter's Bend",
+"postcode": "04188",
+"since": "2010-07-23",
+"owesCents": 2000,
+"mayEmail": null,
+"extra": {
+"Usual": null
+}
+},
+"waits": null
+},
+{
+"line": 46,
+"rec": {
+"name": "Emmett Norwood",
+"email": "emmettnorwood96@lakemail.example",
+"phone": "5552182763",
+"street": "1094 Whistler Ln",
+"city": "Little Sedge",
+"postcode": "04033",
+"since": "2016-06-09",
+"owesCents": 0,
+"mayEmail": null,
+"extra": {
+"Usual": "Two scones"
+}
+},
+"waits": null
+},
+{
+"line": 47,
+"rec": {
+"name": "Charlotte Reinhardt",
+"email": "charlottereinhardt@lakemail.example",
+"phone": "5559104171",
+"street": "130 Pike Hollow Rd",
+"city": "Birchmere",
+"postcode": "04107",
+"since": "2020-11-22",
+"owesCents": 22000,
+"mayEmail": null,
+"extra": {
+"Usual": "Tea"
+}
+},
+"waits": null
+},
+{
+"line": 48,
+"rec": {
+"name": "Gilbert Kearney",
+"email": "gilbert.kearney@orrinnet.example",
+"phone": "5558123246",
+"street": "332 Alder Ct",
+"city": "Harrow Landing",
+"postcode": "04163",
+"since": "2012-07-18",
+"owesCents": 19070,
+"mayEmail": null,
+"extra": {
+"Usual": "Two scones"
+}
+},
+"waits": null
+},
+{
+"line": 49,
+"rec": {
+"name": "Kwame Dunlap",
+"email": "kwame_dunlap@orrinnet.example",
+"phone": "5557373262",
+"street": "1605 Dam Rd",
+"city": "Birchmere",
+"postcode": "04107",
+"since": "2025-01-06",
+"owesCents": 0,
+"mayEmail": null,
+"extra": {
+"Usual": "Two scones"
+}
+},
+"waits": null
+},
+{
+"line": 50,
+"rec": {
+"name": "Hugh Magnusson",
+"email": "hugh_magnusson@lakemail.example",
+"phone": "5559365901",
+"street": "1228 Sedge Rd",
+"city": "Harrow Landing",
+"postcode": "04163",
+"since": "2014-09-26",
+"owesCents": 7359,
+"mayEmail": null,
+"extra": {
+"Usual": "Two scones"
+}
+},
+"waits": null
+},
+{
+"line": 51,
+"rec": {
+"name": "Felix Papadakis",
+"email": "felix_papadakis34@post.example",
+"phone": "5557883077",
+"street": "1343 Cattail Ln",
+"city": "Marl Bay",
+"postcode": "04219",
+"since": "2018-04-06",
+"owesCents": 9784,
+"mayEmail": null,
+"extra": {
+"Usual": "Tea"
+}
+},
+"waits": null
+},
+{
+"line": 52,
+"rec": {
+"name": "Jerome Burkhart",
+"email": "jerome.burkhart@shoreline.example",
+"phone": "5552689755",
+"street": "1962 Landing Rd",
+"city": "Marl Bay",
+"postcode": "04219",
+"since": "2018-06-26",
+"owesCents": 0,
+"mayEmail": null,
+"extra": {
+"Usual": "Flat white"
+}
+},
+"waits": null
+},
+{
+"line": 53,
+"rec": {
+"name": "Renée Saavedra",
+"email": "renee_saavedra@lakemail.example",
+"phone": "5555702380",
+"street": "347 Cattail Ln",
+"city": "Orrin Falls",
+"postcode": "04021",
+"since": null,
+"owesCents": 0,
+"mayEmail": null,
+"extra": {
+"Usual": null
+}
+},
+"waits": null
+},
+{
+"line": 54,
+"rec": {
+"name": "Andrew Bondarenko",
+"email": "andrew.bondarenko13@orrinnet.example",
+"phone": "5557073417",
+"street": "148 Cattail Ln",
+"city": "Orrin Falls",
+"postcode": "04021",
+"since": "2020-03-22",
+"owesCents": 5300,
+"mayEmail": null,
+"extra": {
+"Usual": "Two scones"
+}
+},
+"waits": null
+},
+{
+"line": 55,
+"rec": {
+"name": "Christine Rooney",
+"email": "christine_rooney@shoreline.example",
+"phone": "5559762183",
+"street": "175 Pike Hollow Rd",
+"city": "Marl Bay",
+"postcode": "04219",
+"since": "2013-05-19",
+"owesCents": 0,
+"mayEmail": null,
+"extra": {
+"Usual": "Tea"
+}
+},
+"waits": null
+},
+{
+"line": 56,
+"rec": {
+"name": "Scott Robichaud",
+"email": null,
+"phone": "5553763061",
+"street": "1784 Tamarack Dr",
+"city": "Orrin Falls",
+"postcode": "04021",
+"since": "2015-09-15",
+"owesCents": 0,
+"mayEmail": null,
+"extra": {
+"Usual": "Tea"
+}
+},
+"waits": null
+},
+{
+"line": 57,
+"rec": {
+"name": "Evelyn Madigan",
+"email": "evelyn.madigan@lakemail.example",
+"phone": "5555816721",
+"street": "1835 Creamery Rd",
+"city": "Birchmere",
+"postcode": "04107",
+"since": null,
+"owesCents": 17340,
+"mayEmail": null,
+"extra": {
+"Usual": "Tea"
+}
+},
+"waits": null
+},
+{
+"line": 58,
+"rec": {
+"name": "Kim Stockton",
+"email": "kimstockton@lakemail.example",
+"phone": "5555506230",
+"street": "701 Stone Bridge Rd",
+"city": "Orrin Falls",
+"postcode": "04021",
+"since": "2013-08-09",
+"owesCents": 0,
+"mayEmail": null,
+"extra": {
+"Usual": null
+}
+},
+"waits": null
+},
+{
+"line": 59,
+"rec": {
+"name": "John DeLuca",
+"email": "johndeluca76@shoreline.example",
+"phone": "5553831236",
+"street": "248 Osprey Ct",
+"city": "Marl Bay",
+"postcode": "04219",
+"since": "2025-01-11",
+"owesCents": 0,
+"mayEmail": null,
+"extra": {
+"Usual": "Two scones"
+}
+},
+"waits": null
+},
+{
+"line": 60,
+"rec": {
+"name": "Tina Bassett",
+"email": "tina.bassett@post.example",
+"phone": "5555132302",
+"street": "1193 Landing Rd",
+"city": "Birchmere",
+"postcode": "04107",
+"since": "2013-05-24",
+"owesCents": 22054,
+"mayEmail": null,
+"extra": {
+"Usual": "Two scones"
+}
+},
+"waits": null
+},
+{
+"line": 61,
+"rec": {
+"name": "Holly Wozniak",
+"email": "hollywozniak@orrinnet.example",
+"phone": "5559138678",
+"street": "1163 Landing Rd",
+"city": "Orrin Falls",
+"postcode": "04021",
+"since": "2020-01-25",
+"owesCents": 0,
+"mayEmail": null,
+"extra": {
+"Usual": null
+}
+},
+"waits": null
+},
+{
+"line": 62,
+"rec": {
+"name": "Peggy Castellano",
+"email": "peggy.castellano@post.example",
+"phone": "5558526135",
+"street": "1930 Perch Cove Rd",
+"city": "Orrin Falls",
+"postcode": "04021",
+"since": "2014-05-27",
+"owesCents": 0,
+"mayEmail": null,
+"extra": {
+"Usual": "Tea"
+}
+},
+"waits": null
+},
+{
+"line": 63,
+"rec": {
+"name": "Zach O'Hara",
+"email": "zach_ohara@orrinnet.example",
+"phone": "5555316788",
+"street": "1403 Depot St",
+"city": "Orrin Falls",
+"postcode": "04021",
+"since": "2014-07-28",
+"owesCents": 0,
+"mayEmail": null,
+"extra": {
+"Usual": null
+}
+},
+"waits": null
+},
+{
+"line": 64,
+"rec": {
+"name": "Cheryl Ferreira",
+"email": "cherylferreira24@orrinnet.example",
+"phone": "5555402717",
+"street": "1830 Fiddler's Green",
+"city": "Cutter's Bend",
+"postcode": "04188",
+"since": "2011-03-20",
+"owesCents": 0,
+"mayEmail": null,
+"extra": {
+"Usual": "Tea"
+}
+},
+"waits": null
+},
+{
+"line": 65,
+"rec": {
+"name": "Barbara Van Dyke",
+"email": "barbara_vandyke97@shoreline.example",
+"phone": "5552032531",
+"street": "900 Pike Hollow Rd",
+"city": "Harrow Landing",
+"postcode": "04163",
+"since": "2016-05-18",
+"owesCents": 0,
+"mayEmail": null,
+"extra": {
+"Usual": null
+}
+},
+"waits": null
+},
+{
+"line": 66,
+"rec": {
+"name": "Charlotte Rinaldi",
+"email": "charlotte.rinaldi49@post.example",
+"phone": "5554498831",
+"street": "877 Boathouse Ln",
+"city": "Little Sedge",
+"postcode": "04033",
+"since": "2012-01-11",
+"owesCents": 0,
+"mayEmail": null,
+"extra": {
+"Usual": "Flat white"
+}
+},
+"waits": null
+},
+{
+"line": 67,
+"rec": {
+"name": "Bernice Eckhart",
+"email": "bernice.eckhart@lakemail.example",
+"phone": "5559942508",
+"street": "1630 Church St",
+"city": "Little Sedge",
+"postcode": "04033",
+"since": "2012-09-22",
+"owesCents": 5480,
+"mayEmail": null,
+"extra": {
+"Usual": "Tea"
+}
+},
+"waits": null
+},
+{
+"line": 68,
+"rec": {
+"name": "Felix Okafor",
+"email": "felix_okafor47@shoreline.example",
+"phone": "5557861729",
+"street": "507 Kettle Pond Rd",
+"city": "Birchmere",
+"postcode": "04107",
+"since": "2014-09-05",
+"owesCents": 0,
+"mayEmail": null,
+"extra": {
+"Usual": null
+}
+},
+"waits": null
+},
+{
+"line": 69,
+"rec": {
+"name": "Carol Carmody",
+"email": "carol.carmody52@post.example",
+"phone": null,
+"street": "945 Church St",
+"city": "Birchmere",
+"postcode": "04107",
+"since": "2012-12-29",
+"owesCents": 0,
+"mayEmail": null,
+"extra": {
+"Usual": "Two scones"
+}
+},
+"waits": null
+},
+{
+"line": 70,
+"rec": {
+"name": "Vincent Horvath",
+"email": "vincent_horvath@orrinnet.example",
+"phone": "5555977314",
+"street": "406 Alder Ct",
+"city": "Cutter's Bend",
+"postcode": "04188",
+"since": "2024-02-17",
+"owesCents": 0,
+"mayEmail": null,
+"extra": {
+"Usual": "Two scones"
+}
+},
+"waits": null
+},
+{
+"line": 71,
+"rec": {
+"name": "Curtis Mulligan",
+"email": "curtis.mulligan82@shoreline.example",
+"phone": "5558644192",
+"street": "1199 Lantern Hill Rd",
+"city": "Harrow Landing",
+"postcode": "04163",
+"since": "2010-06-08",
+"owesCents": 0,
+"mayEmail": null,
+"extra": {
+"Usual": "Tea"
+}
+},
+"waits": null
+},
+{
+"line": 72,
+"rec": {
+"name": "Elena Becker",
+"email": "elena.becker@orrinnet.example",
+"phone": "5555635263",
+"street": "1820 Tamarack Dr",
+"city": "Little Sedge",
+"postcode": "04033",
+"since": null,
+"owesCents": 0,
+"mayEmail": null,
+"extra": {
+"Usual": "Two scones"
+}
+},
+"waits": null
+},
+{
+"line": 73,
+"rec": {
+"name": "Aaron Maldonado",
+"email": "aaronmaldonado36@lakemail.example",
+"phone": "5555526639",
+"street": "1350 Boathouse Ln",
+"city": "Orrin Falls",
+"postcode": "04021",
+"since": "2019-05-16",
+"owesCents": 0,
+"mayEmail": null,
+"extra": {
+"Usual": "Tea"
+}
+},
+"waits": null
+},
+{
+"line": 74,
+"rec": {
+"name": "Camille Villanueva",
+"email": "camille_villanueva6@lakemail.example",
+"phone": null,
+"street": "164 Stone Bridge Rd",
+"city": "Birchmere",
+"postcode": "04107",
+"since": "2020-12-13",
+"owesCents": 0,
+"mayEmail": null,
+"extra": {
+"Usual": null
+}
+},
+"waits": null
+},
+{
+"line": 75,
+"rec": {
+"name": "Earl McAvoy",
+"email": "earl_mcavoy@orrinnet.example",
+"phone": "5558612279",
+"street": "726 Shore Rd",
+"city": "Marl Bay",
+"postcode": "04219",
+"since": "2016-02-09",
+"owesCents": 0,
+"mayEmail": null,
+"extra": {
+"Usual": "Flat white"
+}
+},
+"waits": null
+},
+{
+"line": 76,
+"rec": {
+"name": "Harvey Kirkpatrick",
+"email": null,
+"phone": "5554964523",
+"street": "1153 Heron Way",
+"city": "Cutter's Bend",
+"postcode": "04188",
+"since": "2010-04-21",
+"owesCents": 0,
+"mayEmail": null,
+"extra": {
+"Usual": "Tea"
+}
+},
+"waits": null
+},
+{
+"line": 77,
+"rec": {
+"name": "Michelle McAvoy",
+"email": "michelle.mcavoy30@orrinnet.example",
+"phone": null,
+"street": "1410 Old Ferry Rd",
+"city": "Cutter's Bend",
+"postcode": "04188",
+"since": "2025-04-09",
+"owesCents": 0,
+"mayEmail": null,
+"extra": {
+"Usual": "Tea"
+}
+},
+"waits": null
+},
+{
+"line": 78,
+"rec": {
+"name": "Troy Pelletier",
+"email": "troy_pelletier@orrinnet.example",
+"phone": "5555298722",
+"street": "1376 Chapel Hill Rd",
+"city": "Little Sedge",
+"postcode": "04033",
+"since": null,
+"owesCents": 0,
+"mayEmail": null,
+"extra": {
+"Usual": "Flat white"
+}
+},
+"waits": null
+},
+{
+"line": 79,
+"rec": {
+"name": "Yolanda Mercier",
+"email": "yolanda.mercier12@orrinnet.example",
+"phone": "5555752331",
+"street": "1666 Mill St",
+"city": "Birchmere",
+"postcode": "04107",
+"since": "2020-03-11",
+"owesCents": -8919,
+"mayEmail": null,
+"extra": {
+"Usual": "Two scones"
+}
+},
+"waits": null
+},
+{
+"line": 80,
+"rec": {
+"name": "Sylvia Jarvis",
+"email": "sylvia.jarvis@orrinnet.example",
+"phone": "5554193790",
+"street": "1543 Lantern Hill Rd",
+"city": "Marl Bay",
+"postcode": "04219",
+"since": "2025-10-04",
+"owesCents": -21162,
+"mayEmail": null,
+"extra": {
+"Usual": "Flat white"
+}
+},
+"waits": null
+},
+{
+"line": 81,
+"rec": {
+"name": "Dana Salazar",
+"email": "dana_salazar@post.example",
+"phone": "5554832557",
+"street": "1349 Alder Ct",
+"city": "Harrow Landing",
+"postcode": "04163",
+"since": "2020-05-06",
+"owesCents": 0,
+"mayEmail": null,
+"extra": {
+"Usual": "Tea"
+}
+},
+"waits": null
+},
+{
+"line": 82,
+"rec": {
+"name": "Heather Hebert",
+"email": "heatherhebert@post.example",
+"phone": "5557712666",
+"street": "1809 Ridge Rd",
+"city": "Orrin Falls",
+"postcode": "04021",
+"since": "2019-03-06",
+"owesCents": 0,
+"mayEmail": null,
+"extra": {
+"Usual": "Flat white"
+}
+},
+"waits": null
+},
+{
+"line": 83,
+"rec": {
+"name": "Edwin Covington",
+"email": "edwincovington86@shoreline.example",
+"phone": "5556619119",
+"street": "708 Osprey Ct",
+"city": "Little Sedge",
+"postcode": "04033",
+"since": "2025-05-19",
+"owesCents": 0,
+"mayEmail": null,
+"extra": {
+"Usual": "Tea"
+}
+},
+"waits": null
+},
+{
+"line": 84,
+"rec": {
+"name": "Elena Kendrick",
+"email": "elenakendrick@post.example",
+"phone": "5557028436",
+"street": "1633 Osprey Ct",
+"city": "Little Sedge",
+"postcode": "04033",
+"since": "2019-09-14",
+"owesCents": 0,
+"mayEmail": null,
+"extra": {
+"Usual": null
+}
+},
+"waits": null
+},
+{
+"line": 85,
+"rec": {
+"name": "Anita Robichaud",
+"email": "anita.robichaud80@orrinnet.example",
+"phone": "5556403068",
+"street": "327 Pike Hollow Rd",
+"city": "Marl Bay",
+"postcode": "04219",
+"since": "2017-11-04",
+"owesCents": 265916,
+"mayEmail": null,
+"extra": {
+"Usual": null
+}
+},
+"waits": null
+},
+{
+"line": 86,
+"rec": {
+"name": "Becky Dragomir",
+"email": "beckydragomir@post.example",
+"phone": "5554176024",
+"street": "58 Landing Rd",
+"city": "Orrin Falls",
+"postcode": "04021",
+"since": "2018-06-06",
+"owesCents": 0,
+"mayEmail": null,
+"extra": {
+"Usual": null
+}
+},
+"waits": null
+},
+{
+"line": 87,
+"rec": {
+"name": "Angela Farrugia",
+"email": "angela.farrugia4@lakemail.example",
+"phone": null,
+"street": "1156 Heron Way",
+"city": "Birchmere",
+"postcode": "04107",
+"since": "2015-10-16",
+"owesCents": 11856,
+"mayEmail": null,
+"extra": {
+"Usual": "Two scones"
+}
+},
+"waits": {
+"line": 87,
+"fields": [
+"owesCents"
+],
+"fix": {
+"owesCents": "118.56"
+},
+"n": 1
+}
+},
+{
+"line": 88,
+"rec": {
+"name": "Donna Kendrick",
+"email": "donnakendrick93@shoreline.example",
+"phone": "5552017738",
+"street": "73 County Road 14",
+"city": "Orrin Falls",
+"postcode": "04021",
+"since": "2022-12-28",
+"owesCents": 0,
+"mayEmail": null,
+"extra": {
+"Usual": "Two scones"
+}
+},
+"waits": null
+},
+{
+"line": 89,
+"rec": {
+"name": "Renée Quigley",
+"email": "reneequigley32@lakemail.example",
+"phone": "5553349656",
+"street": "294 Perch Cove Rd",
+"city": "Marl Bay",
+"postcode": "04219",
+"since": "2012-04-12",
+"owesCents": 0,
+"mayEmail": null,
+"extra": {
+"Usual": "Tea"
+}
+},
+"waits": null
+},
+{
+"line": 90,
+"rec": {
+"name": "Mabel LaPointe",
+"email": "mabel.lapointe@lakemail.example",
+"phone": "5555723373",
+"street": "330 Loon Ln",
+"city": "Little Sedge",
+"postcode": "04033",
+"since": "2016-05-21",
+"owesCents": 700,
+"mayEmail": null,
+"extra": {
+"Usual": "Tea"
+}
+},
+"waits": null
+},
+{
+"line": 91,
+"rec": {
+"name": "Victor Neumann",
+"email": "victorneumann@shoreline.example",
+"phone": null,
+"street": "762 Creamery Rd",
+"city": "Marl Bay",
+"postcode": "04219",
+"since": "2018-04-05",
+"owesCents": 0,
+"mayEmail": null,
+"extra": {
+"Usual": null
+}
+},
+"waits": null
+},
+{
+"line": 92,
+"rec": {
+"name": "Pamela Dunlap",
+"email": "pamela_dunlap@shoreline.example",
+"phone": "5552738541",
+"street": "1526 Whistler Ln",
+"city": "Orrin Falls",
+"postcode": "04021",
+"since": "2021-07-19",
+"owesCents": 2300,
+"mayEmail": null,
+"extra": {
+"Usual": "Tea"
+}
+},
+"waits": null
+},
+{
+"line": 93,
+"rec": {
+"name": "Karen Gallagher",
+"email": "karen.gallagher@orrinnet.example",
+"phone": "5557381390",
+"street": "79 Whistler Ln",
+"city": "Harrow Landing",
+"postcode": "04163",
+"since": "2018-11-17",
+"owesCents": 8270,
+"mayEmail": null,
+"extra": {
+"Usual": null
+}
+},
+"waits": null
+},
+{
+"line": 94,
+"rec": {
+"name": "Javier Quintero",
+"email": null,
+"phone": "5559484767",
+"street": "41 Loon Ln",
+"city": "Cutter's Bend",
+"postcode": "04188",
+"since": "2022-08-16",
+"owesCents": 7750,
+"mayEmail": null,
+"extra": {
+"Usual": null
+}
+},
+"waits": null
+},
+{
+"line": 95,
+"rec": {
+"name": "Nathan Pennington",
+"email": "nathan.pennington79@post.example",
+"phone": "5553148278",
+"street": "1026 Creamery Rd",
+"city": "Harrow Landing",
+"postcode": "04163",
+"since": "2020-02-19",
+"owesCents": 0,
+"mayEmail": null,
+"extra": {
+"Usual": "Flat white"
+}
+},
+"waits": null
+},
+{
+"line": 96,
+"rec": {
+"name": "Harold Dinsmore",
+"email": "harolddinsmore@lakemail.example",
+"phone": "5556124975",
+"street": "1605 Osprey Ct",
+"city": "Little Sedge",
+"postcode": "04033",
+"since": "2010-12-16",
+"owesCents": 0,
+"mayEmail": null,
+"extra": {
+"Usual": "Two scones"
+}
+},
+"waits": null
+},
+{
+"line": 97,
+"rec": {
+"name": "Larry Herrera",
+"email": "larryherrera@lakemail.example",
+"phone": "5557913162",
+"street": "284 Perch Cove Rd",
+"city": "Birchmere",
+"postcode": "04107",
+"since": "2011-03-28",
+"owesCents": 0,
+"mayEmail": null,
+"extra": {
+"Usual": "Flat white"
+}
+},
+"waits": null
+},
+{
+"line": 98,
+"rec": {
+"name": "Carla Fassbinder",
+"email": "carlafassbinder@post.example",
+"phone": "5552928636",
+"street": "315 Sedge Rd",
+"city": "Birchmere",
+"postcode": "04107",
+"since": "2010-04-11",
+"owesCents": 0,
+"mayEmail": null,
+"extra": {
+"Usual": "Two scones"
+}
+},
+"waits": null
+},
+{
+"line": 99,
+"rec": {
+"name": "Roland Brubaker",
+"email": "roland_brubaker65@shoreline.example",
+"phone": "5554931783",
+"street": "353 Sedge Rd",
+"city": "Harrow Landing",
+"postcode": "04163",
+"since": "2020-01-12",
+"owesCents": 160700,
+"mayEmail": null,
+"extra": {
+"Usual": "Tea"
+}
+},
+"waits": null
+},
+{
+"line": 100,
+"rec": {
+"name": "Kim Archuleta",
+"email": "kimarchuleta@post.example",
+"phone": "5553697125",
+"street": "838 County Road 14",
+"city": "Marl Bay",
+"postcode": "04219",
+"since": "2022-06-04",
+"owesCents": 0,
+"mayEmail": null,
+"extra": {
+"Usual": null
+}
+},
+"waits": null
+},
+{
+"line": 101,
+"rec": {
+"name": "Gail Okafor",
+"email": "gailokafor@lakemail.example",
+"phone": "5556036953",
+"street": "1141 Depot St",
+"city": "Marl Bay",
+"postcode": "04219",
+"since": null,
+"owesCents": 137300,
+"mayEmail": null,
+"extra": {
+"Usual": "Tea"
+}
+},
+"waits": null
+}
+],
+"columns": [
+[
+"Name",
+[
+"name"
+]
+],
+[
+"Phone",
+[
+"phone"
+]
+],
+[
+"Email",
+[
+"email"
+]
+],
+[
+"Street",
+[
+"street"
+]
+],
+[
+"City",
+[
+"city"
+]
+],
+[
+"ZIP",
+[
+"postcode"
+]
+],
+[
+"Since",
+[
+"since"
+]
+],
+[
+"Tab",
+[
+"owesCents"
+]
+],
+[
+"Usual",
+[
+"x"
+]
+]
+],
+"headless": false,
+"id": "h16",
+"customers": [
+{
+"name": "Darnell Ibarra",
+"email": "darnell_ibarra91@post.example",
+"phone": "5553406987",
+"street": "446 Cedar St",
+"city": "Birchmere",
+"postcode": "04107",
+"since": "2018-08-24",
+"owesCents": 0,
+"mayEmail": null,
+"extra": {
+"Usual": null
+}
+},
+{
+"name": "Troy Babcock",
+"email": "troy_babcock96@shoreline.example",
+"phone": "5558361553",
+"street": "295 Chapel Hill Rd",
+"city": "Marl Bay",
+"postcode": "04219",
+"since": "2010-07-23",
+"owesCents": 7150,
+"mayEmail": null,
+"extra": {
+"Usual": null
+}
+},
+{
+"name": "Cynthia Koenig",
+"email": "cynthia_koenig80@lakemail.example",
+"phone": "5555100297",
+"street": "901 Tamarack Dr",
+"city": "Little Sedge",
+"postcode": "04033",
+"since": "2017-05-29",
+"owesCents": 0,
+"mayEmail": null,
+"extra": {
+"Usual": "Tea"
+}
+},
+{
+"name": "Wayne Knudsen",
+"email": "wayne_knudsen@post.example",
+"phone": "5558228728",
+"street": "1626 Alder Ct",
+"city": "Marl Bay",
+"postcode": "04219",
+"since": "2020-09-07",
+"owesCents": 10826,
+"mayEmail": null,
+"extra": {
+"Usual": "Tea"
+}
+},
+{
+"name": "Pablo Sorensen",
+"email": "pablosorensen94@shoreline.example",
+"phone": "5553633249",
+"street": "1211 Shore Rd",
+"city": "Birchmere",
+"postcode": "04107",
+"since": "2017-06-13",
+"owesCents": 0,
+"mayEmail": null,
+"extra": {
+"Usual": null
+}
+},
+{
+"name": "James Palmquist",
+"email": "jamespalmquist@lakemail.example",
+"phone": null,
+"street": "121 Stone Bridge Rd",
+"city": "Harrow Landing",
+"postcode": "04163",
+"since": "2009-07-08",
+"owesCents": -1523,
+"mayEmail": null,
+"extra": {
+"Usual": "Tea"
+}
+},
+{
+"name": "Mabel Gillespie",
+"email": "mabel_gillespie16@orrinnet.example",
+"phone": "5553600350",
+"street": "1100 Pike Hollow Rd",
+"city": "Little Sedge",
+"postcode": "04033",
+"since": "2022-05-31",
+"owesCents": 0,
+"mayEmail": null,
+"extra": {
+"Usual": "Two scones"
+}
+},
+{
+"name": "Terrence Dinsmore",
+"email": "terrence_dinsmore@lakemail.example",
+"phone": "5557869445",
+"street": "1848 Creamery Rd",
+"city": "Little Sedge",
+"postcode": "04033",
+"since": "2016-07-09",
+"owesCents": 17200,
+"mayEmail": null,
+"extra": {
+"Usual": null
+}
+},
+{
+"name": "Zoë D'Amico",
+"email": "zoedamico@lakemail.example",
+"phone": "5559885249",
+"street": "1269 Heron Way",
+"city": "Marl Bay",
+"postcode": "04219",
+"since": "2022-01-27",
+"owesCents": 0,
+"mayEmail": null,
+"extra": {
+"Usual": "Flat white"
+}
+},
+{
+"name": "Carl Crabtree",
+"email": "carl_crabtree@lakemail.example",
+"phone": "5556702868",
+"street": "1031 Loon Ln",
+"city": "Harrow Landing",
+"postcode": "04163",
+"since": "2021-08-11",
+"owesCents": 0,
+"mayEmail": null,
+"extra": {
+"Usual": "Two scones"
+}
+},
+{
+"name": "Albert Harlow",
+"email": "albert.harlow62@shoreline.example",
+"phone": "5554036660",
+"street": "1867 Chapel Hill Rd",
+"city": "Birchmere",
+"postcode": "04107",
+"since": "2012-08-25",
+"owesCents": 6382,
+"mayEmail": null,
+"extra": {
+"Usual": "Flat white"
+}
+},
+{
+"name": "Gerald Magnusson",
+"email": "gerald.magnusson@orrinnet.example",
+"phone": "5552610394",
+"street": "272 Whistler Ln",
+"city": "Orrin Falls",
+"postcode": "04021",
+"since": "2012-01-14",
+"owesCents": 18176,
+"mayEmail": null,
+"extra": {
+"Usual": "Two scones"
+}
+},
+{
+"name": "Elaine Reinhardt",
+"email": "elaine.reinhardt@orrinnet.example",
+"phone": "5556195140",
+"street": "1936 Mill St",
+"city": "Harrow Landing",
+"postcode": "04163",
+"since": "2009-07-12",
+"owesCents": 0,
+"mayEmail": null,
+"extra": {
+"Usual": "Tea"
+}
+},
+{
+"name": "Harold O'Brien",
+"email": "harold_obrien74@post.example",
+"phone": "5556555313",
+"street": "1873 Cedar St",
+"city": "Cutter's Bend",
+"postcode": "04188",
+"since": "2013-05-21",
+"owesCents": -23948,
+"mayEmail": null,
+"extra": {
+"Usual": "Tea"
+}
+},
+{
+"name": "Richard Odom",
+"email": "richardodom10@orrinnet.example",
+"phone": "5555123179",
+"street": "831 Beaver Dam Rd",
+"city": "Harrow Landing",
+"postcode": "04163",
+"since": "2018-03-07",
+"owesCents": -21508,
+"mayEmail": null,
+"extra": {
+"Usual": "Two scones"
+}
+},
+{
+"name": "Denise Nguyen",
+"email": "denisenguyen20@post.example",
+"phone": "5556808088",
+"street": "1790 Heron Way",
+"city": "Cutter's Bend",
+"postcode": "04188",
+"since": "2015-03-14",
+"owesCents": 7100,
+"mayEmail": null,
+"extra": {
+"Usual": null
+}
+},
+{
+"name": "Carlos Hightower",
+"email": "carlos.hightower12@post.example",
+"phone": "5552158543",
+"street": "249 Church St",
+"city": "Orrin Falls",
+"postcode": "04021",
+"since": "2018-11-30",
+"owesCents": 0,
+"mayEmail": null,
+"extra": {
+"Usual": "Flat white"
+}
+},
+{
+"name": "Melvin Okafor",
+"email": "melvinokafor@lakemail.example",
+"phone": "5554350227",
+"street": "465 Osprey Ct",
+"city": "Marl Bay",
+"postcode": "04219",
+"since": "2020-03-24",
+"owesCents": 16800,
+"mayEmail": null,
+"extra": {
+"Usual": null
+}
+},
+{
+"name": "Maria Bondarenko",
+"email": "maria.bondarenko@lakemail.example",
+"phone": "5553078273",
+"street": "151 Osprey Ct",
+"city": "Marl Bay",
+"postcode": "04219",
+"since": "2020-05-31",
+"owesCents": 360,
+"mayEmail": null,
+"extra": {
+"Usual": "Flat white"
+}
+},
+{
+"name": "Agnes Montoya",
+"email": "agnesmontoya65@post.example",
+"phone": "5557650570",
+"street": "626 Chapel Hill Rd",
+"city": "Little Sedge",
+"postcode": "04033",
+"since": "2020-08-25",
+"owesCents": 0,
+"mayEmail": null,
+"extra": {
+"Usual": "Flat white"
+}
+},
+{
+"name": "Sylvia Castellano",
+"email": "sylvia_castellano77@lakemail.example",
+"phone": "5554952925",
+"street": "980 Sawmill Rd",
+"city": "Harrow Landing",
+"postcode": "04163",
+"since": "2024-05-29",
+"owesCents": 0,
+"mayEmail": null,
+"extra": {
+"Usual": "Two scones"
+}
+},
+{
+"name": "Evelyn Anselmo",
+"email": "evelynanselmo@orrinnet.example",
+"phone": "5556062173",
+"street": "1856 Whistler Ln",
+"city": "Harrow Landing",
+"postcode": "04163",
+"since": "2021-10-09",
+"owesCents": 13314,
+"mayEmail": null,
+"extra": {
+"Usual": "Tea"
+}
+},
+{
+"name": "Paul Dunlap",
+"email": "paul.dunlap@shoreline.example",
+"phone": null,
+"street": "1556 Old Ferry Rd",
+"city": "Birchmere",
+"postcode": "04107",
+"since": "2021-11-16",
+"owesCents": -16254,
+"mayEmail": null,
+"extra": {
+"Usual": null
+}
+},
+{
+"name": "Kenneth Chaudhry",
+"email": "kennethchaudhry98@shoreline.example",
+"phone": "5556772352",
+"street": "1547 Depot St",
+"city": "Little Sedge",
+"postcode": "04033",
+"since": "2024-05-14",
+"owesCents": -2291,
+"mayEmail": null,
+"extra": {
+"Usual": "Flat white"
+}
+},
+{
+"name": "Andre Neumann",
+"email": "andreneumann@post.example",
+"phone": "5556041288",
+"street": "562 Dam Rd",
+"city": "Cutter's Bend",
+"postcode": "04188",
+"since": "2012-10-17",
+"owesCents": 0,
+"mayEmail": null,
+"extra": {
+"Usual": "Two scones"
+}
+},
+{
+"name": "Nadia Colfax",
+"email": "nadia.colfax@shoreline.example",
+"phone": "5558961131",
+"street": "211 Stone Bridge Rd",
+"city": "Marl Bay",
+"postcode": "04219",
+"since": null,
+"owesCents": 0,
+"mayEmail": null,
+"extra": {
+"Usual": "Flat white"
+}
+},
+{
+"name": "Nancy Mackey",
+"email": "nancy_mackey@shoreline.example",
+"phone": "5552673215",
+"street": "665 Whistler Ln",
+"city": "Little Sedge",
+"postcode": "04033",
+"since": "2015-05-17",
+"owesCents": 0,
+"mayEmail": null,
+"extra": {
+"Usual": "Two scones"
+}
+},
+{
+"name": "Randy Sundberg",
+"email": "randy.sundberg79@shoreline.example",
+"phone": null,
+"street": "116 Creamery Rd",
+"city": "Little Sedge",
+"postcode": "04033",
+"since": null,
+"owesCents": 0,
+"mayEmail": null,
+"extra": {
+"Usual": "Two scones"
+}
+},
+{
+"name": "Paula Ibarra",
+"email": "paulaibarra@orrinnet.example",
+"phone": "5555868411",
+"street": "666 Osprey Ct",
+"city": "Harrow Landing",
+"postcode": "04163",
+"since": "2016-11-07",
+"owesCents": 0,
+"mayEmail": null,
+"extra": {
+"Usual": "Tea"
+}
+},
+{
+"name": "Elizabeth Carmody",
+"email": "elizabeth.carmody@shoreline.example",
+"phone": "5554136175",
+"street": "843 Sedge Rd",
+"city": "Little Sedge",
+"postcode": "04033",
+"since": "2018-01-26",
+"owesCents": 0,
+"mayEmail": null,
+"extra": {
+"Usual": "Flat white"
+}
+},
+{
+"name": "Henry Robichaud",
+"email": "henryrobichaud@lakemail.example",
+"phone": "5556181463",
+"street": "185 Sedge Rd",
+"city": "Cutter's Bend",
+"postcode": "04188",
+"since": "2022-01-28",
+"owesCents": 0,
+"mayEmail": null,
+"extra": {
+"Usual": "Flat white"
+}
+},
+{
+"name": "Gail Duarte",
+"email": "gailduarte@lakemail.example",
+"phone": "5555877354",
+"street": "734 Tamarack Dr",
+"city": "Little Sedge",
+"postcode": "04033",
+"since": "2022-09-19",
+"owesCents": 0,
+"mayEmail": null,
+"extra": {
+"Usual": "Flat white"
+}
+},
+{
+"name": "Morris Harlow",
+"email": "morris_harlow@lakemail.example",
+"phone": "5553591634",
+"street": "1186 Ridge Rd",
+"city": "Harrow Landing",
+"postcode": "04163",
+"since": "2020-03-25",
+"owesCents": 0,
+"mayEmail": null,
+"extra": {
+"Usual": null
+}
+},
+{
+"name": "Felix Cunningham",
+"email": "felix_cunningham61@shoreline.example",
+"phone": "5554912517",
+"street": "951 Landing Rd",
+"city": "Orrin Falls",
+"postcode": "04021",
+"since": "2012-03-16",
+"owesCents": 0,
+"mayEmail": null,
+"extra": {
+"Usual": "Two scones"
+}
+},
+{
+"name": "Victor Everhart",
+"email": "victoreverhart@orrinnet.example",
+"phone": null,
+"street": "877 Kettle Pond Rd",
+"city": "Orrin Falls",
+"postcode": "04021",
+"since": "2016-09-20",
+"owesCents": 15500,
+"mayEmail": null,
+"extra": {
+"Usual": null
+}
+},
+{
+"name": "Marjorie Weiss",
+"email": "marjorieweiss@shoreline.example",
+"phone": "5553599115",
+"street": "30 Landing Rd",
+"city": "Harrow Landing",
+"postcode": "04163",
+"since": null,
+"owesCents": 0,
+"mayEmail": null,
+"extra": {
+"Usual": "Tea"
+}
+},
+{
+"name": "Melissa Reinhardt",
+"email": "melissareinhardt@post.example",
+"phone": "5558359360",
+"street": "324 Alder Ct",
+"city": "Orrin Falls",
+"postcode": "04021",
+"since": "2016-04-18",
+"owesCents": 0,
+"mayEmail": null,
+"extra": {
+"Usual": "Tea"
+}
+},
+{
+"name": "Seth Gillespie",
+"email": "sethgillespie@shoreline.example",
+"phone": "5559275375",
+"street": "354 Lantern Hill Rd",
+"city": "Cutter's Bend",
+"postcode": "04188",
+"since": "2024-04-21",
+"owesCents": 0,
+"mayEmail": null,
+"extra": {
+"Usual": "Two scones"
+}
+},
+{
+"name": "Tina Sheridan",
+"email": "tina.sheridan@shoreline.example",
+"phone": "5559564012",
+"street": "115 Dam Rd",
+"city": "Birchmere",
+"postcode": "04107",
+"since": "2012-03-18",
+"owesCents": 19237,
+"mayEmail": null,
+"extra": {
+"Usual": "Two scones"
+}
+},
+{
+"name": "George Yamada",
+"email": "george_yamada@post.example",
+"phone": "5557791945",
+"street": "1371 Sedge Rd",
+"city": "Little Sedge",
+"postcode": "04033",
+"since": "2024-09-13",
+"owesCents": 0,
+"mayEmail": null,
+"extra": {
+"Usual": "Flat white"
+}
+},
+{
+"name": "Matthew Mercier",
+"email": null,
+"phone": "5556526311",
+"street": "1177 Cedar St",
+"city": "Birchmere",
+"postcode": "04107",
+"since": "2016-09-03",
+"owesCents": -195315,
+"mayEmail": null,
+"extra": {
+"Usual": "Tea"
+}
+},
+{
+"name": "Keith Arsenault",
+"email": "keith_arsenault@post.example",
+"phone": null,
+"street": "881 Kettle Pond Rd",
+"city": "Cutter's Bend",
+"postcode": "04188",
+"since": "2010-07-23",
+"owesCents": 2000,
+"mayEmail": null,
+"extra": {
+"Usual": null
+}
+},
+{
+"name": "Emmett Norwood",
+"email": "emmettnorwood96@lakemail.example",
+"phone": "5552182763",
+"street": "1094 Whistler Ln",
+"city": "Little Sedge",
+"postcode": "04033",
+"since": "2016-06-09",
+"owesCents": 0,
+"mayEmail": null,
+"extra": {
+"Usual": "Two scones"
+}
+},
+{
+"name": "Charlotte Reinhardt",
+"email": "charlottereinhardt@lakemail.example",
+"phone": "5559104171",
+"street": "130 Pike Hollow Rd",
+"city": "Birchmere",
+"postcode": "04107",
+"since": "2020-11-22",
+"owesCents": 22000,
+"mayEmail": null,
+"extra": {
+"Usual": "Tea"
+}
+},
+{
+"name": "Gilbert Kearney",
+"email": "gilbert.kearney@orrinnet.example",
+"phone": "5558123246",
+"street": "332 Alder Ct",
+"city": "Harrow Landing",
+"postcode": "04163",
+"since": "2012-07-18",
+"owesCents": 19070,
+"mayEmail": null,
+"extra": {
+"Usual": "Two scones"
+}
+},
+{
+"name": "Kwame Dunlap",
+"email": "kwame_dunlap@orrinnet.example",
+"phone": "5557373262",
+"street": "1605 Dam Rd",
+"city": "Birchmere",
+"postcode": "04107",
+"since": "2025-01-06",
+"owesCents": 0,
+"mayEmail": null,
+"extra": {
+"Usual": "Two scones"
+}
+},
+{
+"name": "Hugh Magnusson",
+"email": "hugh_magnusson@lakemail.example",
+"phone": "5559365901",
+"street": "1228 Sedge Rd",
+"city": "Harrow Landing",
+"postcode": "04163",
+"since": "2014-09-26",
+"owesCents": 7359,
+"mayEmail": null,
+"extra": {
+"Usual": "Two scones"
+}
+},
+{
+"name": "Felix Papadakis",
+"email": "felix_papadakis34@post.example",
+"phone": "5557883077",
+"street": "1343 Cattail Ln",
+"city": "Marl Bay",
+"postcode": "04219",
+"since": "2018-04-06",
+"owesCents": 9784,
+"mayEmail": null,
+"extra": {
+"Usual": "Tea"
+}
+},
+{
+"name": "Jerome Burkhart",
+"email": "jerome.burkhart@shoreline.example",
+"phone": "5552689755",
+"street": "1962 Landing Rd",
+"city": "Marl Bay",
+"postcode": "04219",
+"since": "2018-06-26",
+"owesCents": 0,
+"mayEmail": null,
+"extra": {
+"Usual": "Flat white"
+}
+},
+{
+"name": "Renée Saavedra",
+"email": "renee_saavedra@lakemail.example",
+"phone": "5555702380",
+"street": "347 Cattail Ln",
+"city": "Orrin Falls",
+"postcode": "04021",
+"since": null,
+"owesCents": 0,
+"mayEmail": null,
+"extra": {
+"Usual": null
+}
+},
+{
+"name": "Andrew Bondarenko",
+"email": "andrew.bondarenko13@orrinnet.example",
+"phone": "5557073417",
+"street": "148 Cattail Ln",
+"city": "Orrin Falls",
+"postcode": "04021",
+"since": "2020-03-22",
+"owesCents": 5300,
+"mayEmail": null,
+"extra": {
+"Usual": "Two scones"
+}
+},
+{
+"name": "Christine Rooney",
+"email": "christine_rooney@shoreline.example",
+"phone": "5559762183",
+"street": "175 Pike Hollow Rd",
+"city": "Marl Bay",
+"postcode": "04219",
+"since": "2013-05-19",
+"owesCents": 0,
+"mayEmail": null,
+"extra": {
+"Usual": "Tea"
+}
+},
+{
+"name": "Scott Robichaud",
+"email": null,
+"phone": "5553763061",
+"street": "1784 Tamarack Dr",
+"city": "Orrin Falls",
+"postcode": "04021",
+"since": "2015-09-15",
+"owesCents": 0,
+"mayEmail": null,
+"extra": {
+"Usual": "Tea"
+}
+},
+{
+"name": "Evelyn Madigan",
+"email": "evelyn.madigan@lakemail.example",
+"phone": "5555816721",
+"street": "1835 Creamery Rd",
+"city": "Birchmere",
+"postcode": "04107",
+"since": null,
+"owesCents": 17340,
+"mayEmail": null,
+"extra": {
+"Usual": "Tea"
+}
+},
+{
+"name": "Kim Stockton",
+"email": "kimstockton@lakemail.example",
+"phone": "5555506230",
+"street": "701 Stone Bridge Rd",
+"city": "Orrin Falls",
+"postcode": "04021",
+"since": "2013-08-09",
+"owesCents": 0,
+"mayEmail": null,
+"extra": {
+"Usual": null
+}
+},
+{
+"name": "John DeLuca",
+"email": "johndeluca76@shoreline.example",
+"phone": "5553831236",
+"street": "248 Osprey Ct",
+"city": "Marl Bay",
+"postcode": "04219",
+"since": "2025-01-11",
+"owesCents": 0,
+"mayEmail": null,
+"extra": {
+"Usual": "Two scones"
+}
+},
+{
+"name": "Tina Bassett",
+"email": "tina.bassett@post.example",
+"phone": "5555132302",
+"street": "1193 Landing Rd",
+"city": "Birchmere",
+"postcode": "04107",
+"since": "2013-05-24",
+"owesCents": 22054,
+"mayEmail": null,
+"extra": {
+"Usual": "Two scones"
+}
+},
+{
+"name": "Holly Wozniak",
+"email": "hollywozniak@orrinnet.example",
+"phone": "5559138678",
+"street": "1163 Landing Rd",
+"city": "Orrin Falls",
+"postcode": "04021",
+"since": "2020-01-25",
+"owesCents": 0,
+"mayEmail": null,
+"extra": {
+"Usual": null
+}
+},
+{
+"name": "Peggy Castellano",
+"email": "peggy.castellano@post.example",
+"phone": "5558526135",
+"street": "1930 Perch Cove Rd",
+"city": "Orrin Falls",
+"postcode": "04021",
+"since": "2014-05-27",
+"owesCents": 0,
+"mayEmail": null,
+"extra": {
+"Usual": "Tea"
+}
+},
+{
+"name": "Zach O'Hara",
+"email": "zach_ohara@orrinnet.example",
+"phone": "5555316788",
+"street": "1403 Depot St",
+"city": "Orrin Falls",
+"postcode": "04021",
+"since": "2014-07-28",
+"owesCents": 0,
+"mayEmail": null,
+"extra": {
+"Usual": null
+}
+},
+{
+"name": "Cheryl Ferreira",
+"email": "cherylferreira24@orrinnet.example",
+"phone": "5555402717",
+"street": "1830 Fiddler's Green",
+"city": "Cutter's Bend",
+"postcode": "04188",
+"since": "2011-03-20",
+"owesCents": 0,
+"mayEmail": null,
+"extra": {
+"Usual": "Tea"
+}
+},
+{
+"name": "Barbara Van Dyke",
+"email": "barbara_vandyke97@shoreline.example",
+"phone": "5552032531",
+"street": "900 Pike Hollow Rd",
+"city": "Harrow Landing",
+"postcode": "04163",
+"since": "2016-05-18",
+"owesCents": 0,
+"mayEmail": null,
+"extra": {
+"Usual": null
+}
+},
+{
+"name": "Charlotte Rinaldi",
+"email": "charlotte.rinaldi49@post.example",
+"phone": "5554498831",
+"street": "877 Boathouse Ln",
+"city": "Little Sedge",
+"postcode": "04033",
+"since": "2012-01-11",
+"owesCents": 0,
+"mayEmail": null,
+"extra": {
+"Usual": "Flat white"
+}
+},
+{
+"name": "Bernice Eckhart",
+"email": "bernice.eckhart@lakemail.example",
+"phone": "5559942508",
+"street": "1630 Church St",
+"city": "Little Sedge",
+"postcode": "04033",
+"since": "2012-09-22",
+"owesCents": 5480,
+"mayEmail": null,
+"extra": {
+"Usual": "Tea"
+}
+},
+{
+"name": "Felix Okafor",
+"email": "felix_okafor47@shoreline.example",
+"phone": "5557861729",
+"street": "507 Kettle Pond Rd",
+"city": "Birchmere",
+"postcode": "04107",
+"since": "2014-09-05",
+"owesCents": 0,
+"mayEmail": null,
+"extra": {
+"Usual": null
+}
+},
+{
+"name": "Carol Carmody",
+"email": "carol.carmody52@post.example",
+"phone": null,
+"street": "945 Church St",
+"city": "Birchmere",
+"postcode": "04107",
+"since": "2012-12-29",
+"owesCents": 0,
+"mayEmail": null,
+"extra": {
+"Usual": "Two scones"
+}
+},
+{
+"name": "Vincent Horvath",
+"email": "vincent_horvath@orrinnet.example",
+"phone": "5555977314",
+"street": "406 Alder Ct",
+"city": "Cutter's Bend",
+"postcode": "04188",
+"since": "2024-02-17",
+"owesCents": 0,
+"mayEmail": null,
+"extra": {
+"Usual": "Two scones"
+}
+},
+{
+"name": "Curtis Mulligan",
+"email": "curtis.mulligan82@shoreline.example",
+"phone": "5558644192",
+"street": "1199 Lantern Hill Rd",
+"city": "Harrow Landing",
+"postcode": "04163",
+"since": "2010-06-08",
+"owesCents": 0,
+"mayEmail": null,
+"extra": {
+"Usual": "Tea"
+}
+},
+{
+"name": "Elena Becker",
+"email": "elena.becker@orrinnet.example",
+"phone": "5555635263",
+"street": "1820 Tamarack Dr",
+"city": "Little Sedge",
+"postcode": "04033",
+"since": null,
+"owesCents": 0,
+"mayEmail": null,
+"extra": {
+"Usual": "Two scones"
+}
+},
+{
+"name": "Aaron Maldonado",
+"email": "aaronmaldonado36@lakemail.example",
+"phone": "5555526639",
+"street": "1350 Boathouse Ln",
+"city": "Orrin Falls",
+"postcode": "04021",
+"since": "2019-05-16",
+"owesCents": 0,
+"mayEmail": null,
+"extra": {
+"Usual": "Tea"
+}
+},
+{
+"name": "Camille Villanueva",
+"email": "camille_villanueva6@lakemail.example",
+"phone": null,
+"street": "164 Stone Bridge Rd",
+"city": "Birchmere",
+"postcode": "04107",
+"since": "2020-12-13",
+"owesCents": 0,
+"mayEmail": null,
+"extra": {
+"Usual": null
+}
+},
+{
+"name": "Earl McAvoy",
+"email": "earl_mcavoy@orrinnet.example",
+"phone": "5558612279",
+"street": "726 Shore Rd",
+"city": "Marl Bay",
+"postcode": "04219",
+"since": "2016-02-09",
+"owesCents": 0,
+"mayEmail": null,
+"extra": {
+"Usual": "Flat white"
+}
+},
+{
+"name": "Harvey Kirkpatrick",
+"email": null,
+"phone": "5554964523",
+"street": "1153 Heron Way",
+"city": "Cutter's Bend",
+"postcode": "04188",
+"since": "2010-04-21",
+"owesCents": 0,
+"mayEmail": null,
+"extra": {
+"Usual": "Tea"
+}
+},
+{
+"name": "Michelle McAvoy",
+"email": "michelle.mcavoy30@orrinnet.example",
+"phone": null,
+"street": "1410 Old Ferry Rd",
+"city": "Cutter's Bend",
+"postcode": "04188",
+"since": "2025-04-09",
+"owesCents": 0,
+"mayEmail": null,
+"extra": {
+"Usual": "Tea"
+}
+},
+{
+"name": "Troy Pelletier",
+"email": "troy_pelletier@orrinnet.example",
+"phone": "5555298722",
+"street": "1376 Chapel Hill Rd",
+"city": "Little Sedge",
+"postcode": "04033",
+"since": null,
+"owesCents": 0,
+"mayEmail": null,
+"extra": {
+"Usual": "Flat white"
+}
+},
+{
+"name": "Yolanda Mercier",
+"email": "yolanda.mercier12@orrinnet.example",
+"phone": "5555752331",
+"street": "1666 Mill St",
+"city": "Birchmere",
+"postcode": "04107",
+"since": "2020-03-11",
+"owesCents": -8919,
+"mayEmail": null,
+"extra": {
+"Usual": "Two scones"
+}
+},
+{
+"name": "Sylvia Jarvis",
+"email": "sylvia.jarvis@orrinnet.example",
+"phone": "5554193790",
+"street": "1543 Lantern Hill Rd",
+"city": "Marl Bay",
+"postcode": "04219",
+"since": "2025-10-04",
+"owesCents": -21162,
+"mayEmail": null,
+"extra": {
+"Usual": "Flat white"
+}
+},
+{
+"name": "Dana Salazar",
+"email": "dana_salazar@post.example",
+"phone": "5554832557",
+"street": "1349 Alder Ct",
+"city": "Harrow Landing",
+"postcode": "04163",
+"since": "2020-05-06",
+"owesCents": 0,
+"mayEmail": null,
+"extra": {
+"Usual": "Tea"
+}
+},
+{
+"name": "Heather Hebert",
+"email": "heatherhebert@post.example",
+"phone": "5557712666",
+"street": "1809 Ridge Rd",
+"city": "Orrin Falls",
+"postcode": "04021",
+"since": "2019-03-06",
+"owesCents": 0,
+"mayEmail": null,
+"extra": {
+"Usual": "Flat white"
+}
+},
+{
+"name": "Edwin Covington",
+"email": "edwincovington86@shoreline.example",
+"phone": "5556619119",
+"street": "708 Osprey Ct",
+"city": "Little Sedge",
+"postcode": "04033",
+"since": "2025-05-19",
+"owesCents": 0,
+"mayEmail": null,
+"extra": {
+"Usual": "Tea"
+}
+},
+{
+"name": "Elena Kendrick",
+"email": "elenakendrick@post.example",
+"phone": "5557028436",
+"street": "1633 Osprey Ct",
+"city": "Little Sedge",
+"postcode": "04033",
+"since": "2019-09-14",
+"owesCents": 0,
+"mayEmail": null,
+"extra": {
+"Usual": null
+}
+},
+{
+"name": "Anita Robichaud",
+"email": "anita.robichaud80@orrinnet.example",
+"phone": "5556403068",
+"street": "327 Pike Hollow Rd",
+"city": "Marl Bay",
+"postcode": "04219",
+"since": "2017-11-04",
+"owesCents": 265916,
+"mayEmail": null,
+"extra": {
+"Usual": null
+}
+},
+{
+"name": "Becky Dragomir",
+"email": "beckydragomir@post.example",
+"phone": "5554176024",
+"street": "58 Landing Rd",
+"city": "Orrin Falls",
+"postcode": "04021",
+"since": "2018-06-06",
+"owesCents": 0,
+"mayEmail": null,
+"extra": {
+"Usual": null
+}
+},
+{
+"name": "Donna Kendrick",
+"email": "donnakendrick93@shoreline.example",
+"phone": "5552017738",
+"street": "73 County Road 14",
+"city": "Orrin Falls",
+"postcode": "04021",
+"since": "2022-12-28",
+"owesCents": 0,
+"mayEmail": null,
+"extra": {
+"Usual": "Two scones"
+}
+},
+{
+"name": "Renée Quigley",
+"email": "reneequigley32@lakemail.example",
+"phone": "5553349656",
+"street": "294 Perch Cove Rd",
+"city": "Marl Bay",
+"postcode": "04219",
+"since": "2012-04-12",
+"owesCents": 0,
+"mayEmail": null,
+"extra": {
+"Usual": "Tea"
+}
+},
+{
+"name": "Mabel LaPointe",
+"email": "mabel.lapointe@lakemail.example",
+"phone": "5555723373",
+"street": "330 Loon Ln",
+"city": "Little Sedge",
+"postcode": "04033",
+"since": "2016-05-21",
+"owesCents": 700,
+"mayEmail": null,
+"extra": {
+"Usual": "Tea"
+}
+},
+{
+"name": "Victor Neumann",
+"email": "victorneumann@shoreline.example",
+"phone": null,
+"street": "762 Creamery Rd",
+"city": "Marl Bay",
+"postcode": "04219",
+"since": "2018-04-05",
+"owesCents": 0,
+"mayEmail": null,
+"extra": {
+"Usual": null
+}
+},
+{
+"name": "Pamela Dunlap",
+"email": "pamela_dunlap@shoreline.example",
+"phone": "5552738541",
+"street": "1526 Whistler Ln",
+"city": "Orrin Falls",
+"postcode": "04021",
+"since": "2021-07-19",
+"owesCents": 2300,
+"mayEmail": null,
+"extra": {
+"Usual": "Tea"
+}
+},
+{
+"name": "Karen Gallagher",
+"email": "karen.gallagher@orrinnet.example",
+"phone": "5557381390",
+"street": "79 Whistler Ln",
+"city": "Harrow Landing",
+"postcode": "04163",
+"since": "2018-11-17",
+"owesCents": 8270,
+"mayEmail": null,
+"extra": {
+"Usual": null
+}
+},
+{
+"name": "Javier Quintero",
+"email": null,
+"phone": "5559484767",
+"street": "41 Loon Ln",
+"city": "Cutter's Bend",
+"postcode": "04188",
+"since": "2022-08-16",
+"owesCents": 7750,
+"mayEmail": null,
+"extra": {
+"Usual": null
+}
+},
+{
+"name": "Nathan Pennington",
+"email": "nathan.pennington79@post.example",
+"phone": "5553148278",
+"street": "1026 Creamery Rd",
+"city": "Harrow Landing",
+"postcode": "04163",
+"since": "2020-02-19",
+"owesCents": 0,
+"mayEmail": null,
+"extra": {
+"Usual": "Flat white"
+}
+},
+{
+"name": "Harold Dinsmore",
+"email": "harolddinsmore@lakemail.example",
+"phone": "5556124975",
+"street": "1605 Osprey Ct",
+"city": "Little Sedge",
+"postcode": "04033",
+"since": "2010-12-16",
+"owesCents": 0,
+"mayEmail": null,
+"extra": {
+"Usual": "Two scones"
+}
+},
+{
+"name": "Larry Herrera",
+"email": "larryherrera@lakemail.example",
+"phone": "5557913162",
+"street": "284 Perch Cove Rd",
+"city": "Birchmere",
+"postcode": "04107",
+"since": "2011-03-28",
+"owesCents": 0,
+"mayEmail": null,
+"extra": {
+"Usual": "Flat white"
+}
+},
+{
+"name": "Carla Fassbinder",
+"email": "carlafassbinder@post.example",
+"phone": "5552928636",
+"street": "315 Sedge Rd",
+"city": "Birchmere",
+"postcode": "04107",
+"since": "2010-04-11",
+"owesCents": 0,
+"mayEmail": null,
+"extra": {
+"Usual": "Two scones"
+}
+},
+{
+"name": "Roland Brubaker",
+"email": "roland_brubaker65@shoreline.example",
+"phone": "5554931783",
+"street": "353 Sedge Rd",
+"city": "Harrow Landing",
+"postcode": "04163",
+"since": "2020-01-12",
+"owesCents": 160700,
+"mayEmail": null,
+"extra": {
+"Usual": "Tea"
+}
+},
+{
+"name": "Kim Archuleta",
+"email": "kimarchuleta@post.example",
+"phone": "5553697125",
+"street": "838 County Road 14",
+"city": "Marl Bay",
+"postcode": "04219",
+"since": "2022-06-04",
+"owesCents": 0,
+"mayEmail": null,
+"extra": {
+"Usual": null
+}
+},
+{
+"name": "Gail Okafor",
+"email": "gailokafor@lakemail.example",
+"phone": "5556036953",
+"street": "1141 Depot St",
+"city": "Marl Bay",
+"postcode": "04219",
+"since": null,
+"owesCents": 137300,
+"mayEmail": null,
+"extra": {
+"Usual": "Tea"
+}
+}
+]
+}

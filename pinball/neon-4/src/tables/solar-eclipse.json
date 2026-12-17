@@ -1,0 +1,361 @@
+{
+  "id": "solar-eclipse",
+  "name": "SOLAR ECLIPSE",
+  "subtitle": "DEEP-SPACE GRAVITY WELL EDITION",
+  "author": "HYPERBALL Studio",
+  "description": "Cosmic sci-fi pinball featuring a 4-bumper diamond nebula cluster, twin opposing orbit spinners, a center Eclipse Super-Ramp soaring across the playfield, and S-O-L-A-R standup banks.",
+  "dimensions": {
+    "width": 560,
+    "height": 1080,
+    "ballRadius": 13.5,
+    "slopeDeg": 6.5,
+    "shooterWallX": 502
+  },
+  "theme": {
+    "cabinetColor": "#070917",
+    "cabinetTrimColor": "#ff7a18",
+    "railMetal": "obsidian",
+    "playfieldBg": "#06081a",
+    "playfieldBgSecondary": "#13183b",
+    "primaryGlow": "#ff7a18",
+    "secondaryGlow": "#38bdf8",
+    "tertiaryGlow": "#f43f5e",
+    "dmdColor": "magenta",
+    "artStyle": "cosmic",
+    "artworkTitle": "SOLAR ECLIPSE",
+    "musicStyle": "cosmic"
+  },
+  "physics": {
+    "gravity": 865,
+    "rollingDrag": 0.048,
+    "ballRestitution": 0.64,
+    "flipperSpeed": 25.5,
+    "flipperReturnSpeed": 16.5,
+    "plungerMaxSpeed": 1840,
+    "maxBallSpeed": 2280
+  },
+  "rules": {
+    "ballsPerGame": 3,
+    "ballSaveSeconds": 10,
+    "multiballLockCount": 2,
+    "multiballBallCount": 3,
+    "jackpotBase": 85000,
+    "frenzyDuration": 16
+  },
+  "plunger": {
+    "x": 525,
+    "restY": 992,
+    "laneTopY": 224,
+    "gateTop": [544, 172],
+    "gateBottom": [502, 224]
+  },
+  "walls": [
+    {
+      "id": "left_inlane_divider",
+      "points": [[59, 738], [59, 856], [146, 922]],
+      "radius": 4,
+      "restitution": 0.45,
+      "height": 24,
+      "material": "metal",
+      "color": "#38bdf8"
+    },
+    {
+      "id": "right_inlane_divider",
+      "points": [[455, 738], [455, 856], [368, 922]],
+      "radius": 4,
+      "restitution": 0.45,
+      "height": 24,
+      "material": "metal",
+      "color": "#ff7a18"
+    },
+    {
+      "id": "top_lane_div_1",
+      "points": [[182, 106], [182, 166]],
+      "radius": 4,
+      "restitution": 0.55,
+      "height": 24,
+      "material": "neon",
+      "color": "#ff7a18"
+    },
+    {
+      "id": "top_lane_div_2",
+      "points": [[232, 100], [232, 166]],
+      "radius": 4,
+      "restitution": 0.55,
+      "height": 24,
+      "material": "neon",
+      "color": "#38bdf8"
+    },
+    {
+      "id": "top_lane_div_3",
+      "points": [[282, 100], [282, 166]],
+      "radius": 4,
+      "restitution": 0.55,
+      "height": 24,
+      "material": "neon",
+      "color": "#38bdf8"
+    },
+    {
+      "id": "top_lane_div_4",
+      "points": [[332, 106], [332, 166]],
+      "radius": 4,
+      "restitution": 0.55,
+      "height": 24,
+      "material": "neon",
+      "color": "#ff7a18"
+    },
+    {
+      "id": "left_orbit_wall",
+      "points": [[68, 240], [68, 425]],
+      "radius": 4.5,
+      "restitution": 0.55,
+      "height": 26,
+      "material": "neon",
+      "color": "#38bdf8"
+    },
+    {
+      "id": "right_orbit_wall",
+      "points": [[444, 240], [444, 425]],
+      "radius": 4.5,
+      "restitution": 0.55,
+      "height": 26,
+      "material": "neon",
+      "color": "#ff7a18"
+    },
+    {
+      "id": "left_arc_wall",
+      "points": [[15, 510], [50, 542], [58, 674], [15, 708]],
+      "radius": 5,
+      "restitution": 0.6,
+      "height": 26,
+      "material": "acrylic",
+      "color": "#38bdf8"
+    },
+    {
+      "id": "right_arc_wall",
+      "points": [[497, 530], [462, 574], [456, 668], [497, 706]],
+      "radius": 5,
+      "restitution": 0.6,
+      "height": 26,
+      "material": "acrylic",
+      "color": "#ff7a18"
+    }
+  ],
+  "posts": [
+    { "id": "post_in_l", "x": 59, "y": 732, "radius": 7, "restitution": 0.8, "color": "#38bdf8", "lightColor": "#38bdf8" },
+    { "id": "post_in_r", "x": 455, "y": 732, "radius": 7, "restitution": 0.8, "color": "#ff7a18", "lightColor": "#ff7a18" },
+    { "id": "post_center_l", "x": 208, "y": 462, "radius": 7.5, "restitution": 0.8, "color": "#ff7a18", "lightColor": "#ff7a18" },
+    { "id": "post_center_r", "x": 306, "y": 462, "radius": 7.5, "restitution": 0.8, "color": "#38bdf8", "lightColor": "#38bdf8" },
+    { "id": "post_arch_l", "x": 124, "y": 156, "radius": 8, "restitution": 0.78, "color": "#38bdf8" },
+    { "id": "post_arch_r", "x": 390, "y": 156, "radius": 8, "restitution": 0.78, "color": "#ff7a18" }
+  ],
+  "flippers": [
+    {
+      "id": "flipper_left",
+      "side": "left",
+      "x": 158,
+      "y": 932,
+      "length": 77,
+      "baseRadius": 12,
+      "tipRadius": 7.5,
+      "restAngleDeg": 27,
+      "activeAngleDeg": -29,
+      "color": "#e0f2fe",
+      "rubberColor": "#38bdf8"
+    },
+    {
+      "id": "flipper_right",
+      "side": "right",
+      "x": 356,
+      "y": 932,
+      "length": 77,
+      "baseRadius": 12,
+      "tipRadius": 7.5,
+      "restAngleDeg": 153,
+      "activeAngleDeg": 209,
+      "color": "#ffedd5",
+      "rubberColor": "#ff7a18"
+    }
+  ],
+  "bumpers": [
+    {
+      "id": "nebula_n",
+      "x": 257,
+      "y": 218,
+      "radius": 23,
+      "kickSpeed": 830,
+      "points": 2200,
+      "color": "#ff7a18",
+      "accentColor": "#ffffff",
+      "label": "SOL"
+    },
+    {
+      "id": "nebula_w",
+      "x": 182,
+      "y": 298,
+      "radius": 23,
+      "kickSpeed": 830,
+      "points": 2200,
+      "color": "#38bdf8",
+      "accentColor": "#ffffff",
+      "label": "ION"
+    },
+    {
+      "id": "nebula_e",
+      "x": 332,
+      "y": 298,
+      "radius": 23,
+      "kickSpeed": 830,
+      "points": 2200,
+      "color": "#f43f5e",
+      "accentColor": "#ffffff",
+      "label": "RAY"
+    },
+    {
+      "id": "nebula_s",
+      "x": 257,
+      "y": 376,
+      "radius": 24,
+      "kickSpeed": 860,
+      "points": 2600,
+      "color": "#fbbf24",
+      "accentColor": "#ff7a18",
+      "label": "CORE"
+    }
+  ],
+  "slingshots": [
+    {
+      "id": "sling_left",
+      "points": [[107, 738], [162, 874], [107, 838]],
+      "kickSpeed": 770,
+      "pointsValue": 1000,
+      "color": "#38bdf8",
+      "accentColor": "#ff7a18"
+    },
+    {
+      "id": "sling_right",
+      "points": [[407, 738], [352, 874], [407, 838]],
+      "kickSpeed": 770,
+      "pointsValue": 1000,
+      "color": "#ff7a18",
+      "accentColor": "#f43f5e"
+    }
+  ],
+  "targets": [
+    { "id": "sol_s", "bankId": "solar_bank", "kind": "standup", "x": 58, "y": 548, "angleDeg": 86, "width": 22, "thickness": 7, "points": 3000, "bankBonus": 30000, "color": "#ff7a18", "label": "S", "reward": "frenzy" },
+    { "id": "sol_o", "bankId": "solar_bank", "kind": "standup", "x": 60, "y": 578, "angleDeg": 86, "width": 22, "thickness": 7, "points": 3000, "bankBonus": 30000, "color": "#fbbf24", "label": "O", "reward": "frenzy" },
+    { "id": "sol_l", "bankId": "solar_bank", "kind": "standup", "x": 62, "y": 608, "angleDeg": 86, "width": 22, "thickness": 7, "points": 3000, "bankBonus": 30000, "color": "#38bdf8", "label": "L", "reward": "frenzy" },
+    { "id": "sol_a", "bankId": "solar_bank", "kind": "standup", "x": 64, "y": 638, "angleDeg": 86, "width": 22, "thickness": 7, "points": 3000, "bankBonus": 30000, "color": "#f43f5e", "label": "A", "reward": "frenzy" },
+    { "id": "sol_r", "bankId": "solar_bank", "kind": "standup", "x": 66, "y": 668, "angleDeg": 86, "width": 22, "thickness": 7, "points": 3000, "bankBonus": 30000, "color": "#ff7a18", "label": "R", "reward": "frenzy" },
+    { "id": "ecl_1", "bankId": "eclipse_drops", "kind": "drop", "x": 452, "y": 584, "angleDeg": -86, "width": 25, "thickness": 7, "points": 3500, "bankBonus": 25000, "color": "#38bdf8", "label": "E", "reward": "lock" },
+    { "id": "ecl_2", "bankId": "eclipse_drops", "kind": "drop", "x": 450, "y": 620, "angleDeg": -86, "width": 25, "thickness": 7, "points": 3500, "bankBonus": 25000, "color": "#38bdf8", "label": "C", "reward": "lock" },
+    { "id": "ecl_3", "bankId": "eclipse_drops", "kind": "drop", "x": 448, "y": 656, "angleDeg": -86, "width": 25, "thickness": 7, "points": 3500, "bankBonus": 25000, "color": "#38bdf8", "label": "L", "reward": "lock" }
+  ],
+  "rollovers": [
+    { "id": "top_s", "groupId": "orbit_top", "x": 207, "y": 136, "radius": 13, "points": 1500, "color": "#ff7a18", "label": "1", "laneChange": true, "skillShot": true, "role": "top" },
+    { "id": "top_u", "groupId": "orbit_top", "x": 257, "y": 132, "radius": 13, "points": 1500, "color": "#38bdf8", "label": "2", "laneChange": true, "skillShot": true, "role": "top" },
+    { "id": "top_n", "groupId": "orbit_top", "x": 307, "y": 136, "radius": 13, "points": 1500, "color": "#f43f5e", "label": "3", "laneChange": true, "skillShot": true, "role": "top" },
+    { "id": "out_l", "groupId": "space_bot", "x": 35, "y": 810, "radius": 12, "points": 1500, "color": "#f43f5e", "label": "K", "laneChange": false, "skillShot": false, "role": "outlane" },
+    { "id": "in_l", "groupId": "space_bot", "x": 82, "y": 808, "radius": 12, "points": 1500, "color": "#38bdf8", "label": "I", "laneChange": false, "skillShot": false, "role": "inlane" },
+    { "id": "in_r", "groupId": "space_bot", "x": 432, "y": 808, "radius": 12, "points": 1500, "color": "#ff7a18", "label": "I", "laneChange": false, "skillShot": false, "role": "inlane" },
+    { "id": "out_r", "groupId": "space_bot", "x": 478, "y": 810, "radius": 12, "points": 1500, "color": "#f43f5e", "label": "O", "laneChange": false, "skillShot": false, "role": "outlane" }
+  ],
+  "spinners": [
+    {
+      "id": "spinner_left_wormhole",
+      "x": 40,
+      "y": 356,
+      "angleDeg": 0,
+      "width": 38,
+      "pointsPerSpin": 1500,
+      "color": "#38bdf8",
+      "label": "WARP L"
+    },
+    {
+      "id": "spinner_right_wormhole",
+      "x": 472,
+      "y": 356,
+      "angleDeg": 0,
+      "width": 38,
+      "pointsPerSpin": 1500,
+      "color": "#ff7a18",
+      "label": "WARP R"
+    }
+  ],
+  "saucers": [
+    {
+      "id": "gravity_well",
+      "x": 402,
+      "y": 512,
+      "radius": 19,
+      "ejectAngleDeg": 116,
+      "ejectSpeed": 760,
+      "holdSeconds": 0.72,
+      "points": 14000,
+      "role": "lock",
+      "color": "#f43f5e",
+      "label": "WELL"
+    }
+  ],
+  "ramps": [
+    {
+      "id": "ramp_eclipse_center",
+      "name": "ECLIPSE HYPERLOOP",
+      "points": [
+        { "x": 257, "y": 476, "z": 0, "width": 52 },
+        { "x": 257, "y": 350, "z": 38, "width": 44 },
+        { "x": 257, "y": 170, "z": 66, "width": 42 },
+        { "x": 376, "y": 130, "z": 60, "width": 40 },
+        { "x": 442, "y": 280, "z": 42, "width": 38 },
+        { "x": 436, "y": 515, "z": 20, "width": 36 },
+        { "x": 432, "y": 738, "z": 0, "width": 38 }
+      ],
+      "defaultWidth": 42,
+      "entryMinSpeed": 300,
+      "climbGravityScale": 0.74,
+      "exitSpeed": 320,
+      "pointsValue": 28000,
+      "color": "#ff7a18",
+      "railColor": "#ffd08a",
+      "isJackpotShot": true
+    },
+    {
+      "id": "ramp_pulsar_left",
+      "name": "PULSAR SLING",
+      "points": [
+        { "x": 124, "y": 446, "z": 0, "width": 48 },
+        { "x": 106, "y": 310, "z": 34, "width": 44 },
+        { "x": 134, "y": 146, "z": 68, "width": 42 },
+        { "x": 260, "y": 94, "z": 78, "width": 40 },
+        { "x": 362, "y": 138, "z": 68, "width": 40 },
+        { "x": 388, "y": 218, "z": 58, "width": 38 },
+        { "x": 248, "y": 248, "z": 48, "width": 38 },
+        { "x": 108, "y": 352, "z": 34, "width": 38 },
+        { "x": 82, "y": 540, "z": 18, "width": 36 },
+        { "x": 82, "y": 738, "z": 0, "width": 38 }
+      ],
+      "defaultWidth": 42,
+      "entryMinSpeed": 300,
+      "climbGravityScale": 0.74,
+      "exitSpeed": 320,
+      "pointsValue": 25000,
+      "color": "#38bdf8",
+      "railColor": "#bae6fd",
+      "isJackpotShot": true
+    }
+  ],
+  "inserts": [
+    { "id": "ins_shoot_again", "x": 257, "y": 878, "shape": "pill", "size": 24, "angleDeg": 0, "color": "#f43f5e", "label": "SHOOT AGAIN", "bind": "ballSave" },
+    { "id": "ins_center_ramp", "x": 257, "y": 532, "shape": "arrow", "size": 22, "angleDeg": -90, "color": "#ff7a18", "label": "ECLIPSE", "bind": "jackpot" },
+    { "id": "ins_left_ramp", "x": 138, "y": 496, "shape": "arrow", "size": 19, "angleDeg": -100, "color": "#38bdf8", "label": "PULSAR", "bind": "jackpot" },
+    { "id": "ins_lock_well", "x": 366, "y": 552, "shape": "arrow", "size": 19, "angleDeg": -42, "color": "#f43f5e", "label": "LOCK", "bind": "lock1" },
+    { "id": "ins_multiball", "x": 257, "y": 602, "shape": "star", "size": 28, "angleDeg": 0, "color": "#ff7a18", "label": "ECLIPSE", "bind": "multiball" },
+    { "id": "ins_lock1", "x": 216, "y": 664, "shape": "diamond", "size": 16, "angleDeg": 0, "color": "#f43f5e", "label": "L1", "bind": "lock1" },
+    { "id": "ins_lock2", "x": 298, "y": 664, "shape": "diamond", "size": 16, "angleDeg": 0, "color": "#f43f5e", "label": "L2", "bind": "lock2" },
+    { "id": "ins_2x", "x": 197, "y": 738, "shape": "circle", "size": 15, "angleDeg": 0, "color": "#38bdf8", "label": "2X", "bind": "mult2x" },
+    { "id": "ins_3x", "x": 237, "y": 724, "shape": "circle", "size": 15, "angleDeg": 0, "color": "#38bdf8", "label": "3X", "bind": "mult3x" },
+    { "id": "ins_4x", "x": 277, "y": 724, "shape": "circle", "size": 15, "angleDeg": 0, "color": "#ff7a18", "label": "4X", "bind": "mult4x" },
+    { "id": "ins_6x", "x": 317, "y": 738, "shape": "circle", "size": 15, "angleDeg": 0, "color": "#f43f5e", "label": "6X", "bind": "mult6x" },
+    { "id": "ins_kickback", "x": 35, "y": 756, "shape": "diamond", "size": 14, "angleDeg": 0, "color": "#38bdf8", "label": "KB", "bind": "kickback" }
+  ]
+}

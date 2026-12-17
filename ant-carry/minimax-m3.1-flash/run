@@ -1,0 +1,22 @@
+#!/usr/bin/env bash
+# Serve the built app.
+#   ./run            -> http://localhost:8080/
+#   ./run --port 9000
+set -euo pipefail
+cd "$(dirname "$0")"
+
+PORT=8080
+while [ $# -gt 0 ]; do
+  case "$1" in
+    --port) PORT="$2"; shift 2 ;;
+    --port=*) PORT="${1#*=}"; shift ;;
+    *) shift ;;
+  esac
+done
+
+if [ ! -f dist/index.html ]; then
+  echo "run: dist/ missing, building first"
+  ./build
+fi
+
+exec node tools/serve.mjs --port "$PORT" --dir dist

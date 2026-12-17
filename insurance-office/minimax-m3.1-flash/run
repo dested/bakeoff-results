@@ -1,0 +1,45 @@
+#!/usr/bin/env bash
+# Serve the portal.  ./run --port 3000
+set -euo pipefail
+cd "$(dirname "$0")"
+
+PORT=3000
+while [ $# -gt 0 ]; do
+  case "$1" in
+    --port) PORT="${2:-3000}"; shift 2 ;;
+    --port=*) PORT="${1#*=}"; shift ;;
+    *) shift ;;
+  esac
+done
+
+# The packages are only needed to build. The portal itself is Node's own
+# modules, so a machine with no network can still run what is already built.
+if [ ! -d node_modules ]; then
+  if [ -f package-lock.json ]; then
+    npm ci --no-audit --no-fund || npm install --no-audit --no-fund || \
+      echo "· the packages could not be fetched; the built portal does not need them"
+  else
+    npm install --no-audit --no-fund || \
+      echo "· the packages could not be fetched; the built portal does not need them"
+  fi
+fi
+
+if [ ! -f dist/index.html ]; then
+  if [ -d node_modules ]; then
+    echo "· the portal has not been built yet, building it now"
+    npm run build
+  else
+    echo "· dist/ is missing and the packages could not be fetched: run ./build where there is a network" >&2
+    exit 1
+  fi
+fi
+
+# The database is made from seed/. If the old records are newer than the
+# database, or there is no database, make it again.
+DB=data/harbor-pine.db
+if [ ! -f "$DB" ] || [ -n "$(find seed -type f -newer "$DB" 2>/dev/null | head -1)" ]; then
+  echo "· putting the old records into the database"
+  node --disable-warning=ExperimentalWarning server/import.mjs
+fi
+
+exec node --disable-warning=ExperimentalWarning server/index.mjs --port "$PORT"

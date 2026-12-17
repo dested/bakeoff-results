@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1, user-scalable=no, viewport-fit=cover"
+    />
+    <meta name="theme-color" content="#050a14" />
+    <title>Vesper · Swarm strategy</title>
+    <link rel="icon" href="logo.svg" />
+    <link rel="preload" href="sky.webp" as="image" />
+    <link rel="preload" href="fonts/outfit.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <main aria-label="Battlefield">
+      <canvas id="space"></canvas>
+      <canvas id="hud" aria-label="Select one of your cyan stars, then a destination."></canvas>
+    </main>
+    <header>
+      <div class="brand"><img src="logo.svg" alt="" />VESPER</div>
+      <div id="score">
+        <div id="teams"></div>
+        <div id="balance"></div>
+      </div>
+      <div class="utility">
+        <time>00:00</time>
+        <button id="audio" aria-label="Mute sound" data-icon="sound"></button>
+        <button
+          id="pause"
+          class="glass circle"
+          aria-label="Pause"
+          data-icon="pause"
+          title="Pause (Space)"
+        ></button>
+      </div>
+    </header>
+    <footer>
+      <button id="new" class="glass" title="Set up a match">
+        <i data-icon="map"></i><span>New game</span>
+      </button>
+      <div id="command">
+        <div id="hint">
+          <i data-icon="drag"></i><span>Drag from a <b>cyan star</b> to send a swarm</span>
+        </div>
+        <div class="amount glass">
+          <div class="send"><i data-icon="send"></i><span>Send</span></div>
+          <div
+            id="ratios"
+            role="slider"
+            aria-label="Percent of the star to send"
+            aria-valuemin="1"
+            aria-valuemax="100"
+            aria-valuenow="50"
+            tabindex="0"
+            title="Tap a preset or drag to fine-tune"
+          >
+            <span>25%</span><span class="on">50%</span><span>75%</span><span>100%</span>
+          </div>
+          <output></output>
+        </div>
+      </div>
+      <div class="options">
+        <button id="speed" class="glass" title="Change game speed (F)">
+          <i data-icon="speed"></i><span>1×</span>
+        </button>
+        <button
+          id="help"
+          class="glass circle"
+          aria-label="How to play"
+          data-icon="help"
+          title="How to play (?)"
+        ></button>
+      </div>
+    </footer>
+    <dialog id="panel">
+      <button id="close" data-icon="close" aria-label="Close"></button>
+      <div id="sheet"></div>
+    </dialog>
+    <script type="module" src="app.mjs"></script>
+  </body>
+</html>

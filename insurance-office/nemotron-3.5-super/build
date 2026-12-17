@@ -1,0 +1,10 @@
+#!/usr/bin/env bash
+set -euo pipefail
+# Builds the portal from a clean checkout. Installs production dependencies
+# from the package registry (the only network access needed).
+if [ ! -f package.json ]; then
+  echo "run ./build from the project folder" >&2
+  exit 1
+fi
+npm install --omit=dev --no-audit --no-fund
+echo "build done"

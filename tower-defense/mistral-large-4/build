@@ -1,0 +1,14 @@
+#!/bin/sh
+# REEFKEEP build: assemble the static site into dist/ from src/.
+set -e
+DIR="$(cd "$(dirname "$0")" && pwd)"
+rm -rf "$DIR/dist"
+mkdir -p "$DIR/dist"
+cp -r "$DIR/src/." "$DIR/dist/"
+cp "$DIR/win.json" "$DIR/lazy.json" "$DIR/film.json" "$DIR/dist/" 2>/dev/null || true
+# sanity: required files must exist
+for f in index.html style.css js/data.js js/engine.js js/audio.js js/render.js js/ui.js js/main.js win.json lazy.json film.json; do
+  [ -f "$DIR/dist/$f" ] || { echo "build: missing $f" >&2; exit 1; }
+done
+printf 'REEFKEEP build %s\n' "$(date -u +%Y-%m-%dT%H:%M:%SZ)" > "$DIR/dist/BUILD.txt"
+echo "build ok -> $DIR/dist"

@@ -1,0 +1,100 @@
+{
+"file": "two.csv",
+"what": "2 rows with headings",
+"rows": 2,
+"waiting": [],
+"records": [
+{
+"line": 2,
+"rec": {
+"name": "Joel Dombrowski",
+"email": "joel_dombrowski@lakemail.example",
+"phone": "5559981846",
+"street": null,
+"city": null,
+"postcode": null,
+"since": "2018-10-24",
+"owesCents": 13905,
+"mayEmail": null,
+"extra": {}
+},
+"waits": null
+},
+{
+"line": 3,
+"rec": {
+"name": "Joan Grimaldi",
+"email": "joan.grimaldi@lakemail.example",
+"phone": "5556103134",
+"street": null,
+"city": null,
+"postcode": null,
+"since": "2020-04-15",
+"owesCents": 0,
+"mayEmail": null,
+"extra": {}
+},
+"waits": null
+}
+],
+"columns": [
+[
+"Name",
+[
+"name"
+]
+],
+[
+"Email",
+[
+"email"
+]
+],
+[
+"Phone",
+[
+"phone"
+]
+],
+[
+"Since",
+[
+"since"
+]
+],
+[
+"Owes",
+[
+"owesCents"
+]
+]
+],
+"headless": false,
+"id": "t01",
+"customers": [
+{
+"name": "Joel Dombrowski",
+"email": "joel_dombrowski@lakemail.example",
+"phone": "5559981846",
+"street": null,
+"city": null,
+"postcode": null,
+"since": "2018-10-24",
+"owesCents": 13905,
+"mayEmail": null,
+"extra": {}
+},
+{
+"name": "Joan Grimaldi",
+"email": "joan.grimaldi@lakemail.example",
+"phone": "5556103134",
+"street": null,
+"city": null,
+"postcode": null,
+"since": "2020-04-15",
+"owesCents": 0,
+"mayEmail": null,
+"extra": {}
+}
+]
+}

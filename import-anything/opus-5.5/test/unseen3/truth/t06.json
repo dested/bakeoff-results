@@ -1,0 +1,416 @@
+{
+"file": "choir dues.csv",
+"what": "title, 13 rows, total",
+"rows": 13,
+"waiting": [
+{
+"line": 9,
+"fields": [
+"email"
+],
+"fix": {
+"email": "fatima.pritchard@orrinnet.example"
+},
+"n": 1
+}
+],
+"records": [
+{
+"line": 4,
+"rec": {
+"name": "Erin Johansson",
+"email": "erin_johansson22@lakemail.example",
+"phone": "5555547557",
+"street": null,
+"city": null,
+"postcode": null,
+"since": "2019-01-12",
+"owesCents": 0,
+"mayEmail": null,
+"extra": {}
+},
+"waits": null
+},
+{
+"line": 5,
+"rec": {
+"name": "Rodney Achterberg",
+"email": "rodney_achterberg86@orrinnet.example",
+"phone": "5552272899",
+"street": null,
+"city": null,
+"postcode": null,
+"since": "2016-03-22",
+"owesCents": -1123,
+"mayEmail": null,
+"extra": {}
+},
+"waits": null
+},
+{
+"line": 6,
+"rec": {
+"name": "Adele McElroy",
+"email": "adele_mcelroy@post.example",
+"phone": "5554929539",
+"street": null,
+"city": null,
+"postcode": null,
+"since": "2025-03-20",
+"owesCents": 0,
+"mayEmail": null,
+"extra": {}
+},
+"waits": null
+},
+{
+"line": 7,
+"rec": {
+"name": "Tammy Delacroix",
+"email": "tammy_delacroix@post.example",
+"phone": "5554732059",
+"street": null,
+"city": null,
+"postcode": null,
+"since": "2021-09-25",
+"owesCents": -4264,
+"mayEmail": null,
+"extra": {}
+},
+"waits": null
+},
+{
+"line": 8,
+"rec": {
+"name": "Kevin Forsythe",
+"email": "kevinforsythe99@shoreline.example",
+"phone": "5557066940",
+"street": null,
+"city": null,
+"postcode": null,
+"since": "2018-09-20",
+"owesCents": 171730,
+"mayEmail": null,
+"extra": {}
+},
+"waits": null
+},
+{
+"line": 9,
+"rec": {
+"name": "Fatima Pritchard",
+"email": "fatima.pritchard@orrinnet.example",
+"phone": "5559126703",
+"street": null,
+"city": null,
+"postcode": null,
+"since": "2020-03-24",
+"owesCents": 0,
+"mayEmail": null,
+"extra": {}
+},
+"waits": {
+"line": 9,
+"fields": [
+"email"
+],
+"fix": {
+"email": "fatima.pritchard@orrinnet.example"
+},
+"n": 1
+}
+},
+{
+"line": 10,
+"rec": {
+"name": "Sheila Mikkelsen",
+"email": "sheilamikkelsen17@orrinnet.example",
+"phone": "5553937258",
+"street": null,
+"city": null,
+"postcode": null,
+"since": "2015-06-12",
+"owesCents": 0,
+"mayEmail": null,
+"extra": {}
+},
+"waits": null
+},
+{
+"line": 11,
+"rec": {
+"name": "Fatima Adkins",
+"email": "fatima_adkins90@post.example",
+"phone": "5556556369",
+"street": null,
+"city": null,
+"postcode": null,
+"since": "2010-09-26",
+"owesCents": 8424,
+"mayEmail": null,
+"extra": {}
+},
+"waits": null
+},
+{
+"line": 12,
+"rec": {
+"name": "Lee Kellerman",
+"email": "leekellerman35@post.example",
+"phone": "5554816531",
+"street": null,
+"city": null,
+"postcode": null,
+"since": "2014-04-29",
+"owesCents": 288152,
+"mayEmail": null,
+"extra": {}
+},
+"waits": null
+},
+{
+"line": 13,
+"rec": {
+"name": "Pete Bahr",
+"email": "pete.bahr@orrinnet.example",
+"phone": "5554353445",
+"street": null,
+"city": null,
+"postcode": null,
+"since": "2024-05-21",
+"owesCents": 107495,
+"mayEmail": null,
+"extra": {}
+},
+"waits": null
+},
+{
+"line": 14,
+"rec": {
+"name": "Eileen Maldonado",
+"email": "eileen_maldonado@lakemail.example",
+"phone": "5557795125",
+"street": null,
+"city": null,
+"postcode": null,
+"since": "2023-07-08",
+"owesCents": 15920,
+"mayEmail": null,
+"extra": {}
+},
+"waits": null
+},
+{
+"line": 15,
+"rec": {
+"name": "Julia Ellsworth",
+"email": "julia_ellsworth@shoreline.example",
+"phone": "5553642123",
+"street": null,
+"city": null,
+"postcode": null,
+"since": "2012-05-21",
+"owesCents": 8645,
+"mayEmail": null,
+"extra": {}
+},
+"waits": null
+},
+{
+"line": 16,
+"rec": {
+"name": "Oscar Sheridan",
+"email": "oscarsheridan13@post.example",
+"phone": "5557604441",
+"street": null,
+"city": null,
+"postcode": null,
+"since": "2010-03-02",
+"owesCents": -586,
+"mayEmail": null,
+"extra": {}
+},
+"waits": null
+}
+],
+"columns": [
+[
+"Singer",
+[
+"name"
+]
+],
+[
+"Phone",
+[
+"phone"
+]
+],
+[
+"Email",
+[
+"email"
+]
+],
+[
+"Since",
+[
+"since"
+]
+],
+[
+"Dues",
+[
+"owesCents"
+]
+]
+],
+"headless": false,
+"id": "t06",
+"customers": [
+{
+"name": "Erin Johansson",
+"email": "erin_johansson22@lakemail.example",
+"phone": "5555547557",
+"street": null,
+"city": null,
+"postcode": null,
+"since": "2019-01-12",
+"owesCents": 0,
+"mayEmail": null,
+"extra": {}
+},
+{
+"name": "Rodney Achterberg",
+"email": "rodney_achterberg86@orrinnet.example",
+"phone": "5552272899",
+"street": null,
+"city": null,
+"postcode": null,
+"since": "2016-03-22",
+"owesCents": -1123,
+"mayEmail": null,
+"extra": {}
+},
+{
+"name": "Adele McElroy",
+"email": "adele_mcelroy@post.example",
+"phone": "5554929539",
+"street": null,
+"city": null,
+"postcode": null,
+"since": "2025-03-20",
+"owesCents": 0,
+"mayEmail": null,
+"extra": {}
+},
+{
+"name": "Tammy Delacroix",
+"email": "tammy_delacroix@post.example",
+"phone": "5554732059",
+"street": null,
+"city": null,
+"postcode": null,
+"since": "2021-09-25",
+"owesCents": -4264,
+"mayEmail": null,
+"extra": {}
+},
+{
+"name": "Kevin Forsythe",
+"email": "kevinforsythe99@shoreline.example",
+"phone": "5557066940",
+"street": null,
+"city": null,
+"postcode": null,
+"since": "2018-09-20",
+"owesCents": 171730,
+"mayEmail": null,
+"extra": {}
+},
+{
+"name": "Sheila Mikkelsen",
+"email": "sheilamikkelsen17@orrinnet.example",
+"phone": "5553937258",
+"street": null,
+"city": null,
+"postcode": null,
+"since": "2015-06-12",
+"owesCents": 0,
+"mayEmail": null,
+"extra": {}
+},
+{
+"name": "Fatima Adkins",
+"email": "fatima_adkins90@post.example",
+"phone": "5556556369",
+"street": null,
+"city": null,
+"postcode": null,
+"since": "2010-09-26",
+"owesCents": 8424,
+"mayEmail": null,
+"extra": {}
+},
+{
+"name": "Lee Kellerman",
+"email": "leekellerman35@post.example",
+"phone": "5554816531",
+"street": null,
+"city": null,
+"postcode": null,
+"since": "2014-04-29",
+"owesCents": 288152,
+"mayEmail": null,
+"extra": {}
+},
+{
+"name": "Pete Bahr",
+"email": "pete.bahr@orrinnet.example",
+"phone": "5554353445",
+"street": null,
+"city": null,
+"postcode": null,
+"since": "2024-05-21",
+"owesCents": 107495,
+"mayEmail": null,
+"extra": {}
+},
+{
+"name": "Eileen Maldonado",
+"email": "eileen_maldonado@lakemail.example",
+"phone": "5557795125",
+"street": null,
+"city": null,
+"postcode": null,
+"since": "2023-07-08",
+"owesCents": 15920,
+"mayEmail": null,
+"extra": {}
+},
+{
+"name": "Julia Ellsworth",
+"email": "julia_ellsworth@shoreline.example",
+"phone": "5553642123",
+"street": null,
+"city": null,
+"postcode": null,
+"since": "2012-05-21",
+"owesCents": 8645,
+"mayEmail": null,
+"extra": {}
+},
+{
+"name": "Oscar Sheridan",
+"email": "oscarsheridan13@post.example",
+"phone": "5557604441",
+"street": null,
+"city": null,
+"postcode": null,
+"since": "2010-03-02",
+"owesCents": -586,
+"mayEmail": null,
+"extra": {}
+}
+]
+}

@@ -1,0 +1,4903 @@
+{
+"file": "Tierarztpraxis Patienten.csv",
+"what": "German vet: Name = surname next to Vorname, PLZ/Ort, 5,00-",
+"rows": 120,
+"waiting": [
+{
+"line": 93,
+"fields": [
+"email"
+],
+"fix": {
+"email": "elkevoss69@seepost.example"
+},
+"n": 1
+},
+{
+"line": 102,
+"fields": [
+"since"
+],
+"fix": {
+"since": "20.08.2013"
+},
+"n": 1
+},
+{
+"line": 104,
+"fields": [
+"name"
+],
+"fix": {
+"name": "Lüder Brodersen"
+},
+"n": 1
+}
+],
+"records": [
+{
+"line": 2,
+"rec": {
+"name": "Sören Schröder",
+"email": "sorenschroder@seepost.example",
+"phone": null,
+"street": "Fährgasse 132b",
+"city": "Nieder-Ahl",
+"postcode": "23706",
+"since": "2018-11-08",
+"owesCents": 2321,
+"mayEmail": true,
+"extra": {
+"Pat.-Nr.": "56554",
+"Tier": "Flöckchen",
+"Tierart": "Katze",
+"Letzter Besuch": "28.10.2025",
+"Versichert": "ja"
+}
+},
+"waits": null
+},
+{
+"line": 3,
+"rec": {
+"name": "Björn Rössler",
+"email": "bjorn_rossler@ahlnetz.example",
+"phone": "05552699991",
+"street": "Hafenstraße 83",
+"city": "Nieder-Ahl",
+"postcode": "23706",
+"since": "2012-10-13",
+"owesCents": 1313,
+"mayEmail": false,
+"extra": {
+"Pat.-Nr.": "7403",
+"Tier": "Rex",
+"Tierart": "Kaninchen",
+"Letzter Besuch": "30.07.2026",
+"Versichert": "nein"
+}
+},
+"waits": null
+},
+{
+"line": 4,
+"rec": {
+"name": "Elke Höft",
+"email": null,
+"phone": "05558657319",
+"street": "Fährgasse 100",
+"city": "Ahlsee",
+"postcode": "27786",
+"since": "2020-12-25",
+"owesCents": 113671,
+"mayEmail": true,
+"extra": {
+"Pat.-Nr.": "88223",
+"Tier": "Rex",
+"Tierart": "Kaninchen",
+"Letzter Besuch": "14.01.2026",
+"Versichert": "nein"
+}
+},
+"waits": null
+},
+{
+"line": 5,
+"rec": {
+"name": "Jörg Petersen",
+"email": null,
+"phone": "05554887796",
+"street": "Lindenallee 57",
+"city": "Nieder-Ahl",
+"postcode": "23706",
+"since": "2019-12-12",
+"owesCents": 0,
+"mayEmail": false,
+"extra": {
+"Pat.-Nr.": "63083",
+"Tier": "Rex",
+"Tierart": "Kaninchen",
+"Letzter Besuch": "06.01.2025",
+"Versichert": "nein"
+}
+},
+"waits": null
+},
+{
+"line": 6,
+"rec": {
+"name": "Elke Schröder",
+"email": "elke.schroder44@seepost.example",
+"phone": null,
+"street": "Fährgasse 92",
+"city": "Ahlsee",
+"postcode": "27786",
+"since": "2014-02-14",
+"owesCents": 0,
+"mayEmail": null,
+"extra": {
+"Pat.-Nr.": "14313",
+"Tier": "Minka",
+"Tierart": "Hund",
+"Letzter Besuch": "02.05.2026",
+"Versichert": "nein"
+}
+},
+"waits": null
+},
+{
+"line": 7,
+"rec": {
+"name": "Wiebke Voß",
+"email": "wiebke_voss@seepost.example",
+"phone": "05559471444",
+"street": "Wiesengrund 55b",
+"city": "Kleinmöhr",
+"postcode": "24910",
+"since": "2010-02-12",
+"owesCents": 0,
+"mayEmail": true,
+"extra": {
+"Pat.-Nr.": "10179",
+"Tier": "Rex",
+"Tierart": "Hund",
+"Letzter Besuch": "08.05.2025",
+"Versichert": "nein"
+}
+},
+"waits": null
+},
+{
+"line": 8,
+"rec": {
+"name": "Uwe Kühl",
+"email": "uwe_kuhl@ahlnetz.example",
+"phone": "05551202550",
+"street": "Seestraße 105",
+"city": "Nieder-Ahl",
+"postcode": "23706",
+"since": "2010-06-17",
+"owesCents": 0,
+"mayEmail": true,
+"extra": {
+"Pat.-Nr.": "20388",
+"Tier": "Bello",
+"Tierart": "Hund",
+"Letzter Besuch": "28.08.2025",
+"Versichert": "ja"
+}
+},
+"waits": null
+},
+{
+"line": 9,
+"rec": {
+"name": "Jürgen Schröder",
+"email": "jurgen_schroder53@seepost.example",
+"phone": "05553789399",
+"street": "Deichweg 57",
+"city": "Ahlsee",
+"postcode": "27786",
+"since": "2011-10-26",
+"owesCents": 0,
+"mayEmail": true,
+"extra": {
+"Pat.-Nr.": "6780",
+"Tier": "Bello",
+"Tierart": "Hund",
+"Letzter Besuch": "20.04.2025",
+"Versichert": "ja"
+}
+},
+"waits": null
+},
+{
+"line": 10,
+"rec": {
+"name": "Grete Wörner",
+"email": "greteworner76@ahlnetz.example",
+"phone": "05557096420",
+"street": "Fährgasse 30",
+"city": "Kleinmöhr",
+"postcode": "24910",
+"since": "2017-02-19",
+"owesCents": 10489,
+"mayEmail": true,
+"extra": {
+"Pat.-Nr.": "44822",
+"Tier": "Flöckchen",
+"Tierart": "Kaninchen",
+"Letzter Besuch": "25.02.2025",
+"Versichert": "ja"
+}
+},
+"waits": null
+},
+{
+"line": 11,
+"rec": {
+"name": "Birte Brodersen",
+"email": "birte_brodersen53@ahlnetz.example",
+"phone": "05559004212",
+"street": "Wiesengrund 66",
+"city": "Nieder-Ahl",
+"postcode": "23706",
+"since": "2024-01-31",
+"owesCents": 8440,
+"mayEmail": true,
+"extra": {
+"Pat.-Nr.": "30924",
+"Tier": "Bello",
+"Tierart": "Hund",
+"Letzter Besuch": "26.01.2025",
+"Versichert": "ja"
+}
+},
+"waits": null
+},
+{
+"line": 12,
+"rec": {
+"name": "Grete Müller",
+"email": "gretemuller90@ahlnetz.example",
+"phone": "05552549399",
+"street": "Deichweg 58",
+"city": "Kleinmöhr",
+"postcode": "24910",
+"since": "2023-03-08",
+"owesCents": 0,
+"mayEmail": null,
+"extra": {
+"Pat.-Nr.": "77869",
+"Tier": "Minka",
+"Tierart": "Katze",
+"Letzter Besuch": "11.08.2025",
+"Versichert": "nein"
+}
+},
+"waits": null
+},
+{
+"line": 13,
+"rec": {
+"name": "Frauke Jessen",
+"email": "frauke.jessen@ahlnetz.example",
+"phone": "05555876055",
+"street": "Wiesengrund 10",
+"city": "Süderbrück",
+"postcode": "22933",
+"since": "2020-01-06",
+"owesCents": 0,
+"mayEmail": true,
+"extra": {
+"Pat.-Nr.": "9879",
+"Tier": "Rex",
+"Tierart": "Hund",
+"Letzter Besuch": "06.05.2026",
+"Versichert": "nein"
+}
+},
+"waits": null
+},
+{
+"line": 14,
+"rec": {
+"name": "Mareike Jessen",
+"email": "mareikejessen66@ahlnetz.example",
+"phone": "05556798139",
+"street": "Wiesengrund 3",
+"city": "Nieder-Ahl",
+"postcode": "23706",
+"since": "2013-10-03",
+"owesCents": 269418,
+"mayEmail": true,
+"extra": {
+"Pat.-Nr.": "44801",
+"Tier": "Minka",
+"Tierart": "Kaninchen",
+"Letzter Besuch": "28.11.2025",
+"Versichert": "nein"
+}
+},
+"waits": null
+},
+{
+"line": 15,
+"rec": {
+"name": "Heike Hansen",
+"email": "heike.hansen@ahlnetz.example",
+"phone": "05552405680",
+"street": "Deichweg 157",
+"city": "Süderbrück",
+"postcode": "22933",
+"since": null,
+"owesCents": -1052,
+"mayEmail": true,
+"extra": {
+"Pat.-Nr.": "68659",
+"Tier": "Rex",
+"Tierart": "Katze",
+"Letzter Besuch": "22.02.2026",
+"Versichert": "nein"
+}
+},
+"waits": null
+},
+{
+"line": 16,
+"rec": {
+"name": "Grete Kühl",
+"email": "grete_kuhl27@ahlnetz.example",
+"phone": "05553318421",
+"street": "Lindenallee 16",
+"city": "Ahlsee",
+"postcode": "27786",
+"since": "2011-01-22",
+"owesCents": 17358,
+"mayEmail": false,
+"extra": {
+"Pat.-Nr.": "39801",
+"Tier": "Minka",
+"Tierart": "Hund",
+"Letzter Besuch": "26.04.2026",
+"Versichert": "nein"
+}
+},
+"waits": null
+},
+{
+"line": 17,
+"rec": {
+"name": "Günter Müller",
+"email": "guntermuller15@seepost.example",
+"phone": "05553380704",
+"street": "Mühlenstraße 95",
+"city": "Ahlsee",
+"postcode": "27786",
+"since": "2023-02-09",
+"owesCents": 23167,
+"mayEmail": true,
+"extra": {
+"Pat.-Nr.": "70829",
+"Tier": "Minka",
+"Tierart": "Kaninchen",
+"Letzter Besuch": "11.04.2026",
+"Versichert": "nein"
+}
+},
+"waits": null
+},
+{
+"line": 18,
+"rec": {
+"name": "Uwe Tönnies",
+"email": null,
+"phone": "05553031690",
+"street": "Wiesengrund 124",
+"city": "Ahlsee",
+"postcode": "27786",
+"since": "2010-12-13",
+"owesCents": 0,
+"mayEmail": true,
+"extra": {
+"Pat.-Nr.": "67314",
+"Tier": "Flöckchen",
+"Tierart": "Hund",
+"Letzter Besuch": "30.09.2025",
+"Versichert": "ja"
+}
+},
+"waits": null
+},
+{
+"line": 19,
+"rec": {
+"name": "Günter Nissen",
+"email": "gunternissen@seepost.example",
+"phone": "05551477212",
+"street": "Deichweg 82",
+"city": "Kleinmöhr",
+"postcode": "24910",
+"since": "2012-03-15",
+"owesCents": 0,
+"mayEmail": false,
+"extra": {
+"Pat.-Nr.": "25230",
+"Tier": "Flöckchen",
+"Tierart": "Hund",
+"Letzter Besuch": "16.12.2025",
+"Versichert": "ja"
+}
+},
+"waits": null
+},
+{
+"line": 20,
+"rec": {
+"name": "Sören Voß",
+"email": "sorenvoss43@ahlnetz.example",
+"phone": "05552847423",
+"street": "Hafenstraße 149",
+"city": "Süderbrück",
+"postcode": "22933",
+"since": "2023-04-07",
+"owesCents": 0,
+"mayEmail": true,
+"extra": {
+"Pat.-Nr.": "99378",
+"Tier": "Flöckchen",
+"Tierart": "Hund",
+"Letzter Besuch": "18.07.2025",
+"Versichert": "ja"
+}
+},
+"waits": null
+},
+{
+"line": 21,
+"rec": {
+"name": "Björn Claußen",
+"email": "bjornclaussen51@ahlnetz.example",
+"phone": "05556606098",
+"street": "Fährgasse 60",
+"city": "Kleinmöhr",
+"postcode": "24910",
+"since": "2011-01-26",
+"owesCents": 0,
+"mayEmail": true,
+"extra": {
+"Pat.-Nr.": "86564",
+"Tier": "Bello",
+"Tierart": "Kaninchen",
+"Letzter Besuch": "02.07.2025",
+"Versichert": "ja"
+}
+},
+"waits": null
+},
+{
+"line": 22,
+"rec": {
+"name": "Hauke Hansen",
+"email": "hauke.hansen68@seepost.example",
+"phone": "05556326958",
+"street": "Schulstraße 146",
+"city": "Nieder-Ahl",
+"postcode": "23706",
+"since": "2013-10-11",
+"owesCents": 5947,
+"mayEmail": false,
+"extra": {
+"Pat.-Nr.": "66863",
+"Tier": "Rex",
+"Tierart": "Kaninchen",
+"Letzter Besuch": "03.12.2025",
+"Versichert": "nein"
+}
+},
+"waits": null
+},
+{
+"line": 23,
+"rec": {
+"name": "Uwe Krüger",
+"email": "uwekruger@seepost.example",
+"phone": null,
+"street": "Schulstraße 118",
+"city": "Ahlsee",
+"postcode": "27786",
+"since": "2018-11-09",
+"owesCents": 17463,
+"mayEmail": false,
+"extra": {
+"Pat.-Nr.": "84782",
+"Tier": "Flöckchen",
+"Tierart": "Kaninchen",
+"Letzter Besuch": "01.06.2025",
+"Versichert": "ja"
+}
+},
+"waits": null
+},
+{
+"line": 24,
+"rec": {
+"name": "Torben Rössler",
+"email": "torbenrossler28@seepost.example",
+"phone": "05557925215",
+"street": "Mühlenstraße 38",
+"city": "Süderbrück",
+"postcode": "22933",
+"since": "2021-07-16",
+"owesCents": 3705,
+"mayEmail": true,
+"extra": {
+"Pat.-Nr.": "74310",
+"Tier": "Flöckchen",
+"Tierart": "Hund",
+"Letzter Besuch": "21.03.2026",
+"Versichert": "ja"
+}
+},
+"waits": null
+},
+{
+"line": 25,
+"rec": {
+"name": "Torben Nissen",
+"email": "torbennissen85@ahlnetz.example",
+"phone": "05554708936",
+"street": "Seestraße 149",
+"city": "Süderbrück",
+"postcode": "22933",
+"since": "2019-04-24",
+"owesCents": 0,
+"mayEmail": true,
+"extra": {
+"Pat.-Nr.": "50195",
+"Tier": "Rex",
+"Tierart": "Kaninchen",
+"Letzter Besuch": "06.01.2026",
+"Versichert": "nein"
+}
+},
+"waits": null
+},
+{
+"line": 26,
+"rec": {
+"name": "Käthe Wörner",
+"email": "kathe_worner@ahlnetz.example",
+"phone": "05551994286",
+"street": "Deichweg 38",
+"city": "Kleinmöhr",
+"postcode": "24910",
+"since": null,
+"owesCents": 0,
+"mayEmail": null,
+"extra": {
+"Pat.-Nr.": "92782",
+"Tier": "Flöckchen",
+"Tierart": "Katze",
+"Letzter Besuch": "15.02.2025",
+"Versichert": "ja"
+}
+},
+"waits": null
+},
+{
+"line": 27,
+"rec": {
+"name": "Elke Wörner",
+"email": "elke_worner@ahlnetz.example",
+"phone": null,
+"street": "Wiesengrund 1b",
+"city": "Süderbrück",
+"postcode": "22933",
+"since": null,
+"owesCents": 0,
+"mayEmail": false,
+"extra": {
+"Pat.-Nr.": "19094",
+"Tier": "Flöckchen",
+"Tierart": "Kaninchen",
+"Letzter Besuch": "20.01.2026",
+"Versichert": "ja"
+}
+},
+"waits": null
+},
+{
+"line": 28,
+"rec": {
+"name": "Käthe Lorenzen",
+"email": "kathe_lorenzen94@ahlnetz.example",
+"phone": "05558969894",
+"street": "Fährgasse 124",
+"city": "Kleinmöhr",
+"postcode": "24910",
+"since": "2019-06-16",
+"owesCents": 12357,
+"mayEmail": true,
+"extra": {
+"Pat.-Nr.": "83332",
+"Tier": "Bello",
+"Tierart": "Katze",
+"Letzter Besuch": "14.05.2025",
+"Versichert": "ja"
+}
+},
+"waits": null
+},
+{
+"line": 29,
+"rec": {
+"name": "Uwe Wörner",
+"email": "uwe_worner7@seepost.example",
+"phone": "05552193681",
+"street": "Lindenallee 155",
+"city": "Kleinmöhr",
+"postcode": "24910",
+"since": "2017-12-24",
+"owesCents": 10366,
+"mayEmail": true,
+"extra": {
+"Pat.-Nr.": "53752",
+"Tier": "Bello",
+"Tierart": "Katze",
+"Letzter Besuch": "05.03.2026",
+"Versichert": "ja"
+}
+},
+"waits": null
+},
+{
+"line": 30,
+"rec": {
+"name": "Sören Müller",
+"email": "soren.muller@ahlnetz.example",
+"phone": null,
+"street": "Mühlenstraße 140",
+"city": "Nieder-Ahl",
+"postcode": "23706",
+"since": "2010-12-15",
+"owesCents": 0,
+"mayEmail": true,
+"extra": {
+"Pat.-Nr.": "61635",
+"Tier": "Rex",
+"Tierart": "Hund",
+"Letzter Besuch": "16.11.2025",
+"Versichert": "nein"
+}
+},
+"waits": null
+},
+{
+"line": 31,
+"rec": {
+"name": "Birte Bäumler",
+"email": "birte.baumler58@seepost.example",
+"phone": "05552671024",
+"street": "Seestraße 32b",
+"city": "Kleinmöhr",
+"postcode": "24910",
+"since": "2021-01-17",
+"owesCents": -1669,
+"mayEmail": true,
+"extra": {
+"Pat.-Nr.": "44033",
+"Tier": "Minka",
+"Tierart": "Kaninchen",
+"Letzter Besuch": "05.06.2025",
+"Versichert": "nein"
+}
+},
+"waits": null
+},
+{
+"line": 32,
+"rec": {
+"name": "Frauke Schröder",
+"email": "frauke_schroder@ahlnetz.example",
+"phone": "05558481961",
+"street": "Wiesengrund 137",
+"city": "Ahlsee",
+"postcode": "27786",
+"since": "2017-12-29",
+"owesCents": 4830,
+"mayEmail": null,
+"extra": {
+"Pat.-Nr.": "35754",
+"Tier": "Flöckchen",
+"Tierart": "Hund",
+"Letzter Besuch": "12.10.2025",
+"Versichert": "ja"
+}
+},
+"waits": null
+},
+{
+"line": 33,
+"rec": {
+"name": "Sören Feddersen",
+"email": "soren.feddersen@seepost.example",
+"phone": "05552514426",
+"street": "Wiesengrund 86",
+"city": "Kleinmöhr",
+"postcode": "24910",
+"since": "2019-04-16",
+"owesCents": 0,
+"mayEmail": false,
+"extra": {
+"Pat.-Nr.": "70456",
+"Tier": "Bello",
+"Tierart": "Katze",
+"Letzter Besuch": "24.07.2025",
+"Versichert": "ja"
+}
+},
+"waits": null
+},
+{
+"line": 34,
+"rec": {
+"name": "Ingo Jessen",
+"email": null,
+"phone": "05557408333",
+"street": "Wiesengrund 2",
+"city": "Ahlsee",
+"postcode": "27786",
+"since": "2009-01-18",
+"owesCents": 13520,
+"mayEmail": true,
+"extra": {
+"Pat.-Nr.": "73513",
+"Tier": "Minka",
+"Tierart": "Katze",
+"Letzter Besuch": "23.02.2025",
+"Versichert": "nein"
+}
+},
+"waits": null
+},
+{
+"line": 35,
+"rec": {
+"name": "Anne Tönnies",
+"email": "anne_tonnies@ahlnetz.example",
+"phone": "05556027472",
+"street": "Wiesengrund 111",
+"city": "Ahlsee",
+"postcode": "27786",
+"since": "2010-10-11",
+"owesCents": 209578,
+"mayEmail": false,
+"extra": {
+"Pat.-Nr.": "4705",
+"Tier": "Minka",
+"Tierart": "Katze",
+"Letzter Besuch": "21.11.2025",
+"Versichert": "nein"
+}
+},
+"waits": null
+},
+{
+"line": 36,
+"rec": {
+"name": "Elke Bäumler",
+"email": "elkebaumler@ahlnetz.example",
+"phone": "05551736664",
+"street": "Deichweg 85",
+"city": "Ahlsee",
+"postcode": "27786",
+"since": "2009-04-28",
+"owesCents": -3765,
+"mayEmail": false,
+"extra": {
+"Pat.-Nr.": "29946",
+"Tier": "Flöckchen",
+"Tierart": "Hund",
+"Letzter Besuch": "10.06.2026",
+"Versichert": "ja"
+}
+},
+"waits": null
+},
+{
+"line": 37,
+"rec": {
+"name": "Sören Lorenzen",
+"email": "soren_lorenzen@seepost.example",
+"phone": "05558945184",
+"street": "Seestraße 127",
+"city": "Süderbrück",
+"postcode": "22933",
+"since": "2012-05-04",
+"owesCents": 0,
+"mayEmail": true,
+"extra": {
+"Pat.-Nr.": "92250",
+"Tier": "Flöckchen",
+"Tierart": "Hund",
+"Letzter Besuch": "04.03.2026",
+"Versichert": "ja"
+}
+},
+"waits": null
+},
+{
+"line": 38,
+"rec": {
+"name": "Silke Tönnies",
+"email": "silketonnies61@seepost.example",
+"phone": "05554045720",
+"street": "Seestraße 57",
+"city": "Kleinmöhr",
+"postcode": "24910",
+"since": "2022-09-18",
+"owesCents": 0,
+"mayEmail": false,
+"extra": {
+"Pat.-Nr.": "9464",
+"Tier": "Bello",
+"Tierart": "Kaninchen",
+"Letzter Besuch": "31.07.2026",
+"Versichert": "ja"
+}
+},
+"waits": null
+},
+{
+"line": 39,
+"rec": {
+"name": "Ingo Nissen",
+"email": "ingo.nissen@ahlnetz.example",
+"phone": "05557420021",
+"street": "Wiesengrund 120",
+"city": "Kleinmöhr",
+"postcode": "24910",
+"since": "2019-06-04",
+"owesCents": 0,
+"mayEmail": null,
+"extra": {
+"Pat.-Nr.": "30622",
+"Tier": "Flöckchen",
+"Tierart": "Katze",
+"Letzter Besuch": "18.06.2025",
+"Versichert": "ja"
+}
+},
+"waits": null
+},
+{
+"line": 40,
+"rec": {
+"name": "Anne Krüger",
+"email": null,
+"phone": "05552730850",
+"street": "Schulstraße 96",
+"city": "Nieder-Ahl",
+"postcode": "23706",
+"since": "2015-09-14",
+"owesCents": 0,
+"mayEmail": true,
+"extra": {
+"Pat.-Nr.": "11660",
+"Tier": "Bello",
+"Tierart": "Kaninchen",
+"Letzter Besuch": "07.05.2026",
+"Versichert": "ja"
+}
+},
+"waits": null
+},
+{
+"line": 41,
+"rec": {
+"name": "Ingo Claußen",
+"email": "ingo.claussen@seepost.example",
+"phone": "05559267982",
+"street": "Mühlenstraße 46",
+"city": "Nieder-Ahl",
+"postcode": "23706",
+"since": "2023-01-18",
+"owesCents": 23687,
+"mayEmail": false,
+"extra": {
+"Pat.-Nr.": "72917",
+"Tier": "Minka",
+"Tierart": "Kaninchen",
+"Letzter Besuch": "27.06.2026",
+"Versichert": "nein"
+}
+},
+"waits": null
+},
+{
+"line": 42,
+"rec": {
+"name": "Anne Großmann",
+"email": "anne.grossmann@ahlnetz.example",
+"phone": "05553938692",
+"street": "Seestraße 79",
+"city": "Süderbrück",
+"postcode": "22933",
+"since": "2019-10-24",
+"owesCents": 0,
+"mayEmail": true,
+"extra": {
+"Pat.-Nr.": "59468",
+"Tier": "Bello",
+"Tierart": "Kaninchen",
+"Letzter Besuch": "19.06.2025",
+"Versichert": "ja"
+}
+},
+"waits": null
+},
+{
+"line": 43,
+"rec": {
+"name": "Frauke Hansen",
+"email": "frauke_hansen@ahlnetz.example",
+"phone": "05551791437",
+"street": "Wiesengrund 52",
+"city": "Nieder-Ahl",
+"postcode": "23706",
+"since": "2012-08-18",
+"owesCents": 0,
+"mayEmail": true,
+"extra": {
+"Pat.-Nr.": "18801",
+"Tier": "Minka",
+"Tierart": "Hund",
+"Letzter Besuch": "13.08.2026",
+"Versichert": "nein"
+}
+},
+"waits": null
+},
+{
+"line": 44,
+"rec": {
+"name": "Käthe Müller",
+"email": "kathe.muller@ahlnetz.example",
+"phone": "05555014291",
+"street": "Hafenstraße 78",
+"city": "Nieder-Ahl",
+"postcode": "23706",
+"since": "2012-06-26",
+"owesCents": 7696,
+"mayEmail": true,
+"extra": {
+"Pat.-Nr.": "28286",
+"Tier": "Flöckchen",
+"Tierart": "Kaninchen",
+"Letzter Besuch": "29.01.2026",
+"Versichert": "ja"
+}
+},
+"waits": null
+},
+{
+"line": 45,
+"rec": {
+"name": "Lüder Voß",
+"email": "luder_voss@ahlnetz.example",
+"phone": "05558090308",
+"street": "Wiesengrund 148",
+"city": "Süderbrück",
+"postcode": "22933",
+"since": "2016-03-27",
+"owesCents": 240483,
+"mayEmail": false,
+"extra": {
+"Pat.-Nr.": "18797",
+"Tier": "Minka",
+"Tierart": "Kaninchen",
+"Letzter Besuch": "21.03.2026",
+"Versichert": "nein"
+}
+},
+"waits": null
+},
+{
+"line": 46,
+"rec": {
+"name": "Anne Grunwald",
+"email": "annegrunwald@ahlnetz.example",
+"phone": "05554061160",
+"street": "Seestraße 55",
+"city": "Kleinmöhr",
+"postcode": "24910",
+"since": "2010-05-08",
+"owesCents": 0,
+"mayEmail": true,
+"extra": {
+"Pat.-Nr.": "70226",
+"Tier": "Flöckchen",
+"Tierart": "Kaninchen",
+"Letzter Besuch": "10.11.2025",
+"Versichert": "ja"
+}
+},
+"waits": null
+},
+{
+"line": 47,
+"rec": {
+"name": "Uwe Petersen",
+"email": "uwe_petersen87@ahlnetz.example",
+"phone": "05551839802",
+"street": "Seestraße 60",
+"city": "Ahlsee",
+"postcode": "27786",
+"since": "2012-03-15",
+"owesCents": 23695,
+"mayEmail": false,
+"extra": {
+"Pat.-Nr.": "30505",
+"Tier": "Minka",
+"Tierart": "Katze",
+"Letzter Besuch": "25.02.2025",
+"Versichert": "nein"
+}
+},
+"waits": null
+},
+{
+"line": 48,
+"rec": {
+"name": "Silke Rössler",
+"email": "silke_rossler@seepost.example",
+"phone": "05552785741",
+"street": "Mühlenstraße 104",
+"city": "Nieder-Ahl",
+"postcode": "23706",
+"since": "2021-07-03",
+"owesCents": 0,
+"mayEmail": true,
+"extra": {
+"Pat.-Nr.": "59606",
+"Tier": "Flöckchen",
+"Tierart": "Kaninchen",
+"Letzter Besuch": "11.07.2026",
+"Versichert": "ja"
+}
+},
+"waits": null
+},
+{
+"line": 49,
+"rec": {
+"name": "Torben Müller",
+"email": "torben.muller@ahlnetz.example",
+"phone": null,
+"street": "Deichweg 73",
+"city": "Ahlsee",
+"postcode": "27786",
+"since": "2024-04-14",
+"owesCents": 5041,
+"mayEmail": true,
+"extra": {
+"Pat.-Nr.": "26723",
+"Tier": "Rex",
+"Tierart": "Kaninchen",
+"Letzter Besuch": "30.04.2025",
+"Versichert": "nein"
+}
+},
+"waits": null
+},
+{
+"line": 50,
+"rec": {
+"name": "Käthe Rössler",
+"email": "kathe.rossler@seepost.example",
+"phone": null,
+"street": "Mühlenstraße 29",
+"city": "Süderbrück",
+"postcode": "22933",
+"since": "2009-05-06",
+"owesCents": 0,
+"mayEmail": true,
+"extra": {
+"Pat.-Nr.": "10282",
+"Tier": "Flöckchen",
+"Tierart": "Katze",
+"Letzter Besuch": "24.06.2025",
+"Versichert": "ja"
+}
+},
+"waits": null
+},
+{
+"line": 51,
+"rec": {
+"name": "Anne Nissen",
+"email": "anne.nissen88@ahlnetz.example",
+"phone": "05556753093",
+"street": "Seestraße 102",
+"city": "Kleinmöhr",
+"postcode": "24910",
+"since": "2020-12-15",
+"owesCents": 0,
+"mayEmail": true,
+"extra": {
+"Pat.-Nr.": "82535",
+"Tier": "Rex",
+"Tierart": "Kaninchen",
+"Letzter Besuch": "23.05.2025",
+"Versichert": "nein"
+}
+},
+"waits": null
+},
+{
+"line": 52,
+"rec": {
+"name": "Birte Wörner",
+"email": "birte_worner@seepost.example",
+"phone": "05552944822",
+"street": "Seestraße 36",
+"city": "Süderbrück",
+"postcode": "22933",
+"since": "2016-07-08",
+"owesCents": 285144,
+"mayEmail": true,
+"extra": {
+"Pat.-Nr.": "40964",
+"Tier": "Bello",
+"Tierart": "Kaninchen",
+"Letzter Besuch": "05.02.2026",
+"Versichert": "ja"
+}
+},
+"waits": null
+},
+{
+"line": 53,
+"rec": {
+"name": "Anne Thießen",
+"email": null,
+"phone": "05559442614",
+"street": "Wiesengrund 158",
+"city": "Süderbrück",
+"postcode": "22933",
+"since": "2009-07-08",
+"owesCents": -7917,
+"mayEmail": false,
+"extra": {
+"Pat.-Nr.": "45933",
+"Tier": "Minka",
+"Tierart": "Hund",
+"Letzter Besuch": "28.06.2025",
+"Versichert": "nein"
+}
+},
+"waits": null
+},
+{
+"line": 54,
+"rec": {
+"name": "Käthe Schröder",
+"email": "kathe_schroder@ahlnetz.example",
+"phone": "05556968550",
+"street": "Mühlenstraße 53",
+"city": "Süderbrück",
+"postcode": "22933",
+"since": "2019-01-26",
+"owesCents": 4671,
+"mayEmail": true,
+"extra": {
+"Pat.-Nr.": "95609",
+"Tier": "Minka",
+"Tierart": "Kaninchen",
+"Letzter Besuch": "02.05.2026",
+"Versichert": "nein"
+}
+},
+"waits": null
+},
+{
+"line": 55,
+"rec": {
+"name": "Antje Voß",
+"email": "antje.voss22@ahlnetz.example",
+"phone": "05559619684",
+"street": "Schulstraße 56a",
+"city": "Kleinmöhr",
+"postcode": "24910",
+"since": "2018-05-29",
+"owesCents": -2552,
+"mayEmail": false,
+"extra": {
+"Pat.-Nr.": "59114",
+"Tier": "Flöckchen",
+"Tierart": "Kaninchen",
+"Letzter Besuch": "14.03.2025",
+"Versichert": "ja"
+}
+},
+"waits": null
+},
+{
+"line": 56,
+"rec": {
+"name": "Jürgen Bäumler",
+"email": "jurgen.baumler@ahlnetz.example",
+"phone": "05559285728",
+"street": "Deichweg 2",
+"city": "Nieder-Ahl",
+"postcode": "23706",
+"since": "2020-04-04",
+"owesCents": 0,
+"mayEmail": false,
+"extra": {
+"Pat.-Nr.": "36930",
+"Tier": "Flöckchen",
+"Tierart": "Hund",
+"Letzter Besuch": "27.09.2025",
+"Versichert": "ja"
+}
+},
+"waits": null
+},
+{
+"line": 57,
+"rec": {
+"name": "Heike Tönnies",
+"email": "heiketonnies@seepost.example",
+"phone": null,
+"street": "Lindenallee 76",
+"city": "Nieder-Ahl",
+"postcode": "23706",
+"since": "2009-03-10",
+"owesCents": 235455,
+"mayEmail": false,
+"extra": {
+"Pat.-Nr.": "11543",
+"Tier": "Rex",
+"Tierart": "Kaninchen",
+"Letzter Besuch": "11.08.2026",
+"Versichert": "nein"
+}
+},
+"waits": null
+},
+{
+"line": 58,
+"rec": {
+"name": "Ingo Petersen",
+"email": "ingo.petersen@seepost.example",
+"phone": "05551496330",
+"street": "Fährgasse 92",
+"city": "Ahlsee",
+"postcode": "27786",
+"since": null,
+"owesCents": -8735,
+"mayEmail": true,
+"extra": {
+"Pat.-Nr.": "54061",
+"Tier": "Minka",
+"Tierart": "Katze",
+"Letzter Besuch": "17.04.2026",
+"Versichert": "nein"
+}
+},
+"waits": null
+},
+{
+"line": 59,
+"rec": {
+"name": "Käthe Brodersen",
+"email": "kathebrodersen64@seepost.example",
+"phone": "05558574556",
+"street": "Deichweg 95",
+"city": "Süderbrück",
+"postcode": "22933",
+"since": "2020-07-21",
+"owesCents": 267954,
+"mayEmail": true,
+"extra": {
+"Pat.-Nr.": "49333",
+"Tier": "Minka",
+"Tierart": "Katze",
+"Letzter Besuch": "15.03.2026",
+"Versichert": "nein"
+}
+},
+"waits": null
+},
+{
+"line": 60,
+"rec": {
+"name": "Hauke Rössler",
+"email": "hauke_rossler71@ahlnetz.example",
+"phone": "05558690942",
+"street": "Mühlenstraße 139",
+"city": "Kleinmöhr",
+"postcode": "24910",
+"since": "2018-10-29",
+"owesCents": 0,
+"mayEmail": true,
+"extra": {
+"Pat.-Nr.": "93753",
+"Tier": "Minka",
+"Tierart": "Hund",
+"Letzter Besuch": "04.06.2025",
+"Versichert": "nein"
+}
+},
+"waits": null
+},
+{
+"line": 61,
+"rec": {
+"name": "Elke Brodersen",
+"email": "elke.brodersen@seepost.example",
+"phone": "05559079219",
+"street": "Wiesengrund 128",
+"city": "Kleinmöhr",
+"postcode": "24910",
+"since": "2025-02-27",
+"owesCents": 0,
+"mayEmail": false,
+"extra": {
+"Pat.-Nr.": "82244",
+"Tier": "Bello",
+"Tierart": "Kaninchen",
+"Letzter Besuch": "04.07.2026",
+"Versichert": "ja"
+}
+},
+"waits": null
+},
+{
+"line": 62,
+"rec": {
+"name": "Hauke Voß",
+"email": "hauke_voss@ahlnetz.example",
+"phone": "05551342145",
+"street": "Mühlenstraße 158a",
+"city": "Ahlsee",
+"postcode": "27786",
+"since": "2019-04-29",
+"owesCents": 189302,
+"mayEmail": true,
+"extra": {
+"Pat.-Nr.": "2524",
+"Tier": "Bello",
+"Tierart": "Katze",
+"Letzter Besuch": "25.04.2026",
+"Versichert": "ja"
+}
+},
+"waits": null
+},
+{
+"line": 63,
+"rec": {
+"name": "Sören Möller",
+"email": "soren_moller12@ahlnetz.example",
+"phone": "05553577440",
+"street": "Deichweg 71",
+"city": "Süderbrück",
+"postcode": "22933",
+"since": "2021-11-01",
+"owesCents": 1948,
+"mayEmail": false,
+"extra": {
+"Pat.-Nr.": "55752",
+"Tier": "Bello",
+"Tierart": "Hund",
+"Letzter Besuch": "01.03.2026",
+"Versichert": "ja"
+}
+},
+"waits": null
+},
+{
+"line": 64,
+"rec": {
+"name": "Grete Tönnies",
+"email": "grete.tonnies@seepost.example",
+"phone": "05558535370",
+"street": "Seestraße 160",
+"city": "Nieder-Ahl",
+"postcode": "23706",
+"since": "2021-03-13",
+"owesCents": 0,
+"mayEmail": false,
+"extra": {
+"Pat.-Nr.": "58726",
+"Tier": "Flöckchen",
+"Tierart": "Katze",
+"Letzter Besuch": "04.06.2025",
+"Versichert": "ja"
+}
+},
+"waits": null
+},
+{
+"line": 65,
+"rec": {
+"name": "Frauke Feddersen",
+"email": "fraukefeddersen@seepost.example",
+"phone": "05551075886",
+"street": "Deichweg 108a",
+"city": "Nieder-Ahl",
+"postcode": "23706",
+"since": "2009-02-04",
+"owesCents": 6814,
+"mayEmail": true,
+"extra": {
+"Pat.-Nr.": "66873",
+"Tier": "Minka",
+"Tierart": "Hund",
+"Letzter Besuch": "16.08.2025",
+"Versichert": "nein"
+}
+},
+"waits": null
+},
+{
+"line": 66,
+"rec": {
+"name": "Birte Nissen",
+"email": "birte.nissen@ahlnetz.example",
+"phone": "05558111604",
+"street": "Fährgasse 67",
+"city": "Ahlsee",
+"postcode": "27786",
+"since": "2022-05-08",
+"owesCents": 2312,
+"mayEmail": false,
+"extra": {
+"Pat.-Nr.": "70740",
+"Tier": "Bello",
+"Tierart": "Hund",
+"Letzter Besuch": "15.03.2026",
+"Versichert": "ja"
+}
+},
+"waits": null
+},
+{
+"line": 67,
+"rec": {
+"name": "Wiebke Lorenzen",
+"email": null,
+"phone": "05556574125",
+"street": "Schulstraße 125",
+"city": "Ahlsee",
+"postcode": "27786",
+"since": "2016-09-04",
+"owesCents": 8636,
+"mayEmail": false,
+"extra": {
+"Pat.-Nr.": "8268",
+"Tier": "Bello",
+"Tierart": "Hund",
+"Letzter Besuch": "22.03.2026",
+"Versichert": "ja"
+}
+},
+"waits": null
+},
+{
+"line": 68,
+"rec": {
+"name": "Lüder Tönnies",
+"email": "luder_tonnies@ahlnetz.example",
+"phone": "05552473157",
+"street": "Lindenallee 98",
+"city": "Nieder-Ahl",
+"postcode": "23706",
+"since": "2018-04-29",
+"owesCents": 4380,
+"mayEmail": true,
+"extra": {
+"Pat.-Nr.": "92850",
+"Tier": "Flöckchen",
+"Tierart": "Hund",
+"Letzter Besuch": "25.05.2026",
+"Versichert": "ja"
+}
+},
+"waits": null
+},
+{
+"line": 69,
+"rec": {
+"name": "Anne Möller",
+"email": "annemoller@ahlnetz.example",
+"phone": "05558837814",
+"street": "Seestraße 126",
+"city": "Süderbrück",
+"postcode": "22933",
+"since": "2024-06-23",
+"owesCents": 0,
+"mayEmail": false,
+"extra": {
+"Pat.-Nr.": "90553",
+"Tier": "Minka",
+"Tierart": "Katze",
+"Letzter Besuch": "28.07.2025",
+"Versichert": "nein"
+}
+},
+"waits": null
+},
+{
+"line": 70,
+"rec": {
+"name": "Sören Petersen",
+"email": "soren_petersen31@ahlnetz.example",
+"phone": "05554394019",
+"street": "Seestraße 153",
+"city": "Ahlsee",
+"postcode": "27786",
+"since": "2010-08-23",
+"owesCents": -3315,
+"mayEmail": true,
+"extra": {
+"Pat.-Nr.": "50265",
+"Tier": "Minka",
+"Tierart": "Hund",
+"Letzter Besuch": "16.01.2026",
+"Versichert": "nein"
+}
+},
+"waits": null
+},
+{
+"line": 71,
+"rec": {
+"name": "Birte Claußen",
+"email": "birte_claussen@ahlnetz.example",
+"phone": "05558930520",
+"street": "Deichweg 63",
+"city": "Ahlsee",
+"postcode": "27786",
+"since": "2017-04-21",
+"owesCents": 182521,
+"mayEmail": false,
+"extra": {
+"Pat.-Nr.": "11874",
+"Tier": "Flöckchen",
+"Tierart": "Hund",
+"Letzter Besuch": "08.08.2025",
+"Versichert": "ja"
+}
+},
+"waits": null
+},
+{
+"line": 72,
+"rec": {
+"name": "Hannelore Claußen",
+"email": "hanneloreclaussen@ahlnetz.example",
+"phone": null,
+"street": "Deichweg 75",
+"city": "Kleinmöhr",
+"postcode": "24910",
+"since": null,
+"owesCents": 0,
+"mayEmail": false,
+"extra": {
+"Pat.-Nr.": "65094",
+"Tier": "Flöckchen",
+"Tierart": "Hund",
+"Letzter Besuch": "04.03.2026",
+"Versichert": "ja"
+}
+},
+"waits": null
+},
+{
+"line": 73,
+"rec": {
+"name": "Lüder Kühl",
+"email": null,
+"phone": "05558757016",
+"street": "Fährgasse 153",
+"city": "Ahlsee",
+"postcode": "27786",
+"since": "2019-08-24",
+"owesCents": 108253,
+"mayEmail": false,
+"extra": {
+"Pat.-Nr.": "68723",
+"Tier": "Rex",
+"Tierart": "Kaninchen",
+"Letzter Besuch": "20.09.2025",
+"Versichert": "nein"
+}
+},
+"waits": null
+},
+{
+"line": 74,
+"rec": {
+"name": "Hauke Möller",
+"email": "haukemoller@ahlnetz.example",
+"phone": "05552940822",
+"street": "Lindenallee 79",
+"city": "Süderbrück",
+"postcode": "22933",
+"since": "2017-04-16",
+"owesCents": 0,
+"mayEmail": false,
+"extra": {
+"Pat.-Nr.": "14014",
+"Tier": "Flöckchen",
+"Tierart": "Katze",
+"Letzter Besuch": "03.10.2025",
+"Versichert": "ja"
+}
+},
+"waits": null
+},
+{
+"line": 75,
+"rec": {
+"name": "Käthe Hansen",
+"email": "kathehansen@seepost.example",
+"phone": "05554256555",
+"street": "Seestraße 135",
+"city": "Süderbrück",
+"postcode": "22933",
+"since": "2012-07-17",
+"owesCents": 0,
+"mayEmail": false,
+"extra": {
+"Pat.-Nr.": "47824",
+"Tier": "Bello",
+"Tierart": "Katze",
+"Letzter Besuch": "03.08.2025",
+"Versichert": "ja"
+}
+},
+"waits": null
+},
+{
+"line": 76,
+"rec": {
+"name": "Antje Großmann",
+"email": "antje_grossmann62@ahlnetz.example",
+"phone": "05555104037",
+"street": "Wiesengrund 77",
+"city": "Süderbrück",
+"postcode": "22933",
+"since": "2009-08-20",
+"owesCents": 0,
+"mayEmail": false,
+"extra": {
+"Pat.-Nr.": "83801",
+"Tier": "Minka",
+"Tierart": "Kaninchen",
+"Letzter Besuch": "26.05.2025",
+"Versichert": "nein"
+}
+},
+"waits": null
+},
+{
+"line": 77,
+"rec": {
+"name": "Wiebke Rössler",
+"email": "wiebke_rossler7@ahlnetz.example",
+"phone": "05551077005",
+"street": "Schulstraße 2",
+"city": "Kleinmöhr",
+"postcode": "24910",
+"since": "2020-07-30",
+"owesCents": 106546,
+"mayEmail": false,
+"extra": {
+"Pat.-Nr.": "54484",
+"Tier": "Bello",
+"Tierart": "Katze",
+"Letzter Besuch": "24.06.2026",
+"Versichert": "ja"
+}
+},
+"waits": null
+},
+{
+"line": 78,
+"rec": {
+"name": "Torben Bäumler",
+"email": "torben_baumler99@seepost.example",
+"phone": "05551347137",
+"street": "Seestraße 133",
+"city": "Ahlsee",
+"postcode": "27786",
+"since": "2019-12-13",
+"owesCents": -4808,
+"mayEmail": null,
+"extra": {
+"Pat.-Nr.": "57360",
+"Tier": "Bello",
+"Tierart": "Hund",
+"Letzter Besuch": "29.06.2025",
+"Versichert": "ja"
+}
+},
+"waits": null
+},
+{
+"line": 79,
+"rec": {
+"name": "Antje Hansen",
+"email": "antje_hansen@ahlnetz.example",
+"phone": "05556514665",
+"street": "Wiesengrund 144",
+"city": "Süderbrück",
+"postcode": "22933",
+"since": "2009-05-11",
+"owesCents": 0,
+"mayEmail": true,
+"extra": {
+"Pat.-Nr.": "88360",
+"Tier": "Bello",
+"Tierart": "Katze",
+"Letzter Besuch": "02.07.2025",
+"Versichert": "ja"
+}
+},
+"waits": null
+},
+{
+"line": 80,
+"rec": {
+"name": "Wiebke Höft",
+"email": "wiebke.hoft@ahlnetz.example",
+"phone": "05556991691",
+"street": "Fährgasse 70",
+"city": "Ahlsee",
+"postcode": "27786",
+"since": "2011-04-14",
+"owesCents": 17909,
+"mayEmail": null,
+"extra": {
+"Pat.-Nr.": "21578",
+"Tier": "Flöckchen",
+"Tierart": "Kaninchen",
+"Letzter Besuch": "19.02.2025",
+"Versichert": "ja"
+}
+},
+"waits": null
+},
+{
+"line": 81,
+"rec": {
+"name": "Günter Wörner",
+"email": null,
+"phone": "05555901192",
+"street": "Deichweg 4",
+"city": "Süderbrück",
+"postcode": "22933",
+"since": "2016-11-20",
+"owesCents": 159218,
+"mayEmail": true,
+"extra": {
+"Pat.-Nr.": "41574",
+"Tier": "Flöckchen",
+"Tierart": "Hund",
+"Letzter Besuch": "10.03.2026",
+"Versichert": "ja"
+}
+},
+"waits": null
+},
+{
+"line": 82,
+"rec": {
+"name": "Elke Petersen",
+"email": "elke.petersen@seepost.example",
+"phone": "05555279566",
+"street": "Fährgasse 82",
+"city": "Nieder-Ahl",
+"postcode": "23706",
+"since": "2011-05-03",
+"owesCents": -8014,
+"mayEmail": false,
+"extra": {
+"Pat.-Nr.": "23960",
+"Tier": "Bello",
+"Tierart": "Kaninchen",
+"Letzter Besuch": "16.06.2026",
+"Versichert": "ja"
+}
+},
+"waits": null
+},
+{
+"line": 83,
+"rec": {
+"name": "Silke Großmann",
+"email": null,
+"phone": "05554421495",
+"street": "Lindenallee 6",
+"city": "Nieder-Ahl",
+"postcode": "23706",
+"since": "2025-02-11",
+"owesCents": 0,
+"mayEmail": true,
+"extra": {
+"Pat.-Nr.": "2876",
+"Tier": "Bello",
+"Tierart": "Kaninchen",
+"Letzter Besuch": "29.08.2025",
+"Versichert": "ja"
+}
+},
+"waits": null
+},
+{
+"line": 84,
+"rec": {
+"name": "Björn Brodersen",
+"email": "bjornbrodersen@ahlnetz.example",
+"phone": "05558133094",
+"street": "Wiesengrund 5",
+"city": "Ahlsee",
+"postcode": "27786",
+"since": "2022-10-09",
+"owesCents": 0,
+"mayEmail": true,
+"extra": {
+"Pat.-Nr.": "46134",
+"Tier": "Flöckchen",
+"Tierart": "Hund",
+"Letzter Besuch": "13.10.2025",
+"Versichert": "ja"
+}
+},
+"waits": null
+},
+{
+"line": 85,
+"rec": {
+"name": "Hannelore Großmann",
+"email": "hannelore.grossmann@ahlnetz.example",
+"phone": "05558674655",
+"street": "Wiesengrund 51",
+"city": "Süderbrück",
+"postcode": "22933",
+"since": "2014-03-14",
+"owesCents": 0,
+"mayEmail": true,
+"extra": {
+"Pat.-Nr.": "26603",
+"Tier": "Rex",
+"Tierart": "Kaninchen",
+"Letzter Besuch": "15.02.2026",
+"Versichert": "nein"
+}
+},
+"waits": null
+},
+{
+"line": 86,
+"rec": {
+"name": "Jörg Hansen",
+"email": "jorg_hansen23@ahlnetz.example",
+"phone": "05551677393",
+"street": "Seestraße 154",
+"city": "Kleinmöhr",
+"postcode": "24910",
+"since": "2010-09-20",
+"owesCents": 0,
+"mayEmail": true,
+"extra": {
+"Pat.-Nr.": "92909",
+"Tier": "Minka",
+"Tierart": "Kaninchen",
+"Letzter Besuch": "19.09.2025",
+"Versichert": "nein"
+}
+},
+"waits": null
+},
+{
+"line": 87,
+"rec": {
+"name": "Birte Voß",
+"email": "birte.voss@ahlnetz.example",
+"phone": "05557752839",
+"street": "Fährgasse 18",
+"city": "Kleinmöhr",
+"postcode": "24910",
+"since": "2025-01-23",
+"owesCents": 0,
+"mayEmail": true,
+"extra": {
+"Pat.-Nr.": "85137",
+"Tier": "Minka",
+"Tierart": "Hund",
+"Letzter Besuch": "04.08.2025",
+"Versichert": "nein"
+}
+},
+"waits": null
+},
+{
+"line": 88,
+"rec": {
+"name": "Antje Möller",
+"email": "antjemoller@ahlnetz.example",
+"phone": "05552577056",
+"street": "Schulstraße 81",
+"city": "Kleinmöhr",
+"postcode": "24910",
+"since": "2009-09-23",
+"owesCents": 113576,
+"mayEmail": null,
+"extra": {
+"Pat.-Nr.": "15141",
+"Tier": "Minka",
+"Tierart": "Hund",
+"Letzter Besuch": "02.05.2025",
+"Versichert": "nein"
+}
+},
+"waits": null
+},
+{
+"line": 89,
+"rec": {
+"name": "Mareike Höft",
+"email": "mareike.hoft@seepost.example",
+"phone": null,
+"street": "Deichweg 51",
+"city": "Süderbrück",
+"postcode": "22933",
+"since": null,
+"owesCents": 0,
+"mayEmail": true,
+"extra": {
+"Pat.-Nr.": "99383",
+"Tier": "Rex",
+"Tierart": "Kaninchen",
+"Letzter Besuch": "09.03.2026",
+"Versichert": "nein"
+}
+},
+"waits": null
+},
+{
+"line": 90,
+"rec": {
+"name": "Björn Krüger",
+"email": "bjorn.kruger@seepost.example",
+"phone": "05552002694",
+"street": "Mühlenstraße 27",
+"city": "Süderbrück",
+"postcode": "22933",
+"since": "2024-02-11",
+"owesCents": 0,
+"mayEmail": true,
+"extra": {
+"Pat.-Nr.": "38407",
+"Tier": "Rex",
+"Tierart": "Katze",
+"Letzter Besuch": "28.09.2025",
+"Versichert": "nein"
+}
+},
+"waits": null
+},
+{
+"line": 91,
+"rec": {
+"name": "Björn Lorenzen",
+"email": "bjornlorenzen@ahlnetz.example",
+"phone": "05553737917",
+"street": "Wiesengrund 114",
+"city": "Kleinmöhr",
+"postcode": "24910",
+"since": "2022-03-15",
+"owesCents": 257013,
+"mayEmail": true,
+"extra": {
+"Pat.-Nr.": "71473",
+"Tier": "Minka",
+"Tierart": "Katze",
+"Letzter Besuch": "12.07.2025",
+"Versichert": "nein"
+}
+},
+"waits": null
+},
+{
+"line": 92,
+"rec": {
+"name": "Antje Lorenzen",
+"email": "antje_lorenzen69@seepost.example",
+"phone": "05556720193",
+"street": "Wiesengrund 152",
+"city": "Süderbrück",
+"postcode": "22933",
+"since": "2011-03-01",
+"owesCents": 0,
+"mayEmail": false,
+"extra": {
+"Pat.-Nr.": "54848",
+"Tier": "Bello",
+"Tierart": "Kaninchen",
+"Letzter Besuch": "11.01.2026",
+"Versichert": "ja"
+}
+},
+"waits": null
+},
+{
+"line": 93,
+"rec": {
+"name": "Elke Voß",
+"email": "elkevoss69@seepost.example",
+"phone": "05551659743",
+"street": "Fährgasse 120",
+"city": "Ahlsee",
+"postcode": "27786",
+"since": "2023-04-07",
+"owesCents": 246253,
+"mayEmail": true,
+"extra": {
+"Pat.-Nr.": "24118",
+"Tier": "Flöckchen",
+"Tierart": "Katze",
+"Letzter Besuch": "20.03.2025",
+"Versichert": "ja"
+}
+},
+"waits": {
+"line": 93,
+"fields": [
+"email"
+],
+"fix": {
+"email": "elkevoss69@seepost.example"
+},
+"n": 1
+}
+},
+{
+"line": 94,
+"rec": {
+"name": "Frauke Lorenzen",
+"email": "frauke_lorenzen@ahlnetz.example",
+"phone": "05556981599",
+"street": "Mühlenstraße 30",
+"city": "Ahlsee",
+"postcode": "27786",
+"since": "2020-03-02",
+"owesCents": 7265,
+"mayEmail": true,
+"extra": {
+"Pat.-Nr.": "21788",
+"Tier": "Bello",
+"Tierart": "Kaninchen",
+"Letzter Besuch": "08.03.2026",
+"Versichert": "ja"
+}
+},
+"waits": null
+},
+{
+"line": 95,
+"rec": {
+"name": "Grete Claußen",
+"email": "grete.claussen@ahlnetz.example",
+"phone": "05556193498",
+"street": "Hafenstraße 92",
+"city": "Süderbrück",
+"postcode": "22933",
+"since": "2011-01-16",
+"owesCents": -8932,
+"mayEmail": true,
+"extra": {
+"Pat.-Nr.": "20695",
+"Tier": "Rex",
+"Tierart": "Katze",
+"Letzter Besuch": "21.10.2025",
+"Versichert": "nein"
+}
+},
+"waits": null
+},
+{
+"line": 96,
+"rec": {
+"name": "Hannelore Thießen",
+"email": "hannelore_thiessen@seepost.example",
+"phone": "05558724760",
+"street": "Hafenstraße 43",
+"city": "Ahlsee",
+"postcode": "27786",
+"since": "2020-03-22",
+"owesCents": 2554,
+"mayEmail": false,
+"extra": {
+"Pat.-Nr.": "16693",
+"Tier": "Minka",
+"Tierart": "Katze",
+"Letzter Besuch": "13.02.2025",
+"Versichert": "nein"
+}
+},
+"waits": null
+},
+{
+"line": 97,
+"rec": {
+"name": "Sören Krüger",
+"email": "soren_kruger@ahlnetz.example",
+"phone": "05558086818",
+"street": "Hafenstraße 149",
+"city": "Kleinmöhr",
+"postcode": "24910",
+"since": "2021-09-30",
+"owesCents": 164317,
+"mayEmail": null,
+"extra": {
+"Pat.-Nr.": "77915",
+"Tier": "Rex",
+"Tierart": "Kaninchen",
+"Letzter Besuch": "23.09.2025",
+"Versichert": "nein"
+}
+},
+"waits": null
+},
+{
+"line": 98,
+"rec": {
+"name": "Jörg Schröder",
+"email": "jorg.schroder@ahlnetz.example",
+"phone": "05556415580",
+"street": "Mühlenstraße 113",
+"city": "Kleinmöhr",
+"postcode": "24910",
+"since": "2009-02-19",
+"owesCents": 300822,
+"mayEmail": false,
+"extra": {
+"Pat.-Nr.": "51090",
+"Tier": "Flöckchen",
+"Tierart": "Hund",
+"Letzter Besuch": "20.02.2026",
+"Versichert": "ja"
+}
+},
+"waits": null
+},
+{
+"line": 99,
+"rec": {
+"name": "Grete Bäumler",
+"email": "grete_baumler@ahlnetz.example",
+"phone": "05554570275",
+"street": "Fährgasse 73",
+"city": "Süderbrück",
+"postcode": "22933",
+"since": "2019-11-08",
+"owesCents": 0,
+"mayEmail": true,
+"extra": {
+"Pat.-Nr.": "62852",
+"Tier": "Bello",
+"Tierart": "Kaninchen",
+"Letzter Besuch": "18.06.2025",
+"Versichert": "ja"
+}
+},
+"waits": null
+},
+{
+"line": 100,
+"rec": {
+"name": "Mareike Petersen",
+"email": "mareikepetersen29@ahlnetz.example",
+"phone": "05554707207",
+"street": "Seestraße 3",
+"city": "Ahlsee",
+"postcode": "27786",
+"since": "2010-04-11",
+"owesCents": -4995,
+"mayEmail": false,
+"extra": {
+"Pat.-Nr.": "1973",
+"Tier": "Minka",
+"Tierart": "Kaninchen",
+"Letzter Besuch": "19.11.2025",
+"Versichert": "nein"
+}
+},
+"waits": null
+},
+{
+"line": 101,
+"rec": {
+"name": "Lüder Thießen",
+"email": "luder_thiessen68@seepost.example",
+"phone": "05559034981",
+"street": "Hafenstraße 54",
+"city": "Ahlsee",
+"postcode": "27786",
+"since": "2021-01-22",
+"owesCents": 0,
+"mayEmail": null,
+"extra": {
+"Pat.-Nr.": "93437",
+"Tier": "Minka",
+"Tierart": "Kaninchen",
+"Letzter Besuch": "01.10.2025",
+"Versichert": "nein"
+}
+},
+"waits": null
+},
+{
+"line": 102,
+"rec": {
+"name": "Frauke Müller",
+"email": "fraukemuller@ahlnetz.example",
+"phone": "05555477722",
+"street": "Hafenstraße 56",
+"city": "Ahlsee",
+"postcode": "27786",
+"since": "2013-08-20",
+"owesCents": 296270,
+"mayEmail": null,
+"extra": {
+"Pat.-Nr.": "32406",
+"Tier": "Flöckchen",
+"Tierart": "Hund",
+"Letzter Besuch": "07.08.2026",
+"Versichert": "ja"
+}
+},
+"waits": {
+"line": 102,
+"fields": [
+"since"
+],
+"fix": {
+"since": "20.08.2013"
+},
+"n": 1
+}
+},
+{
+"line": 103,
+"rec": {
+"name": "Ingo Lorenzen",
+"email": "ingo_lorenzen@seepost.example",
+"phone": "05553107908",
+"street": "Schulstraße 144",
+"city": "Süderbrück",
+"postcode": "22933",
+"since": "2025-11-04",
+"owesCents": 0,
+"mayEmail": false,
+"extra": {
+"Pat.-Nr.": "96054",
+"Tier": "Flöckchen",
+"Tierart": "Hund",
+"Letzter Besuch": "15.05.2026",
+"Versichert": "ja"
+}
+},
+"waits": null
+},
+{
+"line": 104,
+"rec": {
+"name": "Lüder Brodersen",
+"email": "luder_brodersen@ahlnetz.example",
+"phone": null,
+"street": "Fährgasse 47",
+"city": "Süderbrück",
+"postcode": "22933",
+"since": null,
+"owesCents": 0,
+"mayEmail": false,
+"extra": {
+"Pat.-Nr.": "30766",
+"Tier": "Flöckchen",
+"Tierart": "Katze",
+"Letzter Besuch": "28.03.2025",
+"Versichert": "ja"
+}
+},
+"waits": {
+"line": 104,
+"fields": [
+"name"
+],
+"fix": {
+"name": "Lüder Brodersen"
+},
+"n": 1
+}
+},
+{
+"line": 105,
+"rec": {
+"name": "Birte Krüger",
+"email": "birtekruger@seepost.example",
+"phone": "05554293956",
+"street": "Schulstraße 27b",
+"city": "Ahlsee",
+"postcode": "27786",
+"since": "2016-08-21",
+"owesCents": 0,
+"mayEmail": true,
+"extra": {
+"Pat.-Nr.": "83724",
+"Tier": "Bello",
+"Tierart": "Hund",
+"Letzter Besuch": "15.05.2025",
+"Versichert": "ja"
+}
+},
+"waits": null
+},
+{
+"line": 106,
+"rec": {
+"name": "Torben Schröder",
+"email": "torben.schroder@seepost.example",
+"phone": "05557608867",
+"street": "Hafenstraße 109b",
+"city": "Süderbrück",
+"postcode": "22933",
+"since": "2025-06-06",
+"owesCents": 21183,
+"mayEmail": true,
+"extra": {
+"Pat.-Nr.": "22063",
+"Tier": "Rex",
+"Tierart": "Katze",
+"Letzter Besuch": "17.06.2026",
+"Versichert": "nein"
+}
+},
+"waits": null
+},
+{
+"line": 107,
+"rec": {
+"name": "Birte Schröder",
+"email": "birteschroder@ahlnetz.example",
+"phone": "05557421989",
+"street": "Schulstraße 144",
+"city": "Süderbrück",
+"postcode": "22933",
+"since": "2011-01-01",
+"owesCents": 0,
+"mayEmail": true,
+"extra": {
+"Pat.-Nr.": "4892",
+"Tier": "Bello",
+"Tierart": "Kaninchen",
+"Letzter Besuch": "14.08.2026",
+"Versichert": "ja"
+}
+},
+"waits": null
+},
+{
+"line": 108,
+"rec": {
+"name": "Silke Bäumler",
+"email": null,
+"phone": "05559113319",
+"street": "Seestraße 64",
+"city": "Kleinmöhr",
+"postcode": "24910",
+"since": "2015-08-26",
+"owesCents": 0,
+"mayEmail": false,
+"extra": {
+"Pat.-Nr.": "92489",
+"Tier": "Minka",
+"Tierart": "Kaninchen",
+"Letzter Besuch": "18.01.2026",
+"Versichert": "nein"
+}
+},
+"waits": null
+},
+{
+"line": 109,
+"rec": {
+"name": "Frauke Tönnies",
+"email": "frauke.tonnies@ahlnetz.example",
+"phone": "05553668219",
+"street": "Lindenallee 105",
+"city": "Nieder-Ahl",
+"postcode": "23706",
+"since": "2019-05-08",
+"owesCents": 0,
+"mayEmail": null,
+"extra": {
+"Pat.-Nr.": "50591",
+"Tier": "Rex",
+"Tierart": "Kaninchen",
+"Letzter Besuch": "19.08.2025",
+"Versichert": "nein"
+}
+},
+"waits": null
+},
+{
+"line": 110,
+"rec": {
+"name": "Hannelore Müller",
+"email": "hannelore_muller75@ahlnetz.example",
+"phone": "05555253032",
+"street": "Hafenstraße 13",
+"city": "Süderbrück",
+"postcode": "22933",
+"since": "2023-05-19",
+"owesCents": 12472,
+"mayEmail": true,
+"extra": {
+"Pat.-Nr.": "97191",
+"Tier": "Rex",
+"Tierart": "Hund",
+"Letzter Besuch": "22.02.2025",
+"Versichert": "nein"
+}
+},
+"waits": null
+},
+{
+"line": 111,
+"rec": {
+"name": "Jürgen Kühl",
+"email": null,
+"phone": "05557189696",
+"street": "Hafenstraße 17",
+"city": "Nieder-Ahl",
+"postcode": "23706",
+"since": "2016-10-18",
+"owesCents": 214794,
+"mayEmail": false,
+"extra": {
+"Pat.-Nr.": "98575",
+"Tier": "Rex",
+"Tierart": "Katze",
+"Letzter Besuch": "18.05.2026",
+"Versichert": "nein"
+}
+},
+"waits": null
+},
+{
+"line": 112,
+"rec": {
+"name": "Björn Thießen",
+"email": "bjornthiessen@seepost.example",
+"phone": "05557102808",
+"street": "Lindenallee 71",
+"city": "Kleinmöhr",
+"postcode": "24910",
+"since": "2009-11-06",
+"owesCents": -9726,
+"mayEmail": false,
+"extra": {
+"Pat.-Nr.": "44458",
+"Tier": "Flöckchen",
+"Tierart": "Katze",
+"Letzter Besuch": "26.01.2026",
+"Versichert": "ja"
+}
+},
+"waits": null
+},
+{
+"line": 113,
+"rec": {
+"name": "Ingo Hansen",
+"email": "ingohansen80@ahlnetz.example",
+"phone": null,
+"street": "Wiesengrund 23",
+"city": "Ahlsee",
+"postcode": "27786",
+"since": "2017-12-13",
+"owesCents": 277304,
+"mayEmail": false,
+"extra": {
+"Pat.-Nr.": "59550",
+"Tier": "Flöckchen",
+"Tierart": "Hund",
+"Letzter Besuch": "17.10.2025",
+"Versichert": "ja"
+}
+},
+"waits": null
+},
+{
+"line": 114,
+"rec": {
+"name": "Lüder Möller",
+"email": null,
+"phone": "05554357178",
+"street": "Deichweg 92",
+"city": "Nieder-Ahl",
+"postcode": "23706",
+"since": "2014-08-14",
+"owesCents": 0,
+"mayEmail": null,
+"extra": {
+"Pat.-Nr.": "56018",
+"Tier": "Flöckchen",
+"Tierart": "Kaninchen",
+"Letzter Besuch": "19.12.2025",
+"Versichert": "ja"
+}
+},
+"waits": null
+},
+{
+"line": 115,
+"rec": {
+"name": "Mareike Rössler",
+"email": "mareike.rossler@ahlnetz.example",
+"phone": "05555197671",
+"street": "Schulstraße 147",
+"city": "Ahlsee",
+"postcode": "27786",
+"since": "2022-08-17",
+"owesCents": 6640,
+"mayEmail": false,
+"extra": {
+"Pat.-Nr.": "71578",
+"Tier": "Flöckchen",
+"Tierart": "Katze",
+"Letzter Besuch": "18.12.2025",
+"Versichert": "ja"
+}
+},
+"waits": null
+},
+{
+"line": 116,
+"rec": {
+"name": "Birte Grunwald",
+"email": null,
+"phone": "05555231691",
+"street": "Seestraße 127",
+"city": "Nieder-Ahl",
+"postcode": "23706",
+"since": "2020-08-13",
+"owesCents": 0,
+"mayEmail": true,
+"extra": {
+"Pat.-Nr.": "42300",
+"Tier": "Bello",
+"Tierart": "Hund",
+"Letzter Besuch": "03.04.2025",
+"Versichert": "ja"
+}
+},
+"waits": null
+},
+{
+"line": 117,
+"rec": {
+"name": "Lüder Schröder",
+"email": "luder.schroder@ahlnetz.example",
+"phone": null,
+"street": "Deichweg 132",
+"city": "Süderbrück",
+"postcode": "22933",
+"since": null,
+"owesCents": 0,
+"mayEmail": true,
+"extra": {
+"Pat.-Nr.": "64402",
+"Tier": "Flöckchen",
+"Tierart": "Katze",
+"Letzter Besuch": "03.06.2026",
+"Versichert": "ja"
+}
+},
+"waits": null
+},
+{
+"line": 118,
+"rec": {
+"name": "Mareike Müller",
+"email": "mareikemuller34@ahlnetz.example",
+"phone": "05555116637",
+"street": "Deichweg 8",
+"city": "Ahlsee",
+"postcode": "27786",
+"since": null,
+"owesCents": 0,
+"mayEmail": null,
+"extra": {
+"Pat.-Nr.": "50118",
+"Tier": "Flöckchen",
+"Tierart": "Hund",
+"Letzter Besuch": "05.07.2026",
+"Versichert": "ja"
+}
+},
+"waits": null
+},
+{
+"line": 119,
+"rec": {
+"name": "Heike Voß",
+"email": null,
+"phone": "05555369715",
+"street": "Schulstraße 36a",
+"city": "Ahlsee",
+"postcode": "27786",
+"since": "2011-10-29",
+"owesCents": 0,
+"mayEmail": true,
+"extra": {
+"Pat.-Nr.": "60666",
+"Tier": "Flöckchen",
+"Tierart": "Hund",
+"Letzter Besuch": "09.05.2025",
+"Versichert": "ja"
+}
+},
+"waits": null
+},
+{
+"line": 120,
+"rec": {
+"name": "Jürgen Nissen",
+"email": "jurgennissen@seepost.example",
+"phone": "05553941518",
+"street": "Hafenstraße 84",
+"city": "Kleinmöhr",
+"postcode": "24910",
+"since": "2011-12-24",
+"owesCents": 0,
+"mayEmail": false,
+"extra": {
+"Pat.-Nr.": "51059",
+"Tier": "Rex",
+"Tierart": "Kaninchen",
+"Letzter Besuch": "07.03.2026",
+"Versichert": "nein"
+}
+},
+"waits": null
+},
+{
+"line": 121,
+"rec": {
+"name": "Ingo Rössler",
+"email": "ingo.rossler27@seepost.example",
+"phone": "05552364831",
+"street": "Seestraße 146",
+"city": "Süderbrück",
+"postcode": "22933",
+"since": "2015-01-25",
+"owesCents": 193978,
+"mayEmail": false,
+"extra": {
+"Pat.-Nr.": "18626",
+"Tier": "Flöckchen",
+"Tierart": "Kaninchen",
+"Letzter Besuch": "14.08.2025",
+"Versichert": "ja"
+}
+},
+"waits": null
+}
+],
+"columns": [
+[
+"Pat.-Nr.",
+[
+"x"
+]
+],
+[
+"Tier",
+[
+"x"
+]
+],
+[
+"Tierart",
+[
+"x"
+]
+],
+[
+"Name",
+[
+"last"
+]
+],
+[
+"Vorname",
+[
+"first"
+]
+],
+[
+"Str. / Nr.",
+[
+"street"
+]
+],
+[
+"PLZ/Ort",
+[
+"postcode",
+"city"
+]
+],
+[
+"Handynr.",
+[
+"phone"
+]
+],
+[
+"Mailadresse",
+[
+"email"
+]
+],
+[
+"Patient seit",
+[
+"since"
+]
+],
+[
+"Letzter Besuch",
+[
+"x"
+]
+],
+[
+"Offen",
+[
+"owesCents"
+]
+],
+[
+"Rundmail",
+[
+"mayEmail"
+]
+],
+[
+"Versichert",
+[
+"x"
+]
+]
+],
+"headless": false,
+"id": "g20",
+"customers": [
+{
+"name": "Sören Schröder",
+"email": "sorenschroder@seepost.example",
+"phone": null,
+"street": "Fährgasse 132b",
+"city": "Nieder-Ahl",
+"postcode": "23706",
+"since": "2018-11-08",
+"owesCents": 2321,
+"mayEmail": true,
+"extra": {
+"Pat.-Nr.": "56554",
+"Tier": "Flöckchen",
+"Tierart": "Katze",
+"Letzter Besuch": "28.10.2025",
+"Versichert": "ja"
+}
+},
+{
+"name": "Björn Rössler",
+"email": "bjorn_rossler@ahlnetz.example",
+"phone": "05552699991",
+"street": "Hafenstraße 83",
+"city": "Nieder-Ahl",
+"postcode": "23706",
+"since": "2012-10-13",
+"owesCents": 1313,
+"mayEmail": false,
+"extra": {
+"Pat.-Nr.": "7403",
+"Tier": "Rex",
+"Tierart": "Kaninchen",
+"Letzter Besuch": "30.07.2026",
+"Versichert": "nein"
+}
+},
+{
+"name": "Elke Höft",
+"email": null,
+"phone": "05558657319",
+"street": "Fährgasse 100",
+"city": "Ahlsee",
+"postcode": "27786",
+"since": "2020-12-25",
+"owesCents": 113671,
+"mayEmail": true,
+"extra": {
+"Pat.-Nr.": "88223",
+"Tier": "Rex",
+"Tierart": "Kaninchen",
+"Letzter Besuch": "14.01.2026",
+"Versichert": "nein"
+}
+},
+{
+"name": "Jörg Petersen",
+"email": null,
+"phone": "05554887796",
+"street": "Lindenallee 57",
+"city": "Nieder-Ahl",
+"postcode": "23706",
+"since": "2019-12-12",
+"owesCents": 0,
+"mayEmail": false,
+"extra": {
+"Pat.-Nr.": "63083",
+"Tier": "Rex",
+"Tierart": "Kaninchen",
+"Letzter Besuch": "06.01.2025",
+"Versichert": "nein"
+}
+},
+{
+"name": "Elke Schröder",
+"email": "elke.schroder44@seepost.example",
+"phone": null,
+"street": "Fährgasse 92",
+"city": "Ahlsee",
+"postcode": "27786",
+"since": "2014-02-14",
+"owesCents": 0,
+"mayEmail": null,
+"extra": {
+"Pat.-Nr.": "14313",
+"Tier": "Minka",
+"Tierart": "Hund",
+"Letzter Besuch": "02.05.2026",
+"Versichert": "nein"
+}
+},
+{
+"name": "Wiebke Voß",
+"email": "wiebke_voss@seepost.example",
+"phone": "05559471444",
+"street": "Wiesengrund 55b",
+"city": "Kleinmöhr",
+"postcode": "24910",
+"since": "2010-02-12",
+"owesCents": 0,
+"mayEmail": true,
+"extra": {
+"Pat.-Nr.": "10179",
+"Tier": "Rex",
+"Tierart": "Hund",
+"Letzter Besuch": "08.05.2025",
+"Versichert": "nein"
+}
+},
+{
+"name": "Uwe Kühl",
+"email": "uwe_kuhl@ahlnetz.example",
+"phone": "05551202550",
+"street": "Seestraße 105",
+"city": "Nieder-Ahl",
+"postcode": "23706",
+"since": "2010-06-17",
+"owesCents": 0,
+"mayEmail": true,
+"extra": {
+"Pat.-Nr.": "20388",
+"Tier": "Bello",
+"Tierart": "Hund",
+"Letzter Besuch": "28.08.2025",
+"Versichert": "ja"
+}
+},
+{
+"name": "Jürgen Schröder",
+"email": "jurgen_schroder53@seepost.example",
+"phone": "05553789399",
+"street": "Deichweg 57",
+"city": "Ahlsee",
+"postcode": "27786",
+"since": "2011-10-26",
+"owesCents": 0,
+"mayEmail": true,
+"extra": {
+"Pat.-Nr.": "6780",
+"Tier": "Bello",
+"Tierart": "Hund",
+"Letzter Besuch": "20.04.2025",
+"Versichert": "ja"
+}
+},
+{
+"name": "Grete Wörner",
+"email": "greteworner76@ahlnetz.example",
+"phone": "05557096420",
+"street": "Fährgasse 30",
+"city": "Kleinmöhr",
+"postcode": "24910",
+"since": "2017-02-19",
+"owesCents": 10489,
+"mayEmail": true,
+"extra": {
+"Pat.-Nr.": "44822",
+"Tier": "Flöckchen",
+"Tierart": "Kaninchen",
+"Letzter Besuch": "25.02.2025",
+"Versichert": "ja"
+}
+},
+{
+"name": "Birte Brodersen",
+"email": "birte_brodersen53@ahlnetz.example",
+"phone": "05559004212",
+"street": "Wiesengrund 66",
+"city": "Nieder-Ahl",
+"postcode": "23706",
+"since": "2024-01-31",
+"owesCents": 8440,
+"mayEmail": true,
+"extra": {
+"Pat.-Nr.": "30924",
+"Tier": "Bello",
+"Tierart": "Hund",
+"Letzter Besuch": "26.01.2025",
+"Versichert": "ja"
+}
+},
+{
+"name": "Grete Müller",
+"email": "gretemuller90@ahlnetz.example",
+"phone": "05552549399",
+"street": "Deichweg 58",
+"city": "Kleinmöhr",
+"postcode": "24910",
+"since": "2023-03-08",
+"owesCents": 0,
+"mayEmail": null,
+"extra": {
+"Pat.-Nr.": "77869",
+"Tier": "Minka",
+"Tierart": "Katze",
+"Letzter Besuch": "11.08.2025",
+"Versichert": "nein"
+}
+},
+{
+"name": "Frauke Jessen",
+"email": "frauke.jessen@ahlnetz.example",
+"phone": "05555876055",
+"street": "Wiesengrund 10",
+"city": "Süderbrück",
+"postcode": "22933",
+"since": "2020-01-06",
+"owesCents": 0,
+"mayEmail": true,
+"extra": {
+"Pat.-Nr.": "9879",
+"Tier": "Rex",
+"Tierart": "Hund",
+"Letzter Besuch": "06.05.2026",
+"Versichert": "nein"
+}
+},
+{
+"name": "Mareike Jessen",
+"email": "mareikejessen66@ahlnetz.example",
+"phone": "05556798139",
+"street": "Wiesengrund 3",
+"city": "Nieder-Ahl",
+"postcode": "23706",
+"since": "2013-10-03",
+"owesCents": 269418,
+"mayEmail": true,
+"extra": {
+"Pat.-Nr.": "44801",
+"Tier": "Minka",
+"Tierart": "Kaninchen",
+"Letzter Besuch": "28.11.2025",
+"Versichert": "nein"
+}
+},
+{
+"name": "Heike Hansen",
+"email": "heike.hansen@ahlnetz.example",
+"phone": "05552405680",
+"street": "Deichweg 157",
+"city": "Süderbrück",
+"postcode": "22933",
+"since": null,
+"owesCents": -1052,
+"mayEmail": true,
+"extra": {
+"Pat.-Nr.": "68659",
+"Tier": "Rex",
+"Tierart": "Katze",
+"Letzter Besuch": "22.02.2026",
+"Versichert": "nein"
+}
+},
+{
+"name": "Grete Kühl",
+"email": "grete_kuhl27@ahlnetz.example",
+"phone": "05553318421",
+"street": "Lindenallee 16",
+"city": "Ahlsee",
+"postcode": "27786",
+"since": "2011-01-22",
+"owesCents": 17358,
+"mayEmail": false,
+"extra": {
+"Pat.-Nr.": "39801",
+"Tier": "Minka",
+"Tierart": "Hund",
+"Letzter Besuch": "26.04.2026",
+"Versichert": "nein"
+}
+},
+{
+"name": "Günter Müller",
+"email": "guntermuller15@seepost.example",
+"phone": "05553380704",
+"street": "Mühlenstraße 95",
+"city": "Ahlsee",
+"postcode": "27786",
+"since": "2023-02-09",
+"owesCents": 23167,
+"mayEmail": true,
+"extra": {
+"Pat.-Nr.": "70829",
+"Tier": "Minka",
+"Tierart": "Kaninchen",
+"Letzter Besuch": "11.04.2026",
+"Versichert": "nein"
+}
+},
+{
+"name": "Uwe Tönnies",
+"email": null,
+"phone": "05553031690",
+"street": "Wiesengrund 124",
+"city": "Ahlsee",
+"postcode": "27786",
+"since": "2010-12-13",
+"owesCents": 0,
+"mayEmail": true,
+"extra": {
+"Pat.-Nr.": "67314",
+"Tier": "Flöckchen",
+"Tierart": "Hund",
+"Letzter Besuch": "30.09.2025",
+"Versichert": "ja"
+}
+},
+{
+"name": "Günter Nissen",
+"email": "gunternissen@seepost.example",
+"phone": "05551477212",
+"street": "Deichweg 82",
+"city": "Kleinmöhr",
+"postcode": "24910",
+"since": "2012-03-15",
+"owesCents": 0,
+"mayEmail": false,
+"extra": {
+"Pat.-Nr.": "25230",
+"Tier": "Flöckchen",
+"Tierart": "Hund",
+"Letzter Besuch": "16.12.2025",
+"Versichert": "ja"
+}
+},
+{
+"name": "Sören Voß",
+"email": "sorenvoss43@ahlnetz.example",
+"phone": "05552847423",
+"street": "Hafenstraße 149",
+"city": "Süderbrück",
+"postcode": "22933",
+"since": "2023-04-07",
+"owesCents": 0,
+"mayEmail": true,
+"extra": {
+"Pat.-Nr.": "99378",
+"Tier": "Flöckchen",
+"Tierart": "Hund",
+"Letzter Besuch": "18.07.2025",
+"Versichert": "ja"
+}
+},
+{
+"name": "Björn Claußen",
+"email": "bjornclaussen51@ahlnetz.example",
+"phone": "05556606098",
+"street": "Fährgasse 60",
+"city": "Kleinmöhr",
+"postcode": "24910",
+"since": "2011-01-26",
+"owesCents": 0,
+"mayEmail": true,
+"extra": {
+"Pat.-Nr.": "86564",
+"Tier": "Bello",
+"Tierart": "Kaninchen",
+"Letzter Besuch": "02.07.2025",
+"Versichert": "ja"
+}
+},
+{
+"name": "Hauke Hansen",
+"email": "hauke.hansen68@seepost.example",
+"phone": "05556326958",
+"street": "Schulstraße 146",
+"city": "Nieder-Ahl",
+"postcode": "23706",
+"since": "2013-10-11",
+"owesCents": 5947,
+"mayEmail": false,
+"extra": {
+"Pat.-Nr.": "66863",
+"Tier": "Rex",
+"Tierart": "Kaninchen",
+"Letzter Besuch": "03.12.2025",
+"Versichert": "nein"
+}
+},
+{
+"name": "Uwe Krüger",
+"email": "uwekruger@seepost.example",
+"phone": null,
+"street": "Schulstraße 118",
+"city": "Ahlsee",
+"postcode": "27786",
+"since": "2018-11-09",
+"owesCents": 17463,
+"mayEmail": false,
+"extra": {
+"Pat.-Nr.": "84782",
+"Tier": "Flöckchen",
+"Tierart": "Kaninchen",
+"Letzter Besuch": "01.06.2025",
+"Versichert": "ja"
+}
+},
+{
+"name": "Torben Rössler",
+"email": "torbenrossler28@seepost.example",
+"phone": "05557925215",
+"street": "Mühlenstraße 38",
+"city": "Süderbrück",
+"postcode": "22933",
+"since": "2021-07-16",
+"owesCents": 3705,
+"mayEmail": true,
+"extra": {
+"Pat.-Nr.": "74310",
+"Tier": "Flöckchen",
+"Tierart": "Hund",
+"Letzter Besuch": "21.03.2026",
+"Versichert": "ja"
+}
+},
+{
+"name": "Torben Nissen",
+"email": "torbennissen85@ahlnetz.example",
+"phone": "05554708936",
+"street": "Seestraße 149",
+"city": "Süderbrück",
+"postcode": "22933",
+"since": "2019-04-24",
+"owesCents": 0,
+"mayEmail": true,
+"extra": {
+"Pat.-Nr.": "50195",
+"Tier": "Rex",
+"Tierart": "Kaninchen",
+"Letzter Besuch": "06.01.2026",
+"Versichert": "nein"
+}
+},
+{
+"name": "Käthe Wörner",
+"email": "kathe_worner@ahlnetz.example",
+"phone": "05551994286",
+"street": "Deichweg 38",
+"city": "Kleinmöhr",
+"postcode": "24910",
+"since": null,
+"owesCents": 0,
+"mayEmail": null,
+"extra": {
+"Pat.-Nr.": "92782",
+"Tier": "Flöckchen",
+"Tierart": "Katze",
+"Letzter Besuch": "15.02.2025",
+"Versichert": "ja"
+}
+},
+{
+"name": "Elke Wörner",
+"email": "elke_worner@ahlnetz.example",
+"phone": null,
+"street": "Wiesengrund 1b",
+"city": "Süderbrück",
+"postcode": "22933",
+"since": null,
+"owesCents": 0,
+"mayEmail": false,
+"extra": {
+"Pat.-Nr.": "19094",
+"Tier": "Flöckchen",
+"Tierart": "Kaninchen",
+"Letzter Besuch": "20.01.2026",
+"Versichert": "ja"
+}
+},
+{
+"name": "Käthe Lorenzen",
+"email": "kathe_lorenzen94@ahlnetz.example",
+"phone": "05558969894",
+"street": "Fährgasse 124",
+"city": "Kleinmöhr",
+"postcode": "24910",
+"since": "2019-06-16",
+"owesCents": 12357,
+"mayEmail": true,
+"extra": {
+"Pat.-Nr.": "83332",
+"Tier": "Bello",
+"Tierart": "Katze",
+"Letzter Besuch": "14.05.2025",
+"Versichert": "ja"
+}
+},
+{
+"name": "Uwe Wörner",
+"email": "uwe_worner7@seepost.example",
+"phone": "05552193681",
+"street": "Lindenallee 155",
+"city": "Kleinmöhr",
+"postcode": "24910",
+"since": "2017-12-24",
+"owesCents": 10366,
+"mayEmail": true,
+"extra": {
+"Pat.-Nr.": "53752",
+"Tier": "Bello",
+"Tierart": "Katze",
+"Letzter Besuch": "05.03.2026",
+"Versichert": "ja"
+}
+},
+{
+"name": "Sören Müller",
+"email": "soren.muller@ahlnetz.example",
+"phone": null,
+"street": "Mühlenstraße 140",
+"city": "Nieder-Ahl",
+"postcode": "23706",
+"since": "2010-12-15",
+"owesCents": 0,
+"mayEmail": true,
+"extra": {
+"Pat.-Nr.": "61635",
+"Tier": "Rex",
+"Tierart": "Hund",
+"Letzter Besuch": "16.11.2025",
+"Versichert": "nein"
+}
+},
+{
+"name": "Birte Bäumler",
+"email": "birte.baumler58@seepost.example",
+"phone": "05552671024",
+"street": "Seestraße 32b",
+"city": "Kleinmöhr",
+"postcode": "24910",
+"since": "2021-01-17",
+"owesCents": -1669,
+"mayEmail": true,
+"extra": {
+"Pat.-Nr.": "44033",
+"Tier": "Minka",
+"Tierart": "Kaninchen",
+"Letzter Besuch": "05.06.2025",
+"Versichert": "nein"
+}
+},
+{
+"name": "Frauke Schröder",
+"email": "frauke_schroder@ahlnetz.example",
+"phone": "05558481961",
+"street": "Wiesengrund 137",
+"city": "Ahlsee",
+"postcode": "27786",
+"since": "2017-12-29",
+"owesCents": 4830,
+"mayEmail": null,
+"extra": {
+"Pat.-Nr.": "35754",
+"Tier": "Flöckchen",
+"Tierart": "Hund",
+"Letzter Besuch": "12.10.2025",
+"Versichert": "ja"
+}
+},
+{
+"name": "Sören Feddersen",
+"email": "soren.feddersen@seepost.example",
+"phone": "05552514426",
+"street": "Wiesengrund 86",
+"city": "Kleinmöhr",
+"postcode": "24910",
+"since": "2019-04-16",
+"owesCents": 0,
+"mayEmail": false,
+"extra": {
+"Pat.-Nr.": "70456",
+"Tier": "Bello",
+"Tierart": "Katze",
+"Letzter Besuch": "24.07.2025",
+"Versichert": "ja"
+}
+},
+{
+"name": "Ingo Jessen",
+"email": null,
+"phone": "05557408333",
+"street": "Wiesengrund 2",
+"city": "Ahlsee",
+"postcode": "27786",
+"since": "2009-01-18",
+"owesCents": 13520,
+"mayEmail": true,
+"extra": {
+"Pat.-Nr.": "73513",
+"Tier": "Minka",
+"Tierart": "Katze",
+"Letzter Besuch": "23.02.2025",
+"Versichert": "nein"
+}
+},
+{
+"name": "Anne Tönnies",
+"email": "anne_tonnies@ahlnetz.example",
+"phone": "05556027472",
+"street": "Wiesengrund 111",
+"city": "Ahlsee",
+"postcode": "27786",
+"since": "2010-10-11",
+"owesCents": 209578,
+"mayEmail": false,
+"extra": {
+"Pat.-Nr.": "4705",
+"Tier": "Minka",
+"Tierart": "Katze",
+"Letzter Besuch": "21.11.2025",
+"Versichert": "nein"
+}
+},
+{
+"name": "Elke Bäumler",
+"email": "elkebaumler@ahlnetz.example",
+"phone": "05551736664",
+"street": "Deichweg 85",
+"city": "Ahlsee",
+"postcode": "27786",
+"since": "2009-04-28",
+"owesCents": -3765,
+"mayEmail": false,
+"extra": {
+"Pat.-Nr.": "29946",
+"Tier": "Flöckchen",
+"Tierart": "Hund",
+"Letzter Besuch": "10.06.2026",
+"Versichert": "ja"
+}
+},
+{
+"name": "Sören Lorenzen",
+"email": "soren_lorenzen@seepost.example",
+"phone": "05558945184",
+"street": "Seestraße 127",
+"city": "Süderbrück",
+"postcode": "22933",
+"since": "2012-05-04",
+"owesCents": 0,
+"mayEmail": true,
+"extra": {
+"Pat.-Nr.": "92250",
+"Tier": "Flöckchen",
+"Tierart": "Hund",
+"Letzter Besuch": "04.03.2026",
+"Versichert": "ja"
+}
+},
+{
+"name": "Silke Tönnies",
+"email": "silketonnies61@seepost.example",
+"phone": "05554045720",
+"street": "Seestraße 57",
+"city": "Kleinmöhr",
+"postcode": "24910",
+"since": "2022-09-18",
+"owesCents": 0,
+"mayEmail": false,
+"extra": {
+"Pat.-Nr.": "9464",
+"Tier": "Bello",
+"Tierart": "Kaninchen",
+"Letzter Besuch": "31.07.2026",
+"Versichert": "ja"
+}
+},
+{
+"name": "Ingo Nissen",
+"email": "ingo.nissen@ahlnetz.example",
+"phone": "05557420021",
+"street": "Wiesengrund 120",
+"city": "Kleinmöhr",
+"postcode": "24910",
+"since": "2019-06-04",
+"owesCents": 0,
+"mayEmail": null,
+"extra": {
+"Pat.-Nr.": "30622",
+"Tier": "Flöckchen",
+"Tierart": "Katze",
+"Letzter Besuch": "18.06.2025",
+"Versichert": "ja"
+}
+},
+{
+"name": "Anne Krüger",
+"email": null,
+"phone": "05552730850",
+"street": "Schulstraße 96",
+"city": "Nieder-Ahl",
+"postcode": "23706",
+"since": "2015-09-14",
+"owesCents": 0,
+"mayEmail": true,
+"extra": {
+"Pat.-Nr.": "11660",
+"Tier": "Bello",
+"Tierart": "Kaninchen",
+"Letzter Besuch": "07.05.2026",
+"Versichert": "ja"
+}
+},
+{
+"name": "Ingo Claußen",
+"email": "ingo.claussen@seepost.example",
+"phone": "05559267982",
+"street": "Mühlenstraße 46",
+"city": "Nieder-Ahl",
+"postcode": "23706",
+"since": "2023-01-18",
+"owesCents": 23687,
+"mayEmail": false,
+"extra": {
+"Pat.-Nr.": "72917",
+"Tier": "Minka",
+"Tierart": "Kaninchen",
+"Letzter Besuch": "27.06.2026",
+"Versichert": "nein"
+}
+},
+{
+"name": "Anne Großmann",
+"email": "anne.grossmann@ahlnetz.example",
+"phone": "05553938692",
+"street": "Seestraße 79",
+"city": "Süderbrück",
+"postcode": "22933",
+"since": "2019-10-24",
+"owesCents": 0,
+"mayEmail": true,
+"extra": {
+"Pat.-Nr.": "59468",
+"Tier": "Bello",
+"Tierart": "Kaninchen",
+"Letzter Besuch": "19.06.2025",
+"Versichert": "ja"
+}
+},
+{
+"name": "Frauke Hansen",
+"email": "frauke_hansen@ahlnetz.example",
+"phone": "05551791437",
+"street": "Wiesengrund 52",
+"city": "Nieder-Ahl",
+"postcode": "23706",
+"since": "2012-08-18",
+"owesCents": 0,
+"mayEmail": true,
+"extra": {
+"Pat.-Nr.": "18801",
+"Tier": "Minka",
+"Tierart": "Hund",
+"Letzter Besuch": "13.08.2026",
+"Versichert": "nein"
+}
+},
+{
+"name": "Käthe Müller",
+"email": "kathe.muller@ahlnetz.example",
+"phone": "05555014291",
+"street": "Hafenstraße 78",
+"city": "Nieder-Ahl",
+"postcode": "23706",
+"since": "2012-06-26",
+"owesCents": 7696,
+"mayEmail": true,
+"extra": {
+"Pat.-Nr.": "28286",
+"Tier": "Flöckchen",
+"Tierart": "Kaninchen",
+"Letzter Besuch": "29.01.2026",
+"Versichert": "ja"
+}
+},
+{
+"name": "Lüder Voß",
+"email": "luder_voss@ahlnetz.example",
+"phone": "05558090308",
+"street": "Wiesengrund 148",
+"city": "Süderbrück",
+"postcode": "22933",
+"since": "2016-03-27",
+"owesCents": 240483,
+"mayEmail": false,
+"extra": {
+"Pat.-Nr.": "18797",
+"Tier": "Minka",
+"Tierart": "Kaninchen",
+"Letzter Besuch": "21.03.2026",
+"Versichert": "nein"
+}
+},
+{
+"name": "Anne Grunwald",
+"email": "annegrunwald@ahlnetz.example",
+"phone": "05554061160",
+"street": "Seestraße 55",
+"city": "Kleinmöhr",
+"postcode": "24910",
+"since": "2010-05-08",
+"owesCents": 0,
+"mayEmail": true,
+"extra": {
+"Pat.-Nr.": "70226",
+"Tier": "Flöckchen",
+"Tierart": "Kaninchen",
+"Letzter Besuch": "10.11.2025",
+"Versichert": "ja"
+}
+},
+{
+"name": "Uwe Petersen",
+"email": "uwe_petersen87@ahlnetz.example",
+"phone": "05551839802",
+"street": "Seestraße 60",
+"city": "Ahlsee",
+"postcode": "27786",
+"since": "2012-03-15",
+"owesCents": 23695,
+"mayEmail": false,
+"extra": {
+"Pat.-Nr.": "30505",
+"Tier": "Minka",
+"Tierart": "Katze",
+"Letzter Besuch": "25.02.2025",
+"Versichert": "nein"
+}
+},
+{
+"name": "Silke Rössler",
+"email": "silke_rossler@seepost.example",
+"phone": "05552785741",
+"street": "Mühlenstraße 104",
+"city": "Nieder-Ahl",
+"postcode": "23706",
+"since": "2021-07-03",
+"owesCents": 0,
+"mayEmail": true,
+"extra": {
+"Pat.-Nr.": "59606",
+"Tier": "Flöckchen",
+"Tierart": "Kaninchen",
+"Letzter Besuch": "11.07.2026",
+"Versichert": "ja"
+}
+},
+{
+"name": "Torben Müller",
+"email": "torben.muller@ahlnetz.example",
+"phone": null,
+"street": "Deichweg 73",
+"city": "Ahlsee",
+"postcode": "27786",
+"since": "2024-04-14",
+"owesCents": 5041,
+"mayEmail": true,
+"extra": {
+"Pat.-Nr.": "26723",
+"Tier": "Rex",
+"Tierart": "Kaninchen",
+"Letzter Besuch": "30.04.2025",
+"Versichert": "nein"
+}
+},
+{
+"name": "Käthe Rössler",
+"email": "kathe.rossler@seepost.example",
+"phone": null,
+"street": "Mühlenstraße 29",
+"city": "Süderbrück",
+"postcode": "22933",
+"since": "2009-05-06",
+"owesCents": 0,
+"mayEmail": true,
+"extra": {
+"Pat.-Nr.": "10282",
+"Tier": "Flöckchen",
+"Tierart": "Katze",
+"Letzter Besuch": "24.06.2025",
+"Versichert": "ja"
+}
+},
+{
+"name": "Anne Nissen",
+"email": "anne.nissen88@ahlnetz.example",
+"phone": "05556753093",
+"street": "Seestraße 102",
+"city": "Kleinmöhr",
+"postcode": "24910",
+"since": "2020-12-15",
+"owesCents": 0,
+"mayEmail": true,
+"extra": {
+"Pat.-Nr.": "82535",
+"Tier": "Rex",
+"Tierart": "Kaninchen",
+"Letzter Besuch": "23.05.2025",
+"Versichert": "nein"
+}
+},
+{
+"name": "Birte Wörner",
+"email": "birte_worner@seepost.example",
+"phone": "05552944822",
+"street": "Seestraße 36",
+"city": "Süderbrück",
+"postcode": "22933",
+"since": "2016-07-08",
+"owesCents": 285144,
+"mayEmail": true,
+"extra": {
+"Pat.-Nr.": "40964",
+"Tier": "Bello",
+"Tierart": "Kaninchen",
+"Letzter Besuch": "05.02.2026",
+"Versichert": "ja"
+}
+},
+{
+"name": "Anne Thießen",
+"email": null,
+"phone": "05559442614",
+"street": "Wiesengrund 158",
+"city": "Süderbrück",
+"postcode": "22933",
+"since": "2009-07-08",
+"owesCents": -7917,
+"mayEmail": false,
+"extra": {
+"Pat.-Nr.": "45933",
+"Tier": "Minka",
+"Tierart": "Hund",
+"Letzter Besuch": "28.06.2025",
+"Versichert": "nein"
+}
+},
+{
+"name": "Käthe Schröder",
+"email": "kathe_schroder@ahlnetz.example",
+"phone": "05556968550",
+"street": "Mühlenstraße 53",
+"city": "Süderbrück",
+"postcode": "22933",
+"since": "2019-01-26",
+"owesCents": 4671,
+"mayEmail": true,
+"extra": {
+"Pat.-Nr.": "95609",
+"Tier": "Minka",
+"Tierart": "Kaninchen",
+"Letzter Besuch": "02.05.2026",
+"Versichert": "nein"
+}
+},
+{
+"name": "Antje Voß",
+"email": "antje.voss22@ahlnetz.example",
+"phone": "05559619684",
+"street": "Schulstraße 56a",
+"city": "Kleinmöhr",
+"postcode": "24910",
+"since": "2018-05-29",
+"owesCents": -2552,
+"mayEmail": false,
+"extra": {
+"Pat.-Nr.": "59114",
+"Tier": "Flöckchen",
+"Tierart": "Kaninchen",
+"Letzter Besuch": "14.03.2025",
+"Versichert": "ja"
+}
+},
+{
+"name": "Jürgen Bäumler",
+"email": "jurgen.baumler@ahlnetz.example",
+"phone": "05559285728",
+"street": "Deichweg 2",
+"city": "Nieder-Ahl",
+"postcode": "23706",
+"since": "2020-04-04",
+"owesCents": 0,
+"mayEmail": false,
+"extra": {
+"Pat.-Nr.": "36930",
+"Tier": "Flöckchen",
+"Tierart": "Hund",
+"Letzter Besuch": "27.09.2025",
+"Versichert": "ja"
+}
+},
+{
+"name": "Heike Tönnies",
+"email": "heiketonnies@seepost.example",
+"phone": null,
+"street": "Lindenallee 76",
+"city": "Nieder-Ahl",
+"postcode": "23706",
+"since": "2009-03-10",
+"owesCents": 235455,
+"mayEmail": false,
+"extra": {
+"Pat.-Nr.": "11543",
+"Tier": "Rex",
+"Tierart": "Kaninchen",
+"Letzter Besuch": "11.08.2026",
+"Versichert": "nein"
+}
+},
+{
+"name": "Ingo Petersen",
+"email": "ingo.petersen@seepost.example",
+"phone": "05551496330",
+"street": "Fährgasse 92",
+"city": "Ahlsee",
+"postcode": "27786",
+"since": null,
+"owesCents": -8735,
+"mayEmail": true,
+"extra": {
+"Pat.-Nr.": "54061",
+"Tier": "Minka",
+"Tierart": "Katze",
+"Letzter Besuch": "17.04.2026",
+"Versichert": "nein"
+}
+},
+{
+"name": "Käthe Brodersen",
+"email": "kathebrodersen64@seepost.example",
+"phone": "05558574556",
+"street": "Deichweg 95",
+"city": "Süderbrück",
+"postcode": "22933",
+"since": "2020-07-21",
+"owesCents": 267954,
+"mayEmail": true,
+"extra": {
+"Pat.-Nr.": "49333",
+"Tier": "Minka",
+"Tierart": "Katze",
+"Letzter Besuch": "15.03.2026",
+"Versichert": "nein"
+}
+},
+{
+"name": "Hauke Rössler",
+"email": "hauke_rossler71@ahlnetz.example",
+"phone": "05558690942",
+"street": "Mühlenstraße 139",
+"city": "Kleinmöhr",
+"postcode": "24910",
+"since": "2018-10-29",
+"owesCents": 0,
+"mayEmail": true,
+"extra": {
+"Pat.-Nr.": "93753",
+"Tier": "Minka",
+"Tierart": "Hund",
+"Letzter Besuch": "04.06.2025",
+"Versichert": "nein"
+}
+},
+{
+"name": "Elke Brodersen",
+"email": "elke.brodersen@seepost.example",
+"phone": "05559079219",
+"street": "Wiesengrund 128",
+"city": "Kleinmöhr",
+"postcode": "24910",
+"since": "2025-02-27",
+"owesCents": 0,
+"mayEmail": false,
+"extra": {
+"Pat.-Nr.": "82244",
+"Tier": "Bello",
+"Tierart": "Kaninchen",
+"Letzter Besuch": "04.07.2026",
+"Versichert": "ja"
+}
+},
+{
+"name": "Hauke Voß",
+"email": "hauke_voss@ahlnetz.example",
+"phone": "05551342145",
+"street": "Mühlenstraße 158a",
+"city": "Ahlsee",
+"postcode": "27786",
+"since": "2019-04-29",
+"owesCents": 189302,
+"mayEmail": true,
+"extra": {
+"Pat.-Nr.": "2524",
+"Tier": "Bello",
+"Tierart": "Katze",
+"Letzter Besuch": "25.04.2026",
+"Versichert": "ja"
+}
+},
+{
+"name": "Sören Möller",
+"email": "soren_moller12@ahlnetz.example",
+"phone": "05553577440",
+"street": "Deichweg 71",
+"city": "Süderbrück",
+"postcode": "22933",
+"since": "2021-11-01",
+"owesCents": 1948,
+"mayEmail": false,
+"extra": {
+"Pat.-Nr.": "55752",
+"Tier": "Bello",
+"Tierart": "Hund",
+"Letzter Besuch": "01.03.2026",
+"Versichert": "ja"
+}
+},
+{
+"name": "Grete Tönnies",
+"email": "grete.tonnies@seepost.example",
+"phone": "05558535370",
+"street": "Seestraße 160",
+"city": "Nieder-Ahl",
+"postcode": "23706",
+"since": "2021-03-13",
+"owesCents": 0,
+"mayEmail": false,
+"extra": {
+"Pat.-Nr.": "58726",
+"Tier": "Flöckchen",
+"Tierart": "Katze",
+"Letzter Besuch": "04.06.2025",
+"Versichert": "ja"
+}
+},
+{
+"name": "Frauke Feddersen",
+"email": "fraukefeddersen@seepost.example",
+"phone": "05551075886",
+"street": "Deichweg 108a",
+"city": "Nieder-Ahl",
+"postcode": "23706",
+"since": "2009-02-04",
+"owesCents": 6814,
+"mayEmail": true,
+"extra": {
+"Pat.-Nr.": "66873",
+"Tier": "Minka",
+"Tierart": "Hund",
+"Letzter Besuch": "16.08.2025",
+"Versichert": "nein"
+}
+},
+{
+"name": "Birte Nissen",
+"email": "birte.nissen@ahlnetz.example",
+"phone": "05558111604",
+"street": "Fährgasse 67",
+"city": "Ahlsee",
+"postcode": "27786",
+"since": "2022-05-08",
+"owesCents": 2312,
+"mayEmail": false,
+"extra": {
+"Pat.-Nr.": "70740",
+"Tier": "Bello",
+"Tierart": "Hund",
+"Letzter Besuch": "15.03.2026",
+"Versichert": "ja"
+}
+},
+{
+"name": "Wiebke Lorenzen",
+"email": null,
+"phone": "05556574125",
+"street": "Schulstraße 125",
+"city": "Ahlsee",
+"postcode": "27786",
+"since": "2016-09-04",
+"owesCents": 8636,
+"mayEmail": false,
+"extra": {
+"Pat.-Nr.": "8268",
+"Tier": "Bello",
+"Tierart": "Hund",
+"Letzter Besuch": "22.03.2026",
+"Versichert": "ja"
+}
+},
+{
+"name": "Lüder Tönnies",
+"email": "luder_tonnies@ahlnetz.example",
+"phone": "05552473157",
+"street": "Lindenallee 98",
+"city": "Nieder-Ahl",
+"postcode": "23706",
+"since": "2018-04-29",
+"owesCents": 4380,
+"mayEmail": true,
+"extra": {
+"Pat.-Nr.": "92850",
+"Tier": "Flöckchen",
+"Tierart": "Hund",
+"Letzter Besuch": "25.05.2026",
+"Versichert": "ja"
+}
+},
+{
+"name": "Anne Möller",
+"email": "annemoller@ahlnetz.example",
+"phone": "05558837814",
+"street": "Seestraße 126",
+"city": "Süderbrück",
+"postcode": "22933",
+"since": "2024-06-23",
+"owesCents": 0,
+"mayEmail": false,
+"extra": {
+"Pat.-Nr.": "90553",
+"Tier": "Minka",
+"Tierart": "Katze",
+"Letzter Besuch": "28.07.2025",
+"Versichert": "nein"
+}
+},
+{
+"name": "Sören Petersen",
+"email": "soren_petersen31@ahlnetz.example",
+"phone": "05554394019",
+"street": "Seestraße 153",
+"city": "Ahlsee",
+"postcode": "27786",
+"since": "2010-08-23",
+"owesCents": -3315,
+"mayEmail": true,
+"extra": {
+"Pat.-Nr.": "50265",
+"Tier": "Minka",
+"Tierart": "Hund",
+"Letzter Besuch": "16.01.2026",
+"Versichert": "nein"
+}
+},
+{
+"name": "Birte Claußen",
+"email": "birte_claussen@ahlnetz.example",
+"phone": "05558930520",
+"street": "Deichweg 63",
+"city": "Ahlsee",
+"postcode": "27786",
+"since": "2017-04-21",
+"owesCents": 182521,
+"mayEmail": false,
+"extra": {
+"Pat.-Nr.": "11874",
+"Tier": "Flöckchen",
+"Tierart": "Hund",
+"Letzter Besuch": "08.08.2025",
+"Versichert": "ja"
+}
+},
+{
+"name": "Hannelore Claußen",
+"email": "hanneloreclaussen@ahlnetz.example",
+"phone": null,
+"street": "Deichweg 75",
+"city": "Kleinmöhr",
+"postcode": "24910",
+"since": null,
+"owesCents": 0,
+"mayEmail": false,
+"extra": {
+"Pat.-Nr.": "65094",
+"Tier": "Flöckchen",
+"Tierart": "Hund",
+"Letzter Besuch": "04.03.2026",
+"Versichert": "ja"
+}
+},
+{
+"name": "Lüder Kühl",
+"email": null,
+"phone": "05558757016",
+"street": "Fährgasse 153",
+"city": "Ahlsee",
+"postcode": "27786",
+"since": "2019-08-24",
+"owesCents": 108253,
+"mayEmail": false,
+"extra": {
+"Pat.-Nr.": "68723",
+"Tier": "Rex",
+"Tierart": "Kaninchen",
+"Letzter Besuch": "20.09.2025",
+"Versichert": "nein"
+}
+},
+{
+"name": "Hauke Möller",
+"email": "haukemoller@ahlnetz.example",
+"phone": "05552940822",
+"street": "Lindenallee 79",
+"city": "Süderbrück",
+"postcode": "22933",
+"since": "2017-04-16",
+"owesCents": 0,
+"mayEmail": false,
+"extra": {
+"Pat.-Nr.": "14014",
+"Tier": "Flöckchen",
+"Tierart": "Katze",
+"Letzter Besuch": "03.10.2025",
+"Versichert": "ja"
+}
+},
+{
+"name": "Käthe Hansen",
+"email": "kathehansen@seepost.example",
+"phone": "05554256555",
+"street": "Seestraße 135",
+"city": "Süderbrück",
+"postcode": "22933",
+"since": "2012-07-17",
+"owesCents": 0,
+"mayEmail": false,
+"extra": {
+"Pat.-Nr.": "47824",
+"Tier": "Bello",
+"Tierart": "Katze",
+"Letzter Besuch": "03.08.2025",
+"Versichert": "ja"
+}
+},
+{
+"name": "Antje Großmann",
+"email": "antje_grossmann62@ahlnetz.example",
+"phone": "05555104037",
+"street": "Wiesengrund 77",
+"city": "Süderbrück",
+"postcode": "22933",
+"since": "2009-08-20",
+"owesCents": 0,
+"mayEmail": false,
+"extra": {
+"Pat.-Nr.": "83801",
+"Tier": "Minka",
+"Tierart": "Kaninchen",
+"Letzter Besuch": "26.05.2025",
+"Versichert": "nein"
+}
+},
+{
+"name": "Wiebke Rössler",
+"email": "wiebke_rossler7@ahlnetz.example",
+"phone": "05551077005",
+"street": "Schulstraße 2",
+"city": "Kleinmöhr",
+"postcode": "24910",
+"since": "2020-07-30",
+"owesCents": 106546,
+"mayEmail": false,
+"extra": {
+"Pat.-Nr.": "54484",
+"Tier": "Bello",
+"Tierart": "Katze",
+"Letzter Besuch": "24.06.2026",
+"Versichert": "ja"
+}
+},
+{
+"name": "Torben Bäumler",
+"email": "torben_baumler99@seepost.example",
+"phone": "05551347137",
+"street": "Seestraße 133",
+"city": "Ahlsee",
+"postcode": "27786",
+"since": "2019-12-13",
+"owesCents": -4808,
+"mayEmail": null,
+"extra": {
+"Pat.-Nr.": "57360",
+"Tier": "Bello",
+"Tierart": "Hund",
+"Letzter Besuch": "29.06.2025",
+"Versichert": "ja"
+}
+},
+{
+"name": "Antje Hansen",
+"email": "antje_hansen@ahlnetz.example",
+"phone": "05556514665",
+"street": "Wiesengrund 144",
+"city": "Süderbrück",
+"postcode": "22933",
+"since": "2009-05-11",
+"owesCents": 0,
+"mayEmail": true,
+"extra": {
+"Pat.-Nr.": "88360",
+"Tier": "Bello",
+"Tierart": "Katze",
+"Letzter Besuch": "02.07.2025",
+"Versichert": "ja"
+}
+},
+{
+"name": "Wiebke Höft",
+"email": "wiebke.hoft@ahlnetz.example",
+"phone": "05556991691",
+"street": "Fährgasse 70",
+"city": "Ahlsee",
+"postcode": "27786",
+"since": "2011-04-14",
+"owesCents": 17909,
+"mayEmail": null,
+"extra": {
+"Pat.-Nr.": "21578",
+"Tier": "Flöckchen",
+"Tierart": "Kaninchen",
+"Letzter Besuch": "19.02.2025",
+"Versichert": "ja"
+}
+},
+{
+"name": "Günter Wörner",
+"email": null,
+"phone": "05555901192",
+"street": "Deichweg 4",
+"city": "Süderbrück",
+"postcode": "22933",
+"since": "2016-11-20",
+"owesCents": 159218,
+"mayEmail": true,
+"extra": {
+"Pat.-Nr.": "41574",
+"Tier": "Flöckchen",
+"Tierart": "Hund",
+"Letzter Besuch": "10.03.2026",
+"Versichert": "ja"
+}
+},
+{
+"name": "Elke Petersen",
+"email": "elke.petersen@seepost.example",
+"phone": "05555279566",
+"street": "Fährgasse 82",
+"city": "Nieder-Ahl",
+"postcode": "23706",
+"since": "2011-05-03",
+"owesCents": -8014,
+"mayEmail": false,
+"extra": {
+"Pat.-Nr.": "23960",
+"Tier": "Bello",
+"Tierart": "Kaninchen",
+"Letzter Besuch": "16.06.2026",
+"Versichert": "ja"
+}
+},
+{
+"name": "Silke Großmann",
+"email": null,
+"phone": "05554421495",
+"street": "Lindenallee 6",
+"city": "Nieder-Ahl",
+"postcode": "23706",
+"since": "2025-02-11",
+"owesCents": 0,
+"mayEmail": true,
+"extra": {
+"Pat.-Nr.": "2876",
+"Tier": "Bello",
+"Tierart": "Kaninchen",
+"Letzter Besuch": "29.08.2025",
+"Versichert": "ja"
+}
+},
+{
+"name": "Björn Brodersen",
+"email": "bjornbrodersen@ahlnetz.example",
+"phone": "05558133094",
+"street": "Wiesengrund 5",
+"city": "Ahlsee",
+"postcode": "27786",
+"since": "2022-10-09",
+"owesCents": 0,
+"mayEmail": true,
+"extra": {
+"Pat.-Nr.": "46134",
+"Tier": "Flöckchen",
+"Tierart": "Hund",
+"Letzter Besuch": "13.10.2025",
+"Versichert": "ja"
+}
+},
+{
+"name": "Hannelore Großmann",
+"email": "hannelore.grossmann@ahlnetz.example",
+"phone": "05558674655",
+"street": "Wiesengrund 51",
+"city": "Süderbrück",
+"postcode": "22933",
+"since": "2014-03-14",
+"owesCents": 0,
+"mayEmail": true,
+"extra": {
+"Pat.-Nr.": "26603",
+"Tier": "Rex",
+"Tierart": "Kaninchen",
+"Letzter Besuch": "15.02.2026",
+"Versichert": "nein"
+}
+},
+{
+"name": "Jörg Hansen",
+"email": "jorg_hansen23@ahlnetz.example",
+"phone": "05551677393",
+"street": "Seestraße 154",
+"city": "Kleinmöhr",
+"postcode": "24910",
+"since": "2010-09-20",
+"owesCents": 0,
+"mayEmail": true,
+"extra": {
+"Pat.-Nr.": "92909",
+"Tier": "Minka",
+"Tierart": "Kaninchen",
+"Letzter Besuch": "19.09.2025",
+"Versichert": "nein"
+}
+},
+{
+"name": "Birte Voß",
+"email": "birte.voss@ahlnetz.example",
+"phone": "05557752839",
+"street": "Fährgasse 18",
+"city": "Kleinmöhr",
+"postcode": "24910",
+"since": "2025-01-23",
+"owesCents": 0,
+"mayEmail": true,
+"extra": {
+"Pat.-Nr.": "85137",
+"Tier": "Minka",
+"Tierart": "Hund",
+"Letzter Besuch": "04.08.2025",
+"Versichert": "nein"
+}
+},
+{
+"name": "Antje Möller",
+"email": "antjemoller@ahlnetz.example",
+"phone": "05552577056",
+"street": "Schulstraße 81",
+"city": "Kleinmöhr",
+"postcode": "24910",
+"since": "2009-09-23",
+"owesCents": 113576,
+"mayEmail": null,
+"extra": {
+"Pat.-Nr.": "15141",
+"Tier": "Minka",
+"Tierart": "Hund",
+"Letzter Besuch": "02.05.2025",
+"Versichert": "nein"
+}
+},
+{
+"name": "Mareike Höft",
+"email": "mareike.hoft@seepost.example",
+"phone": null,
+"street": "Deichweg 51",
+"city": "Süderbrück",
+"postcode": "22933",
+"since": null,
+"owesCents": 0,
+"mayEmail": true,
+"extra": {
+"Pat.-Nr.": "99383",
+"Tier": "Rex",
+"Tierart": "Kaninchen",
+"Letzter Besuch": "09.03.2026",
+"Versichert": "nein"
+}
+},
+{
+"name": "Björn Krüger",
+"email": "bjorn.kruger@seepost.example",
+"phone": "05552002694",
+"street": "Mühlenstraße 27",
+"city": "Süderbrück",
+"postcode": "22933",
+"since": "2024-02-11",
+"owesCents": 0,
+"mayEmail": true,
+"extra": {
+"Pat.-Nr.": "38407",
+"Tier": "Rex",
+"Tierart": "Katze",
+"Letzter Besuch": "28.09.2025",
+"Versichert": "nein"
+}
+},
+{
+"name": "Björn Lorenzen",
+"email": "bjornlorenzen@ahlnetz.example",
+"phone": "05553737917",
+"street": "Wiesengrund 114",
+"city": "Kleinmöhr",
+"postcode": "24910",
+"since": "2022-03-15",
+"owesCents": 257013,
+"mayEmail": true,
+"extra": {
+"Pat.-Nr.": "71473",
+"Tier": "Minka",
+"Tierart": "Katze",
+"Letzter Besuch": "12.07.2025",
+"Versichert": "nein"
+}
+},
+{
+"name": "Antje Lorenzen",
+"email": "antje_lorenzen69@seepost.example",
+"phone": "05556720193",
+"street": "Wiesengrund 152",
+"city": "Süderbrück",
+"postcode": "22933",
+"since": "2011-03-01",
+"owesCents": 0,
+"mayEmail": false,
+"extra": {
+"Pat.-Nr.": "54848",
+"Tier": "Bello",
+"Tierart": "Kaninchen",
+"Letzter Besuch": "11.01.2026",
+"Versichert": "ja"
+}
+},
+{
+"name": "Frauke Lorenzen",
+"email": "frauke_lorenzen@ahlnetz.example",
+"phone": "05556981599",
+"street": "Mühlenstraße 30",
+"city": "Ahlsee",
+"postcode": "27786",
+"since": "2020-03-02",
+"owesCents": 7265,
+"mayEmail": true,
+"extra": {
+"Pat.-Nr.": "21788",
+"Tier": "Bello",
+"Tierart": "Kaninchen",
+"Letzter Besuch": "08.03.2026",
+"Versichert": "ja"
+}
+},
+{
+"name": "Grete Claußen",
+"email": "grete.claussen@ahlnetz.example",
+"phone": "05556193498",
+"street": "Hafenstraße 92",
+"city": "Süderbrück",
+"postcode": "22933",
+"since": "2011-01-16",
+"owesCents": -8932,
+"mayEmail": true,
+"extra": {
+"Pat.-Nr.": "20695",
+"Tier": "Rex",
+"Tierart": "Katze",
+"Letzter Besuch": "21.10.2025",
+"Versichert": "nein"
+}
+},
+{
+"name": "Hannelore Thießen",
+"email": "hannelore_thiessen@seepost.example",
+"phone": "05558724760",
+"street": "Hafenstraße 43",
+"city": "Ahlsee",
+"postcode": "27786",
+"since": "2020-03-22",
+"owesCents": 2554,
+"mayEmail": false,
+"extra": {
+"Pat.-Nr.": "16693",
+"Tier": "Minka",
+"Tierart": "Katze",
+"Letzter Besuch": "13.02.2025",
+"Versichert": "nein"
+}
+},
+{
+"name": "Sören Krüger",
+"email": "soren_kruger@ahlnetz.example",
+"phone": "05558086818",
+"street": "Hafenstraße 149",
+"city": "Kleinmöhr",
+"postcode": "24910",
+"since": "2021-09-30",
+"owesCents": 164317,
+"mayEmail": null,
+"extra": {
+"Pat.-Nr.": "77915",
+"Tier": "Rex",
+"Tierart": "Kaninchen",
+"Letzter Besuch": "23.09.2025",
+"Versichert": "nein"
+}
+},
+{
+"name": "Jörg Schröder",
+"email": "jorg.schroder@ahlnetz.example",
+"phone": "05556415580",
+"street": "Mühlenstraße 113",
+"city": "Kleinmöhr",
+"postcode": "24910",
+"since": "2009-02-19",
+"owesCents": 300822,
+"mayEmail": false,
+"extra": {
+"Pat.-Nr.": "51090",
+"Tier": "Flöckchen",
+"Tierart": "Hund",
+"Letzter Besuch": "20.02.2026",
+"Versichert": "ja"
+}
+},
+{
+"name": "Grete Bäumler",
+"email": "grete_baumler@ahlnetz.example",
+"phone": "05554570275",
+"street": "Fährgasse 73",
+"city": "Süderbrück",
+"postcode": "22933",
+"since": "2019-11-08",
+"owesCents": 0,
+"mayEmail": true,
+"extra": {
+"Pat.-Nr.": "62852",
+"Tier": "Bello",
+"Tierart": "Kaninchen",
+"Letzter Besuch": "18.06.2025",
+"Versichert": "ja"
+}
+},
+{
+"name": "Mareike Petersen",
+"email": "mareikepetersen29@ahlnetz.example",
+"phone": "05554707207",
+"street": "Seestraße 3",
+"city": "Ahlsee",
+"postcode": "27786",
+"since": "2010-04-11",
+"owesCents": -4995,
+"mayEmail": false,
+"extra": {
+"Pat.-Nr.": "1973",
+"Tier": "Minka",
+"Tierart": "Kaninchen",
+"Letzter Besuch": "19.11.2025",
+"Versichert": "nein"
+}
+},
+{
+"name": "Lüder Thießen",
+"email": "luder_thiessen68@seepost.example",
+"phone": "05559034981",
+"street": "Hafenstraße 54",
+"city": "Ahlsee",
+"postcode": "27786",
+"since": "2021-01-22",
+"owesCents": 0,
+"mayEmail": null,
+"extra": {
+"Pat.-Nr.": "93437",
+"Tier": "Minka",
+"Tierart": "Kaninchen",
+"Letzter Besuch": "01.10.2025",
+"Versichert": "nein"
+}
+},
+{
+"name": "Ingo Lorenzen",
+"email": "ingo_lorenzen@seepost.example",
+"phone": "05553107908",
+"street": "Schulstraße 144",
+"city": "Süderbrück",
+"postcode": "22933",
+"since": "2025-11-04",
+"owesCents": 0,
+"mayEmail": false,
+"extra": {
+"Pat.-Nr.": "96054",
+"Tier": "Flöckchen",
+"Tierart": "Hund",
+"Letzter Besuch": "15.05.2026",
+"Versichert": "ja"
+}
+},
+{
+"name": "Birte Krüger",
+"email": "birtekruger@seepost.example",
+"phone": "05554293956",
+"street": "Schulstraße 27b",
+"city": "Ahlsee",
+"postcode": "27786",
+"since": "2016-08-21",
+"owesCents": 0,
+"mayEmail": true,
+"extra": {
+"Pat.-Nr.": "83724",
+"Tier": "Bello",
+"Tierart": "Hund",
+"Letzter Besuch": "15.05.2025",
+"Versichert": "ja"
+}
+},
+{
+"name": "Torben Schröder",
+"email": "torben.schroder@seepost.example",
+"phone": "05557608867",
+"street": "Hafenstraße 109b",
+"city": "Süderbrück",
+"postcode": "22933",
+"since": "2025-06-06",
+"owesCents": 21183,
+"mayEmail": true,
+"extra": {
+"Pat.-Nr.": "22063",
+"Tier": "Rex",
+"Tierart": "Katze",
+"Letzter Besuch": "17.06.2026",
+"Versichert": "nein"
+}
+},
+{
+"name": "Birte Schröder",
+"email": "birteschroder@ahlnetz.example",
+"phone": "05557421989",
+"street": "Schulstraße 144",
+"city": "Süderbrück",
+"postcode": "22933",
+"since": "2011-01-01",
+"owesCents": 0,
+"mayEmail": true,
+"extra": {
+"Pat.-Nr.": "4892",
+"Tier": "Bello",
+"Tierart": "Kaninchen",
+"Letzter Besuch": "14.08.2026",
+"Versichert": "ja"
+}
+},
+{
+"name": "Silke Bäumler",
+"email": null,
+"phone": "05559113319",
+"street": "Seestraße 64",
+"city": "Kleinmöhr",
+"postcode": "24910",
+"since": "2015-08-26",
+"owesCents": 0,
+"mayEmail": false,
+"extra": {
+"Pat.-Nr.": "92489",
+"Tier": "Minka",
+"Tierart": "Kaninchen",
+"Letzter Besuch": "18.01.2026",
+"Versichert": "nein"
+}
+},
+{
+"name": "Frauke Tönnies",
+"email": "frauke.tonnies@ahlnetz.example",
+"phone": "05553668219",
+"street": "Lindenallee 105",
+"city": "Nieder-Ahl",
+"postcode": "23706",
+"since": "2019-05-08",
+"owesCents": 0,
+"mayEmail": null,
+"extra": {
+"Pat.-Nr.": "50591",
+"Tier": "Rex",
+"Tierart": "Kaninchen",
+"Letzter Besuch": "19.08.2025",
+"Versichert": "nein"
+}
+},
+{
+"name": "Hannelore Müller",
+"email": "hannelore_muller75@ahlnetz.example",
+"phone": "05555253032",
+"street": "Hafenstraße 13",
+"city": "Süderbrück",
+"postcode": "22933",
+"since": "2023-05-19",
+"owesCents": 12472,
+"mayEmail": true,
+"extra": {
+"Pat.-Nr.": "97191",
+"Tier": "Rex",
+"Tierart": "Hund",
+"Letzter Besuch": "22.02.2025",
+"Versichert": "nein"
+}
+},
+{
+"name": "Jürgen Kühl",
+"email": null,
+"phone": "05557189696",
+"street": "Hafenstraße 17",
+"city": "Nieder-Ahl",
+"postcode": "23706",
+"since": "2016-10-18",
+"owesCents": 214794,
+"mayEmail": false,
+"extra": {
+"Pat.-Nr.": "98575",
+"Tier": "Rex",
+"Tierart": "Katze",
+"Letzter Besuch": "18.05.2026",
+"Versichert": "nein"
+}
+},
+{
+"name": "Björn Thießen",
+"email": "bjornthiessen@seepost.example",
+"phone": "05557102808",
+"street": "Lindenallee 71",
+"city": "Kleinmöhr",
+"postcode": "24910",
+"since": "2009-11-06",
+"owesCents": -9726,
+"mayEmail": false,
+"extra": {
+"Pat.-Nr.": "44458",
+"Tier": "Flöckchen",
+"Tierart": "Katze",
+"Letzter Besuch": "26.01.2026",
+"Versichert": "ja"
+}
+},
+{
+"name": "Ingo Hansen",
+"email": "ingohansen80@ahlnetz.example",
+"phone": null,
+"street": "Wiesengrund 23",
+"city": "Ahlsee",
+"postcode": "27786",
+"since": "2017-12-13",
+"owesCents": 277304,
+"mayEmail": false,
+"extra": {
+"Pat.-Nr.": "59550",
+"Tier": "Flöckchen",
+"Tierart": "Hund",
+"Letzter Besuch": "17.10.2025",
+"Versichert": "ja"
+}
+},
+{
+"name": "Lüder Möller",
+"email": null,
+"phone": "05554357178",
+"street": "Deichweg 92",
+"city": "Nieder-Ahl",
+"postcode": "23706",
+"since": "2014-08-14",
+"owesCents": 0,
+"mayEmail": null,
+"extra": {
+"Pat.-Nr.": "56018",
+"Tier": "Flöckchen",
+"Tierart": "Kaninchen",
+"Letzter Besuch": "19.12.2025",
+"Versichert": "ja"
+}
+},
+{
+"name": "Mareike Rössler",
+"email": "mareike.rossler@ahlnetz.example",
+"phone": "05555197671",
+"street": "Schulstraße 147",
+"city": "Ahlsee",
+"postcode": "27786",
+"since": "2022-08-17",
+"owesCents": 6640,
+"mayEmail": false,
+"extra": {
+"Pat.-Nr.": "71578",
+"Tier": "Flöckchen",
+"Tierart": "Katze",
+"Letzter Besuch": "18.12.2025",
+"Versichert": "ja"
+}
+},
+{
+"name": "Birte Grunwald",
+"email": null,
+"phone": "05555231691",
+"street": "Seestraße 127",
+"city": "Nieder-Ahl",
+"postcode": "23706",
+"since": "2020-08-13",
+"owesCents": 0,
+"mayEmail": true,
+"extra": {
+"Pat.-Nr.": "42300",
+"Tier": "Bello",
+"Tierart": "Hund",
+"Letzter Besuch": "03.04.2025",
+"Versichert": "ja"
+}
+},
+{
+"name": "Lüder Schröder",
+"email": "luder.schroder@ahlnetz.example",
+"phone": null,
+"street": "Deichweg 132",
+"city": "Süderbrück",
+"postcode": "22933",
+"since": null,
+"owesCents": 0,
+"mayEmail": true,
+"extra": {
+"Pat.-Nr.": "64402",
+"Tier": "Flöckchen",
+"Tierart": "Katze",
+"Letzter Besuch": "03.06.2026",
+"Versichert": "ja"
+}
+},
+{
+"name": "Mareike Müller",
+"email": "mareikemuller34@ahlnetz.example",
+"phone": "05555116637",
+"street": "Deichweg 8",
+"city": "Ahlsee",
+"postcode": "27786",
+"since": null,
+"owesCents": 0,
+"mayEmail": null,
+"extra": {
+"Pat.-Nr.": "50118",
+"Tier": "Flöckchen",
+"Tierart": "Hund",
+"Letzter Besuch": "05.07.2026",
+"Versichert": "ja"
+}
+},
+{
+"name": "Heike Voß",
+"email": null,
+"phone": "05555369715",
+"street": "Schulstraße 36a",
+"city": "Ahlsee",
+"postcode": "27786",
+"since": "2011-10-29",
+"owesCents": 0,
+"mayEmail": true,
+"extra": {
+"Pat.-Nr.": "60666",
+"Tier": "Flöckchen",
+"Tierart": "Hund",
+"Letzter Besuch": "09.05.2025",
+"Versichert": "ja"
+}
+},
+{
+"name": "Jürgen Nissen",
+"email": "jurgennissen@seepost.example",
+"phone": "05553941518",
+"street": "Hafenstraße 84",
+"city": "Kleinmöhr",
+"postcode": "24910",
+"since": "2011-12-24",
+"owesCents": 0,
+"mayEmail": false,
+"extra": {
+"Pat.-Nr.": "51059",
+"Tier": "Rex",
+"Tierart": "Kaninchen",
+"Letzter Besuch": "07.03.2026",
+"Versichert": "nein"
+}
+},
+{
+"name": "Ingo Rössler",
+"email": "ingo.rossler27@seepost.example",
+"phone": "05552364831",
+"street": "Seestraße 146",
+"city": "Süderbrück",
+"postcode": "22933",
+"since": "2015-01-25",
+"owesCents": 193978,
+"mayEmail": false,
+"extra": {
+"Pat.-Nr.": "18626",
+"Tier": "Flöckchen",
+"Tierart": "Kaninchen",
+"Letzter Besuch": "14.08.2025",
+"Versichert": "ja"
+}
+}
+]
+}

@@ -1,0 +1,7 @@
+#!/bin/sh
+set -eu
+cd "$(dirname "$0")"
+bun install --frozen-lockfile --ignore-scripts
+export EXPO_NO_BUNDLE_SPLITTING=1 EXPO_OFFLINE=1 EXPO_NO_TELEMETRY=1
+./node_modules/.bin/expo export --platform web --max-workers 5
+node cache.mjs

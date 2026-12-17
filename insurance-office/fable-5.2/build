@@ -1,0 +1,9 @@
+#!/usr/bin/env bash
+# Builds everything from a clean checkout: packages, pages, and the database from seed/.
+set -euo pipefail
+cd "$(dirname "$(readlink -f "$0")")"
+node -e 'const [a]=process.versions.node.split(".");if(+a<24){console.error("Needs Node 24 or newer, this is "+process.versions.node);process.exit(1)}'
+npm ci --no-audit --no-fund --loglevel=error
+node scripts/bundle.ts
+rm -rf var && node --disable-warning=ExperimentalWarning server/import.ts
+echo "Built. Start it with ./run --port 4100"

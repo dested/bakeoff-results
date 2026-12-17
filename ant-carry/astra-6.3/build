@@ -1,0 +1,7 @@
+#!/bin/sh
+set -eu
+cd "$(dirname "$0")"
+for file in *.mjs; do node --check "$file"; done
+mkdir -p dist
+cp index.html style.css *.mjs dist/
+cp -R fonts dist/

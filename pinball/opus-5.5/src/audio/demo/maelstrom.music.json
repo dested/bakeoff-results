@@ -1,0 +1,220 @@
+{
+  "title": "Maelstrom",
+  "bpm": 138,
+  "key": "D",
+  "scale": "dorian",
+  "tracks": {
+    "guitar": { "inst": "surfGuitar", "gain": 1.2, "pan": -0.1, "octave": 3 },
+    "chug": { "inst": "mutedGuitar", "gain": 0.42, "pan": 0.32 },
+    "bass": { "inst": "uprightBass", "gain": 0.85 },
+    "accordion": { "inst": "accordion", "gain": 1.1, "pan": 0.24, "octave": 4 },
+    "squeeze": { "inst": "accordion", "gain": 0.5, "pan": 0.42, "octave": 4, "minIntensity": 0.35 },
+    "strings": { "inst": "strings", "gain": 0.5, "pan": -0.2, "minIntensity": 0.25 },
+    "brass": { "inst": "brass", "gain": 0.62, "pan": -0.28, "minIntensity": 0.55 },
+    "horns": { "inst": "brass", "gain": 1.15, "pan": -0.12 },
+    "lowBrass": { "inst": "lowBrass", "gain": 0.5, "pan": 0.1, "octave": 2, "minIntensity": 0.7 },
+    "choir": { "inst": "choir", "gain": 0.42, "octave": 4, "minIntensity": 0.8 },
+    "theremin": { "inst": "theremin", "gain": 0.4, "pan": 0.12, "echo": 0.25 },
+    "ooh": { "inst": "choirOoh", "gain": 0.4, "octave": 4 },
+    "tremolo": { "inst": "tremoloStrings", "gain": 0.4, "pan": -0.15 },
+    "vibes": { "inst": "vibraphone", "gain": 0.6, "pan": 0.22, "echo": 0.3 },
+    "harp": { "inst": "harp", "gain": 0.4, "pan": -0.3, "echo": 0.2 },
+    "kit": { "inst": "drums", "gain": 0.72 },
+    "perc": { "inst": "drums", "gain": 0.36, "reverb": 0.25, "minIntensity": 0.45 }
+  },
+  "patterns": {
+    "surf": { "kick": "x...xx.. | x...xx.x", "snare": "..xx..x.", "hat": "xoxoxoxo", "crash": "X | . | . | . | . | . | . | ." },
+    "surfRide": { "kick": "x...xx.. | x...xx.x", "snare": "..xx..X. | ..xx..Xo", "ride": "xoxoxoxo", "crash": "X | . | . | . | x | . | . | ." },
+    "shanty": { "kick": "x.x.x.x.", "snare": "..x...x. | ..x...xo", "ride": "x.xox.xo", "openHat": ".......x | ........", "crash": "x | . | . | . | x | . | . | ." },
+    "swellPerc": { "taiko": "X..x..x.", "tambourine": "..x...x." },
+    "storm": { "taiko": "X.....x.....x...", "tomLow": "x..ox..ox..ox.ox", "tomMid": "..o...x...o...x.", "hat": "x...x...x...x..." },
+    "double": { "kick": "x.x.x.x.", "snare": ".x.x.x.X", "ride": "x.x.x.x.", "crash": "X | . | . | . | x | . | . | ." },
+    "bigPerc": { "taiko": "X..x..x.X..x.ox.", "tambourine": "x.o.x.o.x.o.x.o." },
+    "bassA": "D2 - D2 D2 A2 - D3 A2 | G2 - G2 G2 D3 - B2 G2 | C2 - C2 C2 G2 - C3 G2 | A1 - A1 A1 E2 - A2 C#2 | D2 - D2 D2 A2 - D3 D2 | C2 - C2 C2 G2 - C3 C2 | Bb1 - Bb1 Bb1 F2 - Bb2 Bb1 | A1 - A1 A1 C#2 - E2 C#2",
+    "bassA2": "D2 - D2 D2 A2 - D3 A2 | G2 - G2 G2 D3 - B2 G2 | C2 - C2 C2 G2 - C3 G2 | A1 - A1 A1 E2 - A2 C#2 | D2 - D2 D2 A2 - D3 D2 | C2 - C2 C2 G2 - C3 C2 | Bb1 - Bb1 Bb1 A1 - C#2 - | D2 - A1 A1 D2 - E2 -",
+    "bassB": "F2 - F2 F2 C3 - A2 F2 | C2 - C2 C2 G2 - E2 C2 | G2 - G2 G2 D3 - Bb2 G2 | D2 - D2 D2 A2 - F2 D2 | F2 - F2 F2 C3 - A2 F2 | E2 - E2 E2 G2 - C3 C2 | Bb1 - Bb1 Bb1 F2 - D2 Bb1 | A1 - A1 A1 E2 - C#2 E2",
+    "hook": "D3 - - D3 F3 - A3 - | B3 - A3 F3 G3 - - - | E3 - - E3 G3 - C4 - | C4 - B3 G3 A3 - - - | D4 - - C4 A3 - F3 - | C4 - - Bb3 G3 - E3 - | Bb3 - - A3 F3 - D3 - | C#3 - E3 - A3 - G3 E3",
+    "hookEnd": "D3 - - D3 F3 - A3 - | B3 - A3 F3 G3 - - - | E3 - - E3 G3 - C4 - | C4 - B3 G3 A3 - - - | D4 - - C4 A3 - F3 - | C4 - - Bb3 G3 - E3 - | Bb3 - A3 G3 E3 - C#3 - | D3! - - - - - . .",
+    "hookThirds": "F4 - - F4 A4 - D5 - | D5 - C5 A4 B4 - - - | G4 - - G4 C5 - E5 - | E5 - D5 B4 C5 - - - | F5 - - E5 C5 - A4 - | E5 - - D5 Bb4 - G4 - | D5 - C5 Bb4 G4 - E4 - | F4 - - - - - . .",
+    "chorus": "C5 - - - A4 - C5 - | G4 - - - - - E4 G4 | Bb4 - - - G4 - Bb4 - | A4 - - - - - . . | C5 - D5 E5 F5 - F5 - | G5 - - F5 E5 - C5 - | F5 - - E5 D5 - Bb4 - | C#5 - E5 - A5! - - -"
+  },
+  "sections": {
+    "A1": {
+      "chords": "Dm | G7 | C | Am | Dm | C | Bb | A7",
+      "parts": {
+        "guitar": "@hook",
+        "bass": "@bassA",
+        "accordion": ". | . . . . . B4' D5' B4' | . | . . . . . C5' E5' C5' | . | . | . | . . . . . C#5 E5 G5",
+        "squeeze": ". . x' . . . x' .",
+        "strings": ". | . | . | . | x? - - - | x? - - - | x - - - | x - - -",
+        "brass": ". | . . . . . . x' x!' | . | . . . . . . x' x!' | x!' . . . . . . . | x!' . . . . . . . | x!' . . . . . . . | x - - - - - . .",
+        "lowBrass": ". | . | . | . | r - - - | r - - - | r - - - | r - - -",
+        "kit": "@surf",
+        "perc": "@swellPerc"
+      },
+      "fill": { "kick": "x.......x.......", "snare": "x.xxx.x.........", "tomHigh": "........xx......", "tomMid": "..........xx....", "tomLow": "............xxxX" },
+      "dynamics": { "strings": [0.6, 0.6, 0.7, 1.1] }
+    },
+    "A2": {
+      "like": "A1",
+      "chords": "Dm | G7 | C | Am | Dm | C | Bb A7 | Dm",
+      "parts": {
+        "guitar": "@hookEnd",
+        "bass": "@bassA2",
+        "accordion": "D5' . . . . . . . | . . . . D5' B4' G4' B4' | . | . . . . E5' C5' A4' C5' | F5? - - E5? C5? - A4? - | E5? - - D5? Bb4? - G4? - | D5? - C5? Bb4? G4? - E4? - | F4 - - - . . A4 Bb4",
+        "chug": "r' r' r' r5' r' r' r5' r'",
+        "strings": ". | . | . | . | x? - - - | x? - - - | x - x - | x - - -",
+        "lowBrass": ". | . | . | . | r - - - | r - - - | r - r - | r - - -",
+        "brass": "x!' . . . . . . . | . . . . . . x' x!' | . | . . . . . . x' x!' | x!' . . . . . . . | x!' . . . . . . . | x!' . . . x!' . . . | x! - - . . . . ."
+      },
+      "fill": { "kick": "x.....x.x.......", "snare": "....x.....xxxxXX", "crash": "x..............." }
+    },
+    "B": {
+      "chords": "F | C | Gm | Dm | F | C/E | Bb | A7",
+      "parts": {
+        "accordion": "@chorus",
+        "guitar": ". | . . C3 E3 G3 - C4 - | . | . . D3 F3 A3 - D4 - | . | . | . . . . . . D3 F3 | A3*4 A3*4 C#4*4 E4*4",
+        "chug": "r' r' r5' r' r' r5' r' r5'",
+        "squeeze": ". . x' . . . x' .",
+        "bass": "@bassB",
+        "strings": "x - - - | x - - - | x - - - | x - - - | x - - - | x - - - | x - - - | x - - -",
+        "brass": ". | . | . | . | x!' . . . . . . . | x!' . . . . . . . | x!' . . . . . . . | x' . x' . x! - - -",
+        "lowBrass": "r - - - | r - - - | r - - - | r - - - | r - - - | r - - - | r - - - | r - - -",
+        "kit": "@shanty",
+        "perc": "@swellPerc"
+      },
+      "fill": { "kick": "x...x...x...x...", "snare": "x..xx..xx.xxXxXX", "tomLow": "........x.x.x.x." },
+      "dynamics": { "strings": [0.6, 0.7, 1], "chug": [0.8, 1], "guitar": [0.65, 0.65, 0.75], "accordion": [1, 1.1] }
+    },
+    "A3": {
+      "like": "A2",
+      "parts": {
+        "accordion": "@hookThirds",
+        "strings": "x - - - | x - - - | x - - - | x - - - | x - - - | x - - - | x - x - | x - - .",
+        "choir": ". | . | . | . | x - - - | x - - - | x - x - | x - - .",
+        "kit": "@surfRide"
+      }
+    },
+    "storm": {
+      "chords": "Dm | Bb/D Dm | Eb | Dm | Dm | Dm C | Gm | A7",
+      "parts": {
+        "guitar": "D3*2 D3*2 F3*2 D3*2 Eb3*2 D3*2 C#3*2 D3*2 | D3*2 D3*2 Bb3*2 D3*2 A3*2 F3*2 Eb3*2 D3*2 | Eb3*2 Eb3*2 G3*2 Eb3*2 F3*2 Eb3*2 D3*2 Eb3*2 | D3*2 D3*2 F3*2 D3*2 Eb3*2 D3*2 C#3*2 D3*2 | D3*2 D3*2 F3*2 D3*2 Eb3*2 D3*2 C#3*2 D3*2 | D3*2 D3*2 A3*2 D3*2 G3*2 F3*2 E3*2 D3*2 | G3*2 G3*2 Bb3*2 G3*2 A3*2 G3*2 F#3*2 G3*2 | A3*2 A3*2 C#4*2 A3*2 Bb3*2 A3*2 G3*2 E3*2",
+        "theremin": "A4 - - - - - - - | ~Bb4 - - - ~A4 - - - | ~G4 - - - ~Bb4 - - - | ~A4 - - - - - . . | ~D5 - - - - - - - | ~F5 - - - ~E5 - - - | ~D5 - - - ~Bb4 - ~G4 - | ~C#5 - - - ~E5 - - -",
+        "bass": "D2 . . D2 . . D2 . | D2 . . D2 . . A1 . | Eb2 . . Eb2 . . Eb2 . | D2 . . D2 . . A1 . | D2 . . D2 . . D2 . | D2 . . D2 C2 . C2 . | G2 . . G2 . . D2 . | A1 . . A1 . . C#2 .",
+        "strings": ". | . | . | . | x - - - | x - x - | x - - - | x - - -",
+        "choir": "x - - - | x - x - | x - - - | x - - - | x - - - | x - x - | x - - - | x - - -",
+        "brass": ". | . | . | . | . | . | x' . . x' . . x' . | x' . . x' . . x! -",
+        "lowBrass": "r - - - - - . . | . | r - - - - - . . | r - - - - - . . | r - - - - - . . | . | r - - - - - . . | r - - - - - - -",
+        "kit": "@storm",
+        "perc": { "taiko": "x..x..x.", "swell": ". | . | . | . | . | . | . | x" }
+      },
+      "fill": { "taiko": "X..x..x.X.x.xxXX", "tomLow": "x..x..x.x.xxxxxx", "tomMid": "..x..x..x.x.x.x.", "snare": "............xxXX" },
+      "dynamics": { "guitar": [0.75, 0.8, 1], "kit": [0.75, 0.85, 1], "strings": [0.5, 0.6, 1.1] }
+    },
+    "vamp": {
+      "chords": "Dm | Dm | Eb | A7",
+      "parts": {
+        "chug": "D3 D3 F3 D3 Eb3 D3 C#3 D3 | D3 D3 F3 D3 G3 F3 Eb3 D3 | Eb3 Eb3 G3 Eb3 F3 Eb3 D3 Eb3 | A2 A2 C#3 A2 Bb2 A2 C#3 E3",
+        "bass": "D2 . . D2 . . D2 . | D2 . . D2 . . A1 . | Eb2 . . Eb2 . . Eb2 . | A1 . . A1 . . C#2 .",
+        "tremolo": "A4 - - - - - - - | Bb4 - - - A4 - - - | Bb4 - - - G4 - - - | A4 - - - C#5 - E5 -",
+        "guitar": ". | . . . . . . . . | . | . . . . A3?*2 A3*2 C#4*2 E4!*2",
+        "vibes": "A4? . . . . . . . | . . . . . D5? . . | . | .",
+        "kit": { "hat": "x.xox.xo", "kick": "x.....x. | x.....x. | x.....x. | x.x.x.x.", "rim": "..x...x. | ..x...x. | ..x...x. | ..x.x.xx", "tomLow": ". | . | . | ....x.xx", "swell": ". | . | . | x" }
+      },
+      "dynamics": { "tremolo": [0.35, 0.5, 1.1], "chug": [0.95, 1.15], "kit": [0.7, 0.8, 1] }
+    },
+    "M1": {
+      "chords": "Dm | G7 | C | Am | Dm | C | Bb | A7",
+      "parts": {
+        "guitar": "D4*6 - - D4*2 F4*4 - A4*4 - | B4*4 - A4*2 F4*2 G4*8 - - - | E4*6 - - E4*2 G4*4 - C5*4 - | C5*4 - B4*2 G4*2 A4*8 - - - | D5*6 - - C5*2 A4*4 - F4*4 - | C5*6 - - Bb4*2 G4*4 - E4*4 - | Bb4*6 - - A4*2 F4*4 - D4*4 - | C#4*4 - E4*4 - A4*4 - G4*2 E4*2",
+        "horns": "D4! - - D4 F4 - A4 - | B4 - A4 F4 G4 - - - | E4! - - E4 G4 - C5 - | C5 - B4 G4 A4 - - - | D5! - - C5 A4 - F4 - | C5! - - Bb4 G4 - E4 - | Bb4! - - A4 F4 - D4 - | C#4 - E4 - A4! - - -",
+        "choir": "x - - - | x - - - | x - - - | x - - - | x - - - | x - - - | x - - - | x - - -",
+        "lowBrass": "r - r r r5 - r - | % | % | % | % | % | % | %",
+        "accordion": "v1 v2 v3 v2 v4 v3 v2 v3",
+        "bass": "r r5 r8 r5 r r5 r8 r5",
+        "kit": "@double",
+        "perc": "@bigPerc"
+      },
+      "fill": { "kick": "x.x.x.x.x.x.x.x.", "snare": "x.xxx.xxx.xxXXXX", "tomLow": "....x.x.....x.x.", "taiko": "X...X...X.X.X.X." },
+      "dynamics": { "accordion": [0.55, 0.55], "guitar": [0.68, 0.68] }
+    },
+    "M2": {
+      "like": "M1",
+      "chords": "Dm | G7 | C | Am | Dm | C | Bb A7 | Dm",
+      "parts": {
+        "guitar": "@hookThirds",
+        "choir": "x - - - | x - - - | x - - - | x - - - | x - - - | x - - - | x - x - | x - - -",
+        "lowBrass": "r - r r r5 - r - | % | % | % | % | % | r - r - r - r - | r - r r r - . .",
+        "horns": "D4! - - D4 F4 - A4 - | B4 - A4 F4 G4 - - - | E4! - - E4 G4 - C5 - | C5 - B4 G4 A4 - - - | D5! - - C5 A4 - F4 - | C5! - - Bb4 G4 - E4 - | Bb4! - A4 G4 E4 - C#4 - | D4! - - - D4' D4' D4! -",
+        "strings": "D5 - - - - - - - | D5 - - - B4 - - - | C5 - - - - - - - | C5 - - - E5 - - - | F5 - - - - - - - | E5 - - - - - - - | D5 - - - C#5 - - - | D5 - - - - - - -"
+      }
+    },
+    "M3": {
+      "chords": "F | C | Gm | Dm | F | C/E | Bb | A7",
+      "parts": {
+        "horns": "@chorus",
+        "accordion": "v1 v2 v3 v2 v4 v3 v2 v3",
+        "guitar": "r*4 r5*4 r8*4 r5*4",
+        "choir": "x - - - | x - - - | x - - - | x - - - | x - - - | x - - - | x - - - | x - - -",
+        "strings": "F5 - - - - - - - | E5 - - - - - - - | D5 - - - - - - - | D5 - - - - - - - | F5 - - - A5 - - - | G5 - - - - - - - | F5 - - - D5 - - - | E5 - - - C#5 - - -",
+        "lowBrass": "r - - r r5 - r -",
+        "bass": "r r5 r8 r5 r r5 r8 r5",
+        "kit": "@double",
+        "perc": "@bigPerc"
+      },
+      "fill": { "kick": "x.x.x.x.x.x.x.x.", "snare": "x..xx..xx.xxXXXX", "taiko": "X...X...X.X.X.X." },
+      "dynamics": { "accordion": [0.45, 0.5], "guitar": [0.6, 0.8] }
+    },
+    "harbour": {
+      "chords": "Dm(add9) | % | Bbmaj7 | % | Gm6 | % | A7sus4 | A7",
+      "parts": {
+        "guitar": "D3 - - - - - D3 - | F3 - - - A3 - - - | Bb3 - - - A3 - F3 - | G3 - - - - - - - | G3 - - - - - G3 - | Bb3 - - - E4 - - - | D4 - - - - - - - | C#4 - - - - - . .",
+        "vibes": ". | . . . . . . E5? D5? | . | . . A4? D5 F5 - - - | . | . . . . . . D5? Bb4? | . . A4? D5 E5 - - - | . . E5 - C#5? - A4? -",
+        "bass": "r - - - - - r5 - | r - - - - - - - | r - - - - - r5 - | r - - - - - - - | r - - - - - r5 - | r - - - - - - - | r - - - - - r5 - | r - - - C#2 - - -",
+        "ooh": "x - - - | - - - - | x - - - | - - - - | x - - - | - - - - | x - - - | x - - -",
+        "kit": { "sea": "x | . | . | . | x | . | . | .", "ride": "x...o...", "rim": "......o. | ........", "taiko": "o | . | o | . | o | . | o | ......o." }
+      },
+      "dynamics": { "ooh": [0.6, 0.9] }
+    },
+    "deep": {
+      "like": "harbour",
+      "chords": "Dm | % | C | % | Bb | % | A7sus4 | A7",
+      "parts": {
+        "guitar": ". | . . . . . D3? F3? A3? | . | . . . . . C3? E3? G3? | . | . . . . . Bb2? D3? F3? | A2 - - - D3 - - - | C#3 - - - E3 - - -",
+        "theremin": "D5 - - - - - ~C5 - | ~A4 - - - ~F4 - - - | C5 - - - - - ~Bb4 - | ~G4 - - - ~E4 - - - | Bb4 - - - - - ~A4 - | ~F4 - - - ~D4 - - - | ~E4 - - - - - - - | ~C#5 - - - - - . .",
+        "vibes": "v1 . v2 . v3 . v2 . | v4 . v3 . v2 . . .",
+        "ooh": "x - - - | - - - - | x - - - | - - - - | x - - - | - - - - | x - - - | x - - -"
+      },
+      "dynamics": { "vibes": [0.6, 0.75], "ooh": [0.7, 1] }
+    },
+    "cadence": {
+      "chords": "Bb A7 | Dm | Dm",
+      "parts": {
+        "guitar": "Bb3! - A3 G3 E3 - C#3 - | D3! - - - - - - - | . ",
+        "brass": "x - - - x - - - | x! - - - - - . . | .",
+        "lowBrass": "r - - - r - - - | r - - - - - . . | .",
+        "strings": "x - - - x - - - | x - - - - - - - | - - - - . . . .",
+        "bass": "Bb1 - - - A1 - C#2 - | D2 - - - - - - - | .",
+        "kit": { "taiko": "X...x...X...x.xx | X | .", "crash": ". | X | .", "swell": "x | . | .", "sea": ". | x | ." }
+      }
+    },
+    "lullaby": {
+      "chords": "F | C | Gm | Dm | F | C/E | Bb | A7sus4 A7",
+      "parts": {
+        "vibes": "C5 - - - A4 - C5 - | G4 - - - - - E4? G4? | Bb4 - - - G4 - Bb4 - | A4 - - - - - . . | C5 - D5? E5? F5 - - - | G5 - - F5? E5 - C5 - | F5 - - E5? D5 - Bb4 - | D5 - - - C#5 - - -",
+        "harp": "r? . r5? . r8? . r5? . | % | % | % | % | % | % | r? . r5? . r8? . . .",
+        "ooh": "x - - - | x - - - | x - - - | x - - - | x - - - | x - - - | x - - - | x - x -",
+        "bass": "r? - - - - - - -",
+        "kit": { "sea": "x | . | . | . | x | . | . | ." }
+      },
+      "dynamics": { "ooh": [0.6, 0.85] }
+    }
+  },
+  "states": {
+    "attract": { "form": ["harbour", "deep"], "bpm": 92 },
+    "plunge": { "form": ["vamp"] },
+    "play": { "form": ["A1", "A2", "B", "A3", "storm", "B", "A3"], "enter": "beat" },
+    "multiball": { "form": ["M1", "M2", "M3", "M2"], "bpm": 156, "transpose": 2 },
+    "gameover": { "form": ["cadence", "lullaby"], "loopFrom": 1, "bpm": 96 }
+  }
+}

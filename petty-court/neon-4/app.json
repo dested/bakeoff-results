@@ -1,0 +1,44 @@
+{
+  "expo": {
+    "name": "So Sue Me",
+    "slug": "so-sue-me",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/images/icon.png",
+    "scheme": "sosueme",
+    "userInterfaceStyle": "light",
+    "backgroundColor": "#F6F0E1",
+    "ios": {
+      "supportsTablet": false,
+      "bundleIdentifier": "com.pettyclaims.sosueme"
+    },
+    "android": {
+      "adaptiveIcon": {
+        "backgroundColor": "#F6F0E1",
+        "foregroundImage": "./assets/images/icon.png"
+      },
+      "package": "com.pettyclaims.sosueme"
+    },
+    "web": {
+      "output": "single",
+      "bundler": "metro",
+      "favicon": "./assets/images/favicon.png"
+    },
+    "plugins": [
+      "expo-router",
+      [
+        "expo-splash-screen",
+        {
+          "backgroundColor": "#F6F0E1",
+          "image": "./assets/images/splash-icon.png",
+          "imageWidth": 160
+        }
+      ],
+      "expo-audio",
+      "expo-sharing"
+    ],
+    "experiments": {
+      "typedRoutes": true
+    }
+  }
+}

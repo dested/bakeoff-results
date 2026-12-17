@@ -1,0 +1,9 @@
+{
+  "name": "queen-of-toots",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": { "bake": "node sculpt/bake.mjs", "build": "./build" },
+  "dependencies": { "three": "0.170.0" },
+  "devDependencies": { "esbuild": "0.25.0", "meshoptimizer": "0.22.0" }
+}

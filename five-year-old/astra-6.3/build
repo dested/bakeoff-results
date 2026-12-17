@@ -1,0 +1,8 @@
+#!/bin/sh
+set -eu
+cd "$(dirname "$0")"
+npm ci --ignore-scripts --no-fund --no-audit
+mkdir -p dist
+./node_modules/.bin/esbuild src/game.js --bundle --target=es2020 --minify --outfile=dist/game.js
+cp src/index.html dist/
+cp node_modules/three/LICENSE dist/THREE-LICENSE.txt

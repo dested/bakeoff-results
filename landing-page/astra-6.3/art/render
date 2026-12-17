@@ -1,0 +1,21 @@
+#!/bin/sh
+# Optional artwork regeneration, independent of the web build.
+set -eu
+cd "$(dirname "$0")/.."
+export OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=4
+render_lamp() {
+  env "$@" blender --background --factory-startup --threads 5 --python-exit-code 1 --python art/porchlight.py
+}
+render_lamp W=1900 N=23 PASSES=off,0,1,2,3,4,5
+render_lamp W=1900 N=25 BLACK=1 PASSES=off
+for finish in 0 1; do
+  render_lamp W=1900 N=25 BLACK="$finish" DAY=1 PASSES=off
+  render_lamp W=1140 N=14 BLACK="$finish" DAY=1 VIEW=front
+done
+render_lamp W=1560 N=34 VIEW=hall
+render_lamp W=1440 N=38 VIEW=pair
+python3 art/lamplight.py
+python3 art/diagram.py
+python3 art/story.py
+python3 art/shore.py
+DAY=1 python3 art/shore.py

@@ -1,0 +1,52 @@
+{
+  "expo": {
+    "name": "Misdemeanor",
+    "slug": "misdemeanor",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "scheme": "misdemeanor",
+    "userInterfaceStyle": "light",
+    "backgroundColor": "#F4EBDD",
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "court.misdemeanor.app"
+    },
+    "android": {
+      "adaptiveIcon": {
+        "backgroundColor": "#F4EBDD",
+        "foregroundImage": "./assets/adaptive-icon.png"
+      },
+      "package": "court.misdemeanor.app",
+      "edgeToEdgeEnabled": true,
+      "predictiveBackGestureEnabled": false
+    },
+    "web": {
+      "bundler": "metro",
+      "output": "single",
+      "favicon": "./assets/favicon.png",
+      "backgroundColor": "#F4EBDD",
+      "themeColor": "#F4EBDD"
+    },
+    "plugins": [
+      "expo-router",
+      [
+        "expo-splash-screen",
+        {
+          "backgroundColor": "#F4EBDD",
+          "image": "./assets/splash-icon.png",
+          "imageWidth": 190
+        }
+      ],
+      "expo-audio",
+      "expo-sharing",
+      [
+        "expo-image-picker",
+        {
+          "photosPermission": "Misdemeanor uses your photos so you can submit evidence of a petty crime.",
+          "cameraPermission": "Misdemeanor uses your camera so you can photograph evidence of a petty crime."
+        }
+      ]
+    ]
+  }
+}

@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Pinwheel — a windy Saturday (film)</title>
+<link rel="icon" href="/kite.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/style.css">
+<style>
+  body.theme-film { background: radial-gradient(1200px 700px at 70% -20%, #14203a 0%, transparent 60%), var(--bg); overflow: hidden; }
+  .film { position: fixed; inset: 0; display: flex; flex-direction: column; }
+  .film-top { display: flex; align-items: center; justify-content: space-between; padding: 16px 26px; border-bottom: 1px solid var(--line); }
+  .film-title { display: flex; align-items: center; gap: 14px; }
+  .film-title .brand-kite { width: 40px; height: 40px; }
+  .film-title h1 { font-size: 20px; }
+  .film-title .sub { font-size: 12px; color: var(--muted); text-transform: uppercase; letter-spacing: 0.08em; }
+  .film-top-right { display: flex; align-items: center; gap: 16px; }
+  .film-clock { font-family: var(--mono); color: var(--muted); font-size: 14px; }
+  .progress { width: 220px; height: 6px; background: var(--line); border-radius: 999px; overflow: hidden; }
+  .progress .fill { height: 100%; width: 0%; background: linear-gradient(90deg, var(--info), var(--ok)); transition: width 0.4s linear; }
+  .sound-btn { background: var(--panel); border: 1px solid var(--line2); border-radius: 999px; color: var(--muted); padding: 8px 16px; cursor: pointer; font-size: 13px; font-weight: 600; }
+  .sound-btn.on { color: var(--ok); border-color: var(--ok); }
+  .film-main { flex: 1; display: grid; grid-template-columns: 340px 1fr; gap: 26px; padding: 26px; min-height: 0; }
+  .film-left { display: flex; flex-direction: column; gap: 18px; }
+  .vendor-box { background: var(--panel); border: 1px solid var(--line); border-radius: var(--radius); padding: 22px; display: flex; flex-direction: column; align-items: center; gap: 12px; text-align: center; }
+  .vendor-box .orb { width: 84px; height: 84px; border-radius: 50%; position: relative; }
+  .vendor-box .orb .core { position: absolute; inset: 20px; border-radius: 50%; background: var(--muted); transition: background 0.3s; }
+  .vendor-box.healthy .core { background: var(--ok); box-shadow: 0 0 34px #3fb95099; }
+  .vendor-box.degraded .core { background: var(--warn); box-shadow: 0 0 34px #d6a21c99; }
+  .vendor-box.down .core { background: var(--danger); box-shadow: 0 0 40px #f0554daa; animation: breathe 1.4s infinite; }
+  .vendor-box h2 { font-size: 20px; }
+  .vendor-box .vsub { color: var(--muted); font-size: 13px; }
+  .tally { background: var(--panel); border: 1px solid var(--line); border-radius: var(--radius); padding: 18px 22px; display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
+  .tally .t { display: flex; flex-direction: column; }
+  .tally .t .n { font-family: var(--mono); font-size: 30px; font-weight: 650; }
+  .tally .t .l { font-size: 12px; color: var(--muted); text-transform: uppercase; letter-spacing: 0.05em; }
+  .tally .paid .n { color: var(--ok); }
+  .tally .doubt .n { color: var(--warn); }
+  .board { display: grid; grid-template-columns: repeat(auto-fill, minmax(210px, 1fr)); gap: 14px; align-content: start; overflow: auto; padding-right: 6px; }
+  .ticket { background: var(--panel); border: 1px solid var(--line); border-radius: 14px; padding: 14px 16px; animation: tin 0.5s ease; position: relative; }
+  @keyframes tin { from { opacity: 0; transform: translateY(14px) scale(0.96); } to { opacity: 1; transform: none; } }
+  .ticket .tc { font-weight: 640; font-size: 15px; }
+  .ticket .ti { color: var(--muted); font-size: 12.5px; margin: 2px 0 8px; }
+  .ticket .ta { font-family: var(--mono); font-size: 16px; color: var(--gold); }
+  .ticket .st { position: absolute; top: 12px; right: 12px; }
+  .ticket.paid { border-color: #3fb95055; }
+  .ticket.failed { border-color: #8b9aab33; opacity: 0.75; }
+  .ticket.working { border-color: #58a6ff55; }
+  .film-caption { padding: 20px 30px 30px; min-height: 96px; display: flex; align-items: center; justify-content: center; text-align: center; }
+  .film-caption .cap { font-size: 24px; font-weight: 600; letter-spacing: -0.01em; max-width: 60ch; animation: capin 0.5s ease; }
+  .film-caption .cap .em { color: var(--info); }
+  @keyframes capin { from { opacity: 0; transform: translateY(8px); } to { opacity: 1; transform: none; } }
+  .film-end { position: fixed; inset: 0; background: #0a0e14ee; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 18px; z-index: 40; text-align: center; padding: 30px; }
+  .film-end h2 { font-size: 40px; letter-spacing: -0.02em; }
+  .film-end p { color: var(--muted); font-size: 18px; max-width: 52ch; }
+  .film-end .btn { width: auto; padding: 14px 30px; }
+  .hint-sound { position: fixed; bottom: 14px; right: 18px; font-size: 12px; color: var(--muted); z-index: 41; }
+</style>
+</head>
+<body class="theme-film">
+<div class="film">
+  <div class="film-top">
+    <div class="film-title">
+      <img class="brand-kite" src="/kite.svg" alt="">
+      <div>
+        <h1>Pinwheel</h1>
+        <div class="sub">a windy Saturday · now playing</div>
+      </div>
+    </div>
+    <div class="film-top-right">
+      <div class="progress"><div class="fill" id="fill"></div></div>
+      <div class="film-clock" id="film-clock">0:00</div>
+      <button class="sound-btn" id="sound-btn">sound off</button>
+    </div>
+  </div>
+
+  <div class="film-main">
+    <div class="film-left">
+      <div class="vendor-box" id="vendor-box">
+        <div class="orb"><div class="core"></div></div>
+        <h2 id="vendor-head">Checking Tollgate…</h2>
+        <div class="vsub" id="vendor-sub">the first call of the day</div>
+      </div>
+      <div class="tally">
+        <div class="t paid"><span class="n" id="t-paid">0</span><span class="l">paid</span></div>
+        <div class="t"><span class="n" id="t-working">0</span><span class="l">waiting</span></div>
+        <div class="t"><span class="n" id="t-failed">0</span><span class="l">declined</span></div>
+        <div class="t doubt"><span class="n" id="t-doubt">0</span><span class="l">put right</span></div>
+      </div>
+    </div>
+    <div class="board" id="board"></div>
+  </div>
+
+  <div class="film-caption"><div class="cap" id="cap">Saturday. The wind is good.</div></div>
+</div>
+
+<div class="film-end hidden" id="end">
+  <h2>Nothing was charged twice. Nothing was lost.</h2>
+  <p id="end-line">Ten kites confirmed, one card genuinely refused, one double charge refunded, one wrong decline corrected — through a vendor that lies, waits and disappears.</p>
+  <button class="btn" id="replay">watch again</button>
+</div>
+<div class="hint-sound hidden" id="hint-sound">tap anywhere for sound</div>
+
+<script src="/sound.js"></script>
+<script src="/film.js"></script>
+</body>
+</html>

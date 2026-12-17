@@ -1,0 +1,10 @@
+import fs from 'node:fs';
+import { runPolicy, TOWERS } from './lib.mjs';
+import { mono } from './bots.mjs';
+import { play } from '../web/sim.js';
+const cheapest = Object.values(TOWERS).sort((a, b) => a.cost - b.cost)[0].id;
+const r = runPolicy(1, mono(cheapest, 'none'));
+console.log(cheapest, JSON.stringify(r.result), r.orders.length, 'orders');
+const replay = play(1, r.orders);
+console.log('replay', JSON.stringify(replay));
+fs.writeFileSync(new URL('../lazy.json', import.meta.url).pathname, JSON.stringify(r.orders));

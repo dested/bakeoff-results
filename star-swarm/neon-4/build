@@ -1,0 +1,16 @@
+#!/usr/bin/env bash
+set -euo pipefail
+
+ROOT="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
+cd "$ROOT"
+
+rm -rf dist
+mkdir -p dist/fonts
+
+bun build src/main.ts --outfile dist/app.js --target browser --minify --sourcemap=none
+
+cp src/index.html dist/index.html
+cp src/style.css dist/style.css
+cp assets/fonts/*.woff2 dist/fonts/
+
+echo "Built LYRA into $ROOT/dist"

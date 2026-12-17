@@ -1,0 +1,13 @@
+#!/usr/bin/env bash
+set -euo pipefail
+
+DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
+cd "$DIR"
+
+if command -v bun >/dev/null 2>&1; then
+  bun install --frozen-lockfile
+  bun run build
+else
+  npm install --no-audit --no-fund
+  npm run build
+fi

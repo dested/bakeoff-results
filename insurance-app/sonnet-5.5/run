@@ -1,0 +1,4 @@
+#!/usr/bin/env bash
+# ./run --port <n>  — serves the web export in ./dist together with the Harbor & Pine API on http://127.0.0.1:<n>/
+cd "$(dirname "$0")"
+exec node server/index.js "$@"

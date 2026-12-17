@@ -1,0 +1,44 @@
+#!/bin/sh
+# build: syntax-check every JS module, verify required files, sanity-check size.
+set -e
+cd "$(dirname "$0")"
+
+echo "==> node --check on all modules"
+for f in js/rng.js js/world.js js/load.js js/ants.js js/sim.js js/render.js js/audio.js js/main.js server.mjs test/harness.mjs; do
+  node --check "$f"
+  printf '    ok  %s\n' "$f"
+done
+
+echo "==> required files present"
+for f in index.html css/style.css js/main.js js/render.js js/audio.js \
+         js/sim.js js/ants.js js/load.js js/world.js js/rng.js \
+         server.mjs README.md RULES.md package.json; do
+  if [ ! -f "$f" ]; then
+    echo "    MISSING: $f" >&2
+    exit 1
+  fi
+  printf '    ok  %s\n' "$f"
+done
+
+echo "==> no node_modules / dependency-free"
+if [ -d node_modules ]; then
+  echo "    ERROR: node_modules present (project must be dependency-free)" >&2
+  exit 1
+fi
+
+echo "==> size check (< 200 MB, no single file > 50 MB)"
+total_kb=$(du -sk . | cut -f1)
+echo "    project total: ${total_kb} KB"
+if [ "$total_kb" -gt 204800 ]; then
+  echo "    ERROR: project exceeds 200 MB" >&2
+  exit 1
+fi
+for f in $(find . -type f -not -path './.git/*'); do
+  kb=$(du -k "$f" | cut -f1)
+  if [ "$kb" -gt 51200 ]; then
+    echo "    ERROR: $f exceeds 50 MB (${kb} KB)" >&2
+    exit 1
+  fi
+done
+
+echo "==> build OK"

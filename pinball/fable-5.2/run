@@ -1,0 +1,5 @@
+#!/usr/bin/env bash
+# ./run --port <n>  serves the game on http://127.0.0.1:<n>/ until stopped. No network needed.
+set -euo pipefail
+cd "$(dirname "$0")"
+exec node server.mjs "$@"

@@ -1,0 +1,9 @@
+// The same wild-tapping test as window.__kid.monkey, without a browser:
+//   node tools/monkey.mjs [seed] [seconds] [w] [h] [days already played]
+import fs from 'node:fs'; import * as THREE from 'three';
+globalThis.window = { __kid: {} }; globalThis.fetch = async () => ({ arrayBuffer: async () => { const b = fs.readFileSync(new URL('../dist/models.bin', import.meta.url)); return b.buffer.slice(b.byteOffset, b.byteOffset + b.byteLength); } });
+const { loadModels } = await import('../src/world/toy.js'); const { Game } = await import('../src/game.js'); const { monkey } = await import('../src/monkey.js'); const { GameAudio } = await import('../src/audio/index.js'); const { loadSave } = await import('../src/save.js');
+await loadModels(); const [seed = 1, secs = 600, w = 1180, h = 820, day = 1] = process.argv.slice(2).map(Number); const V = () => ({ value: new THREE.Vector4() }), hill = (b) => ({ userData: { base: b }, position: new THREE.Vector3(), scale: new THREE.Vector3() });
+const env = { scene: new THREE.Scene(), blast() { }, band: new Float32Array(7), flash: new Float32Array(7), gndU: { uPond: V() }, skyU: { asp: {}, sunP: { value: new THREE.Vector2() }, horizon: {}, twk: {} }, rbU: { wob: {}, all: {} }, rainbow: new THREE.Object3D(), faceHill: hill([7.4, -5.4, -17.5, 7.2, 7, 4.5]), castleHill: hill([-9, -8.5, -27, 11, 12.2, 7]) };
+const fx = new Proxy({}, { get: (t, k) => k in t ? t[k] : () => { }, set: (t, k, v) => (t[k] = v, true) }); const save = loadSave(true); if (day > 1) Object.assign(save, { day, friends: ['squeak', 'rocket', 'pickle', 'tuba', 'duchess'], button: true });
+const g = new Game({ env, fx, audio: new GameAudio(), quality: { low: false }, save }); g.layout(w, h); globalThis.window.__kid.game = g; g.start(); const t0 = Date.now(); const r = monkey(g, g.audio, fx, save, seed, secs); console.log(JSON.stringify(r), `${Date.now() - t0} ms`); console.log(JSON.stringify(window.__kid.lastMonkey));

@@ -1,0 +1,28 @@
+#!/usr/bin/env bash
+set -euo pipefail
+DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
+cd "$DIR"
+
+if ! command -v bun >/dev/null 2>&1; then
+  echo "build: bun is required but not found" >&2
+  exit 1
+fi
+
+mkdir -p data dist
+
+for f in public/index.html public/admin.html public/film.html public/style.css public/app.js public/admin.js public/film.js public/sound.js vendor/vendor.ts; do
+  if [ ! -f "$DIR/$f" ]; then
+    echo "build: missing $f" >&2
+    exit 1
+  fi
+done
+
+if bun build server/index.ts --outfile dist/server.js --target=bun >/tmp/opencode-build.log 2>&1; then
+  echo "build: bundled server to dist/server.js"
+else
+  echo "build: bundling failed, run will use server/index.ts directly" >&2
+  cat /tmp/opencode-build.log >&2 || true
+  rm -f dist/server.js
+fi
+
+echo "build: ok"

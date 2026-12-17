@@ -1,0 +1,27 @@
+{
+  "name": "harbor-pine-claims",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "The claims office of Harbor & Pine: one portal for intake, adjusters, supervisors and auditors.",
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "start": "node dist/server.mjs",
+    "test": "node --test --test-concurrency=1 test/*.test.mjs",
+    "types": "tsc --noEmit"
+  },
+  "engines": {
+    "node": ">=22.13"
+  },
+  "dependencies": {
+    "@fontsource-variable/libre-franklin": "5.3.1",
+    "@preact/signals": "2.12.0",
+    "esbuild": "0.28.2",
+    "preact": "11.3.0"
+  },
+  "devDependencies": {
+    "@types/node": "26.6.12",
+    "playwright-core": "1.66.0",
+    "typescript": "7.0.2"
+  }
+}

@@ -1,0 +1,41 @@
+#!/usr/bin/env bash
+# Builds the portal from a clean checkout. There is nothing to compile and no
+# package to install: the server runs on Node's own http and SQLite. What this
+# does is make sure the checkout is whole and the seed loads before anybody runs it.
+set -euo pipefail
+cd "$(dirname "$0")"
+
+if ! command -v node >/dev/null 2>&1; then
+  echo "build: node is not installed. Node 22.5 or newer, with the built-in node:sqlite." >&2
+  exit 1
+fi
+
+NODE_MAJOR=$(node -p 'process.versions.node.split(".")[0]')
+NODE_MINOR=$(node -p 'process.versions.node.split(".")[1]')
+if [ "$NODE_MAJOR" -lt 22 ] || { [ "$NODE_MAJOR" -eq 22 ] && [ "$NODE_MINOR" -lt 5 ]; }; then
+  echo "build: node $(node -v) is too old. The portal needs node:sqlite, which arrives in 22.5." >&2
+  exit 1
+fi
+echo "build: node $(node -v)"
+
+# 1. every module parses
+shopt -s nullglob
+for f in server/*.mjs tools/*.mjs test/*.mjs web/*.js web/views/*.js; do
+  node --check "$f" || { echo "build: $f does not parse" >&2; exit 1; }
+done
+echo "build: all modules parse"
+
+# 2. the seed loads, and everything wrong with it is written down
+node tools/build.mjs
+
+# 3. the pages are there and not empty
+for f in web/index.html web/app.js web/styles.css web/film.js; do
+  if [ ! -s "$f" ]; then echo "build: missing or empty $f" >&2; exit 1; fi
+done
+echo "build: pages present"
+
+# 4. nothing in the folder is outsized
+BIG=$(find . -type f -not -path './.git/*' -size +50M | head -5)
+if [ -n "$BIG" ]; then echo "build: these files are over 50 MB:" >&2; echo "$BIG"; exit 1; fi
+
+echo "build: done. Run ./run --port 8080"

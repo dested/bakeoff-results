@@ -1,0 +1,5 @@
+#!/usr/bin/env bash
+# ./run --port 4100 [--fresh] [--today 2026-12-02|real]
+set -euo pipefail
+cd "$(dirname "$(readlink -f "$0")")"
+exec node --disable-warning=ExperimentalWarning server/main.ts "$@"

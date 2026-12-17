@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SPORELIGHT — defend the last light</title>
+<link rel="stylesheet" href="css/style.css">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='16' r='10' fill='%2359f2c8'/%3E%3C/svg%3E">
+</head>
+<body>
+<div id="app">
+  <canvas id="game"></canvas>
+
+  <!-- ===== HUD ===== -->
+  <div id="hud">
+    <div id="topbar">
+      <div class="tb-group" id="tb-left">
+        <div class="stat" id="stat-gold" title="Gold"><span class="ico gold-ico"></span><span id="gold">0</span></div>
+        <div class="stat" id="stat-lives" title="Light of the Heartwood"><span class="ico life-ico"></span><span id="lives">20</span></div>
+        <div class="stat" id="stat-wave" title="Wave"><span class="ico wave-ico"></span><span id="wave">0/30</span></div>
+        <div class="stat" id="stat-phase"><span id="phase-text">—</span></div>
+      </div>
+      <div class="tb-group" id="tb-right">
+        <button class="hbtn" id="btn-pause" title="Pause / resume (Space)">⏸</button>
+        <div class="speed-wrap">
+          <button class="hbtn speed active" data-speed="1">1×</button>
+          <button class="hbtn speed" data-speed="2">2×</button>
+          <button class="hbtn speed" data-speed="3">3×</button>
+        </div>
+        <button class="hbtn" id="btn-mute" title="Mute (M)">♪</button>
+        <button class="hbtn" id="btn-help" title="Help (H)">?</button>
+      </div>
+    </div>
+
+    <div id="wave-preview">
+      <div id="wp-title">NEXT WAVE</div>
+      <div id="wp-chips"></div>
+      <button id="btn-early" class="hidden" title="Start the wave now for bonus gold (Enter)">START NOW <span id="early-bonus"></span></button>
+    </div>
+
+    <div id="leak-log"></div>
+    <div id="toasts"></div>
+
+    <div id="tower-panel" class="hidden">
+      <div id="tp-head"><span id="tp-name"></span><button id="tp-close" title="Close (Esc)">✕</button></div>
+      <div id="tp-stats"></div>
+      <div id="tp-upgrades"></div>
+      <button id="tp-sell"></button>
+    </div>
+
+    <div id="palette"></div>
+    <div id="hint-bar"></div>
+  </div>
+
+  <!-- ===== Overlays ===== -->
+  <div id="title-overlay">
+    <div id="title-card">
+      <h1>SPORELIGHT</h1>
+      <p class="tag">The last light of the garden is failing.<br>Blight things crawl from the cracks. Grow defenses. Hold 30 waves.</p>
+      <button id="btn-start">PLANT THE FIRST SEED</button>
+      <p class="sub">Space pause · 1–8 towers · F speed · U undo (while paused) · Enter early wave · H help</p>
+    </div>
+  </div>
+
+  <div id="help-overlay" class="hidden">
+    <div id="help-card">
+      <h2>Field Guide</h2>
+      <div id="help-body"></div>
+      <button id="btn-help-close">CLOSE</button>
+    </div>
+  </div>
+
+  <div id="end-overlay" class="hidden">
+    <div id="end-card">
+      <h1 id="end-title"></h1>
+      <p id="end-sub"></p>
+      <button id="btn-again">PLAY AGAIN</button>
+    </div>
+  </div>
+</div>
+<script type="module" src="js/main.js"></script>
+</body>
+</html>

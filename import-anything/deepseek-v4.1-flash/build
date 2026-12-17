@@ -1,0 +1,10 @@
+#!/usr/bin/env bash
+set -euo pipefail
+cd "$(dirname "$0")"
+# Everything is plain Node.js + static assets; verify runtime and syntax.
+node --version >/dev/null
+node --check server.mjs
+node --check lib/importer.mjs
+node --check lib/store.mjs
+for f in public/*.js; do [ -e "$f" ] && node --check "$f"; done
+echo "Build complete."

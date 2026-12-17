@@ -1,0 +1,8 @@
+#!/bin/sh
+set -eu
+mkdir -p dist
+cp ui/index.html ui/mark.svg dist/
+cp node_modules/@fontsource-variable/inter/files/inter-latin-wght-normal.woff2 dist/inter.woff2
+cp node_modules/@fontsource-variable/inter/files/inter-latin-ext-wght-normal.woff2 dist/ext.woff2
+cp node_modules/@fontsource-variable/source-serif-4/files/source-serif-4-latin-wght-normal.woff2 dist/serif.woff2
+node_modules/.bin/esbuild ui/app.jsx --bundle '--external:/*.woff2' --minify --outfile=dist/app.js

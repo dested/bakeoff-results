@@ -1,0 +1,188 @@
+@import "tailwindcss";
+@import "@fontsource/barlow-condensed/400.css";
+@import "@fontsource/barlow-condensed/500.css";
+@import "@fontsource/barlow-condensed/600.css";
+@import "@fontsource/barlow-condensed/700.css";
+@import "@fontsource/shrikhand/index.css";
+@import "@fontsource/monoton/index.css";
+@import "@fontsource/limelight/index.css";
+@import "@fontsource/rye/index.css";
+@import "@fontsource/alfa-slab-one/index.css";
+@import "@fontsource/righteous/index.css";
+@import "@fontsource/chango/index.css";
+@import "@fontsource/creepster/index.css";
+@import "@fontsource/audiowide/index.css";
+@import "@fontsource/jersey-10/index.css";
+@import "@fontsource/jersey-15/index.css";
+@import "@fontsource/bungee/index.css";
+
+/* The machine is enamel, card stock, bakelite and brass. Everything on screen is one of those four. */
+@theme {
+  --font-sans: "Barlow Condensed", "Arial Narrow", "Helvetica Neue Condensed", sans-serif;
+  --font-mono: ui-monospace, "SF Mono", "Cascadia Mono", Menlo, Consolas, "DejaVu Sans Mono", "Noto Sans Mono", monospace;
+  --color-night: #07090b;
+  --color-paper: #f3e6c8;
+  --color-paper-dim: #dccba2;
+  --color-bakelite: #17120f;
+  --color-brass: #c79a4b;
+  --ease-snap: cubic-bezier(0.2, 0.8, 0.25, 1);
+  --animate-slip: slip 220ms var(--ease-snap) both;
+  --animate-rise: rise 220ms var(--ease-snap) both;
+  --animate-appear: appear 200ms ease-out both;
+  --animate-lamp: lamp 700ms steps(2, jump-none) infinite;
+  @keyframes slip { from { opacity: 0; transform: translateX(-1.25rem); } }
+  @keyframes rise { from { opacity: 0; transform: translateY(0.75rem); } }
+  @keyframes appear { from { opacity: 0; } }
+  @keyframes lamp { from { opacity: 1; } to { opacity: 0.5; } }
+}
+/* Set per table on the UI root, from theme.palette (see src/ui/theme.ts) */
+@theme inline {
+  --color-ink: var(--ink);
+  --color-accent: var(--accent);
+  --color-on-accent: var(--on-accent);
+  --color-accent-ink: var(--accent-ink);
+  --color-second-ink: var(--second-ink);
+  --color-lit: var(--lit);
+}
+
+@custom-variant short (@media (max-height: 820px));
+@custom-variant phone { @media (max-width: 760px), (max-height: 480px) { @slot; } }
+@custom-variant coarse (@media (pointer: coarse));
+
+@layer base {
+  :root {
+    --ink: #0b2230; --accent: #e8492f; --on-accent: #f3e6c8; --accent-ink: #b5301a; --second-ink: #14595b; --lit: #e5a53a;
+    /* One unit for the whole interface: 16px at 1920x1080, bigger on bigger screens, never unreadable on small ones */
+    font-size: clamp(14px, min(0.8334vw, 1.4815vh), 34px);
+  }
+  @media (max-width: 760px), (max-height: 480px) { :root { font-size: 15px; } }
+  html, body, #root { width: 100%; height: 100%; margin: 0; overflow: hidden; background: #07090b; overscroll-behavior: none; }
+  body { font-family: var(--font-sans); -webkit-font-smoothing: antialiased; -webkit-tap-highlight-color: transparent; }
+  button, select, input[type="radio"], input[type="checkbox"], input[type="range"], summary { cursor: pointer; }
+  button:disabled { cursor: default; }
+}
+
+@layer components {
+  .caps { text-transform: uppercase; letter-spacing: 0.06em; font-weight: 600; }
+
+  .ui :is(button, select, input, textarea, a):focus { outline: none; }
+  .ui :is(button, select, input, a):focus-visible { outline: 0.16rem solid var(--lit); outline-offset: 0.18rem; }
+  .card :is(button, select, input, a):focus-visible { outline-color: var(--accent-ink); outline-offset: 0.12rem; }
+
+  /* the name of the machine, screen-printed: a second ink just out of register */
+  .title-shade { text-shadow: 0.045em 0.045em 0 var(--accent), 0.06em 0.09em 0.16em #000000b0; }
+
+  /* ---- card stock: the instruction and score cards */
+  .stock {
+    background-color: #f3e6c8;
+    background-image:
+      url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='220' height='220'%3E%3Cfilter id='n' x='0' y='0' width='100%25' height='100%25'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.75' numOctaves='3' seed='4' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 .32 0 0 0 0 .22 0 0 0 0 .08 0 0 0 1.5 -.78'/%3E%3C/filter%3E%3Crect width='220' height='220' filter='url(%23n)' opacity='.5'/%3E%3C/svg%3E"),
+      radial-gradient(130% 110% at 45% 0%, #f9f0da 0%, #f3e6c8 50%, #e6d4ab 100%);
+    color: var(--ink);
+  }
+  .card {
+    position: relative;
+    border-radius: 0.2rem;
+    box-shadow: 0 0 0 1px #00000080, inset 0 0 0 1px #fff8e455, 0 1.4rem 2.4rem -0.9rem #000000d0, 0 0.2rem 0.5rem #00000070;
+  }
+  /* the printed rule just inside the edge */
+  .ruled::before {
+    content: ""; position: absolute; inset: 0.5rem; pointer-events: none;
+    border: 0.13rem solid var(--ink); border-radius: 0.12rem;
+    box-shadow: inset 0 0 0 0.16rem #f3e6c8, inset 0 0 0 0.21rem var(--ink);
+    opacity: 0.88;
+  }
+
+  /* ---- vitreous enamel: the one big button */
+  .enamel {
+    --edge: color-mix(in oklab, var(--accent) 48%, #0a0503);
+    position: relative; color: var(--on-accent); border-radius: 0.5rem;
+    background: radial-gradient(130% 170% at 28% -30%, color-mix(in oklab, var(--accent) 78%, #fff) 0%, var(--accent) 42%, color-mix(in oklab, var(--accent) 86%, #200a04) 100%);
+    box-shadow: inset 0 0.09rem 0.06rem #ffffff66, inset 0 -0.1rem 0.2rem #00000040, 0 0.36rem 0 var(--edge), 0 0.42rem 0 0.06rem #000, 0 1rem 1.4rem -0.2rem #000000b0;
+    transition: transform 110ms var(--ease-snap), box-shadow 110ms var(--ease-snap), filter 150ms;
+  }
+  .enamel::before { content: ""; position: absolute; inset: 0.36rem; border: 0.13rem solid currentColor; border-radius: 0.28rem; opacity: 0.9; pointer-events: none; }
+  .enamel:hover:not(:disabled) { filter: brightness(1.09); }
+  .enamel:active:not(:disabled) { transform: translateY(0.28rem); box-shadow: inset 0 0.09rem 0.06rem #ffffff44, inset 0 0.1rem 0.5rem #00000050, 0 0.08rem 0 var(--edge), 0 0.14rem 0 0.06rem #000, 0 0.4rem 0.6rem -0.1rem #000000b0; }
+  .enamel:disabled { filter: saturate(0.25) brightness(0.62); }
+
+  /* ---- bakelite: everything else you can press that isn't on a card */
+  .bakelite {
+    color: #f3e6c8; border-radius: 0.3rem;
+    background: linear-gradient(#2e2622, #1b1613 55%, #14100d);
+    box-shadow: inset 0 0.07rem 0 #ffffff2e, inset 0 -0.07rem 0 #00000090, 0 0.2rem 0 #050403, 0 0.24rem 0 1px #000, 0 0.6rem 0.9rem -0.2rem #000000b0;
+    transition: transform 110ms var(--ease-snap), box-shadow 110ms var(--ease-snap), color 150ms, background-color 150ms;
+  }
+  .bakelite:hover:not(:disabled) { color: var(--lit); background: linear-gradient(#3a302a, #231c18 55%, #191411); }
+  .bakelite:active:not(:disabled) { transform: translateY(0.16rem); box-shadow: inset 0 0.1rem 0.3rem #000000a0, 0 0.04rem 0 #050403, 0 0.06rem 0 1px #000; }
+  .bakelite:disabled { color: #f3e6c866; }
+
+  /* ---- printed buttons on card stock */
+  .print {
+    color: var(--ink); border: 0.1rem solid var(--ink); border-radius: 0.14rem; background: transparent;
+    transition: background-color 150ms, color 150ms, transform 100ms;
+  }
+  .print:hover:not(:disabled) { background: color-mix(in oklab, var(--ink) 13%, transparent); }
+  .print:active:not(:disabled), .print[aria-checked="true"], .print[aria-pressed="true"] { background: var(--ink); color: #f3e6c8; }
+  .print:disabled { opacity: 0.4; }
+  .print-solid { color: #f3e6c8; background: var(--ink); border: 0.1rem solid var(--ink); border-radius: 0.14rem; transition: background-color 150ms, border-color 150ms, transform 100ms; }
+  .print-solid:hover:not(:disabled) { background: var(--accent-ink); border-color: var(--accent-ink); }
+  .print-solid:active:not(:disabled) { transform: translateY(0.08rem); }
+  .print-solid:disabled { background: transparent; color: var(--ink); opacity: 0.42; }
+
+  /* ---- keycap */
+  .keycap {
+    display: inline-flex; align-items: center; justify-content: center; min-width: 1.7em; height: 1.55em; padding: 0 0.42em;
+    font-weight: 600; line-height: 1; white-space: nowrap; border-radius: 0.22em; border: 0.09em solid currentColor; box-shadow: 0 0.14em 0 currentColor;
+  }
+
+  /* ---- score reels from an electro-mechanical machine */
+  .reels {
+    display: inline-flex; align-items: stretch; padding: 0.14em; border-radius: 0.12em; line-height: 1;
+    font-weight: 600; font-variant-numeric: tabular-nums lining-nums;
+    background: linear-gradient(#e0bd78, #9c7434 45%, #6f4f20); box-shadow: 0 0 0 0.03em #000, inset 0 0.03em 0 #fff3cf99, 0 0.12em 0.3em #000000a0;
+  }
+  .reel { position: relative; width: 0.62em; height: 1.22em; overflow: hidden; background: #f0e2c0; color: #15110e; margin-left: 0.035em; }
+  .reel:first-child { margin-left: 0; }
+  .reel::after { content: ""; position: absolute; inset: 0; background: linear-gradient(#000000c8, #00000038 20%, #ffffff2e 46%, #0000000a 62%, #00000050 84%, #000000d0); }
+  .reel > span { display: block; will-change: transform; }
+  .reel i { display: flex; height: 1.22em; align-items: center; justify-content: center; font-style: normal; }
+  .reel-gap { margin-left: 0.13em; }
+  .reel-idle { background: #d9c9a2; color: #15110e99; }
+
+  /* ---- ball, lamp */
+  .ball { width: 1em; height: 1em; border-radius: 50%; background: radial-gradient(circle at 34% 28%, #fff 0 8%, #d5dade 22%, #7f8890 52%, #2b3136 78%, #8d959b 100%); box-shadow: 0 0.12em 0.25em #000000a0; }
+  .ball-spent { background: none; box-shadow: inset 0 0 0 0.1em #f3e6c866; }
+  .lamp { width: 0.7em; height: 0.7em; border-radius: 50%; background: radial-gradient(circle at 40% 35%, #fff, var(--lit) 45%, color-mix(in oklab, var(--lit) 60%, #400) 100%); box-shadow: 0 0 0.7em 0.1em var(--lit); }
+
+  /* ---- slider: an engraved scale with a bakelite knob */
+  .slider { appearance: none; background: transparent; height: 1.7rem; width: 100%; }
+  .slider::-webkit-slider-runnable-track { height: 0.2rem; background: linear-gradient(90deg, var(--accent-ink) var(--v), var(--ink) var(--v)); }
+  .slider::-moz-range-track { height: 0.2rem; background: linear-gradient(90deg, var(--accent-ink) var(--v), var(--ink) var(--v)); }
+  .slider::-webkit-slider-thumb { appearance: none; margin-top: -0.6rem; width: 0.8rem; height: 1.4rem; border-radius: 0.16rem; border: 0; background: linear-gradient(90deg, #14100d, #463a33 45%, #f3e6c8 46% 54%, #463a33 55%, #14100d); box-shadow: 0 0.15rem 0.3rem #00000080; }
+  .slider::-moz-range-thumb { width: 0.8rem; height: 1.4rem; border-radius: 0.16rem; border: 0; background: linear-gradient(90deg, #14100d, #463a33 45%, #f3e6c8 46% 54%, #463a33 55%, #14100d); box-shadow: 0 0.15rem 0.3rem #00000080; }
+
+  /* ---- scrollbars on paper and in the dark */
+  .scroll-paper { scrollbar-width: thin; scrollbar-color: color-mix(in oklab, var(--ink) 55%, transparent) transparent; }
+  .scroll-none { scrollbar-width: none; }
+  .scroll-none::-webkit-scrollbar { display: none; }
+
+  /* ---- the workshop bench, with a strip of cabinet trim down its edge */
+  .bench { background: #0a0c0e; box-shadow: 0.9rem 0 2.2rem #000000b0; }
+  .bench::after { content: ""; position: absolute; inset: 0 0 0 auto; width: 0.3rem; background: linear-gradient(90deg, #3c3f42, #d9dde0 38%, #787d82 62%, #26282a); }
+
+  /* ---- the listing: fan-fold paper with pale bands */
+  .listing { background-color: #f6ecd3; color: var(--ink); tab-size: 2; }
+  .listing ::selection, .listing::selection { background: color-mix(in oklab, var(--lit) 55%, transparent); color: transparent; }
+  .listing .tk-key { color: var(--ink); font-weight: 600; }
+  .listing .tk-str { color: var(--accent-ink); }
+  .listing .tk-num { color: var(--second-ink); }
+  .listing .tk-lit { color: var(--second-ink); font-weight: 700; }
+  .listing .tk-p { color: color-mix(in oklab, var(--ink) 52%, #f6ecd3); }
+  .listing mark { background: color-mix(in oklab, var(--lit) 60%, transparent); color: inherit; }
+  .listing mark.now { background: var(--ink); color: #f6ecd3; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation-duration: 1ms !important; animation-iteration-count: 1 !important; transition-duration: 1ms !important; scroll-behavior: auto !important; }
+}

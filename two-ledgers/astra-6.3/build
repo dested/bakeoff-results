@@ -1,0 +1,8 @@
+#!/bin/sh
+set -eu
+cd "$(dirname "$0")"
+npm ci --no-fund --no-audit
+mkdir -p dist
+python3 matcher.py seed/bank.csv seed/books.csv matches.json dist/year.json
+cp web/index.html web/bindery.svg dist/
+npm run bundle

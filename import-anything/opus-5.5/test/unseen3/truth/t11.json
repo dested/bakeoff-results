@@ -1,0 +1,470 @@
+{
+"file": "all wrong.csv",
+"what": "12 rows, no email is one: all wait",
+"rows": 12,
+"waiting": [
+{
+"line": 2,
+"fields": [
+"email"
+],
+"fix": {
+"email": "benkessler@lakemail.example"
+},
+"n": 1
+},
+{
+"line": 3,
+"fields": [
+"email"
+],
+"fix": {
+"email": "franceshathaway76@orrinnet.example"
+},
+"n": 1
+},
+{
+"line": 4,
+"fields": [
+"email"
+],
+"fix": {
+"email": "meilingharlow5@shoreline.example"
+},
+"n": 1
+},
+{
+"line": 5,
+"fields": [
+"email"
+],
+"fix": {
+"email": "judith.alvarado95@lakemail.example"
+},
+"n": 1
+},
+{
+"line": 6,
+"fields": [
+"email"
+],
+"fix": {
+"email": "leo.marquardt@post.example"
+},
+"n": 1
+},
+{
+"line": 7,
+"fields": [
+"email"
+],
+"fix": {
+"email": "martin.buchholz49@lakemail.example"
+},
+"n": 1
+},
+{
+"line": 8,
+"fields": [
+"email"
+],
+"fix": {
+"email": "curtis.chaudhry51@shoreline.example"
+},
+"n": 1
+},
+{
+"line": 9,
+"fields": [
+"email"
+],
+"fix": {
+"email": "alicetillman@lakemail.example"
+},
+"n": 1
+},
+{
+"line": 10,
+"fields": [
+"email"
+],
+"fix": {
+"email": "kennethbhatt@lakemail.example"
+},
+"n": 1
+},
+{
+"line": 11,
+"fields": [
+"email"
+],
+"fix": {
+"email": "lilliangentry@post.example"
+},
+"n": 1
+},
+{
+"line": 12,
+"fields": [
+"email"
+],
+"fix": {
+"email": "edwin_padilla@shoreline.example"
+},
+"n": 1
+},
+{
+"line": 13,
+"fields": [
+"email"
+],
+"fix": {
+"email": "howard_rasmussen@shoreline.example"
+},
+"n": 1
+}
+],
+"records": [
+{
+"line": 2,
+"rec": {
+"name": "Ben Kessler",
+"email": "benkessler@lakemail.example",
+"phone": "5558786865",
+"street": "880 Lantern Hill Rd",
+"city": "Birchmere",
+"postcode": "04107",
+"since": null,
+"owesCents": null,
+"mayEmail": null,
+"extra": {}
+},
+"waits": {
+"line": 2,
+"fields": [
+"email"
+],
+"fix": {
+"email": "benkessler@lakemail.example"
+},
+"n": 1
+}
+},
+{
+"line": 3,
+"rec": {
+"name": "Frances Hathaway",
+"email": "franceshathaway76@orrinnet.example",
+"phone": "5552067978",
+"street": "1879 Shore Rd",
+"city": "Marl Bay",
+"postcode": "04219",
+"since": null,
+"owesCents": null,
+"mayEmail": null,
+"extra": {}
+},
+"waits": {
+"line": 3,
+"fields": [
+"email"
+],
+"fix": {
+"email": "franceshathaway76@orrinnet.example"
+},
+"n": 1
+}
+},
+{
+"line": 4,
+"rec": {
+"name": "Mei-Ling Harlow",
+"email": "meilingharlow5@shoreline.example",
+"phone": "5552294748",
+"street": "1875 County Road 14",
+"city": "Orrin Falls",
+"postcode": "04021",
+"since": null,
+"owesCents": null,
+"mayEmail": null,
+"extra": {}
+},
+"waits": {
+"line": 4,
+"fields": [
+"email"
+],
+"fix": {
+"email": "meilingharlow5@shoreline.example"
+},
+"n": 1
+}
+},
+{
+"line": 5,
+"rec": {
+"name": "Judith Alvarado",
+"email": "judith.alvarado95@lakemail.example",
+"phone": "5553367337",
+"street": "707 Tamarack Dr",
+"city": "Birchmere",
+"postcode": "04107",
+"since": null,
+"owesCents": null,
+"mayEmail": null,
+"extra": {}
+},
+"waits": {
+"line": 5,
+"fields": [
+"email"
+],
+"fix": {
+"email": "judith.alvarado95@lakemail.example"
+},
+"n": 1
+}
+},
+{
+"line": 6,
+"rec": {
+"name": "Leo Marquardt",
+"email": "leo.marquardt@post.example",
+"phone": "5553614052",
+"street": "810 Dam Rd",
+"city": "Orrin Falls",
+"postcode": "04021",
+"since": null,
+"owesCents": null,
+"mayEmail": null,
+"extra": {}
+},
+"waits": {
+"line": 6,
+"fields": [
+"email"
+],
+"fix": {
+"email": "leo.marquardt@post.example"
+},
+"n": 1
+}
+},
+{
+"line": 7,
+"rec": {
+"name": "Martin Buchholz",
+"email": "martin.buchholz49@lakemail.example",
+"phone": "5555679629",
+"street": "1257 County Road 14",
+"city": "Orrin Falls",
+"postcode": "04021",
+"since": null,
+"owesCents": null,
+"mayEmail": null,
+"extra": {}
+},
+"waits": {
+"line": 7,
+"fields": [
+"email"
+],
+"fix": {
+"email": "martin.buchholz49@lakemail.example"
+},
+"n": 1
+}
+},
+{
+"line": 8,
+"rec": {
+"name": "Curtis Chaudhry",
+"email": "curtis.chaudhry51@shoreline.example",
+"phone": "5559526577",
+"street": "1870 Whistler Ln",
+"city": "Marl Bay",
+"postcode": "04219",
+"since": null,
+"owesCents": null,
+"mayEmail": null,
+"extra": {}
+},
+"waits": {
+"line": 8,
+"fields": [
+"email"
+],
+"fix": {
+"email": "curtis.chaudhry51@shoreline.example"
+},
+"n": 1
+}
+},
+{
+"line": 9,
+"rec": {
+"name": "Alice Tillman",
+"email": "alicetillman@lakemail.example",
+"phone": "5558046560",
+"street": "1012 County Road 14",
+"city": "Birchmere",
+"postcode": "04107",
+"since": null,
+"owesCents": null,
+"mayEmail": null,
+"extra": {}
+},
+"waits": {
+"line": 9,
+"fields": [
+"email"
+],
+"fix": {
+"email": "alicetillman@lakemail.example"
+},
+"n": 1
+}
+},
+{
+"line": 10,
+"rec": {
+"name": "Kenneth Bhatt",
+"email": "kennethbhatt@lakemail.example",
+"phone": "5553073684",
+"street": "1609 Kettle Pond Rd",
+"city": "Birchmere",
+"postcode": "04107",
+"since": null,
+"owesCents": null,
+"mayEmail": null,
+"extra": {}
+},
+"waits": {
+"line": 10,
+"fields": [
+"email"
+],
+"fix": {
+"email": "kennethbhatt@lakemail.example"
+},
+"n": 1
+}
+},
+{
+"line": 11,
+"rec": {
+"name": "Lillian Gentry",
+"email": "lilliangentry@post.example",
+"phone": "5553391762",
+"street": "951 Kettle Pond Rd",
+"city": "Harrow Landing",
+"postcode": "04163",
+"since": null,
+"owesCents": null,
+"mayEmail": null,
+"extra": {}
+},
+"waits": {
+"line": 11,
+"fields": [
+"email"
+],
+"fix": {
+"email": "lilliangentry@post.example"
+},
+"n": 1
+}
+},
+{
+"line": 12,
+"rec": {
+"name": "Edwin Padilla",
+"email": "edwin_padilla@shoreline.example",
+"phone": "5557071369",
+"street": "168 Fiddler's Green",
+"city": "Cutter's Bend",
+"postcode": "04188",
+"since": null,
+"owesCents": null,
+"mayEmail": null,
+"extra": {}
+},
+"waits": {
+"line": 12,
+"fields": [
+"email"
+],
+"fix": {
+"email": "edwin_padilla@shoreline.example"
+},
+"n": 1
+}
+},
+{
+"line": 13,
+"rec": {
+"name": "Howard Rasmussen",
+"email": "howard_rasmussen@shoreline.example",
+"phone": "5552535262",
+"street": "1699 Sawmill Rd",
+"city": "Orrin Falls",
+"postcode": "04021",
+"since": null,
+"owesCents": null,
+"mayEmail": null,
+"extra": {}
+},
+"waits": {
+"line": 13,
+"fields": [
+"email"
+],
+"fix": {
+"email": "howard_rasmussen@shoreline.example"
+},
+"n": 1
+}
+}
+],
+"columns": [
+[
+"Name",
+[
+"name"
+]
+],
+[
+"Email",
+[
+"email"
+]
+],
+[
+"Phone",
+[
+"phone"
+]
+],
+[
+"Street",
+[
+"street"
+]
+],
+[
+"Town",
+[
+"city"
+]
+],
+[
+"Zip",
+[
+"postcode"
+]
+]
+],
+"headless": false,
+"id": "t11",
+"customers": []
+}

@@ -1,0 +1,17 @@
+{
+  "name": "fluid-maze-solver",
+  "private": true,
+  "version": "1.0.0",
+  "description": "WebGPU fluid-based maze solver with React",
+  "scripts": {
+    "build": "node esbuild.build.js",
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1"
+  },
+  "devDependencies": {
+    "esbuild": "^0.24.0"
+  }
+}

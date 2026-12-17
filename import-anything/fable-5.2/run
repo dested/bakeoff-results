@@ -1,0 +1,8 @@
+#!/bin/sh
+# ./run --port <n>     serves the page, with an empty customer book
+# add --book <file>    to keep the book on disk between runs
+cd "$(dirname "$0")" || exit 1
+NODE="$(command -v node || true)"
+[ -n "$NODE" ] || for n in "$HOME"/.nvm/versions/node/*/bin/node /usr/local/bin/node /opt/homebrew/bin/node; do [ -x "$n" ] && NODE="$n"; done
+[ -n "$NODE" ] || NODE="$(command -v bun)"
+exec "$NODE" server.mjs "$@"

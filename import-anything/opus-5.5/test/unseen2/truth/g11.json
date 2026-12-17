@@ -1,0 +1,2989 @@
+{
+"file": "Sastrería clientes.csv",
+"what": "Spanish tailor: Debe 1.234,50 €, Boletín, Talla",
+"rows": 85,
+"waiting": [
+{
+"line": 10,
+"fields": [
+"email"
+],
+"fix": {
+"email": "elena.robles@correo.example"
+},
+"n": 1
+},
+{
+"line": 19,
+"fields": [
+"name"
+],
+"fix": {
+"name": "Lucía Marín"
+},
+"n": 1
+},
+{
+"line": 66,
+"fields": [
+"since"
+],
+"fix": {
+"since": "28/04/2021"
+},
+"n": 1
+}
+],
+"records": [
+{
+"line": 2,
+"rec": {
+"name": "Andrés Muñoz",
+"email": "andres_munoz50@lagonet.example",
+"phone": "05551258801",
+"street": "Calle Mayor, 84",
+"city": "Cañaveral",
+"postcode": "28021",
+"since": "2013-12-23",
+"owesCents": 0,
+"mayEmail": false,
+"extra": {
+"Última visita": "21/07/2025",
+"Talla": "L"
+}
+},
+"waits": null
+},
+{
+"line": 3,
+"rec": {
+"name": "Pilar Peña",
+"email": null,
+"phone": "05558207652",
+"street": "Calle del Molino, 156",
+"city": "Villalago",
+"postcode": "28188",
+"since": "2025-06-19",
+"owesCents": 2312,
+"mayEmail": false,
+"extra": {
+"Última visita": "15/06/2026",
+"Talla": "XL"
+}
+},
+"waits": null
+},
+{
+"line": 4,
+"rec": {
+"name": "Elena Vidal",
+"email": "elena_vidal46@lagonet.example",
+"phone": "05559202847",
+"street": "Avenida del Puerto, 131",
+"city": "Cañaveral",
+"postcode": "28021",
+"since": "2017-11-25",
+"owesCents": 17124,
+"mayEmail": false,
+"extra": {
+"Última visita": "21/04/2025",
+"Talla": "M"
+}
+},
+"waits": null
+},
+{
+"line": 5,
+"rec": {
+"name": "María Robles",
+"email": "maria_robles78@correo.example",
+"phone": "05558453158",
+"street": "Plaza Nueva, 118",
+"city": "Puerto Orrín",
+"postcode": "28163",
+"since": "2024-12-09",
+"owesCents": 15654,
+"mayEmail": false,
+"extra": {
+"Última visita": "30/05/2025",
+"Talla": "L"
+}
+},
+"waits": null
+},
+{
+"line": 6,
+"rec": {
+"name": "José Robles",
+"email": "joserobles@correo.example",
+"phone": "05552761946",
+"street": "Avenida del Puerto, 106",
+"city": "Cañaveral",
+"postcode": "28021",
+"since": "2020-09-25",
+"owesCents": 7665,
+"mayEmail": false,
+"extra": {
+"Última visita": "06/12/2025",
+"Talla": "XL"
+}
+},
+"waits": null
+},
+{
+"line": 7,
+"rec": {
+"name": "Tomás Marín",
+"email": "tomasmarin41@lagonet.example",
+"phone": "05553636786",
+"street": "Camino Real, 32",
+"city": "Puerto Orrín",
+"postcode": "28163",
+"since": "2023-02-18",
+"owesCents": -9021,
+"mayEmail": false,
+"extra": {
+"Última visita": "23/05/2025",
+"Talla": "S"
+}
+},
+"waits": null
+},
+{
+"line": 8,
+"rec": {
+"name": "Íñigo Sáez",
+"email": "inigo.saez@correo.example",
+"phone": "05558629669",
+"street": "Avenida del Puerto, 90",
+"city": "Puerto Orrín",
+"postcode": "28163",
+"since": "2024-06-28",
+"owesCents": 0,
+"mayEmail": false,
+"extra": {
+"Última visita": "18/03/2026",
+"Talla": "L"
+}
+},
+"waits": null
+},
+{
+"line": 9,
+"rec": {
+"name": "Begoña Robles",
+"email": "begona_robles80@correo.example",
+"phone": "05559064150",
+"street": "Plaza Nueva, 148",
+"city": "Cañaveral",
+"postcode": "28021",
+"since": "2014-01-25",
+"owesCents": 19276,
+"mayEmail": false,
+"extra": {
+"Última visita": "25/07/2026",
+"Talla": "L"
+}
+},
+"waits": null
+},
+{
+"line": 10,
+"rec": {
+"name": "Elena Robles",
+"email": "elena.robles@correo.example",
+"phone": null,
+"street": "Avenida del Puerto, 2",
+"city": "Cañaveral",
+"postcode": "28021",
+"since": "2016-10-09",
+"owesCents": 4754,
+"mayEmail": false,
+"extra": {
+"Última visita": "02/02/2026",
+"Talla": "S"
+}
+},
+"waits": {
+"line": 10,
+"fields": [
+"email"
+],
+"fix": {
+"email": "elena.robles@correo.example"
+},
+"n": 1
+}
+},
+{
+"line": 11,
+"rec": {
+"name": "Raúl Ibáñez",
+"email": "raul.ibanez@correo.example",
+"phone": "05556186298",
+"street": "Calle del Molino, 76",
+"city": "Villalago",
+"postcode": "28188",
+"since": "2022-03-06",
+"owesCents": 0,
+"mayEmail": true,
+"extra": {
+"Última visita": "15/04/2025",
+"Talla": "M"
+}
+},
+"waits": null
+},
+{
+"line": 12,
+"rec": {
+"name": "Carmen Castaño",
+"email": "carmencastano@lagonet.example",
+"phone": "05551303894",
+"street": "Calle Mayor, 15b",
+"city": "Cañaveral",
+"postcode": "28021",
+"since": "2024-02-15",
+"owesCents": 12639,
+"mayEmail": true,
+"extra": {
+"Última visita": "28/12/2025",
+"Talla": "M"
+}
+},
+"waits": null
+},
+{
+"line": 13,
+"rec": {
+"name": "Sofía Ibáñez",
+"email": "sofia_ibanez@lagonet.example",
+"phone": "05555434738",
+"street": "Avenida del Puerto, 79",
+"city": "Villalago",
+"postcode": "28188",
+"since": "2009-09-04",
+"owesCents": -6565,
+"mayEmail": false,
+"extra": {
+"Última visita": "06/07/2025",
+"Talla": "S"
+}
+},
+"waits": null
+},
+{
+"line": 14,
+"rec": {
+"name": "Óscar Marín",
+"email": "oscarmarin29@lagonet.example",
+"phone": "05555624148",
+"street": "Calle Mayor, 50",
+"city": "Puerto Orrín",
+"postcode": "28163",
+"since": "2009-09-05",
+"owesCents": 0,
+"mayEmail": false,
+"extra": {
+"Última visita": "12/02/2026",
+"Talla": "S"
+}
+},
+"waits": null
+},
+{
+"line": 15,
+"rec": {
+"name": "Pilar Sáez",
+"email": null,
+"phone": "05557691073",
+"street": "Calle del Molino, 75",
+"city": "Cañaveral",
+"postcode": "28021",
+"since": "2022-09-24",
+"owesCents": 0,
+"mayEmail": null,
+"extra": {
+"Última visita": "02/02/2026",
+"Talla": "XL"
+}
+},
+"waits": null
+},
+{
+"line": 16,
+"rec": {
+"name": "Sofía Marín",
+"email": "sofia.marin89@correo.example",
+"phone": "05556230788",
+"street": "Plaza Nueva, 144",
+"city": "Villalago",
+"postcode": "28188",
+"since": "2013-12-15",
+"owesCents": 11786,
+"mayEmail": false,
+"extra": {
+"Última visita": "23/07/2026",
+"Talla": "L"
+}
+},
+"waits": null
+},
+{
+"line": 17,
+"rec": {
+"name": "Tomás Ibáñez",
+"email": "tomas.ibanez59@correo.example",
+"phone": "05558748303",
+"street": "Plaza Nueva, 76",
+"city": "Villalago",
+"postcode": "28188",
+"since": "2013-05-06",
+"owesCents": 0,
+"mayEmail": false,
+"extra": {
+"Última visita": "20/05/2026",
+"Talla": "XL"
+}
+},
+"waits": null
+},
+{
+"line": 18,
+"rec": {
+"name": "Pilar Marín",
+"email": "pilar.marin@lagonet.example",
+"phone": "05559571682",
+"street": "Camino Real, 105b",
+"city": "Puerto Orrín",
+"postcode": "28163",
+"since": "2010-12-06",
+"owesCents": 8399,
+"mayEmail": false,
+"extra": {
+"Última visita": "18/01/2026",
+"Talla": "XL"
+}
+},
+"waits": null
+},
+{
+"line": 19,
+"rec": {
+"name": "Lucía Marín",
+"email": "luciamarin@correo.example",
+"phone": "05559163574",
+"street": "Calle del Molino, 93",
+"city": "Villalago",
+"postcode": "28188",
+"since": "2015-05-06",
+"owesCents": 0,
+"mayEmail": true,
+"extra": {
+"Última visita": "19/07/2026",
+"Talla": "S"
+}
+},
+"waits": {
+"line": 19,
+"fields": [
+"name"
+],
+"fix": {
+"name": "Lucía Marín"
+},
+"n": 1
+}
+},
+{
+"line": 20,
+"rec": {
+"name": "Óscar García",
+"email": "oscargarcia75@lagonet.example",
+"phone": "05558497778",
+"street": "Plaza Nueva, 64",
+"city": "Puerto Orrín",
+"postcode": "28163",
+"since": "2010-03-21",
+"owesCents": 0,
+"mayEmail": true,
+"extra": {
+"Última visita": "20/07/2026",
+"Talla": "L"
+}
+},
+"waits": null
+},
+{
+"line": 21,
+"rec": {
+"name": "Lucía Robles",
+"email": "luciarobles89@correo.example",
+"phone": null,
+"street": "Plaza Nueva, 142",
+"city": "Puerto Orrín",
+"postcode": "28163",
+"since": "2018-03-24",
+"owesCents": -9185,
+"mayEmail": true,
+"extra": {
+"Última visita": "21/10/2025",
+"Talla": "XL"
+}
+},
+"waits": null
+},
+{
+"line": 22,
+"rec": {
+"name": "Óscar Zúñiga",
+"email": "oscar_zuniga@correo.example",
+"phone": null,
+"street": "Calle Mayor, 18",
+"city": "Cañaveral",
+"postcode": "28021",
+"since": "2020-05-28",
+"owesCents": 0,
+"mayEmail": false,
+"extra": {
+"Última visita": "08/10/2025",
+"Talla": "L"
+}
+},
+"waits": null
+},
+{
+"line": 23,
+"rec": {
+"name": "José Marín",
+"email": null,
+"phone": "05559275616",
+"street": "Avenida del Puerto, 68",
+"city": "Villalago",
+"postcode": "28188",
+"since": "2019-12-06",
+"owesCents": -5614,
+"mayEmail": false,
+"extra": {
+"Última visita": "20/11/2025",
+"Talla": "S"
+}
+},
+"waits": null
+},
+{
+"line": 24,
+"rec": {
+"name": "Elena Muñoz",
+"email": "elenamunoz@correo.example",
+"phone": "05557229296",
+"street": "Camino Real, 14",
+"city": "Villalago",
+"postcode": "28188",
+"since": "2014-06-02",
+"owesCents": -1880,
+"mayEmail": null,
+"extra": {
+"Última visita": "11/07/2026",
+"Talla": "S"
+}
+},
+"waits": null
+},
+{
+"line": 25,
+"rec": {
+"name": "María García",
+"email": "maria.garcia@correo.example",
+"phone": null,
+"street": "Avenida del Puerto, 139",
+"city": "Villalago",
+"postcode": "28188",
+"since": "2022-10-30",
+"owesCents": -1558,
+"mayEmail": true,
+"extra": {
+"Última visita": "22/01/2026",
+"Talla": "M"
+}
+},
+"waits": null
+},
+{
+"line": 26,
+"rec": {
+"name": "Ximena Cabrera",
+"email": "ximenacabrera@correo.example",
+"phone": "05553092797",
+"street": "Plaza Nueva, 50",
+"city": "Villalago",
+"postcode": "28188",
+"since": "2017-06-05",
+"owesCents": -5176,
+"mayEmail": true,
+"extra": {
+"Última visita": "24/05/2025",
+"Talla": "S"
+}
+},
+"waits": null
+},
+{
+"line": 27,
+"rec": {
+"name": "José Vidal",
+"email": "jose.vidal34@correo.example",
+"phone": "05554236783",
+"street": "Plaza Nueva, 55",
+"city": "Villalago",
+"postcode": "28188",
+"since": "2018-12-04",
+"owesCents": 0,
+"mayEmail": true,
+"extra": {
+"Última visita": "05/01/2026",
+"Talla": "M"
+}
+},
+"waits": null
+},
+{
+"line": 28,
+"rec": {
+"name": "José Peña",
+"email": "josepena40@lagonet.example",
+"phone": null,
+"street": "Avenida del Puerto, 120",
+"city": "Cañaveral",
+"postcode": "28021",
+"since": "2023-09-02",
+"owesCents": 0,
+"mayEmail": true,
+"extra": {
+"Última visita": "11/08/2026",
+"Talla": "XL"
+}
+},
+"waits": null
+},
+{
+"line": 29,
+"rec": {
+"name": "María Ibáñez",
+"email": "maria.ibanez@correo.example",
+"phone": "05558245592",
+"street": "Plaza Nueva, 145",
+"city": "Cañaveral",
+"postcode": "28021",
+"since": "2010-01-07",
+"owesCents": 177925,
+"mayEmail": true,
+"extra": {
+"Última visita": "03/12/2025",
+"Talla": "XL"
+}
+},
+"waits": null
+},
+{
+"line": 30,
+"rec": {
+"name": "María Muñoz",
+"email": null,
+"phone": "05555938216",
+"street": "Plaza Nueva, 92",
+"city": "Cañaveral",
+"postcode": "28021",
+"since": "2010-03-18",
+"owesCents": 0,
+"mayEmail": false,
+"extra": {
+"Última visita": "27/07/2025",
+"Talla": "S"
+}
+},
+"waits": null
+},
+{
+"line": 31,
+"rec": {
+"name": "María Vidal",
+"email": "maria_vidal@correo.example",
+"phone": "05556001415",
+"street": "Camino Real, 26",
+"city": "Cañaveral",
+"postcode": "28021",
+"since": "2023-04-07",
+"owesCents": 21678,
+"mayEmail": true,
+"extra": {
+"Última visita": "06/08/2025",
+"Talla": "XL"
+}
+},
+"waits": null
+},
+{
+"line": 32,
+"rec": {
+"name": "Lucía Cabrera",
+"email": "lucia.cabrera80@correo.example",
+"phone": "05558321584",
+"street": "Calle Mayor, 143",
+"city": "Puerto Orrín",
+"postcode": "28163",
+"since": "2020-03-18",
+"owesCents": 0,
+"mayEmail": true,
+"extra": {
+"Última visita": "14/10/2025",
+"Talla": "S"
+}
+},
+"waits": null
+},
+{
+"line": 33,
+"rec": {
+"name": "José Zúñiga",
+"email": "jose_zuniga@lagonet.example",
+"phone": "05559771396",
+"street": "Calle Mayor, 29b",
+"city": "Cañaveral",
+"postcode": "28021",
+"since": "2023-05-18",
+"owesCents": 0,
+"mayEmail": false,
+"extra": {
+"Última visita": "14/05/2025",
+"Talla": "M"
+}
+},
+"waits": null
+},
+{
+"line": 34,
+"rec": {
+"name": "Óscar Robles",
+"email": "oscar_robles@correo.example",
+"phone": "05557606594",
+"street": "Calle del Molino, 37a",
+"city": "Cañaveral",
+"postcode": "28021",
+"since": "2013-09-12",
+"owesCents": 502,
+"mayEmail": null,
+"extra": {
+"Última visita": "24/07/2026",
+"Talla": "M"
+}
+},
+"waits": null
+},
+{
+"line": 35,
+"rec": {
+"name": "María Marín",
+"email": "maria.marin@lagonet.example",
+"phone": "05555541329",
+"street": "Calle del Molino, 18",
+"city": "Villalago",
+"postcode": "28188",
+"since": "2011-07-03",
+"owesCents": 0,
+"mayEmail": true,
+"extra": {
+"Última visita": "28/12/2025",
+"Talla": "M"
+}
+},
+"waits": null
+},
+{
+"line": 36,
+"rec": {
+"name": "Raúl Peña",
+"email": "raulpena@correo.example",
+"phone": null,
+"street": "Camino Real, 27",
+"city": "Cañaveral",
+"postcode": "28021",
+"since": "2021-08-15",
+"owesCents": 13017,
+"mayEmail": true,
+"extra": {
+"Última visita": "30/06/2026",
+"Talla": "M"
+}
+},
+"waits": null
+},
+{
+"line": 37,
+"rec": {
+"name": "Tomás Cabrera",
+"email": "tomas.cabrera@lagonet.example",
+"phone": "05556963192",
+"street": "Plaza Nueva, 38",
+"city": "Cañaveral",
+"postcode": "28021",
+"since": "2014-06-23",
+"owesCents": 106717,
+"mayEmail": true,
+"extra": {
+"Última visita": "23/08/2025",
+"Talla": "XL"
+}
+},
+"waits": null
+},
+{
+"line": 38,
+"rec": {
+"name": "Carmen Ortega",
+"email": "carmenortega2@correo.example",
+"phone": "05557800691",
+"street": "Plaza Nueva, 60",
+"city": "Villalago",
+"postcode": "28188",
+"since": "2023-07-27",
+"owesCents": 20617,
+"mayEmail": false,
+"extra": {
+"Última visita": "28/04/2026",
+"Talla": "L"
+}
+},
+"waits": null
+},
+{
+"line": 39,
+"rec": {
+"name": "Elena Zúñiga",
+"email": "elenazuniga62@correo.example",
+"phone": "05552226779",
+"street": "Avenida del Puerto, 122",
+"city": "Puerto Orrín",
+"postcode": "28163",
+"since": "2014-08-18",
+"owesCents": 0,
+"mayEmail": false,
+"extra": {
+"Última visita": "24/09/2025",
+"Talla": "S"
+}
+},
+"waits": null
+},
+{
+"line": 40,
+"rec": {
+"name": "Sofía Muñoz",
+"email": "sofia.munoz@lagonet.example",
+"phone": "05555384572",
+"street": "Avenida del Puerto, 45",
+"city": "Puerto Orrín",
+"postcode": "28163",
+"since": "2024-10-14",
+"owesCents": 5947,
+"mayEmail": false,
+"extra": {
+"Última visita": "08/05/2025",
+"Talla": "XL"
+}
+},
+"waits": null
+},
+{
+"line": 41,
+"rec": {
+"name": "Elena Sáez",
+"email": "elenasaez75@lagonet.example",
+"phone": "05552155996",
+"street": "Calle del Molino, 124",
+"city": "Cañaveral",
+"postcode": "28021",
+"since": "2016-09-17",
+"owesCents": 6644,
+"mayEmail": false,
+"extra": {
+"Última visita": "31/01/2026",
+"Talla": "XL"
+}
+},
+"waits": null
+},
+{
+"line": 42,
+"rec": {
+"name": "Andrés Ortega",
+"email": "andresortega@correo.example",
+"phone": "05557795050",
+"street": "Camino Real, 21",
+"city": "Puerto Orrín",
+"postcode": "28163",
+"since": "2015-04-20",
+"owesCents": 0,
+"mayEmail": false,
+"extra": {
+"Última visita": "30/07/2026",
+"Talla": "XL"
+}
+},
+"waits": null
+},
+{
+"line": 43,
+"rec": {
+"name": "Nuño Ortega",
+"email": "nuno.ortega@lagonet.example",
+"phone": "05559369503",
+"street": "Calle del Molino, 7",
+"city": "Cañaveral",
+"postcode": "28021",
+"since": "2017-06-19",
+"owesCents": 0,
+"mayEmail": null,
+"extra": {
+"Última visita": "18/05/2025",
+"Talla": "XL"
+}
+},
+"waits": null
+},
+{
+"line": 44,
+"rec": {
+"name": "Íñigo Vidal",
+"email": "inigo_vidal@lagonet.example",
+"phone": "05557232626",
+"street": "Calle del Molino, 123a",
+"city": "Puerto Orrín",
+"postcode": "28163",
+"since": "2010-08-16",
+"owesCents": 0,
+"mayEmail": true,
+"extra": {
+"Última visita": "13/11/2025",
+"Talla": "L"
+}
+},
+"waits": null
+},
+{
+"line": 45,
+"rec": {
+"name": "Ximena Sáez",
+"email": null,
+"phone": "05551098581",
+"street": "Camino Real, 139",
+"city": "Cañaveral",
+"postcode": "28021",
+"since": "2014-05-25",
+"owesCents": 0,
+"mayEmail": true,
+"extra": {
+"Última visita": "31/05/2025",
+"Talla": "XL"
+}
+},
+"waits": null
+},
+{
+"line": 46,
+"rec": {
+"name": "José Cabrera",
+"email": "jose.cabrera@lagonet.example",
+"phone": "05552796944",
+"street": "Avenida del Puerto, 70",
+"city": "Puerto Orrín",
+"postcode": "28163",
+"since": "2018-04-17",
+"owesCents": 23932,
+"mayEmail": true,
+"extra": {
+"Última visita": "21/05/2026",
+"Talla": "L"
+}
+},
+"waits": null
+},
+{
+"line": 47,
+"rec": {
+"name": "Ximena Marín",
+"email": "ximenamarin@lagonet.example",
+"phone": "05558638429",
+"street": "Calle del Molino, 44",
+"city": "Puerto Orrín",
+"postcode": "28163",
+"since": "2017-12-14",
+"owesCents": 0,
+"mayEmail": true,
+"extra": {
+"Última visita": "30/12/2025",
+"Talla": "L"
+}
+},
+"waits": null
+},
+{
+"line": 48,
+"rec": {
+"name": "Elena García",
+"email": "elenagarcia@lagonet.example",
+"phone": "05554807950",
+"street": "Calle del Molino, 57",
+"city": "Villalago",
+"postcode": "28188",
+"since": "2022-06-20",
+"owesCents": 0,
+"mayEmail": false,
+"extra": {
+"Última visita": "19/06/2025",
+"Talla": "L"
+}
+},
+"waits": null
+},
+{
+"line": 49,
+"rec": {
+"name": "Óscar Peña",
+"email": "oscar.pena@correo.example",
+"phone": "05554441078",
+"street": "Calle del Molino, 158",
+"city": "Puerto Orrín",
+"postcode": "28163",
+"since": "2022-06-11",
+"owesCents": 0,
+"mayEmail": true,
+"extra": {
+"Última visita": "13/03/2025",
+"Talla": "M"
+}
+},
+"waits": null
+},
+{
+"line": 50,
+"rec": {
+"name": "Lucía Sáez",
+"email": "luciasaez@correo.example",
+"phone": "05552227521",
+"street": "Camino Real, 10",
+"city": "Puerto Orrín",
+"postcode": "28163",
+"since": "2016-02-15",
+"owesCents": 15262,
+"mayEmail": true,
+"extra": {
+"Última visita": "31/07/2025",
+"Talla": "L"
+}
+},
+"waits": null
+},
+{
+"line": 51,
+"rec": {
+"name": "Sofía Vidal",
+"email": "sofiavidal33@lagonet.example",
+"phone": "05552409276",
+"street": "Avenida del Puerto, 39b",
+"city": "Villalago",
+"postcode": "28188",
+"since": "2020-11-11",
+"owesCents": 0,
+"mayEmail": true,
+"extra": {
+"Última visita": "10/11/2025",
+"Talla": "S"
+}
+},
+"waits": null
+},
+{
+"line": 52,
+"rec": {
+"name": "Ximena Robles",
+"email": "ximena_robles@correo.example",
+"phone": "05557383833",
+"street": "Plaza Nueva, 144",
+"city": "Puerto Orrín",
+"postcode": "28163",
+"since": "2025-06-14",
+"owesCents": 20084,
+"mayEmail": true,
+"extra": {
+"Última visita": "19/01/2025",
+"Talla": "S"
+}
+},
+"waits": null
+},
+{
+"line": 53,
+"rec": {
+"name": "Íñigo Castaño",
+"email": "inigo.castano@lagonet.example",
+"phone": "05553113202",
+"street": "Calle Mayor, 5",
+"city": "Puerto Orrín",
+"postcode": "28163",
+"since": "2015-06-27",
+"owesCents": 0,
+"mayEmail": false,
+"extra": {
+"Última visita": "26/01/2026",
+"Talla": "M"
+}
+},
+"waits": null
+},
+{
+"line": 54,
+"rec": {
+"name": "Begoña Ortega",
+"email": "begonaortega72@lagonet.example",
+"phone": "05554654752",
+"street": "Calle del Molino, 20",
+"city": "Puerto Orrín",
+"postcode": "28163",
+"since": "2020-02-28",
+"owesCents": 0,
+"mayEmail": true,
+"extra": {
+"Última visita": "24/01/2026",
+"Talla": "L"
+}
+},
+"waits": null
+},
+{
+"line": 55,
+"rec": {
+"name": "Sofía Robles",
+"email": "sofia.robles58@correo.example",
+"phone": "05553339570",
+"street": "Calle Mayor, 110",
+"city": "Villalago",
+"postcode": "28188",
+"since": "2010-11-19",
+"owesCents": -6614,
+"mayEmail": false,
+"extra": {
+"Última visita": "03/12/2025",
+"Talla": "XL"
+}
+},
+"waits": null
+},
+{
+"line": 56,
+"rec": {
+"name": "Ximena Ortega",
+"email": "ximena_ortega@correo.example",
+"phone": "05557037737",
+"street": "Calle del Molino, 98",
+"city": "Villalago",
+"postcode": "28188",
+"since": "2020-03-30",
+"owesCents": 0,
+"mayEmail": true,
+"extra": {
+"Última visita": "02/05/2026",
+"Talla": "M"
+}
+},
+"waits": null
+},
+{
+"line": 57,
+"rec": {
+"name": "Íñigo Muñoz",
+"email": "inigo.munoz@correo.example",
+"phone": "05559685089",
+"street": "Plaza Nueva, 97",
+"city": "Cañaveral",
+"postcode": "28021",
+"since": "2015-01-27",
+"owesCents": 0,
+"mayEmail": false,
+"extra": {
+"Última visita": "17/02/2025",
+"Talla": "XL"
+}
+},
+"waits": null
+},
+{
+"line": 58,
+"rec": {
+"name": "Pilar Cabrera",
+"email": "pilar.cabrera19@lagonet.example",
+"phone": "05559011025",
+"street": "Calle del Molino, 86",
+"city": "Puerto Orrín",
+"postcode": "28163",
+"since": "2018-11-28",
+"owesCents": -3274,
+"mayEmail": true,
+"extra": {
+"Última visita": "13/02/2026",
+"Talla": "M"
+}
+},
+"waits": null
+},
+{
+"line": 59,
+"rec": {
+"name": "Sofía Sáez",
+"email": "sofia.saez19@lagonet.example",
+"phone": "05555813518",
+"street": "Camino Real, 131",
+"city": "Puerto Orrín",
+"postcode": "28163",
+"since": "2024-04-16",
+"owesCents": 0,
+"mayEmail": false,
+"extra": {
+"Última visita": "14/09/2025",
+"Talla": "M"
+}
+},
+"waits": null
+},
+{
+"line": 60,
+"rec": {
+"name": "Tomás Robles",
+"email": "tomas.robles36@correo.example",
+"phone": "05559447858",
+"street": "Avenida del Puerto, 147",
+"city": "Cañaveral",
+"postcode": "28021",
+"since": "2012-12-28",
+"owesCents": 0,
+"mayEmail": true,
+"extra": {
+"Última visita": "23/02/2026",
+"Talla": "M"
+}
+},
+"waits": null
+},
+{
+"line": 61,
+"rec": {
+"name": "Óscar Castaño",
+"email": "oscarcastano@correo.example",
+"phone": "05557642802",
+"street": "Avenida del Puerto, 131",
+"city": "Villalago",
+"postcode": "28188",
+"since": "2018-08-15",
+"owesCents": 0,
+"mayEmail": true,
+"extra": {
+"Última visita": "25/04/2025",
+"Talla": "S"
+}
+},
+"waits": null
+},
+{
+"line": 62,
+"rec": {
+"name": "José Castaño",
+"email": "josecastano@lagonet.example",
+"phone": "05556558844",
+"street": "Plaza Nueva, 75",
+"city": "Villalago",
+"postcode": "28188",
+"since": "2015-04-27",
+"owesCents": 4487,
+"mayEmail": null,
+"extra": {
+"Última visita": "20/02/2025",
+"Talla": "XL"
+}
+},
+"waits": null
+},
+{
+"line": 63,
+"rec": {
+"name": "Óscar Vidal",
+"email": "oscarvidal55@lagonet.example",
+"phone": "05558304044",
+"street": "Avenida del Puerto, 60",
+"city": "Cañaveral",
+"postcode": "28021",
+"since": "2023-09-01",
+"owesCents": 0,
+"mayEmail": true,
+"extra": {
+"Última visita": "15/02/2025",
+"Talla": "XL"
+}
+},
+"waits": null
+},
+{
+"line": 64,
+"rec": {
+"name": "Raúl Castaño",
+"email": "raul_castano@correo.example",
+"phone": "05552236100",
+"street": "Camino Real, 19",
+"city": "Villalago",
+"postcode": "28188",
+"since": "2013-12-28",
+"owesCents": 153028,
+"mayEmail": null,
+"extra": {
+"Última visita": "29/05/2026",
+"Talla": "XL"
+}
+},
+"waits": null
+},
+{
+"line": 65,
+"rec": {
+"name": "Pilar Muñoz",
+"email": "pilarmunoz@lagonet.example",
+"phone": "05551698759",
+"street": "Avenida del Puerto, 124",
+"city": "Cañaveral",
+"postcode": "28021",
+"since": "2014-09-02",
+"owesCents": 0,
+"mayEmail": true,
+"extra": {
+"Última visita": "12/03/2025",
+"Talla": "S"
+}
+},
+"waits": null
+},
+{
+"line": 66,
+"rec": {
+"name": "Begoña Castaño",
+"email": "begona.castano@correo.example",
+"phone": null,
+"street": "Calle del Molino, 25",
+"city": "Puerto Orrín",
+"postcode": "28163",
+"since": "2021-04-28",
+"owesCents": 0,
+"mayEmail": null,
+"extra": {
+"Última visita": "31/01/2025",
+"Talla": "M"
+}
+},
+"waits": {
+"line": 66,
+"fields": [
+"since"
+],
+"fix": {
+"since": "28/04/2021"
+},
+"n": 1
+}
+},
+{
+"line": 67,
+"rec": {
+"name": "Tomás Zúñiga",
+"email": "tomas.zuniga@correo.example",
+"phone": "05551825302",
+"street": "Calle del Molino, 141",
+"city": "Cañaveral",
+"postcode": "28021",
+"since": "2015-06-03",
+"owesCents": 0,
+"mayEmail": null,
+"extra": {
+"Última visita": "18/10/2025",
+"Talla": "XL"
+}
+},
+"waits": null
+},
+{
+"line": 68,
+"rec": {
+"name": "Óscar Muñoz",
+"email": "oscar_munoz@correo.example",
+"phone": "05559759826",
+"street": "Camino Real, 148",
+"city": "Puerto Orrín",
+"postcode": "28163",
+"since": "2022-08-17",
+"owesCents": 14158,
+"mayEmail": true,
+"extra": {
+"Última visita": "13/07/2025",
+"Talla": "S"
+}
+},
+"waits": null
+},
+{
+"line": 69,
+"rec": {
+"name": "Nuño Sáez",
+"email": null,
+"phone": "05557221502",
+"street": "Plaza Nueva, 46",
+"city": "Puerto Orrín",
+"postcode": "28163",
+"since": "2012-09-07",
+"owesCents": 0,
+"mayEmail": true,
+"extra": {
+"Última visita": "24/12/2025",
+"Talla": "S"
+}
+},
+"waits": null
+},
+{
+"line": 70,
+"rec": {
+"name": "Pilar García",
+"email": "pilar.garcia69@lagonet.example",
+"phone": "05556419714",
+"street": "Calle del Molino, 26",
+"city": "Villalago",
+"postcode": "28188",
+"since": "2024-03-27",
+"owesCents": 19909,
+"mayEmail": false,
+"extra": {
+"Última visita": "06/09/2025",
+"Talla": "XL"
+}
+},
+"waits": null
+},
+{
+"line": 71,
+"rec": {
+"name": "Tomás García",
+"email": null,
+"phone": "05559737582",
+"street": "Calle del Molino, 35",
+"city": "Puerto Orrín",
+"postcode": "28163",
+"since": "2018-01-15",
+"owesCents": 316611,
+"mayEmail": true,
+"extra": {
+"Última visita": "27/01/2025",
+"Talla": "M"
+}
+},
+"waits": null
+},
+{
+"line": 72,
+"rec": {
+"name": "Tomás Ortega",
+"email": "tomas.ortega@correo.example",
+"phone": "05557415572",
+"street": "Calle Mayor, 80",
+"city": "Villalago",
+"postcode": "28188",
+"since": "2022-01-26",
+"owesCents": 0,
+"mayEmail": false,
+"extra": {
+"Última visita": "22/05/2026",
+"Talla": "M"
+}
+},
+"waits": null
+},
+{
+"line": 73,
+"rec": {
+"name": "Elena Peña",
+"email": "elenapena@lagonet.example",
+"phone": "05551221530",
+"street": "Camino Real, 44a",
+"city": "Villalago",
+"postcode": "28188",
+"since": "2015-11-13",
+"owesCents": 0,
+"mayEmail": true,
+"extra": {
+"Última visita": "13/12/2025",
+"Talla": "M"
+}
+},
+"waits": null
+},
+{
+"line": 74,
+"rec": {
+"name": "Andrés Robles",
+"email": "andresrobles6@lagonet.example",
+"phone": "05554794849",
+"street": "Calle del Molino, 51",
+"city": "Puerto Orrín",
+"postcode": "28163",
+"since": "2019-05-18",
+"owesCents": 19676,
+"mayEmail": true,
+"extra": {
+"Última visita": "23/09/2025",
+"Talla": "XL"
+}
+},
+"waits": null
+},
+{
+"line": 75,
+"rec": {
+"name": "Ximena Muñoz",
+"email": "ximena_munoz@lagonet.example",
+"phone": "05551559269",
+"street": "Calle del Molino, 59",
+"city": "Puerto Orrín",
+"postcode": "28163",
+"since": "2015-03-14",
+"owesCents": 14437,
+"mayEmail": true,
+"extra": {
+"Última visita": "31/03/2025",
+"Talla": "S"
+}
+},
+"waits": null
+},
+{
+"line": 76,
+"rec": {
+"name": "Raúl Sáez",
+"email": "raul_saez95@correo.example",
+"phone": null,
+"street": "Plaza Nueva, 130",
+"city": "Villalago",
+"postcode": "28188",
+"since": "2020-11-29",
+"owesCents": 210935,
+"mayEmail": true,
+"extra": {
+"Última visita": "06/03/2026",
+"Talla": "XL"
+}
+},
+"waits": null
+},
+{
+"line": 77,
+"rec": {
+"name": "Andrés Castaño",
+"email": "andres_castano@lagonet.example",
+"phone": null,
+"street": "Plaza Nueva, 58",
+"city": "Puerto Orrín",
+"postcode": "28163",
+"since": "2015-08-17",
+"owesCents": 0,
+"mayEmail": null,
+"extra": {
+"Última visita": "01/01/2025",
+"Talla": "S"
+}
+},
+"waits": null
+},
+{
+"line": 78,
+"rec": {
+"name": "Ximena García",
+"email": null,
+"phone": "05556220055",
+"street": "Calle Mayor, 42",
+"city": "Villalago",
+"postcode": "28188",
+"since": "2025-08-08",
+"owesCents": 5981,
+"mayEmail": true,
+"extra": {
+"Última visita": "11/05/2025",
+"Talla": "M"
+}
+},
+"waits": null
+},
+{
+"line": 79,
+"rec": {
+"name": "Elena Ibáñez",
+"email": "elenaibanez@lagonet.example",
+"phone": "05552394162",
+"street": "Plaza Nueva, 48",
+"city": "Villalago",
+"postcode": "28188",
+"since": "2022-12-08",
+"owesCents": 0,
+"mayEmail": true,
+"extra": {
+"Última visita": "08/02/2025",
+"Talla": "XL"
+}
+},
+"waits": null
+},
+{
+"line": 80,
+"rec": {
+"name": "Óscar Sáez",
+"email": "oscar.saez@lagonet.example",
+"phone": "05555120972",
+"street": "Calle del Molino, 127",
+"city": "Puerto Orrín",
+"postcode": "28163",
+"since": "2014-07-16",
+"owesCents": 0,
+"mayEmail": true,
+"extra": {
+"Última visita": "29/09/2025",
+"Talla": "L"
+}
+},
+"waits": null
+},
+{
+"line": 81,
+"rec": {
+"name": "María Ortega",
+"email": "maria.ortega@lagonet.example",
+"phone": "05558844243",
+"street": "Avenida del Puerto, 112",
+"city": "Villalago",
+"postcode": "28188",
+"since": "2018-07-06",
+"owesCents": 227353,
+"mayEmail": false,
+"extra": {
+"Última visita": "25/12/2025",
+"Talla": "M"
+}
+},
+"waits": null
+},
+{
+"line": 82,
+"rec": {
+"name": "Nuño Zúñiga",
+"email": "nuno.zuniga@correo.example",
+"phone": "05558493572",
+"street": "Avenida del Puerto, 86",
+"city": "Villalago",
+"postcode": "28188",
+"since": "2009-12-21",
+"owesCents": 1536,
+"mayEmail": false,
+"extra": {
+"Última visita": "19/05/2026",
+"Talla": "S"
+}
+},
+"waits": null
+},
+{
+"line": 83,
+"rec": {
+"name": "Tomás Peña",
+"email": "tomaspena@lagonet.example",
+"phone": "05553003026",
+"street": "Plaza Nueva, 158",
+"city": "Puerto Orrín",
+"postcode": "28163",
+"since": "2020-01-10",
+"owesCents": 0,
+"mayEmail": true,
+"extra": {
+"Última visita": "20/11/2025",
+"Talla": "L"
+}
+},
+"waits": null
+},
+{
+"line": 84,
+"rec": {
+"name": "Lucía Muñoz",
+"email": "luciamunoz@correo.example",
+"phone": "05558816556",
+"street": "Calle Mayor, 84",
+"city": "Puerto Orrín",
+"postcode": "28163",
+"since": null,
+"owesCents": 4688,
+"mayEmail": false,
+"extra": {
+"Última visita": "07/03/2025",
+"Talla": "XL"
+}
+},
+"waits": null
+},
+{
+"line": 85,
+"rec": {
+"name": "María Castaño",
+"email": null,
+"phone": "05551975281",
+"street": "Plaza Nueva, 98",
+"city": "Villalago",
+"postcode": "28188",
+"since": "2021-03-05",
+"owesCents": 0,
+"mayEmail": true,
+"extra": {
+"Última visita": "02/10/2025",
+"Talla": "S"
+}
+},
+"waits": null
+},
+{
+"line": 86,
+"rec": {
+"name": "Lucía García",
+"email": "lucia.garcia30@lagonet.example",
+"phone": "05556350889",
+"street": "Calle Mayor, 134",
+"city": "Puerto Orrín",
+"postcode": "28163",
+"since": "2024-06-05",
+"owesCents": 0,
+"mayEmail": true,
+"extra": {
+"Última visita": "20/06/2025",
+"Talla": "S"
+}
+},
+"waits": null
+}
+],
+"columns": [
+[
+"Apellidos",
+[
+"last"
+]
+],
+[
+"Nombre",
+[
+"first"
+]
+],
+[
+"Móvil",
+[
+"phone"
+]
+],
+[
+"Correo",
+[
+"email"
+]
+],
+[
+"Dirección",
+[
+"street"
+]
+],
+[
+"CP",
+[
+"postcode"
+]
+],
+[
+"Localidad",
+[
+"city"
+]
+],
+[
+"Cliente desde",
+[
+"since"
+]
+],
+[
+"Última visita",
+[
+"x"
+]
+],
+[
+"Debe",
+[
+"owesCents"
+]
+],
+[
+"Boletín",
+[
+"mayEmail"
+]
+],
+[
+"Talla",
+[
+"x"
+]
+]
+],
+"headless": false,
+"id": "g11",
+"customers": [
+{
+"name": "Andrés Muñoz",
+"email": "andres_munoz50@lagonet.example",
+"phone": "05551258801",
+"street": "Calle Mayor, 84",
+"city": "Cañaveral",
+"postcode": "28021",
+"since": "2013-12-23",
+"owesCents": 0,
+"mayEmail": false,
+"extra": {
+"Última visita": "21/07/2025",
+"Talla": "L"
+}
+},
+{
+"name": "Pilar Peña",
+"email": null,
+"phone": "05558207652",
+"street": "Calle del Molino, 156",
+"city": "Villalago",
+"postcode": "28188",
+"since": "2025-06-19",
+"owesCents": 2312,
+"mayEmail": false,
+"extra": {
+"Última visita": "15/06/2026",
+"Talla": "XL"
+}
+},
+{
+"name": "Elena Vidal",
+"email": "elena_vidal46@lagonet.example",
+"phone": "05559202847",
+"street": "Avenida del Puerto, 131",
+"city": "Cañaveral",
+"postcode": "28021",
+"since": "2017-11-25",
+"owesCents": 17124,
+"mayEmail": false,
+"extra": {
+"Última visita": "21/04/2025",
+"Talla": "M"
+}
+},
+{
+"name": "María Robles",
+"email": "maria_robles78@correo.example",
+"phone": "05558453158",
+"street": "Plaza Nueva, 118",
+"city": "Puerto Orrín",
+"postcode": "28163",
+"since": "2024-12-09",
+"owesCents": 15654,
+"mayEmail": false,
+"extra": {
+"Última visita": "30/05/2025",
+"Talla": "L"
+}
+},
+{
+"name": "José Robles",
+"email": "joserobles@correo.example",
+"phone": "05552761946",
+"street": "Avenida del Puerto, 106",
+"city": "Cañaveral",
+"postcode": "28021",
+"since": "2020-09-25",
+"owesCents": 7665,
+"mayEmail": false,
+"extra": {
+"Última visita": "06/12/2025",
+"Talla": "XL"
+}
+},
+{
+"name": "Tomás Marín",
+"email": "tomasmarin41@lagonet.example",
+"phone": "05553636786",
+"street": "Camino Real, 32",
+"city": "Puerto Orrín",
+"postcode": "28163",
+"since": "2023-02-18",
+"owesCents": -9021,
+"mayEmail": false,
+"extra": {
+"Última visita": "23/05/2025",
+"Talla": "S"
+}
+},
+{
+"name": "Íñigo Sáez",
+"email": "inigo.saez@correo.example",
+"phone": "05558629669",
+"street": "Avenida del Puerto, 90",
+"city": "Puerto Orrín",
+"postcode": "28163",
+"since": "2024-06-28",
+"owesCents": 0,
+"mayEmail": false,
+"extra": {
+"Última visita": "18/03/2026",
+"Talla": "L"
+}
+},
+{
+"name": "Begoña Robles",
+"email": "begona_robles80@correo.example",
+"phone": "05559064150",
+"street": "Plaza Nueva, 148",
+"city": "Cañaveral",
+"postcode": "28021",
+"since": "2014-01-25",
+"owesCents": 19276,
+"mayEmail": false,
+"extra": {
+"Última visita": "25/07/2026",
+"Talla": "L"
+}
+},
+{
+"name": "Raúl Ibáñez",
+"email": "raul.ibanez@correo.example",
+"phone": "05556186298",
+"street": "Calle del Molino, 76",
+"city": "Villalago",
+"postcode": "28188",
+"since": "2022-03-06",
+"owesCents": 0,
+"mayEmail": true,
+"extra": {
+"Última visita": "15/04/2025",
+"Talla": "M"
+}
+},
+{
+"name": "Carmen Castaño",
+"email": "carmencastano@lagonet.example",
+"phone": "05551303894",
+"street": "Calle Mayor, 15b",
+"city": "Cañaveral",
+"postcode": "28021",
+"since": "2024-02-15",
+"owesCents": 12639,
+"mayEmail": true,
+"extra": {
+"Última visita": "28/12/2025",
+"Talla": "M"
+}
+},
+{
+"name": "Sofía Ibáñez",
+"email": "sofia_ibanez@lagonet.example",
+"phone": "05555434738",
+"street": "Avenida del Puerto, 79",
+"city": "Villalago",
+"postcode": "28188",
+"since": "2009-09-04",
+"owesCents": -6565,
+"mayEmail": false,
+"extra": {
+"Última visita": "06/07/2025",
+"Talla": "S"
+}
+},
+{
+"name": "Óscar Marín",
+"email": "oscarmarin29@lagonet.example",
+"phone": "05555624148",
+"street": "Calle Mayor, 50",
+"city": "Puerto Orrín",
+"postcode": "28163",
+"since": "2009-09-05",
+"owesCents": 0,
+"mayEmail": false,
+"extra": {
+"Última visita": "12/02/2026",
+"Talla": "S"
+}
+},
+{
+"name": "Pilar Sáez",
+"email": null,
+"phone": "05557691073",
+"street": "Calle del Molino, 75",
+"city": "Cañaveral",
+"postcode": "28021",
+"since": "2022-09-24",
+"owesCents": 0,
+"mayEmail": null,
+"extra": {
+"Última visita": "02/02/2026",
+"Talla": "XL"
+}
+},
+{
+"name": "Sofía Marín",
+"email": "sofia.marin89@correo.example",
+"phone": "05556230788",
+"street": "Plaza Nueva, 144",
+"city": "Villalago",
+"postcode": "28188",
+"since": "2013-12-15",
+"owesCents": 11786,
+"mayEmail": false,
+"extra": {
+"Última visita": "23/07/2026",
+"Talla": "L"
+}
+},
+{
+"name": "Tomás Ibáñez",
+"email": "tomas.ibanez59@correo.example",
+"phone": "05558748303",
+"street": "Plaza Nueva, 76",
+"city": "Villalago",
+"postcode": "28188",
+"since": "2013-05-06",
+"owesCents": 0,
+"mayEmail": false,
+"extra": {
+"Última visita": "20/05/2026",
+"Talla": "XL"
+}
+},
+{
+"name": "Pilar Marín",
+"email": "pilar.marin@lagonet.example",
+"phone": "05559571682",
+"street": "Camino Real, 105b",
+"city": "Puerto Orrín",
+"postcode": "28163",
+"since": "2010-12-06",
+"owesCents": 8399,
+"mayEmail": false,
+"extra": {
+"Última visita": "18/01/2026",
+"Talla": "XL"
+}
+},
+{
+"name": "Óscar García",
+"email": "oscargarcia75@lagonet.example",
+"phone": "05558497778",
+"street": "Plaza Nueva, 64",
+"city": "Puerto Orrín",
+"postcode": "28163",
+"since": "2010-03-21",
+"owesCents": 0,
+"mayEmail": true,
+"extra": {
+"Última visita": "20/07/2026",
+"Talla": "L"
+}
+},
+{
+"name": "Lucía Robles",
+"email": "luciarobles89@correo.example",
+"phone": null,
+"street": "Plaza Nueva, 142",
+"city": "Puerto Orrín",
+"postcode": "28163",
+"since": "2018-03-24",
+"owesCents": -9185,
+"mayEmail": true,
+"extra": {
+"Última visita": "21/10/2025",
+"Talla": "XL"
+}
+},
+{
+"name": "Óscar Zúñiga",
+"email": "oscar_zuniga@correo.example",
+"phone": null,
+"street": "Calle Mayor, 18",
+"city": "Cañaveral",
+"postcode": "28021",
+"since": "2020-05-28",
+"owesCents": 0,
+"mayEmail": false,
+"extra": {
+"Última visita": "08/10/2025",
+"Talla": "L"
+}
+},
+{
+"name": "José Marín",
+"email": null,
+"phone": "05559275616",
+"street": "Avenida del Puerto, 68",
+"city": "Villalago",
+"postcode": "28188",
+"since": "2019-12-06",
+"owesCents": -5614,
+"mayEmail": false,
+"extra": {
+"Última visita": "20/11/2025",
+"Talla": "S"
+}
+},
+{
+"name": "Elena Muñoz",
+"email": "elenamunoz@correo.example",
+"phone": "05557229296",
+"street": "Camino Real, 14",
+"city": "Villalago",
+"postcode": "28188",
+"since": "2014-06-02",
+"owesCents": -1880,
+"mayEmail": null,
+"extra": {
+"Última visita": "11/07/2026",
+"Talla": "S"
+}
+},
+{
+"name": "María García",
+"email": "maria.garcia@correo.example",
+"phone": null,
+"street": "Avenida del Puerto, 139",
+"city": "Villalago",
+"postcode": "28188",
+"since": "2022-10-30",
+"owesCents": -1558,
+"mayEmail": true,
+"extra": {
+"Última visita": "22/01/2026",
+"Talla": "M"
+}
+},
+{
+"name": "Ximena Cabrera",
+"email": "ximenacabrera@correo.example",
+"phone": "05553092797",
+"street": "Plaza Nueva, 50",
+"city": "Villalago",
+"postcode": "28188",
+"since": "2017-06-05",
+"owesCents": -5176,
+"mayEmail": true,
+"extra": {
+"Última visita": "24/05/2025",
+"Talla": "S"
+}
+},
+{
+"name": "José Vidal",
+"email": "jose.vidal34@correo.example",
+"phone": "05554236783",
+"street": "Plaza Nueva, 55",
+"city": "Villalago",
+"postcode": "28188",
+"since": "2018-12-04",
+"owesCents": 0,
+"mayEmail": true,
+"extra": {
+"Última visita": "05/01/2026",
+"Talla": "M"
+}
+},
+{
+"name": "José Peña",
+"email": "josepena40@lagonet.example",
+"phone": null,
+"street": "Avenida del Puerto, 120",
+"city": "Cañaveral",
+"postcode": "28021",
+"since": "2023-09-02",
+"owesCents": 0,
+"mayEmail": true,
+"extra": {
+"Última visita": "11/08/2026",
+"Talla": "XL"
+}
+},
+{
+"name": "María Ibáñez",
+"email": "maria.ibanez@correo.example",
+"phone": "05558245592",
+"street": "Plaza Nueva, 145",
+"city": "Cañaveral",
+"postcode": "28021",
+"since": "2010-01-07",
+"owesCents": 177925,
+"mayEmail": true,
+"extra": {
+"Última visita": "03/12/2025",
+"Talla": "XL"
+}
+},
+{
+"name": "María Muñoz",
+"email": null,
+"phone": "05555938216",
+"street": "Plaza Nueva, 92",
+"city": "Cañaveral",
+"postcode": "28021",
+"since": "2010-03-18",
+"owesCents": 0,
+"mayEmail": false,
+"extra": {
+"Última visita": "27/07/2025",
+"Talla": "S"
+}
+},
+{
+"name": "María Vidal",
+"email": "maria_vidal@correo.example",
+"phone": "05556001415",
+"street": "Camino Real, 26",
+"city": "Cañaveral",
+"postcode": "28021",
+"since": "2023-04-07",
+"owesCents": 21678,
+"mayEmail": true,
+"extra": {
+"Última visita": "06/08/2025",
+"Talla": "XL"
+}
+},
+{
+"name": "Lucía Cabrera",
+"email": "lucia.cabrera80@correo.example",
+"phone": "05558321584",
+"street": "Calle Mayor, 143",
+"city": "Puerto Orrín",
+"postcode": "28163",
+"since": "2020-03-18",
+"owesCents": 0,
+"mayEmail": true,
+"extra": {
+"Última visita": "14/10/2025",
+"Talla": "S"
+}
+},
+{
+"name": "José Zúñiga",
+"email": "jose_zuniga@lagonet.example",
+"phone": "05559771396",
+"street": "Calle Mayor, 29b",
+"city": "Cañaveral",
+"postcode": "28021",
+"since": "2023-05-18",
+"owesCents": 0,
+"mayEmail": false,
+"extra": {
+"Última visita": "14/05/2025",
+"Talla": "M"
+}
+},
+{
+"name": "Óscar Robles",
+"email": "oscar_robles@correo.example",
+"phone": "05557606594",
+"street": "Calle del Molino, 37a",
+"city": "Cañaveral",
+"postcode": "28021",
+"since": "2013-09-12",
+"owesCents": 502,
+"mayEmail": null,
+"extra": {
+"Última visita": "24/07/2026",
+"Talla": "M"
+}
+},
+{
+"name": "María Marín",
+"email": "maria.marin@lagonet.example",
+"phone": "05555541329",
+"street": "Calle del Molino, 18",
+"city": "Villalago",
+"postcode": "28188",
+"since": "2011-07-03",
+"owesCents": 0,
+"mayEmail": true,
+"extra": {
+"Última visita": "28/12/2025",
+"Talla": "M"
+}
+},
+{
+"name": "Raúl Peña",
+"email": "raulpena@correo.example",
+"phone": null,
+"street": "Camino Real, 27",
+"city": "Cañaveral",
+"postcode": "28021",
+"since": "2021-08-15",
+"owesCents": 13017,
+"mayEmail": true,
+"extra": {
+"Última visita": "30/06/2026",
+"Talla": "M"
+}
+},
+{
+"name": "Tomás Cabrera",
+"email": "tomas.cabrera@lagonet.example",
+"phone": "05556963192",
+"street": "Plaza Nueva, 38",
+"city": "Cañaveral",
+"postcode": "28021",
+"since": "2014-06-23",
+"owesCents": 106717,
+"mayEmail": true,
+"extra": {
+"Última visita": "23/08/2025",
+"Talla": "XL"
+}
+},
+{
+"name": "Carmen Ortega",
+"email": "carmenortega2@correo.example",
+"phone": "05557800691",
+"street": "Plaza Nueva, 60",
+"city": "Villalago",
+"postcode": "28188",
+"since": "2023-07-27",
+"owesCents": 20617,
+"mayEmail": false,
+"extra": {
+"Última visita": "28/04/2026",
+"Talla": "L"
+}
+},
+{
+"name": "Elena Zúñiga",
+"email": "elenazuniga62@correo.example",
+"phone": "05552226779",
+"street": "Avenida del Puerto, 122",
+"city": "Puerto Orrín",
+"postcode": "28163",
+"since": "2014-08-18",
+"owesCents": 0,
+"mayEmail": false,
+"extra": {
+"Última visita": "24/09/2025",
+"Talla": "S"
+}
+},
+{
+"name": "Sofía Muñoz",
+"email": "sofia.munoz@lagonet.example",
+"phone": "05555384572",
+"street": "Avenida del Puerto, 45",
+"city": "Puerto Orrín",
+"postcode": "28163",
+"since": "2024-10-14",
+"owesCents": 5947,
+"mayEmail": false,
+"extra": {
+"Última visita": "08/05/2025",
+"Talla": "XL"
+}
+},
+{
+"name": "Elena Sáez",
+"email": "elenasaez75@lagonet.example",
+"phone": "05552155996",
+"street": "Calle del Molino, 124",
+"city": "Cañaveral",
+"postcode": "28021",
+"since": "2016-09-17",
+"owesCents": 6644,
+"mayEmail": false,
+"extra": {
+"Última visita": "31/01/2026",
+"Talla": "XL"
+}
+},
+{
+"name": "Andrés Ortega",
+"email": "andresortega@correo.example",
+"phone": "05557795050",
+"street": "Camino Real, 21",
+"city": "Puerto Orrín",
+"postcode": "28163",
+"since": "2015-04-20",
+"owesCents": 0,
+"mayEmail": false,
+"extra": {
+"Última visita": "30/07/2026",
+"Talla": "XL"
+}
+},
+{
+"name": "Nuño Ortega",
+"email": "nuno.ortega@lagonet.example",
+"phone": "05559369503",
+"street": "Calle del Molino, 7",
+"city": "Cañaveral",
+"postcode": "28021",
+"since": "2017-06-19",
+"owesCents": 0,
+"mayEmail": null,
+"extra": {
+"Última visita": "18/05/2025",
+"Talla": "XL"
+}
+},
+{
+"name": "Íñigo Vidal",
+"email": "inigo_vidal@lagonet.example",
+"phone": "05557232626",
+"street": "Calle del Molino, 123a",
+"city": "Puerto Orrín",
+"postcode": "28163",
+"since": "2010-08-16",
+"owesCents": 0,
+"mayEmail": true,
+"extra": {
+"Última visita": "13/11/2025",
+"Talla": "L"
+}
+},
+{
+"name": "Ximena Sáez",
+"email": null,
+"phone": "05551098581",
+"street": "Camino Real, 139",
+"city": "Cañaveral",
+"postcode": "28021",
+"since": "2014-05-25",
+"owesCents": 0,
+"mayEmail": true,
+"extra": {
+"Última visita": "31/05/2025",
+"Talla": "XL"
+}
+},
+{
+"name": "José Cabrera",
+"email": "jose.cabrera@lagonet.example",
+"phone": "05552796944",
+"street": "Avenida del Puerto, 70",
+"city": "Puerto Orrín",
+"postcode": "28163",
+"since": "2018-04-17",
+"owesCents": 23932,
+"mayEmail": true,
+"extra": {
+"Última visita": "21/05/2026",
+"Talla": "L"
+}
+},
+{
+"name": "Ximena Marín",
+"email": "ximenamarin@lagonet.example",
+"phone": "05558638429",
+"street": "Calle del Molino, 44",
+"city": "Puerto Orrín",
+"postcode": "28163",
+"since": "2017-12-14",
+"owesCents": 0,
+"mayEmail": true,
+"extra": {
+"Última visita": "30/12/2025",
+"Talla": "L"
+}
+},
+{
+"name": "Elena García",
+"email": "elenagarcia@lagonet.example",
+"phone": "05554807950",
+"street": "Calle del Molino, 57",
+"city": "Villalago",
+"postcode": "28188",
+"since": "2022-06-20",
+"owesCents": 0,
+"mayEmail": false,
+"extra": {
+"Última visita": "19/06/2025",
+"Talla": "L"
+}
+},
+{
+"name": "Óscar Peña",
+"email": "oscar.pena@correo.example",
+"phone": "05554441078",
+"street": "Calle del Molino, 158",
+"city": "Puerto Orrín",
+"postcode": "28163",
+"since": "2022-06-11",
+"owesCents": 0,
+"mayEmail": true,
+"extra": {
+"Última visita": "13/03/2025",
+"Talla": "M"
+}
+},
+{
+"name": "Lucía Sáez",
+"email": "luciasaez@correo.example",
+"phone": "05552227521",
+"street": "Camino Real, 10",
+"city": "Puerto Orrín",
+"postcode": "28163",
+"since": "2016-02-15",
+"owesCents": 15262,
+"mayEmail": true,
+"extra": {
+"Última visita": "31/07/2025",
+"Talla": "L"
+}
+},
+{
+"name": "Sofía Vidal",
+"email": "sofiavidal33@lagonet.example",
+"phone": "05552409276",
+"street": "Avenida del Puerto, 39b",
+"city": "Villalago",
+"postcode": "28188",
+"since": "2020-11-11",
+"owesCents": 0,
+"mayEmail": true,
+"extra": {
+"Última visita": "10/11/2025",
+"Talla": "S"
+}
+},
+{
+"name": "Ximena Robles",
+"email": "ximena_robles@correo.example",
+"phone": "05557383833",
+"street": "Plaza Nueva, 144",
+"city": "Puerto Orrín",
+"postcode": "28163",
+"since": "2025-06-14",
+"owesCents": 20084,
+"mayEmail": true,
+"extra": {
+"Última visita": "19/01/2025",
+"Talla": "S"
+}
+},
+{
+"name": "Íñigo Castaño",
+"email": "inigo.castano@lagonet.example",
+"phone": "05553113202",
+"street": "Calle Mayor, 5",
+"city": "Puerto Orrín",
+"postcode": "28163",
+"since": "2015-06-27",
+"owesCents": 0,
+"mayEmail": false,
+"extra": {
+"Última visita": "26/01/2026",
+"Talla": "M"
+}
+},
+{
+"name": "Begoña Ortega",
+"email": "begonaortega72@lagonet.example",
+"phone": "05554654752",
+"street": "Calle del Molino, 20",
+"city": "Puerto Orrín",
+"postcode": "28163",
+"since": "2020-02-28",
+"owesCents": 0,
+"mayEmail": true,
+"extra": {
+"Última visita": "24/01/2026",
+"Talla": "L"
+}
+},
+{
+"name": "Sofía Robles",
+"email": "sofia.robles58@correo.example",
+"phone": "05553339570",
+"street": "Calle Mayor, 110",
+"city": "Villalago",
+"postcode": "28188",
+"since": "2010-11-19",
+"owesCents": -6614,
+"mayEmail": false,
+"extra": {
+"Última visita": "03/12/2025",
+"Talla": "XL"
+}
+},
+{
+"name": "Ximena Ortega",
+"email": "ximena_ortega@correo.example",
+"phone": "05557037737",
+"street": "Calle del Molino, 98",
+"city": "Villalago",
+"postcode": "28188",
+"since": "2020-03-30",
+"owesCents": 0,
+"mayEmail": true,
+"extra": {
+"Última visita": "02/05/2026",
+"Talla": "M"
+}
+},
+{
+"name": "Íñigo Muñoz",
+"email": "inigo.munoz@correo.example",
+"phone": "05559685089",
+"street": "Plaza Nueva, 97",
+"city": "Cañaveral",
+"postcode": "28021",
+"since": "2015-01-27",
+"owesCents": 0,
+"mayEmail": false,
+"extra": {
+"Última visita": "17/02/2025",
+"Talla": "XL"
+}
+},
+{
+"name": "Pilar Cabrera",
+"email": "pilar.cabrera19@lagonet.example",
+"phone": "05559011025",
+"street": "Calle del Molino, 86",
+"city": "Puerto Orrín",
+"postcode": "28163",
+"since": "2018-11-28",
+"owesCents": -3274,
+"mayEmail": true,
+"extra": {
+"Última visita": "13/02/2026",
+"Talla": "M"
+}
+},
+{
+"name": "Sofía Sáez",
+"email": "sofia.saez19@lagonet.example",
+"phone": "05555813518",
+"street": "Camino Real, 131",
+"city": "Puerto Orrín",
+"postcode": "28163",
+"since": "2024-04-16",
+"owesCents": 0,
+"mayEmail": false,
+"extra": {
+"Última visita": "14/09/2025",
+"Talla": "M"
+}
+},
+{
+"name": "Tomás Robles",
+"email": "tomas.robles36@correo.example",
+"phone": "05559447858",
+"street": "Avenida del Puerto, 147",
+"city": "Cañaveral",
+"postcode": "28021",
+"since": "2012-12-28",
+"owesCents": 0,
+"mayEmail": true,
+"extra": {
+"Última visita": "23/02/2026",
+"Talla": "M"
+}
+},
+{
+"name": "Óscar Castaño",
+"email": "oscarcastano@correo.example",
+"phone": "05557642802",
+"street": "Avenida del Puerto, 131",
+"city": "Villalago",
+"postcode": "28188",
+"since": "2018-08-15",
+"owesCents": 0,
+"mayEmail": true,
+"extra": {
+"Última visita": "25/04/2025",
+"Talla": "S"
+}
+},
+{
+"name": "José Castaño",
+"email": "josecastano@lagonet.example",
+"phone": "05556558844",
+"street": "Plaza Nueva, 75",
+"city": "Villalago",
+"postcode": "28188",
+"since": "2015-04-27",
+"owesCents": 4487,
+"mayEmail": null,
+"extra": {
+"Última visita": "20/02/2025",
+"Talla": "XL"
+}
+},
+{
+"name": "Óscar Vidal",
+"email": "oscarvidal55@lagonet.example",
+"phone": "05558304044",
+"street": "Avenida del Puerto, 60",
+"city": "Cañaveral",
+"postcode": "28021",
+"since": "2023-09-01",
+"owesCents": 0,
+"mayEmail": true,
+"extra": {
+"Última visita": "15/02/2025",
+"Talla": "XL"
+}
+},
+{
+"name": "Raúl Castaño",
+"email": "raul_castano@correo.example",
+"phone": "05552236100",
+"street": "Camino Real, 19",
+"city": "Villalago",
+"postcode": "28188",
+"since": "2013-12-28",
+"owesCents": 153028,
+"mayEmail": null,
+"extra": {
+"Última visita": "29/05/2026",
+"Talla": "XL"
+}
+},
+{
+"name": "Pilar Muñoz",
+"email": "pilarmunoz@lagonet.example",
+"phone": "05551698759",
+"street": "Avenida del Puerto, 124",
+"city": "Cañaveral",
+"postcode": "28021",
+"since": "2014-09-02",
+"owesCents": 0,
+"mayEmail": true,
+"extra": {
+"Última visita": "12/03/2025",
+"Talla": "S"
+}
+},
+{
+"name": "Tomás Zúñiga",
+"email": "tomas.zuniga@correo.example",
+"phone": "05551825302",
+"street": "Calle del Molino, 141",
+"city": "Cañaveral",
+"postcode": "28021",
+"since": "2015-06-03",
+"owesCents": 0,
+"mayEmail": null,
+"extra": {
+"Última visita": "18/10/2025",
+"Talla": "XL"
+}
+},
+{
+"name": "Óscar Muñoz",
+"email": "oscar_munoz@correo.example",
+"phone": "05559759826",
+"street": "Camino Real, 148",
+"city": "Puerto Orrín",
+"postcode": "28163",
+"since": "2022-08-17",
+"owesCents": 14158,
+"mayEmail": true,
+"extra": {
+"Última visita": "13/07/2025",
+"Talla": "S"
+}
+},
+{
+"name": "Nuño Sáez",
+"email": null,
+"phone": "05557221502",
+"street": "Plaza Nueva, 46",
+"city": "Puerto Orrín",
+"postcode": "28163",
+"since": "2012-09-07",
+"owesCents": 0,
+"mayEmail": true,
+"extra": {
+"Última visita": "24/12/2025",
+"Talla": "S"
+}
+},
+{
+"name": "Pilar García",
+"email": "pilar.garcia69@lagonet.example",
+"phone": "05556419714",
+"street": "Calle del Molino, 26",
+"city": "Villalago",
+"postcode": "28188",
+"since": "2024-03-27",
+"owesCents": 19909,
+"mayEmail": false,
+"extra": {
+"Última visita": "06/09/2025",
+"Talla": "XL"
+}
+},
+{
+"name": "Tomás García",
+"email": null,
+"phone": "05559737582",
+"street": "Calle del Molino, 35",
+"city": "Puerto Orrín",
+"postcode": "28163",
+"since": "2018-01-15",
+"owesCents": 316611,
+"mayEmail": true,
+"extra": {
+"Última visita": "27/01/2025",
+"Talla": "M"
+}
+},
+{
+"name": "Tomás Ortega",
+"email": "tomas.ortega@correo.example",
+"phone": "05557415572",
+"street": "Calle Mayor, 80",
+"city": "Villalago",
+"postcode": "28188",
+"since": "2022-01-26",
+"owesCents": 0,
+"mayEmail": false,
+"extra": {
+"Última visita": "22/05/2026",
+"Talla": "M"
+}
+},
+{
+"name": "Elena Peña",
+"email": "elenapena@lagonet.example",
+"phone": "05551221530",
+"street": "Camino Real, 44a",
+"city": "Villalago",
+"postcode": "28188",
+"since": "2015-11-13",
+"owesCents": 0,
+"mayEmail": true,
+"extra": {
+"Última visita": "13/12/2025",
+"Talla": "M"
+}
+},
+{
+"name": "Andrés Robles",
+"email": "andresrobles6@lagonet.example",
+"phone": "05554794849",
+"street": "Calle del Molino, 51",
+"city": "Puerto Orrín",
+"postcode": "28163",
+"since": "2019-05-18",
+"owesCents": 19676,
+"mayEmail": true,
+"extra": {
+"Última visita": "23/09/2025",
+"Talla": "XL"
+}
+},
+{
+"name": "Ximena Muñoz",
+"email": "ximena_munoz@lagonet.example",
+"phone": "05551559269",
+"street": "Calle del Molino, 59",
+"city": "Puerto Orrín",
+"postcode": "28163",
+"since": "2015-03-14",
+"owesCents": 14437,
+"mayEmail": true,
+"extra": {
+"Última visita": "31/03/2025",
+"Talla": "S"
+}
+},
+{
+"name": "Raúl Sáez",
+"email": "raul_saez95@correo.example",
+"phone": null,
+"street": "Plaza Nueva, 130",
+"city": "Villalago",
+"postcode": "28188",
+"since": "2020-11-29",
+"owesCents": 210935,
+"mayEmail": true,
+"extra": {
+"Última visita": "06/03/2026",
+"Talla": "XL"
+}
+},
+{
+"name": "Andrés Castaño",
+"email": "andres_castano@lagonet.example",
+"phone": null,
+"street": "Plaza Nueva, 58",
+"city": "Puerto Orrín",
+"postcode": "28163",
+"since": "2015-08-17",
+"owesCents": 0,
+"mayEmail": null,
+"extra": {
+"Última visita": "01/01/2025",
+"Talla": "S"
+}
+},
+{
+"name": "Ximena García",
+"email": null,
+"phone": "05556220055",
+"street": "Calle Mayor, 42",
+"city": "Villalago",
+"postcode": "28188",
+"since": "2025-08-08",
+"owesCents": 5981,
+"mayEmail": true,
+"extra": {
+"Última visita": "11/05/2025",
+"Talla": "M"
+}
+},
+{
+"name": "Elena Ibáñez",
+"email": "elenaibanez@lagonet.example",
+"phone": "05552394162",
+"street": "Plaza Nueva, 48",
+"city": "Villalago",
+"postcode": "28188",
+"since": "2022-12-08",
+"owesCents": 0,
+"mayEmail": true,
+"extra": {
+"Última visita": "08/02/2025",
+"Talla": "XL"
+}
+},
+{
+"name": "Óscar Sáez",
+"email": "oscar.saez@lagonet.example",
+"phone": "05555120972",
+"street": "Calle del Molino, 127",
+"city": "Puerto Orrín",
+"postcode": "28163",
+"since": "2014-07-16",
+"owesCents": 0,
+"mayEmail": true,
+"extra": {
+"Última visita": "29/09/2025",
+"Talla": "L"
+}
+},
+{
+"name": "María Ortega",
+"email": "maria.ortega@lagonet.example",
+"phone": "05558844243",
+"street": "Avenida del Puerto, 112",
+"city": "Villalago",
+"postcode": "28188",
+"since": "2018-07-06",
+"owesCents": 227353,
+"mayEmail": false,
+"extra": {
+"Última visita": "25/12/2025",
+"Talla": "M"
+}
+},
+{
+"name": "Nuño Zúñiga",
+"email": "nuno.zuniga@correo.example",
+"phone": "05558493572",
+"street": "Avenida del Puerto, 86",
+"city": "Villalago",
+"postcode": "28188",
+"since": "2009-12-21",
+"owesCents": 1536,
+"mayEmail": false,
+"extra": {
+"Última visita": "19/05/2026",
+"Talla": "S"
+}
+},
+{
+"name": "Tomás Peña",
+"email": "tomaspena@lagonet.example",
+"phone": "05553003026",
+"street": "Plaza Nueva, 158",
+"city": "Puerto Orrín",
+"postcode": "28163",
+"since": "2020-01-10",
+"owesCents": 0,
+"mayEmail": true,
+"extra": {
+"Última visita": "20/11/2025",
+"Talla": "L"
+}
+},
+{
+"name": "Lucía Muñoz",
+"email": "luciamunoz@correo.example",
+"phone": "05558816556",
+"street": "Calle Mayor, 84",
+"city": "Puerto Orrín",
+"postcode": "28163",
+"since": null,
+"owesCents": 4688,
+"mayEmail": false,
+"extra": {
+"Última visita": "07/03/2025",
+"Talla": "XL"
+}
+},
+{
+"name": "María Castaño",
+"email": null,
+"phone": "05551975281",
+"street": "Plaza Nueva, 98",
+"city": "Villalago",
+"postcode": "28188",
+"since": "2021-03-05",
+"owesCents": 0,
+"mayEmail": true,
+"extra": {
+"Última visita": "02/10/2025",
+"Talla": "S"
+}
+},
+{
+"name": "Lucía García",
+"email": "lucia.garcia30@lagonet.example",
+"phone": "05556350889",
+"street": "Calle Mayor, 134",
+"city": "Puerto Orrín",
+"postcode": "28163",
+"since": "2024-06-05",
+"owesCents": 0,
+"mayEmail": true,
+"extra": {
+"Última visita": "20/06/2025",
+"Talla": "S"
+}
+}
+]
+}

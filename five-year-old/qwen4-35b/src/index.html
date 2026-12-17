@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="theme-color" content="#8ec9ff">
+<link rel="icon" href="data:,">
+<title>&#129412;</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<canvas id="game"></canvas>
+<div id="grownups" hidden>
+  <div id="grownups-card">
+    <h1>Grown-ups</h1>
+    <p class="lead">A wordless magic meadow for little hands. Every tap, drag and squeeze makes something happen. Nothing is written down, nothing is timed, and nothing can be lost.</p>
+    <ul>
+      <li><b>Tap anywhere</b> for sparkles, bubbles and flowers.</li>
+      <li><b>Drag</b> to paint rainbows and grow a garden.</li>
+      <li><b>Tap the unicorn</b> for flips, giggles and rainbow farts.</li>
+      <li><b>Pop bubbles</b>, puff clouds, splash the pond.</li>
+    </ul>
+    <p class="lead">The game learns her favourites and leans into them. After a good long play it drifts gently into night so it is easy to put down.</p>
+    <div class="row">
+      <button id="btn-sound" type="button">Sound: on</button>
+      <button id="btn-reset" type="button">Forget favourites</button>
+      <button id="btn-day" type="button">Start a new day</button>
+    </div>
+    <div class="row">
+      <label class="vol"><input id="btn-vol" type="range" min="0" max="100" value="80"> volume</label>
+    </div>
+    <button id="btn-close" type="button">Back to the game</button>
+  </div>
+</div>
+<script src="js/core.js"></script>
+<script src="js/audio.js"></script>
+<script src="js/scene.js"></script>
+<script src="js/unicorn.js"></script>
+<script src="js/input.js"></script>
+<script src="js/monkey.js"></script>
+<script src="js/film.js"></script>
+<script src="js/parent.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>

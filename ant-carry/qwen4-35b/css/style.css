@@ -1,0 +1,69 @@
+* { box-sizing: border-box; }
+html, body {
+  margin: 0; padding: 0; height: 100%;
+  background: #0b0e14; color: #e5e7eb;
+  font-family: ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  overflow: hidden;
+}
+#stage { position: fixed; inset: 0; }
+#scene { display: block; }
+
+#hud {
+  position: fixed; top: 0; left: 0; right: 0;
+  display: flex; gap: 9px; align-items: center; flex-wrap: wrap;
+  padding: 10px 16px;
+  background: linear-gradient(#0b0e14ee, #0b0e1400);
+  font-size: 13px; letter-spacing: 0.02em;
+  pointer-events: none; z-index: 5;
+}
+#hud b { color: #fbbf24; font-weight: 600; }
+#hud .sep { color: #374151; }
+#hud-status { font-weight: 600; }
+#hud-status.ok { color: #34d399; }
+#hud-status.warn { color: #f43f5e; }
+
+#panel {
+  position: fixed; bottom: 0; left: 0; right: 0;
+  display: flex; flex-direction: column; gap: 7px;
+  padding: 22px 16px 14px;
+  background: linear-gradient(#0b0e1400, #0b0e14f5 45%);
+  z-index: 5;
+}
+.row { display: flex; gap: 8px; align-items: center; flex-wrap: wrap; }
+.lbl { font-size: 11px; color: #9ca3af; text-transform: uppercase; letter-spacing: 0.09em; min-width: 40px; }
+.fld { font-size: 13px; color: #9ca3af; display: flex; align-items: center; gap: 8px; }
+.btn {
+  background: #1f2937; color: #e5e7eb; border: 1px solid #374151;
+  border-radius: 6px; padding: 6px 12px; font-size: 13px; cursor: pointer;
+  transition: background 0.15s, border-color 0.15s, color 0.15s;
+}
+.btn:hover { background: #374151; }
+.btn.active { background: #b45309; border-color: #fbbf24; color: #fff; }
+input[type=number] {
+  background: #111827; color: #e5e7eb; border: 1px solid #374151;
+  border-radius: 6px; padding: 6px 8px; font-size: 13px; width: 92px;
+}
+input[type=range] { width: 170px; accent-color: #fbbf24; }
+#ants-val { color: #fbbf24; min-width: 34px; text-align: right; }
+
+#hint {
+  position: fixed; bottom: 3px; right: 12px;
+  font-size: 11px; color: #6b7280; z-index: 5; pointer-events: none;
+}
+
+#film-overlay {
+  position: fixed; inset: 0; display: none;
+  flex-direction: column; align-items: center; justify-content: flex-end;
+  padding-bottom: 5vh; pointer-events: none; z-index: 6; text-align: center;
+}
+body.film #film-overlay { display: flex; }
+.f-title {
+  font-size: 3.4vh; font-weight: 700; letter-spacing: 0.34em;
+  color: #fbbf24; text-shadow: 0 2px 24px #000; opacity: 0.82;
+  text-indent: 0.34em;
+}
+.f-meta { font-size: 1.9vh; color: #9ca3af; margin-top: 1.1vh; letter-spacing: 0.1em; }
+.f-dot { margin: 0 0.55em; color: #4b5563; }
+.f-sub { font-size: 1.5vh; color: #6b7280; margin-top: 0.7vh; font-style: italic; letter-spacing: 0.04em; }
+body.film { cursor: none; background: #000; }
+body.film #stage { background: #000; }

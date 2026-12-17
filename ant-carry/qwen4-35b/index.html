@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ant Cargo — two slits</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Crect width='16' height='16' fill='%230b0e14'/%3E%3Crect x='3' y='6' width='10' height='3' fill='%23fbbf24'/%3E%3Crect x='6.5' y='6' width='3' height='7' fill='%23fbbf24'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div id="stage">
+    <canvas id="scene"></canvas>
+    <div id="film-overlay">
+      <div class="f-title">ANT CARGO</div>
+      <div class="f-meta">
+        <span class="f-seed">seed 1</span>
+        <span class="f-dot">·</span>
+        <span class="f-through">—</span>
+        <span class="f-dot">·</span>
+        <span class="f-time">0s</span>
+      </div>
+      <div class="f-sub">no ant knows the plan</div>
+    </div>
+  </div>
+
+  <div id="hud">
+    <span id="hud-status">hauling</span>
+    <span class="sep">|</span>
+    <span>time <b id="hud-time">0.0s</b></span>
+    <span class="sep">|</span>
+    <span>slits <b id="hud-through">0</b>/2</span>
+    <span class="sep">|</span>
+    <span>hauling <b id="hud-haul">0</b></span>
+    <span class="sep">|</span>
+    <span>stuck <b id="hud-stuck">0</b></span>
+    <span class="sep">|</span>
+    <span><b id="hud-jam">—</b></span>
+    <span class="sep">|</span>
+    <span>ants <b id="hud-ants">0</b></span>
+  </div>
+
+  <div id="panel">
+    <div class="row">
+      <label class="fld">seed <input id="seed" type="number" min="1" step="1" value="1"></label>
+      <button id="restart-new" class="btn">New seed</button>
+      <button id="restart-same" class="btn">Restart</button>
+      <button id="pause" class="btn">Pause</button>
+    </div>
+    <div class="row">
+      <label class="fld">ants
+        <input id="ants" type="range" min="10" max="500" step="10" value="200">
+        <b id="ants-val">200</b>
+      </label>
+    </div>
+    <div class="row">
+      <span class="lbl">speed</span>
+      <button class="btn speed" data-speed="1">1×</button>
+      <button class="btn speed" data-speed="5">5×</button>
+      <button class="btn speed" data-speed="20">20×</button>
+      <button class="btn speed" data-speed="60">60×</button>
+      <button class="btn speed" data-speed="max">Max</button>
+    </div>
+    <div class="row">
+      <button id="internals" class="btn">Internals</button>
+      <button id="mute" class="btn">Mute</button>
+    </div>
+  </div>
+
+  <div id="hint">click: add ant · right-click: remove · space: pause · i: internals · m: mute · r: new seed</div>
+
+  <script type="module" src="js/main.js"></script>
+</body>
+</html>

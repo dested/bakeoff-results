@@ -1,0 +1,9 @@
+#!/bin/sh
+set -e
+PORT=8000
+while [ $# -gt 0 ]; do
+  case "$1" in --port) PORT="$2"; shift 2;; *) shift;; esac
+done
+echo "Serving on http://127.0.0.1:$PORT/"
+# use python http server
+exec python3 -m http.server "$PORT" --bind 127.0.0.1

@@ -1,0 +1,487 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Ants Carry a T Through Two Slits</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%23d8a66a'/%3E%3Cpath d='M7 8h18v5h-6.5v11h-5V13H7z' fill='%231f1409'/%3E%3C/svg%3E" />
+  <style>
+    :root {
+      --bg: #161a1e;
+      --panel: rgba(24, 29, 35, 0.88);
+      --panel-border: rgba(255, 255, 255, 0.11);
+      --text: #eef1f4;
+      --muted: #98a4b2;
+      --accent: #d9933c;
+      --teal: #14b8a6;
+      --gold: #f59e0b;
+      --sky: #38bdf8;
+      --coral: #ef4444;
+      --emerald: #10b981;
+      --sans: system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+      --mono: ui-monospace, 'SF Mono', 'JetBrains Mono', Menlo, Consolas, monospace;
+    }
+
+    * {
+      box-sizing: border-box;
+      user-select: none;
+      -webkit-user-select: none;
+    }
+
+    html, body {
+      margin: 0;
+      padding: 0;
+      width: 100%;
+      height: 100%;
+      overflow: hidden;
+      background: var(--bg);
+      color: var(--text);
+      font-family: var(--sans);
+    }
+
+    #arena-canvas {
+      display: block;
+      width: 100vw;
+      height: 100vh;
+      cursor: crosshair;
+    }
+
+    /* Top telemetry bar */
+    .top-bar {
+      position: fixed;
+      top: 10px;
+      left: 16px;
+      right: 16px;
+      height: 44px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      padding: 0 14px;
+      background: var(--panel);
+      border: 1px solid var(--panel-border);
+      border-radius: 10px;
+      backdrop-filter: blur(10px);
+      box-shadow: 0 8px 24px rgba(0, 0, 0, 0.32);
+      z-index: 10;
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      min-width: 0;
+    }
+
+    .brand-mark {
+      width: 24px;
+      height: 24px;
+      border-radius: 6px;
+      background: linear-gradient(135deg, #d8a66a, #9a6328);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-weight: 800;
+      font-size: 14px;
+      color: #1f1409;
+      box-shadow: inset 0 1px 0 rgba(255, 245, 224, 0.45);
+      flex-shrink: 0;
+    }
+
+    .brand-title {
+      font-size: 13.5px;
+      font-weight: 650;
+      letter-spacing: 0.02em;
+      white-space: nowrap;
+    }
+
+    .brand-tag {
+      font-family: var(--mono);
+      font-size: 10.5px;
+      color: #c8b698;
+      background: rgba(217, 147, 60, 0.14);
+      border: 1px solid rgba(217, 147, 60, 0.28);
+      padding: 2px 7px;
+      border-radius: 99px;
+      letter-spacing: 0.04em;
+      white-space: nowrap;
+    }
+
+    .slit-status {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .slit-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      font-family: var(--mono);
+      font-size: 11px;
+      font-weight: 600;
+      color: var(--muted);
+      background: rgba(255, 255, 255, 0.04);
+      border: 1px solid rgba(255, 255, 255, 0.09);
+      padding: 4px 10px;
+      border-radius: 99px;
+      transition: all 0.28s ease;
+    }
+
+    .slit-pill .dot {
+      width: 7px;
+      height: 7px;
+      border-radius: 50%;
+      background: rgba(152, 164, 178, 0.45);
+      transition: all 0.28s ease;
+    }
+
+    .slit-pill.cleared {
+      color: #a7f3d0;
+      background: rgba(16, 185, 129, 0.18);
+      border-color: rgba(16, 185, 129, 0.5);
+    }
+
+    .slit-pill.cleared .dot {
+      background: var(--emerald);
+      box-shadow: 0 0 8px rgba(16, 185, 129, 0.85);
+    }
+
+    .hud-readouts {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+      font-family: var(--mono);
+      font-size: 12px;
+    }
+
+    .stat {
+      display: flex;
+      align-items: baseline;
+      gap: 5px;
+      white-space: nowrap;
+    }
+
+    .stat-label {
+      color: var(--muted);
+      font-size: 10px;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+    }
+
+    .stat-val {
+      color: var(--text);
+      font-weight: 600;
+      min-width: 24px;
+    }
+
+    .stat-val.teal { color: #5eead4; }
+    .stat-val.sky { color: #7dd3fc; }
+
+    /* Inside-view floating legend (tucked cleanly in bottom dark studio margin above dock) */
+    .inside-legend {
+      position: fixed;
+      left: 50%;
+      bottom: 64px;
+      display: flex;
+      flex-wrap: nowrap;
+      align-items: center;
+      gap: 14px;
+      padding: 4px 13px;
+      background: rgba(20, 24, 30, 0.90);
+      border: 1px solid rgba(255, 255, 255, 0.12);
+      border-radius: 99px;
+      backdrop-filter: blur(8px);
+      font-family: var(--mono);
+      font-size: 10.5px;
+      color: #d7dee6;
+      white-space: nowrap;
+      opacity: 0;
+      transform: translate(-50%, 6px);
+      pointer-events: none;
+      transition: opacity 0.25s ease, transform 0.25s ease;
+      z-index: 9;
+    }
+
+    .inside-legend.visible {
+      opacity: 1;
+      transform: translate(-50%, 0);
+    }
+
+    .legend-item {
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+    }
+
+    .swatch {
+      width: 9px;
+      height: 9px;
+      border-radius: 50%;
+      flex-shrink: 0;
+    }
+
+    .swatch.teal { background: var(--teal); }
+    .swatch.gold { background: var(--gold); }
+    .swatch.sky { background: var(--sky); }
+    .swatch.coral { background: var(--coral); }
+    .swatch.scent {
+      background: linear-gradient(90deg, rgba(202, 134, 38, 0.3), #d9933c);
+      border-radius: 2px;
+      width: 14px;
+      height: 5px;
+    }
+
+    /* Bottom interactive control dock */
+    .control-dock {
+      position: fixed;
+      bottom: 12px;
+      left: 50%;
+      transform: translateX(-50%);
+      max-width: calc(100vw - 24px);
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      padding: 7px 12px;
+      background: var(--panel);
+      border: 1px solid var(--panel-border);
+      border-radius: 12px;
+      backdrop-filter: blur(12px);
+      box-shadow: 0 10px 28px rgba(0, 0, 0, 0.38);
+      z-index: 10;
+      overflow-x: auto;
+    }
+
+    .group {
+      display: flex;
+      align-items: center;
+      gap: 5px;
+      flex-shrink: 0;
+    }
+
+    .divider {
+      width: 1px;
+      height: 24px;
+      background: rgba(255, 255, 255, 0.11);
+      flex-shrink: 0;
+    }
+
+    button {
+      appearance: none;
+      border: 1px solid rgba(255, 255, 255, 0.12);
+      background: rgba(255, 255, 255, 0.05);
+      color: var(--text);
+      font-family: var(--sans);
+      font-size: 12px;
+      font-weight: 550;
+      padding: 6px 10px;
+      border-radius: 7px;
+      cursor: pointer;
+      transition: background 0.15s ease, border-color 0.15s ease, color 0.15s ease;
+      white-space: nowrap;
+    }
+
+    button:hover {
+      background: rgba(255, 255, 255, 0.12);
+      border-color: rgba(255, 255, 255, 0.22);
+    }
+
+    button.active {
+      background: rgba(217, 147, 60, 0.24);
+      border-color: rgba(217, 147, 60, 0.68);
+      color: #fde6bc;
+    }
+
+    button.inside-btn.active {
+      background: rgba(20, 184, 166, 0.24);
+      border-color: rgba(20, 184, 166, 0.72);
+      color: #99f6e4;
+    }
+
+    button.remove-btn.active {
+      background: rgba(239, 68, 68, 0.22);
+      border-color: rgba(239, 68, 68, 0.68);
+      color: #fecaca;
+    }
+
+    button.icon-btn {
+      padding: 5px 8px;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      line-height: 1;
+    }
+
+    .btn-flex {
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+    }
+
+    .btn-svg {
+      width: 13px;
+      height: 13px;
+      flex-shrink: 0;
+    }
+
+    .seg {
+      display: inline-flex;
+      background: rgba(0, 0, 0, 0.25);
+      padding: 2px;
+      border-radius: 8px;
+      border: 1px solid rgba(255, 255, 255, 0.08);
+      gap: 2px;
+    }
+
+    .seg button {
+      border: 1px solid transparent;
+      background: transparent;
+      padding: 4px 8px;
+      font-family: var(--mono);
+      font-size: 11.5px;
+      border-radius: 6px;
+    }
+
+    .seg button:hover {
+      background: rgba(255, 255, 255, 0.08);
+    }
+
+    .seg button.active {
+      background: rgba(217, 147, 60, 0.28);
+      border-color: rgba(217, 147, 60, 0.6);
+      color: #fde6bc;
+    }
+
+    .slider-wrap {
+      display: flex;
+      align-items: center;
+      gap: 7px;
+      padding: 0 4px;
+    }
+
+    .slider-label {
+      font-size: 11px;
+      color: var(--muted);
+      font-weight: 550;
+      white-space: nowrap;
+    }
+
+    .slider-val {
+      font-family: var(--mono);
+      font-size: 12px;
+      font-weight: 650;
+      min-width: 28px;
+      text-align: right;
+      color: var(--text);
+    }
+
+    input[type='range'] {
+      width: 96px;
+      accent-color: var(--accent);
+      cursor: pointer;
+    }
+
+    @media (max-width: 1120px) {
+      .brand-tag { display: none; }
+      .stat-extra { display: none; }
+    }
+  </style>
+</head>
+<body>
+  <canvas id="arena-canvas"></canvas>
+
+  <header class="top-bar">
+    <div class="brand">
+      <div class="brand-mark">T</div>
+      <span class="brand-title">Ants &amp; the Two-Slit T-Maze</span>
+      <span class="brand-tag">LOCAL RULES · NO PLANNER</span>
+    </div>
+
+    <div class="slit-status">
+      <div id="slit-1-pill" class="slit-pill"><span class="dot"></span>SLIT 1</div>
+      <div id="slit-2-pill" class="slit-pill"><span class="dot"></span>SLIT 2</div>
+    </div>
+
+    <div class="hud-readouts">
+      <div class="stat">
+        <span class="stat-label">Seed</span>
+        <span id="hud-seed" class="stat-val">#21</span>
+      </div>
+      <div class="stat">
+        <span class="stat-label">Time</span>
+        <span id="hud-time" class="stat-val">00:00.0</span>
+      </div>
+      <div class="stat stat-extra">
+        <span class="stat-label">Pulling</span>
+        <span id="hud-pulling" class="stat-val teal">65</span>
+      </div>
+      <div class="stat stat-extra">
+        <span class="stat-label">Searching</span>
+        <span id="hud-searching" class="stat-val sky">31</span>
+      </div>
+      <button id="btn-mute" class="icon-btn" title="Mute sound (M)" aria-label="Toggle sound">
+        <svg class="btn-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"/><path d="M15.54 8.46a5 5 0 0 1 0 7.07"/><path d="M19.07 4.93a10 10 0 0 1 0 14.14"/></svg>
+      </button>
+    </div>
+  </header>
+
+  <div id="inside-legend" class="inside-legend">
+    <span class="legend-item"><span class="swatch teal"></span>Pulling (conformist)</span>
+    <span class="legend-item"><span class="swatch gold"></span>Leader burst / torque</span>
+    <span class="legend-item"><span class="swatch sky"></span>Searching (free)</span>
+    <span class="legend-item"><span class="swatch coral"></span>Stall / backup trail</span>
+    <span class="legend-item"><span class="swatch scent"></span>Nest scent (straight through walls)</span>
+  </div>
+
+  <footer class="control-dock">
+    <div class="group">
+      <button id="btn-play" class="btn-flex" title="Play / Pause (Space)">Pause</button>
+    </div>
+
+    <div class="divider"></div>
+
+    <div class="group">
+      <div class="seg" aria-label="Simulation speed">
+        <button data-speed="1" class="active">1×</button>
+        <button data-speed="2">2×</button>
+        <button data-speed="5">5×</button>
+        <button data-speed="20">20×</button>
+        <button data-speed="max">MAX</button>
+      </div>
+    </div>
+
+    <div class="divider"></div>
+
+    <div class="group slider-wrap">
+      <span class="slider-label">Ants</span>
+      <input id="ant-slider" type="range" min="20" max="220" step="2" value="96" />
+      <span id="ant-count-label" class="slider-val">96</span>
+    </div>
+
+    <div class="divider"></div>
+
+    <div class="group">
+      <div class="seg" title="Click or drag on arena (right-click always removes)">
+        <button id="btn-mode-add" class="active">+ Drop</button>
+        <button id="btn-mode-remove" class="remove-btn">− Remove</button>
+      </div>
+    </div>
+
+    <div class="divider"></div>
+
+    <div class="group">
+      <button id="btn-inside" class="inside-btn" title="Show ant roles, desired directions, stall arcs, and forces (I)">Inside View</button>
+      <button id="btn-trail" title="Toggle load path trace (T)">Trail</button>
+    </div>
+
+    <div class="divider"></div>
+
+    <div class="group">
+      <button id="btn-restart" title="Restart current seed (R)">↺ Restart</button>
+      <button id="btn-new-seed" title="Start on a new seed (N)">New Seed</button>
+    </div>
+  </footer>
+
+  <script type="module" src="./app.js"></script>
+</body>
+</html>

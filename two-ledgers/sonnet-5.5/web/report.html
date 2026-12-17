@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tern Street Bindery – bank reconciliation for the accountant</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%231f4e5f'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="/style.css">
+</head>
+<body class="reportpage">
+<div class="reportbar" style="padding-top:14px"><button class="btn primary" onclick="window.print()">Print or save as PDF</button><a class="btn" href="/" style="text-decoration:none;color:inherit">Back to the books</a></div>
+<div id="r" style="padding:0 0 40px"></div>
+<script type="module">
+import * as C from '/js/core.js';
+import { renderReport } from '/js/report.js';
+await C.loadData();
+const store = new C.Store();
+await store.load();
+store.rebuild();
+document.getElementById('r').innerHTML = renderReport(store, {});
+</script>
+</body>
+</html>

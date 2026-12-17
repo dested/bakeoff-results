@@ -1,0 +1,67 @@
+:root {
+  --ink: #37322a;
+  --soft: #6c6355;
+  --cut: #d3cbbd;
+  --lit: #f7f3ec;
+  --water: #0d7f9f;
+  --red: #b5301f;
+  font-family: Barlow, 'Helvetica Neue', Arial, sans-serif;
+  color: var(--ink);
+  -webkit-font-smoothing: antialiased;
+}
+* { box-sizing: border-box; }
+main { position: relative; height: 100%; }
+canvas { position: absolute; inset: 0; width: 100%; height: 100%; display: block; touch-action: none; cursor: none; }
+
+/* Both panels are plates of the same plaster, standing on the frame in the same sun. */
+.readout, .controls {
+  position: absolute; top: 12px; padding: 9px 16px 10px; border-radius: 7px;
+  background: linear-gradient(160deg, #f5f0e7, #e7e0d3);
+  box-shadow: inset 1px 1px 0 #fffdf7, inset -1px -1px 0 #c8bead, 3px 4px 7px rgb(60 50 35 / 0.34);
+}
+.readout { left: 20px; pointer-events: none; }
+.readout h1 { margin: 0; font-size: 20px; font-weight: 600; line-height: 1.1; }
+.readout p { margin: 3px 0 0; font-size: 15px; line-height: 1.3; color: var(--soft); width: 24em; }
+.readout dl { margin: 4px 0 0; display: flex; gap: 24px; font-variant-numeric: tabular-nums; }
+.readout dl div { min-width: 5.4em; }
+.readout dl .wide { min-width: 7.4em; }
+.readout dt { font-size: 13px; color: var(--soft); line-height: 1.15; }
+.readout dd { margin: 0; font-size: 25px; font-weight: 500; line-height: 1.05; }
+.readout dd small { font-size: 15px; color: var(--soft); font-weight: 400; }
+.readout .won dt, .readout .won dd { color: var(--red); }
+
+.controls { right: 20px; display: flex; flex-direction: column; align-items: flex-end; gap: 6px; transition: opacity 0.35s; }
+.controls.away { opacity: 0; pointer-events: none; }
+.row { display: flex; gap: 8px; align-items: center; }
+.fine { margin: 0 2px; font-size: 13px; line-height: 1.1; color: var(--soft); font-variant-numeric: tabular-nums; }
+
+button { font: 500 13.5px/1 Barlow, sans-serif; color: var(--ink); border: 0; cursor: pointer; background: none; white-space: nowrap; }
+button:focus-visible { outline: 2px solid var(--water); outline-offset: 2px; }
+/* raised pieces catch the same top-left sun as the maze */
+.btn {
+  height: 27px; padding: 0 12px; border-radius: 5px;
+  background: linear-gradient(160deg, #f6f2ea, #e2dbce);
+  box-shadow: inset 1px 1px 0 #fffdf8, inset -1px -1px 0 #c2b8a6, 2px 3px 4px rgb(70 55 30 / 0.28);
+}
+.btn:hover { background: linear-gradient(160deg, #fffcf6, #eae3d7); }
+.btn:active { transform: translate(1px, 1px); box-shadow: inset 1px 1px 0 #fffdf8, inset -1px -1px 0 #c2b8a6, 0 1px 1px rgb(70 55 30 / 0.3); }
+.btn:disabled { opacity: 0.45; cursor: default; }
+.btn.strong { background: linear-gradient(160deg, #1a9dbf, #0b7594); color: #fff; box-shadow: inset 1px 1px 0 #6fd0e6, inset -1px -1px 0 #075a73, 2px 3px 4px rgb(40 45 40 / 0.35); }
+.btn.strong:hover { background: linear-gradient(160deg, #22adcf, #0d82a3); }
+/* recessed channel with the chosen piece standing in it */
+.choice { display: flex; height: 27px; padding: 2px; border-radius: 6px; background: var(--cut); box-shadow: inset 2px 2px 3px rgb(70 55 30 / 0.38), inset -1px -1px 0 #f7f3ec; }
+.choice button { padding: 0 9px; border-radius: 4px; }
+.choice button:hover { color: var(--water); }
+.choice button[aria-pressed='true'] { background: linear-gradient(160deg, #fffdf8, #ece5d9); box-shadow: 1px 1px 2px rgb(70 55 30 / 0.35); }
+
+.trouble { position: absolute; inset: 0; margin: auto; height: fit-content; width: min(30rem, 88vw); }
+.trouble h1 { font-size: 30px; font-weight: 600; margin: 0 0 8px; }
+.trouble p { font-size: 17px; line-height: 1.45; margin: 0 0 18px; }
+
+@media (max-width: 1100px) {
+  .readout { left: 10px; top: 10px; }
+  .readout p { width: auto; max-width: 24em; }
+  .controls { top: auto; bottom: 10px; right: 10px; left: 10px; align-items: center; }
+  .row { flex-wrap: wrap; justify-content: center; }
+}
+@media (prefers-reduced-motion: reduce) { .controls { transition: none; } }

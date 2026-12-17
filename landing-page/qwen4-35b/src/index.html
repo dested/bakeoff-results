@@ -1,0 +1,308 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Porchlight — a lamp by the door</title>
+<meta name="description" content="Porchlight is a small brass lamp for your front hall. Everybody in the family has one switch on it. No app, no account, no internet. Made in Duluth, Minnesota.">
+<meta name="color-scheme" content="dark">
+<meta name="theme-color" content="#120e0a">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%23120e0a'/%3E%3Ccircle cx='16' cy='13' r='9' fill='%23ffb45c' opacity='.25'/%3E%3Cpath d='M7 15a9 9 0 0 1 18 0Z' fill='%23e3b45f'/%3E%3Crect x='15' y='15' width='2' height='8' fill='%23e3b45f'/%3E%3Cellipse cx='16' cy='24.5' rx='6' ry='2' fill='%23e3b45f'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+
+<svg class="svg-defs" width="0" height="0" aria-hidden="true" focusable="false">
+  <defs>
+    <linearGradient id="gradBrass" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#f2d78f"/>
+      <stop offset="0.45" stop-color="#c9973f"/>
+      <stop offset="1" stop-color="#7c5b23"/>
+    </linearGradient>
+    <linearGradient id="gradBlack" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#565660"/>
+      <stop offset="0.5" stop-color="#26262c"/>
+      <stop offset="1" stop-color="#0f0f12"/>
+    </linearGradient>
+    <radialGradient id="gradHalo" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#ffc887" stop-opacity="0.8"/>
+      <stop offset="0.55" stop-color="#ff9d4d" stop-opacity="0.25"/>
+      <stop offset="1" stop-color="#ff9d4d" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="gradPool" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#ffb45c" stop-opacity="0.5"/>
+      <stop offset="1" stop-color="#ffb45c" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+</svg>
+
+<header class="site-header" id="top">
+  <div class="wrap header-inner">
+    <a class="wordmark" href="#top">
+      <svg class="mark" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" focusable="false">
+        <circle cx="12" cy="8" r="8" fill="#ffb45c" opacity="0.18"/>
+        <path d="M5 11a7 7 0 0 1 14 0Z" fill="#e3b45f"/>
+        <rect x="11" y="11" width="2" height="7" fill="#e3b45f"/>
+        <ellipse cx="12" cy="19.5" rx="5" ry="1.7" fill="#e3b45f"/>
+      </svg>
+      Porchlight
+    </a>
+    <nav class="site-nav" aria-label="Main">
+      <a href="#try">Try it</a>
+      <a href="#how">How it works</a>
+      <a href="#details">Details</a>
+      <a href="#signup">Email</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="wrap hero-grid">
+      <div class="hero-copy">
+        <p class="eyebrow">A lamp by the door &middot; ships next month</p>
+        <h1 id="hero-title">Somebody is home.</h1>
+        <p class="lede">Porchlight is a small brass lamp that sits by your front door. Everybody in the family has one switch on it. When you get home, you press yours, and it glows. When you leave, you press it again. That is all it does — no app, no account, no internet.</p>
+        <p class="hero-cta">
+          <a class="btn btn-primary" href="#try">Try the switches</a>
+          <a class="btn btn-ghost" href="#signup">Leave your email</a>
+        </p>
+        <p class="hero-note">$140, or $250 for two. Made in Duluth, Minnesota.</p>
+      </div>
+      <div class="hero-lamp">
+        <svg class="lamp lamp--brass is-on" viewBox="0 0 240 320" role="img" aria-label="A brass Porchlight lamp glowing by a door">
+          <circle class="glow-halo" cx="120" cy="112" r="112" fill="url(#gradHalo)"/>
+          <ellipse class="glow-pool" cx="120" cy="296" rx="104" ry="17" fill="url(#gradPool)"/>
+          <g class="doorway" aria-hidden="true">
+            <path d="M36 306 V100 Q36 46 120 46 Q204 46 204 100 V306" fill="none" stroke="rgba(244,236,221,0.10)" stroke-width="2"/>
+            <line x1="14" y1="306" x2="226" y2="306" stroke="rgba(244,236,221,0.16)" stroke-width="2"/>
+          </g>
+          <g class="lamp-body">
+            <rect class="metal" x="113" y="150" width="14" height="138" rx="6" fill="url(#gradBrass)"/>
+            <circle class="metal" cx="120" cy="214" r="8" fill="url(#gradBrass)" stroke="rgba(0,0,0,0.35)" stroke-width="1.5"/>
+            <ellipse class="metal" cx="120" cy="288" rx="54" ry="11" fill="url(#gradBrass)"/>
+            <path class="metal" d="M50 152 C50 88 80 58 120 58 C160 58 190 88 190 152 Z" fill="url(#gradBrass)"/>
+            <path d="M62 142 C62 94 86 70 112 64 C88 76 74 102 72 142 Z" fill="rgba(255,255,255,0.16)"/>
+            <ellipse cx="120" cy="152" rx="70" ry="11" fill="rgba(18,10,3,0.55)"/>
+            <ellipse class="glow-rim" cx="120" cy="154" rx="60" ry="8" fill="#ffd9a0"/>
+            <circle class="metal" cx="120" cy="52" r="7" fill="url(#gradBrass)"/>
+          </g>
+        </svg>
+        <p class="lamp-caption">The Porchlight, in brass.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="try" class="section" aria-labelledby="try-title">
+    <div class="wrap">
+      <p class="eyebrow">Try it</p>
+      <h2 id="try-title">Every switch shows the same light.</h2>
+      <p class="section-lede">Press a switch. The lamp by your door lights — and so does the second Porchlight, two streets away, over its own radio.</p>
+
+      <div class="demo-grid">
+        <figure class="demo-panel">
+          <svg class="lamp lamp--brass" data-lamp viewBox="0 0 240 320" role="img" aria-label="The Porchlight by your front door, not lit yet">
+            <circle class="glow-halo" cx="120" cy="112" r="112" fill="url(#gradHalo)"/>
+            <ellipse class="glow-pool" cx="120" cy="296" rx="104" ry="17" fill="url(#gradPool)"/>
+            <g class="doorway" aria-hidden="true">
+              <path d="M36 306 V100 Q36 46 120 46 Q204 46 204 100 V306" fill="none" stroke="rgba(244,236,221,0.10)" stroke-width="2"/>
+              <line x1="14" y1="306" x2="226" y2="306" stroke="rgba(244,236,221,0.16)" stroke-width="2"/>
+            </g>
+            <g class="lamp-body">
+              <rect class="metal" x="113" y="150" width="14" height="138" rx="6" fill="url(#gradBrass)"/>
+              <circle class="metal" cx="120" cy="214" r="8" fill="url(#gradBrass)" stroke="rgba(0,0,0,0.35)" stroke-width="1.5"/>
+              <ellipse class="metal" cx="120" cy="288" rx="54" ry="11" fill="url(#gradBrass)"/>
+              <path class="metal" d="M50 152 C50 88 80 58 120 58 C160 58 190 88 190 152 Z" fill="url(#gradBrass)"/>
+              <path d="M62 142 C62 94 86 70 112 64 C88 76 74 102 72 142 Z" fill="rgba(255,255,255,0.16)"/>
+              <ellipse cx="120" cy="152" rx="70" ry="11" fill="rgba(18,10,3,0.55)"/>
+              <ellipse class="glow-rim" cx="120" cy="154" rx="60" ry="8" fill="#ffd9a0"/>
+              <circle class="metal" cx="120" cy="52" r="7" fill="url(#gradBrass)"/>
+            </g>
+          </svg>
+          <figcaption>Your front door</figcaption>
+        </figure>
+
+        <div class="demo-between" id="signal" aria-hidden="true">
+          <svg class="signal-icon" viewBox="0 0 48 48" focusable="false">
+            <circle cx="24" cy="34" r="3.5" fill="currentColor"/>
+            <path d="M14 27a14 14 0 0 1 20 0" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/>
+            <path d="M7 20a24 24 0 0 1 34 0" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" opacity="0.55"/>
+          </svg>
+          <span>own radio<br>up to 3 km</span>
+        </div>
+
+        <figure class="demo-panel">
+          <svg class="lamp lamp--brass" data-lamp viewBox="0 0 240 320" role="img" aria-label="A second Porchlight in Grandma's hall, not lit yet">
+            <circle class="glow-halo" cx="120" cy="112" r="112" fill="url(#gradHalo)"/>
+            <ellipse class="glow-pool" cx="120" cy="296" rx="104" ry="17" fill="url(#gradPool)"/>
+            <g class="doorway" aria-hidden="true">
+              <path d="M36 306 V100 Q36 46 120 46 Q204 46 204 100 V306" fill="none" stroke="rgba(244,236,221,0.10)" stroke-width="2"/>
+              <line x1="14" y1="306" x2="226" y2="306" stroke="rgba(244,236,221,0.16)" stroke-width="2"/>
+            </g>
+            <g class="lamp-body">
+              <rect class="metal" x="113" y="150" width="14" height="138" rx="6" fill="url(#gradBrass)"/>
+              <circle class="metal" cx="120" cy="214" r="8" fill="url(#gradBrass)" stroke="rgba(0,0,0,0.35)" stroke-width="1.5"/>
+              <ellipse class="metal" cx="120" cy="288" rx="54" ry="11" fill="url(#gradBrass)"/>
+              <path class="metal" d="M50 152 C50 88 80 58 120 58 C160 58 190 88 190 152 Z" fill="url(#gradBrass)"/>
+              <path d="M62 142 C62 94 86 70 112 64 C88 76 74 102 72 142 Z" fill="rgba(255,255,255,0.16)"/>
+              <ellipse cx="120" cy="152" rx="70" ry="11" fill="rgba(18,10,3,0.55)"/>
+              <ellipse class="glow-rim" cx="120" cy="154" rx="60" ry="8" fill="#ffd9a0"/>
+              <circle class="metal" cx="120" cy="52" r="7" fill="url(#gradBrass)"/>
+            </g>
+          </svg>
+          <figcaption>Grandma's hall — two streets away</figcaption>
+        </figure>
+      </div>
+
+      <div class="switches" role="group" aria-label="Porchlight switches">
+        <button type="button" class="switch" data-switch="You" aria-pressed="false">
+          <span class="switch-dot" aria-hidden="true"></span>
+          Your switch
+        </button>
+        <button type="button" class="switch" data-switch="Grandma" aria-pressed="false">
+          <span class="switch-dot" aria-hidden="true"></span>
+          Grandma's switch
+        </button>
+      </div>
+      <p class="switch-caption" id="switch-caption" role="status">Press a switch — the light answers on both lamps.</p>
+      <p class="demo-note">Up to six people can share one light. The lamps talk over their own radio, up to three kilometres — no wifi, no tower, no account.</p>
+      <noscript><p class="demo-note">The switch demo needs JavaScript. Everything else on this page works without it.</p></noscript>
+    </div>
+  </section>
+
+  <section id="how" class="section section-alt" aria-labelledby="how-title">
+    <div class="wrap">
+      <p class="eyebrow">How it works</p>
+      <h2 id="how-title">Three steps, and then it is just a lamp.</h2>
+      <ol class="steps">
+        <li class="step">
+          <span class="step-num" aria-hidden="true">1</span>
+          <svg class="step-icon" viewBox="0 0 40 40" aria-hidden="true" focusable="false">
+            <rect x="8" y="5" width="24" height="30" rx="2" fill="none" stroke="currentColor" stroke-width="2"/>
+            <circle cx="20" cy="20" r="8" fill="currentColor" opacity="0.2"/>
+            <circle cx="20" cy="20" r="4.5" fill="currentColor"/>
+          </svg>
+          <h3>Set it by the door</h3>
+          <p>Four AA batteries, about a year of evenings. No wiring, no hub, nothing to configure.</p>
+        </li>
+        <li class="step">
+          <span class="step-num" aria-hidden="true">2</span>
+          <svg class="step-icon" viewBox="0 0 40 40" aria-hidden="true" focusable="false">
+            <rect x="5" y="14" width="30" height="12" rx="6" fill="none" stroke="currentColor" stroke-width="2"/>
+            <circle cx="26" cy="20" r="4" fill="currentColor"/>
+          </svg>
+          <h3>Press your switch</h3>
+          <p>The glow is warm, and you can see it from the top of the stairs. Press again when you leave.</p>
+        </li>
+        <li class="step">
+          <span class="step-num" aria-hidden="true">3</span>
+          <svg class="step-icon" viewBox="0 0 40 40" aria-hidden="true" focusable="false">
+            <circle cx="20" cy="30" r="3" fill="currentColor"/>
+            <path d="M12 24a11 11 0 0 1 16 0" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+            <path d="M6 18a19 19 0 0 1 28 0" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" opacity="0.55"/>
+          </svg>
+          <h3>Share the light</h3>
+          <p>A second Porchlight shows the same glow over its own radio, up to three kilometres away. Up to six switches can share one light.</p>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <section id="details" class="section" aria-labelledby="details-title">
+    <div class="wrap">
+      <p class="eyebrow">Details</p>
+      <h2 id="details-title">What you get.</h2>
+      <dl class="facts">
+        <div class="fact"><dt>$140</dt><dd>One Porchlight. $250 for two.</dd></div>
+        <div class="fact"><dt>4&times; AA</dt><dd>Runs for about a year.</dd></div>
+        <div class="fact"><dt>3 km</dt><dd>Range, over its own radio.</dd></div>
+        <div class="fact"><dt>6 switches</dt><dd>Everybody in the family, on one light.</dd></div>
+        <div class="fact"><dt>2 finishes</dt><dd>Brass, and black.</dd></div>
+        <div class="fact"><dt>11 people</dt><dd>Made in a workshop in Duluth, Minnesota.</dd></div>
+      </dl>
+      <div class="finishes">
+        <figure>
+          <svg class="lamp lamp--brass" viewBox="0 0 240 320" role="img" aria-label="Porchlight in brass">
+            <ellipse class="glow-pool" cx="120" cy="296" rx="104" ry="17" fill="url(#gradPool)"/>
+            <g class="lamp-body">
+              <rect class="metal" x="113" y="150" width="14" height="138" rx="6" fill="url(#gradBrass)"/>
+              <circle class="metal" cx="120" cy="214" r="8" fill="url(#gradBrass)" stroke="rgba(0,0,0,0.35)" stroke-width="1.5"/>
+              <ellipse class="metal" cx="120" cy="288" rx="54" ry="11" fill="url(#gradBrass)"/>
+              <path class="metal" d="M50 152 C50 88 80 58 120 58 C160 58 190 88 190 152 Z" fill="url(#gradBrass)"/>
+              <path d="M62 142 C62 94 86 70 112 64 C88 76 74 102 72 142 Z" fill="rgba(255,255,255,0.16)"/>
+              <ellipse cx="120" cy="152" rx="70" ry="11" fill="rgba(18,10,3,0.55)"/>
+              <ellipse class="glow-rim" cx="120" cy="154" rx="60" ry="8" fill="#ffd9a0"/>
+              <circle class="metal" cx="120" cy="52" r="7" fill="url(#gradBrass)"/>
+            </g>
+          </svg>
+          <figcaption>Brass</figcaption>
+        </figure>
+        <figure>
+          <svg class="lamp lamp--black" viewBox="0 0 240 320" role="img" aria-label="Porchlight in black">
+            <ellipse class="glow-pool" cx="120" cy="296" rx="104" ry="17" fill="url(#gradPool)"/>
+            <g class="lamp-body">
+              <rect class="metal" x="113" y="150" width="14" height="138" rx="6" fill="url(#gradBrass)"/>
+              <circle class="metal" cx="120" cy="214" r="8" fill="url(#gradBrass)" stroke="rgba(0,0,0,0.35)" stroke-width="1.5"/>
+              <ellipse class="metal" cx="120" cy="288" rx="54" ry="11" fill="url(#gradBrass)"/>
+              <path class="metal" d="M50 152 C50 88 80 58 120 58 C160 58 190 88 190 152 Z" fill="url(#gradBrass)"/>
+              <path d="M62 142 C62 94 86 70 112 64 C88 76 74 102 72 142 Z" fill="rgba(255,255,255,0.16)"/>
+              <ellipse cx="120" cy="152" rx="70" ry="11" fill="rgba(18,10,3,0.55)"/>
+              <ellipse class="glow-rim" cx="120" cy="154" rx="60" ry="8" fill="#ffd9a0"/>
+              <circle class="metal" cx="120" cy="52" r="7" fill="url(#gradBrass)"/>
+            </g>
+          </svg>
+          <figcaption>Black</figcaption>
+        </figure>
+      </div>
+      <p class="banner">No app. No account. No internet.</p>
+    </div>
+  </section>
+
+  <section id="story" class="section section-alt" aria-labelledby="story-title">
+    <div class="wrap story">
+      <p class="eyebrow">Why it exists</p>
+      <h2 id="story-title">Made by a nurse on night shifts.</h2>
+      <p>Ines Okafor works night shifts as a nurse. Her kids wanted a way to know whether she was home — without waking her up. So she made them a lamp: a switch by the door for everyone in the house, and a light that answers when you press it.</p>
+      <p>Porchlight is made in a workshop of eleven people in Duluth, Minnesota.</p>
+      <p class="story-sign">— Ines Okafor, who made the first one</p>
+    </div>
+  </section>
+
+  <section id="signup" class="section signup-section" aria-labelledby="signup-title">
+    <div class="wrap signup">
+      <h2 id="signup-title">Orders open on the first of the month.</h2>
+      <p class="section-lede">Leave your email and we will tell you when they do. It ships next month.</p>
+      <form id="signup-form" novalidate>
+        <label for="email">Email address</label>
+        <div class="form-row">
+          <input id="email" name="email" type="email" inputmode="email" autocomplete="email" placeholder="you@example.com" required aria-describedby="email-hint">
+          <button class="btn btn-primary" type="submit">Tell me when orders open</button>
+        </div>
+        <p id="email-hint" class="hint">We will only use it to tell you when orders open.</p>
+        <p id="form-msg" class="form-msg" role="status"></p>
+      </form>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap footer-inner">
+    <p class="footer-word">Porchlight</p>
+    <p>A lamp by the door. $140, or $250 for two.<br>Made in Duluth, Minnesota.</p>
+    <nav aria-label="Footer">
+      <a href="#try">Try it</a>
+      <a href="#how">How it works</a>
+      <a href="#details">Details</a>
+      <a href="#story">Story</a>
+      <a href="#signup">Email</a>
+    </nav>
+    <p class="footer-small">&copy; <span id="year">2026</span> Porchlight. No app, no account, no internet.</p>
+  </div>
+</footer>
+
+<script src="app.js"></script>
+</body>
+</html>

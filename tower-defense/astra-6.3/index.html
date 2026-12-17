@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Reef Rush — Lighthouse Defense</title>
+    <link rel="icon" href="data:," />
+    <style>
+      @font-face {
+        font-family: Lilita;
+        src: url(fonts/lilita-one-latin-400-normal.woff2);
+      }
+      @font-face {
+        font-family: Nunito;
+        src: url(fonts/nunito-latin-800-normal.woff2);
+      }
+      * {
+        margin: 0;
+      }
+      body {
+        background: #092739;
+        overflow: hidden;
+        display: grid;
+        place-items: center;
+        height: 100vh;
+        user-select: none;
+      }
+      canvas {
+        width: 100vw;
+        height: 100vh;
+        max-width: 190vh;
+        max-height: 65vw;
+        touch-action: none;
+      }
+    </style>
+  </head>
+  <body>
+    <canvas id="game" width="1600" height="900" aria-label="Reef Rush tower defense"></canvas>
+    <script type="module" src="app.mjs"></script>
+  </body>
+</html>

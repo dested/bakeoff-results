@@ -1,0 +1,5 @@
+#!/usr/bin/env bash
+# No third-party packages: build copies the sources to dist/ and checks them.
+set -euo pipefail
+cd "$(dirname "$0")"
+node tools/build.mjs

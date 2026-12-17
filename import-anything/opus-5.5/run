@@ -1,0 +1,7 @@
+#!/usr/bin/env bash
+# ./run --port <n>            serves Foxglove with an empty customer book
+# ./run --port <n> --keep f   remembers the book in the file f, and opens it again next time
+set -e
+cd "$(dirname "$0")"
+[ -f dist/index.html ] || ./build
+exec node --disable-warning=ExperimentalWarning server/main.ts "$@"

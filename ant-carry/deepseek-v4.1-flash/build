@@ -1,0 +1,13 @@
+#!/usr/bin/env bash
+set -euo pipefail
+cd "$(dirname "$0")"
+if ! command -v node >/dev/null 2>&1; then
+  echo "build: node is required" >&2
+  exit 1
+fi
+rm -rf dist
+mkdir -p dist
+cp -R src/. dist/
+for f in dist/*.mjs; do node --check "$f"; done
+node --check server.mjs
+echo "built dist/ ($(find dist -type f | wc -l) files, $(du -sh dist | cut -f1))"

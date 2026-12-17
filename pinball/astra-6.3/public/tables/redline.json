@@ -1,0 +1,54 @@
+{
+  "name": "Redline",
+  "id": "redline",
+  "balls": 3,
+  "multiballAt": 35,
+  "rules": {"saveSeconds":4, "jackpot":50000, "skillShot":20000, "bankBonus":2500, "sling":150, "extraBalls":2},
+  "physics": { "gravity": 1425, "drag": 0.095, "launch": 2190, "rubber": 0.78, "flipperTime": 0.052, "bumperPower": 1110 },
+  "flippers": { "x": 214, "y": 934, "length": 98, "rest": 26, "raised": -31 },
+  "rails": [
+    {"kind":"outer", "path":"M 33 440 L 33 251 C 33 133 129 37 247 37 L 475 37 C 593 37 689 133 689 251 L 689 1084"},
+    {"kind":"outer", "path":"M 638 1084 L 638 251 C 638 208 623 170 592 138"},
+    {"kind":"outer", "pair":true, "path":"M 33 440 Q 33 466 51 494 L 83 544 Q 96 565 80 588 L 45 641 Q 33 660 33 695 L 33 880 Q 33 927 71 952 L 267 1080"},
+    {"kind":"return", "pair":true, "path":"M 83 732 L 83 834 Q 83 858 107 870 L 214 923"},
+    {"kind":"sling", "pair":true, "path":"M 139 705 L 242 840 L 146 791 Q 139 786 139 776 Z"},
+    {"kind":"island", "pair":true, "path":"M 88 373 L 88 251 C 88 194 120 137 176 110 Q 194 102 186 126 L 136 257 L 116 362 Q 109 385 88 373 Z"},
+    {"kind":"bank", "pair":true, "path":"M 39 448 L 122 565 L 47 670 L 98 569 Z"},
+    {"kind":"post", "pair":true, "path":"M 236 103 L 236 154"},
+    {"kind":"post", "pair":true, "path":"M 299 98 L 299 152"},
+    {"kind":"rubber", "path":"M 125 407 L 136 365 L 135 308 L 201 373 L 207 403"},
+    {"kind":"rubber", "path":"M 408 458 L 431 424 Q 457 394 468 370"},
+    {"kind":"rubber", "path":"M 503 484 L 529 416"}
+  ],
+  "gate": [592,138,630,102],
+  "bumpers": [
+    {"x":335.5,"y":252,"radius":33,"color":"gold","points":1250},
+    {"x":234,"y":308,"radius":34,"color":"pink","points":1000},
+    {"x":437,"y":307,"radius":34,"color":"pink","points":1000},
+    {"x":335.5,"y":411,"radius":39,"color":"cyan","points":1500}
+  ],
+  "targets": [
+    {"a":[60,464],"b":[78,489],"color":"pink","points":1000},
+    {"a":[84,497],"b":[102,522],"color":"pink","points":1000},
+    {"a":[108,530],"b":[126,555],"color":"pink","points":1000},
+    {"a":[611,464],"b":[593,489],"color":"cyan","points":1000},
+    {"a":[587,497],"b":[569,522],"color":"cyan","points":1000},
+    {"a":[563,530],"b":[545,555],"color":"cyan","points":1000}
+  ],
+  "lanes": [
+    {"x":267,"y":126,"label":"V","points":750},
+    {"x":335.5,"y":126,"label":"1","points":750},
+    {"x":404,"y":126,"label":"2","points":750}
+  ],
+  "scoops": [{"x":166,"y":389,"vx":350,"vy":760,"label":"NITRO","points":8000}],
+  "ramps": [
+    {"path":"M 454 471 C 505 397 484 203 541 203 C 610 203 611 383 608 437 C 606 505 563 526 565 570 C 566 615 609 634 581 702 Q 562 743 560 771","points":10000,"label":"RAMP"}
+  ],
+  "posts":[[159,183],[512,183]],
+  "switches":[
+    {"x":60,"y":338,"label":"ORBIT","points":2500},
+    {"x":611,"y":338,"label":"ORBIT","points":2500},
+    {"x":111,"y":793,"label":"RETURN","points":500},
+    {"x":560,"y":793,"label":"RETURN","points":500}
+  ]
+}

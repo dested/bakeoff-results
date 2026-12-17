@@ -1,0 +1,31 @@
+#!/usr/bin/env bash
+# Builds the Harbor & Pine portal from a clean checkout. No network needed:
+# the server runs on Node 24's own sqlite, and the database is built from seed/.
+set -euo pipefail
+cd "$(dirname "$0")"
+
+if ! command -v node >/dev/null 2>&1; then
+  echo "build: node is needed (Node 24 or newer)" >&2
+  exit 1
+fi
+
+node -e "const {DatabaseSync}=require('node:sqlite'); if(!DatabaseSync){process.exit(1)}" 2>/dev/null \
+  || { echo "build: this Node has no node:sqlite; Node 24+ is required" >&2; exit 1; }
+
+rm -rf data
+mkdir -p data
+node scripts/import.js data/app.db
+
+# quick sanity: money that went out must survive the import exactly
+node -e "
+const {DatabaseSync}=require('node:sqlite');
+const db=new DatabaseSync('data/app.db');
+const r=db.prepare(\"SELECT COALESCE(SUM(amount_cents),0) s FROM payments WHERE status='issued'\").get();
+const n=db.prepare('SELECT (SELECT count(*) FROM claims) a,(SELECT count(*) FROM payments) b,(SELECT count(*) FROM notes) c,(SELECT count(*) FROM policies) d,(SELECT count(*) FROM customers) e,(SELECT count(*) FROM exceptions) f').get();
+if(r.s!==500266558){console.error('build: money check failed',r.s);process.exit(1);}
+if(n.a!==1150||n.b!==1233||n.c!==9592||n.d!==3950||n.e!==2400){console.error('build: row counts wrong',n);process.exit(1);}
+console.log('build: data/app.db ready —',n.a,'claims,',n.b,'payments,',n.c,'notes,',n.f,'data exceptions');
+db.close();
+"
+
+echo "build: done. Run ./run --port <n>"

@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ants carry a T through two slits</title>
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<canvas id="c"></canvas>
+
+<div id="hud">
+
+  <div id="titlebar">
+    <div class="title">ANTS CARRY A <span class="t">T</span> THROUGH TWO SLITS</div>
+    <div class="subtitle">a rigid load · two offset slits · a crowd with no plan</div>
+  </div>
+
+  <div id="stats" class="panel">
+    <div class="row"><span class="k">SEED</span><span class="v" id="s-seed">—</span></div>
+    <div class="row"><span class="k">TIME</span><span class="v" id="s-time">0.0 s</span></div>
+    <div class="row"><span class="k">SPEED</span><span class="v" id="s-speed">1×</span></div>
+    <div class="row"><span class="k">ANT COUNT</span><span class="v" id="s-ants">0</span></div>
+    <div class="row"><span class="k">PULLING / SEARCHING</span><span class="v" id="s-pc">0 / 0</span></div>
+    <div class="row big"><span class="k">SLITS CLEARED</span><span class="v" id="s-through">0 / 2</span></div>
+    <div class="pips"><i id="pip0"></i><i id="pip1"></i></div>
+    <div class="row"><span class="k">STATUS</span><span class="v status" id="s-status">AT WORK</span></div>
+  </div>
+
+  <div id="legend" class="panel">
+    <div class="lhead">INSIDE THE CROWD</div>
+    <div class="lrow"><i class="dot pull"></i> pulling / gripping the load</div>
+    <div class="lrow"><i class="dot search"></i> searching / wandering</div>
+    <div class="lrow"><i class="dot frust"></i> frustrated / wants to turn</div>
+    <div class="lrow"><i class="arrow">→</i> which way this ant wants to go</div>
+    <div class="lfoot">scent gets stronger to the right → and passes straight through walls</div>
+  </div>
+
+  <div id="controls" class="panel">
+    <div class="lhead">CONTROLS</div>
+    <div class="ctl"><label>ANTS <span id="antnum">160</span></label>
+      <input type="range" id="antslide" min="20" max="320" step="10" value="160"></div>
+    <div class="ctl"><label>SPEED</label>
+      <div class="speeds" id="speeds">
+        <button data-s="1">1×</button><button data-s="5">5×</button>
+        <button data-s="20">20×</button><button data-s="60">60×</button>
+        <button data-s="max">MAX</button>
+      </div></div>
+    <div class="ctl btns">
+      <button id="b-seed">NEW SEED</button>
+      <button id="b-restart">RESTART</button>
+      <button id="b-pause">PAUSE</button>
+      <button id="b-debug">INTENTIONS: ON</button>
+      <button id="b-mute">SOUND: ON</button>
+    </div>
+    <div class="hint">click to drop an ant · shift-click / right-click to remove one</div>
+  </div>
+
+  <div id="toast"></div>
+
+</div>
+<script type="module" src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>VESPERMARK — Online Action RPG</title>
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='6' fill='%23191210'/><path d='M16 4 L26 16 L16 28 L6 16 Z' fill='%23f5b942'/></svg>" />
+  <link rel="stylesheet" href="/styles.css" />
+</head>
+<body>
+  <div id="game-root">
+    <div id="canvas-wrap"></div>
+
+    <!-- Vignette & Low-HP Danger Pulse -->
+    <div id="vignette"></div>
+    <div id="low-hp-vignette"></div>
+
+    <!-- Projected World Overlays (Floating Damage, Nameplates, Loot Labels, Speech Bubbles) -->
+    <div id="world-overlay"></div>
+
+    <!-- Drop-In Entry Screen (Live 3D Town behind translucent gothic crest!) -->
+    <div id="login-overlay">
+      <div class="login-card">
+        <div class="crest-sub">LANTERNHOLD SANCTUARY</div>
+        <h1 class="game-title">VESPERMARK</h1>
+        <p class="game-tagline">Step past the Iron Gate. Claim relics of the Blood Eclipse.</p>
+
+        <div class="field-group">
+          <label for="hero-name-input">HERO NAME</label>
+          <input id="hero-name-input" type="text" maxlength="18" placeholder="Enter your name..." autocomplete="off" />
+          <div id="returning-badge" class="returning-badge hidden"></div>
+        </div>
+
+        <div class="class-grid" id="class-picker"></div>
+
+        <button id="btn-enter-world" class="btn-primary-gold">ENTER SANCTUARY</button>
+        <div id="login-error" class="login-error"></div>
+        <div class="controls-hint">
+          <span><b>WASD</b> or <b>Click</b> Move</span>
+          <span><b>LMB / RMB / Q W E R</b> Skills</span>
+          <span><b>1 / 2</b> Flasks</span>
+          <span><b>I</b> Gear · <b>K</b> Talents · <b>P</b> Party · <b>T</b> Town Portal</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- In-Game HUD -->
+    <div id="hud" class="hidden">
+      <!-- Top-Left Party Roster -->
+      <div id="party-hud"></div>
+
+      <!-- Top-Center Target / Boss Health Bar + Announcements -->
+      <div id="top-center-hud">
+        <div id="announcement-banner" class="hidden"></div>
+        <div id="target-bar" class="hidden"></div>
+        <div id="boss-bar" class="hidden"></div>
+      </div>
+
+      <!-- Top-Right Zone Title + Minimap + Quick Bar -->
+      <div id="top-right-hud">
+        <div id="zone-banner">
+          <div id="zone-name">Lanternhold Sanctuary</div>
+          <div id="zone-sub">Safe Zone · <span id="ping-readout">0 ms</span> · <span id="online-count">1 online</span></div>
+        </div>
+        <div id="minimap-wrap">
+          <canvas id="minimap-canvas" width="168" height="168"></canvas>
+        </div>
+        <div id="quick-buttons">
+          <button data-panel="inventory" title="Inventory & Equipment (I)">Gear [I]</button>
+          <button data-panel="talents" title="Stats & Talents (K)">Talents [K]</button>
+          <button data-panel="social" title="Party & Online Players (P)">Party [P]</button>
+          <button data-panel="waystones" title="Waystones & World (M)">Map [M]</button>
+          <button id="btn-town-portal" title="Open Town Portal (T)">Portal [T]</button>
+          <button id="btn-mute" title="Toggle Audio">Audio</button>
+        </div>
+      </div>
+
+      <!-- Bottom-Left Chat Box -->
+      <div id="chat-wrap">
+        <div id="chat-log"></div>
+        <div id="chat-input-row">
+          <select id="chat-channel">
+            <option value="global">Global</option>
+            <option value="party">Party</option>
+            <option value="zone">Zone</option>
+            <option value="trade">Trade</option>
+          </select>
+          <input id="chat-input" type="text" maxlength="190" placeholder="Press Enter to chat... (/wave /cheer /boss)" />
+        </div>
+      </div>
+
+      <!-- Bottom-Center Gothic Action Bar with Crimson Life Orb & Aether/Resolve Orb -->
+      <div id="bottom-console">
+        <div class="orb-wrap" id="hp-orb-wrap">
+          <div class="orb-glass hp-orb">
+            <div class="orb-fill" id="hp-orb-fill"></div>
+            <div class="orb-shield" id="hp-orb-shield"></div>
+            <div class="orb-shine"></div>
+          </div>
+          <div class="orb-label" id="hp-orb-text">180 / 180</div>
+        </div>
+
+        <div class="console-center">
+          <div id="buff-bar"></div>
+          <div id="xp-bar-wrap">
+            <div id="xp-bar-fill"></div>
+            <div id="xp-bar-text">Lv. 1 · 0 / 130 XP</div>
+          </div>
+          <div id="skill-bar">
+            <div class="potion-slot" id="pot-hp" title="Crimson Flask [1]">
+              <span class="key-tag">1</span>
+              <div class="pot-icon pot-red"></div>
+              <span class="pot-count" id="pot-hp-count">4</span>
+            </div>
+            <div class="potion-slot" id="pot-mp" title="Aether Vial [2]">
+              <span class="key-tag">2</span>
+              <div class="pot-icon pot-blue"></div>
+              <span class="pot-count" id="pot-mp-count">3</span>
+            </div>
+            <div class="skill-divider"></div>
+            <div id="skill-slots-row"></div>
+          </div>
+        </div>
+
+        <div class="orb-wrap" id="res-orb-wrap">
+          <div class="orb-glass res-orb" id="res-orb-glass">
+            <div class="orb-fill" id="res-orb-fill"></div>
+            <div class="orb-shine"></div>
+          </div>
+          <div class="orb-label" id="res-orb-text">100 / 100</div>
+        </div>
+      </div>
+
+      <!-- Death Overlay -->
+      <div id="death-overlay" class="hidden">
+        <div class="death-box">
+          <h2>YOU HAVE FALLEN</h2>
+          <p>The Lantern still burns in Sanctuary. Rise again and reclaim the dark.</p>
+          <button id="btn-respawn" class="btn-primary-gold">RETURN TO LANTERNHOLD</button>
+        </div>
+      </div>
+
+      <!-- Modal Panels Container -->
+      <div id="modal-layer"></div>
+
+      <!-- Context Menu (Click Player in World) -->
+      <div id="context-menu" class="hidden"></div>
+
+      <!-- Floating Item & Skill Tooltip -->
+      <div id="tooltip" class="hidden"></div>
+
+      <!-- Toast Notifications (Party Invite, Trade Request, Loot) -->
+      <div id="toast-stack"></div>
+    </div>
+  </div>
+  <script type="module" src="/app.js"></script>
+</body>
+</html>

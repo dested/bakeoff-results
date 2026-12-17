@@ -1,0 +1,2644 @@
+{
+"file": "Clients - Atelier du Lac.csv",
+"what": "French: address on two lines in one cell, 1 234,50 €",
+"rows": 80,
+"waiting": [
+{
+"line": 28,
+"fields": [
+"email"
+],
+"fix": {
+"email": "francoisgarnier@courrier.example"
+},
+"n": 1
+},
+{
+"line": 116,
+"fields": [
+"since"
+],
+"fix": {
+"since": "28/12/2013"
+},
+"n": 1
+},
+{
+"line": 120,
+"fields": [
+"email",
+"phone"
+],
+"fix": {
+"email": "noelthibault42@courrier.example",
+"phone": "05555027171"
+},
+"n": 1
+}
+],
+"records": [
+{
+"line": 2,
+"rec": {
+"name": "Céline Rousseau",
+"email": "celine_rousseau@courrier.example",
+"phone": "05554146522",
+"street": "149 chemin du Lac",
+"city": "Saint-Méry",
+"postcode": "27021",
+"since": "2016-03-23",
+"owesCents": 0,
+"mayEmail": true,
+"extra": {
+"Remarque": "Paie en mai, toujours"
+}
+},
+"waits": null
+},
+{
+"line": 4,
+"rec": {
+"name": "Marguerite Rousseau",
+"email": "marguerite.rousseau@courrier.example",
+"phone": "05552039490",
+"street": "17 rue du Moulin",
+"city": "Saint-Méry",
+"postcode": "27021",
+"since": "2024-11-30",
+"owesCents": 0,
+"mayEmail": false,
+"extra": {
+"Remarque": "Paie en mai, toujours"
+}
+},
+"waits": null
+},
+{
+"line": 6,
+"rec": {
+"name": "Pascal Rousseau",
+"email": "pascalrousseau27@lacnet.example",
+"phone": "05553484326",
+"street": "55b rue du Moulin",
+"city": "Beaulac",
+"postcode": "27163",
+"since": "2009-05-21",
+"owesCents": 0,
+"mayEmail": null,
+"extra": {
+"Remarque": "Paie en mai, toujours"
+}
+},
+"waits": null
+},
+{
+"line": 8,
+"rec": {
+"name": "Yves Leclerc",
+"email": "yvesleclerc@lacnet.example",
+"phone": "05555372640",
+"street": "28 avenue des Tilleuls",
+"city": "Pont-l'Orrin",
+"postcode": "27188",
+"since": "2019-12-06",
+"owesCents": 0,
+"mayEmail": true,
+"extra": {
+"Remarque": null
+}
+},
+"waits": null
+},
+{
+"line": 10,
+"rec": {
+"name": "Jérôme Leclerc",
+"email": "jerome.leclerc65@courrier.example",
+"phone": "05555490123",
+"street": "76 chemin du Lac",
+"city": "Pont-l'Orrin",
+"postcode": "27188",
+"since": "2018-04-15",
+"owesCents": 21069,
+"mayEmail": false,
+"extra": {
+"Remarque": null
+}
+},
+"waits": null
+},
+{
+"line": 12,
+"rec": {
+"name": "Solène Béranger",
+"email": "solene.beranger@lacnet.example",
+"phone": "05555419464",
+"street": "113 rue de l'Église",
+"city": "Saint-Méry",
+"postcode": "27021",
+"since": null,
+"owesCents": 206572,
+"mayEmail": true,
+"extra": {
+"Remarque": null
+}
+},
+"waits": null
+},
+{
+"line": 14,
+"rec": {
+"name": "Pascal Vasseur",
+"email": "pascal.vasseur@lacnet.example",
+"phone": null,
+"street": "31 rue de l'Église",
+"city": "Saint-Méry",
+"postcode": "27021",
+"since": "2015-04-23",
+"owesCents": 0,
+"mayEmail": null,
+"extra": {
+"Remarque": "Dit « bonjour »"
+}
+},
+"waits": null
+},
+{
+"line": 16,
+"rec": {
+"name": "Solène Rousseau",
+"email": null,
+"phone": "05556360180",
+"street": "1a avenue des Tilleuls",
+"city": "Saint-Méry",
+"postcode": "27021",
+"since": "2010-03-27",
+"owesCents": 0,
+"mayEmail": false,
+"extra": {
+"Remarque": null
+}
+},
+"waits": null
+},
+{
+"line": 18,
+"rec": {
+"name": "François Moreau",
+"email": "francois_moreau@courrier.example",
+"phone": "05555581889",
+"street": "110 chemin du Lac",
+"city": "Saint-Méry",
+"postcode": "27021",
+"since": "2010-03-11",
+"owesCents": 0,
+"mayEmail": true,
+"extra": {
+"Remarque": null
+}
+},
+"waits": null
+},
+{
+"line": 20,
+"rec": {
+"name": "Solène Moreau",
+"email": "solene.moreau80@lacnet.example",
+"phone": "05552564921",
+"street": "141 avenue des Tilleuls",
+"city": "Beaulac",
+"postcode": "27163",
+"since": "2025-05-08",
+"owesCents": 14873,
+"mayEmail": false,
+"extra": {
+"Remarque": null
+}
+},
+"waits": null
+},
+{
+"line": 22,
+"rec": {
+"name": "Océane Rousseau",
+"email": "oceane.rousseau@lacnet.example",
+"phone": "05558113795",
+"street": "29 rue du Moulin",
+"city": "Beaulac",
+"postcode": "27163",
+"since": "2012-04-10",
+"owesCents": 0,
+"mayEmail": true,
+"extra": {
+"Remarque": null
+}
+},
+"waits": null
+},
+{
+"line": 24,
+"rec": {
+"name": "Théo Pelletier",
+"email": "theopelletier@lacnet.example",
+"phone": "05555705420",
+"street": "21a place du Marché",
+"city": "Pont-l'Orrin",
+"postcode": "27188",
+"since": "2017-08-16",
+"owesCents": -7013,
+"mayEmail": true,
+"extra": {
+"Remarque": null
+}
+},
+"waits": null
+},
+{
+"line": 26,
+"rec": {
+"name": "Benoît Dubois",
+"email": "benoitdubois@courrier.example",
+"phone": "05557234234",
+"street": "40 quai Vert",
+"city": "Beaulac",
+"postcode": "27163",
+"since": "2009-09-15",
+"owesCents": 21483,
+"mayEmail": false,
+"extra": {
+"Remarque": null
+}
+},
+"waits": null
+},
+{
+"line": 28,
+"rec": {
+"name": "François Garnier",
+"email": "francoisgarnier@courrier.example",
+"phone": "05555981484",
+"street": "84 quai Vert",
+"city": "Saint-Méry",
+"postcode": "27021",
+"since": "2019-05-11",
+"owesCents": 0,
+"mayEmail": true,
+"extra": {
+"Remarque": "Dit « bonjour »"
+}
+},
+"waits": {
+"line": 28,
+"fields": [
+"email"
+],
+"fix": {
+"email": "francoisgarnier@courrier.example"
+},
+"n": 1
+}
+},
+{
+"line": 30,
+"rec": {
+"name": "Noël Françon",
+"email": "noel_francon82@lacnet.example",
+"phone": "05553808505",
+"street": "22b rue de l'Église",
+"city": "Pont-l'Orrin",
+"postcode": "27188",
+"since": "2013-08-19",
+"owesCents": 0,
+"mayEmail": true,
+"extra": {
+"Remarque": null
+}
+},
+"waits": null
+},
+{
+"line": 32,
+"rec": {
+"name": "Noël Rousseau",
+"email": "noel_rousseau@lacnet.example",
+"phone": "05555461622",
+"street": "45 quai Vert",
+"city": "Beaulac",
+"postcode": "27163",
+"since": "2013-04-22",
+"owesCents": 0,
+"mayEmail": true,
+"extra": {
+"Remarque": null
+}
+},
+"waits": null
+},
+{
+"line": 34,
+"rec": {
+"name": "Édith Thibault",
+"email": "edith_thibault81@lacnet.example",
+"phone": "05559055066",
+"street": "128 rue de l'Église",
+"city": "Beaulac",
+"postcode": "27163",
+"since": "2021-03-24",
+"owesCents": 19106,
+"mayEmail": true,
+"extra": {
+"Remarque": null
+}
+},
+"waits": null
+},
+{
+"line": 36,
+"rec": {
+"name": "Pascal Garnier",
+"email": "pascal_garnier80@lacnet.example",
+"phone": "05552257854",
+"street": "6 place du Marché",
+"city": "Pont-l'Orrin",
+"postcode": "27188",
+"since": "2012-03-25",
+"owesCents": -7987,
+"mayEmail": false,
+"extra": {
+"Remarque": null
+}
+},
+"waits": null
+},
+{
+"line": 38,
+"rec": {
+"name": "François Rousseau",
+"email": "francois.rousseau31@lacnet.example",
+"phone": "05559068714",
+"street": "107 rue de l'Église",
+"city": "Pont-l'Orrin",
+"postcode": "27188",
+"since": "2014-05-15",
+"owesCents": 5473,
+"mayEmail": true,
+"extra": {
+"Remarque": null
+}
+},
+"waits": null
+},
+{
+"line": 40,
+"rec": {
+"name": "François Thibault",
+"email": "francois_thibault@courrier.example",
+"phone": "05557385482",
+"street": "59 chemin du Lac",
+"city": "Beaulac",
+"postcode": "27163",
+"since": "2014-04-15",
+"owesCents": 220,
+"mayEmail": false,
+"extra": {
+"Remarque": "Dit « bonjour »"
+}
+},
+"waits": null
+},
+{
+"line": 42,
+"rec": {
+"name": "Hélène Béranger",
+"email": "helene_beranger@lacnet.example",
+"phone": "05555443919",
+"street": "73 quai Vert",
+"city": "Beaulac",
+"postcode": "27163",
+"since": "2013-12-26",
+"owesCents": 0,
+"mayEmail": false,
+"extra": {
+"Remarque": null
+}
+},
+"waits": null
+},
+{
+"line": 44,
+"rec": {
+"name": "Céline Moreau",
+"email": "celine.moreau@courrier.example",
+"phone": "05557348314",
+"street": "20 quai Vert",
+"city": "Pont-l'Orrin",
+"postcode": "27188",
+"since": "2024-09-19",
+"owesCents": 0,
+"mayEmail": true,
+"extra": {
+"Remarque": null
+}
+},
+"waits": null
+},
+{
+"line": 46,
+"rec": {
+"name": "Océane Pelletier",
+"email": "oceane.pelletier@courrier.example",
+"phone": "05559337774",
+"street": "146 quai Vert",
+"city": "Pont-l'Orrin",
+"postcode": "27188",
+"since": "2010-05-01",
+"owesCents": -8152,
+"mayEmail": true,
+"extra": {
+"Remarque": null
+}
+},
+"waits": null
+},
+{
+"line": 48,
+"rec": {
+"name": "François Vasseur",
+"email": "francois.vasseur64@courrier.example",
+"phone": "05553648532",
+"street": "82 rue de l'Église",
+"city": "Beaulac",
+"postcode": "27163",
+"since": "2020-12-04",
+"owesCents": 0,
+"mayEmail": false,
+"extra": {
+"Remarque": null
+}
+},
+"waits": null
+},
+{
+"line": 50,
+"rec": {
+"name": "Yves Dubois",
+"email": "yvesdubois@courrier.example",
+"phone": "05556473567",
+"street": "150 rue de l'Église",
+"city": "Saint-Méry",
+"postcode": "27021",
+"since": "2024-04-23",
+"owesCents": 9771,
+"mayEmail": true,
+"extra": {
+"Remarque": null
+}
+},
+"waits": null
+},
+{
+"line": 52,
+"rec": {
+"name": "Luc Leclerc",
+"email": "luc.leclerc@courrier.example",
+"phone": "05552518761",
+"street": "68 rue de l'Église",
+"city": "Beaulac",
+"postcode": "27163",
+"since": "2016-12-08",
+"owesCents": 0,
+"mayEmail": true,
+"extra": {
+"Remarque": null
+}
+},
+"waits": null
+},
+{
+"line": 54,
+"rec": {
+"name": "Zoé Thibault",
+"email": "zoe_thibault@lacnet.example",
+"phone": "05557655948",
+"street": "104 quai Vert",
+"city": "Saint-Méry",
+"postcode": "27021",
+"since": "2020-05-19",
+"owesCents": 11039,
+"mayEmail": true,
+"extra": {
+"Remarque": "Dit « bonjour »"
+}
+},
+"waits": null
+},
+{
+"line": 56,
+"rec": {
+"name": "Solène Leclerc",
+"email": "solene_leclerc55@courrier.example",
+"phone": "05555131366",
+"street": "156 place du Marché",
+"city": "Beaulac",
+"postcode": "27163",
+"since": "2017-07-09",
+"owesCents": 8365,
+"mayEmail": true,
+"extra": {
+"Remarque": "Paie en mai, toujours"
+}
+},
+"waits": null
+},
+{
+"line": 58,
+"rec": {
+"name": "Yves Thibault",
+"email": "yvesthibault@lacnet.example",
+"phone": "05554467749",
+"street": "76 place du Marché",
+"city": "Beaulac",
+"postcode": "27163",
+"since": "2010-06-09",
+"owesCents": -221,
+"mayEmail": true,
+"extra": {
+"Remarque": null
+}
+},
+"waits": null
+},
+{
+"line": 60,
+"rec": {
+"name": "Hélène Garnier",
+"email": "helene_garnier@lacnet.example",
+"phone": "05554503833",
+"street": "95 rue de l'Église",
+"city": "Pont-l'Orrin",
+"postcode": "27188",
+"since": "2015-03-17",
+"owesCents": 17507,
+"mayEmail": true,
+"extra": {
+"Remarque": null
+}
+},
+"waits": null
+},
+{
+"line": 62,
+"rec": {
+"name": "Jérôme Garnier",
+"email": "jerome.garnier87@courrier.example",
+"phone": "05552153409",
+"street": "107b rue du Moulin",
+"city": "Pont-l'Orrin",
+"postcode": "27188",
+"since": "2025-10-04",
+"owesCents": 382,
+"mayEmail": true,
+"extra": {
+"Remarque": null
+}
+},
+"waits": null
+},
+{
+"line": 64,
+"rec": {
+"name": "Luc Dubois",
+"email": "luc_dubois73@courrier.example",
+"phone": null,
+"street": "15 rue du Moulin",
+"city": "Beaulac",
+"postcode": "27163",
+"since": "2014-03-01",
+"owesCents": 15853,
+"mayEmail": true,
+"extra": {
+"Remarque": null
+}
+},
+"waits": null
+},
+{
+"line": 66,
+"rec": {
+"name": "Noël Pelletier",
+"email": "noel_pelletier@lacnet.example",
+"phone": "05556713263",
+"street": "90a place du Marché",
+"city": "Beaulac",
+"postcode": "27163",
+"since": "2022-02-26",
+"owesCents": 0,
+"mayEmail": false,
+"extra": {
+"Remarque": "Paie en mai, toujours"
+}
+},
+"waits": null
+},
+{
+"line": 68,
+"rec": {
+"name": "Océane Thibault",
+"email": "oceane.thibault@courrier.example",
+"phone": "05552732141",
+"street": "37 place du Marché",
+"city": "Beaulac",
+"postcode": "27163",
+"since": "2017-09-25",
+"owesCents": 17864,
+"mayEmail": true,
+"extra": {
+"Remarque": null
+}
+},
+"waits": null
+},
+{
+"line": 70,
+"rec": {
+"name": "Amélie Béranger",
+"email": "amelie_beranger47@courrier.example",
+"phone": null,
+"street": "104 avenue des Tilleuls",
+"city": "Beaulac",
+"postcode": "27163",
+"since": "2014-08-26",
+"owesCents": 0,
+"mayEmail": true,
+"extra": {
+"Remarque": null
+}
+},
+"waits": null
+},
+{
+"line": 72,
+"rec": {
+"name": "Amélie Françon",
+"email": "amelie_francon@lacnet.example",
+"phone": "05554264054",
+"street": "66 quai Vert",
+"city": "Pont-l'Orrin",
+"postcode": "27188",
+"since": "2012-12-31",
+"owesCents": 14245,
+"mayEmail": true,
+"extra": {
+"Remarque": "Paie en mai, toujours"
+}
+},
+"waits": null
+},
+{
+"line": 74,
+"rec": {
+"name": "Solène Thibault",
+"email": "solenethibault@courrier.example",
+"phone": "05556332714",
+"street": "37 place du Marché",
+"city": "Beaulac",
+"postcode": "27163",
+"since": "2012-10-09",
+"owesCents": -5080,
+"mayEmail": true,
+"extra": {
+"Remarque": "Paie en mai, toujours"
+}
+},
+"waits": null
+},
+{
+"line": 76,
+"rec": {
+"name": "Marguerite Moreau",
+"email": null,
+"phone": "05559105331",
+"street": "111 chemin du Lac",
+"city": "Saint-Méry",
+"postcode": "27021",
+"since": "2024-01-28",
+"owesCents": 0,
+"mayEmail": true,
+"extra": {
+"Remarque": null
+}
+},
+"waits": null
+},
+{
+"line": 78,
+"rec": {
+"name": "Benoît Lefèvre",
+"email": "benoit_lefevre@lacnet.example",
+"phone": "05557034267",
+"street": "131 rue du Moulin",
+"city": "Beaulac",
+"postcode": "27163",
+"since": "2021-10-19",
+"owesCents": 12594,
+"mayEmail": false,
+"extra": {
+"Remarque": "Dit « bonjour »"
+}
+},
+"waits": null
+},
+{
+"line": 80,
+"rec": {
+"name": "Amélie Leclerc",
+"email": "amelieleclerc@courrier.example",
+"phone": "05555901183",
+"street": "140 place du Marché",
+"city": "Beaulac",
+"postcode": "27163",
+"since": "2019-11-24",
+"owesCents": 13893,
+"mayEmail": true,
+"extra": {
+"Remarque": "Dit « bonjour »"
+}
+},
+"waits": null
+},
+{
+"line": 82,
+"rec": {
+"name": "Zoé Vasseur",
+"email": "zoe.vasseur@lacnet.example",
+"phone": null,
+"street": "76 place du Marché",
+"city": "Pont-l'Orrin",
+"postcode": "27188",
+"since": "2011-12-02",
+"owesCents": 194500,
+"mayEmail": false,
+"extra": {
+"Remarque": null
+}
+},
+"waits": null
+},
+{
+"line": 84,
+"rec": {
+"name": "Céline Thibault",
+"email": null,
+"phone": "05554589053",
+"street": "153 quai Vert",
+"city": "Saint-Méry",
+"postcode": "27021",
+"since": "2015-12-24",
+"owesCents": 11526,
+"mayEmail": false,
+"extra": {
+"Remarque": "Paie en mai, toujours"
+}
+},
+"waits": null
+},
+{
+"line": 86,
+"rec": {
+"name": "Théo Moreau",
+"email": "theo_moreau24@courrier.example",
+"phone": "05558973269",
+"street": "110 place du Marché",
+"city": "Beaulac",
+"postcode": "27163",
+"since": "2020-01-08",
+"owesCents": -3608,
+"mayEmail": true,
+"extra": {
+"Remarque": "Dit « bonjour »"
+}
+},
+"waits": null
+},
+{
+"line": 88,
+"rec": {
+"name": "Pascal Leclerc",
+"email": "pascal_leclerc@courrier.example",
+"phone": "05555459549",
+"street": "88 avenue des Tilleuls",
+"city": "Saint-Méry",
+"postcode": "27021",
+"since": "2011-01-12",
+"owesCents": 0,
+"mayEmail": false,
+"extra": {
+"Remarque": "Paie en mai, toujours"
+}
+},
+"waits": null
+},
+{
+"line": 90,
+"rec": {
+"name": "Hélène Leclerc",
+"email": "helene.leclerc77@lacnet.example",
+"phone": "05551637170",
+"street": "133a avenue des Tilleuls",
+"city": "Pont-l'Orrin",
+"postcode": "27188",
+"since": "2021-01-18",
+"owesCents": 0,
+"mayEmail": true,
+"extra": {
+"Remarque": "Paie en mai, toujours"
+}
+},
+"waits": null
+},
+{
+"line": 92,
+"rec": {
+"name": "Océane Côté",
+"email": null,
+"phone": "05554064639",
+"street": "33 rue du Moulin",
+"city": "Saint-Méry",
+"postcode": "27021",
+"since": "2012-06-15",
+"owesCents": 125779,
+"mayEmail": false,
+"extra": {
+"Remarque": null
+}
+},
+"waits": null
+},
+{
+"line": 94,
+"rec": {
+"name": "Yves Vasseur",
+"email": "yves_vasseur80@courrier.example",
+"phone": "05557956422",
+"street": "22 quai Vert",
+"city": "Beaulac",
+"postcode": "27163",
+"since": "2020-08-16",
+"owesCents": 247066,
+"mayEmail": true,
+"extra": {
+"Remarque": "Dit « bonjour »"
+}
+},
+"waits": null
+},
+{
+"line": 96,
+"rec": {
+"name": "Théo Béranger",
+"email": null,
+"phone": "05558430094",
+"street": "147 rue du Moulin",
+"city": "Saint-Méry",
+"postcode": "27021",
+"since": "2025-01-07",
+"owesCents": 0,
+"mayEmail": true,
+"extra": {
+"Remarque": null
+}
+},
+"waits": null
+},
+{
+"line": 98,
+"rec": {
+"name": "Marguerite Côté",
+"email": "margueritecote@courrier.example",
+"phone": "05553573434",
+"street": "70 rue de l'Église",
+"city": "Pont-l'Orrin",
+"postcode": "27188",
+"since": "2024-02-21",
+"owesCents": 11115,
+"mayEmail": true,
+"extra": {
+"Remarque": null
+}
+},
+"waits": null
+},
+{
+"line": 100,
+"rec": {
+"name": "Hélène Pelletier",
+"email": null,
+"phone": "05557840839",
+"street": "123a rue de l'Église",
+"city": "Pont-l'Orrin",
+"postcode": "27188",
+"since": "2014-08-15",
+"owesCents": 0,
+"mayEmail": true,
+"extra": {
+"Remarque": null
+}
+},
+"waits": null
+},
+{
+"line": 102,
+"rec": {
+"name": "François Leclerc",
+"email": "francois.leclerc@courrier.example",
+"phone": "05554850150",
+"street": "104 rue du Moulin",
+"city": "Saint-Méry",
+"postcode": "27021",
+"since": "2024-06-07",
+"owesCents": 147812,
+"mayEmail": null,
+"extra": {
+"Remarque": "Dit « bonjour »"
+}
+},
+"waits": null
+},
+{
+"line": 104,
+"rec": {
+"name": "Océane Françon",
+"email": "oceane_francon@lacnet.example",
+"phone": "05554788222",
+"street": "120 place du Marché",
+"city": "Pont-l'Orrin",
+"postcode": "27188",
+"since": "2021-04-20",
+"owesCents": 12315,
+"mayEmail": true,
+"extra": {
+"Remarque": "Dit « bonjour »"
+}
+},
+"waits": null
+},
+{
+"line": 106,
+"rec": {
+"name": "Édith Pelletier",
+"email": "edith_pelletier@courrier.example",
+"phone": "05556631269",
+"street": "25 place du Marché",
+"city": "Saint-Méry",
+"postcode": "27021",
+"since": "2010-04-21",
+"owesCents": 0,
+"mayEmail": null,
+"extra": {
+"Remarque": null
+}
+},
+"waits": null
+},
+{
+"line": 108,
+"rec": {
+"name": "Théo Côté",
+"email": "theo_cote@courrier.example",
+"phone": "05558614402",
+"street": "93 rue de l'Église",
+"city": "Saint-Méry",
+"postcode": "27021",
+"since": "2013-02-12",
+"owesCents": 0,
+"mayEmail": false,
+"extra": {
+"Remarque": null
+}
+},
+"waits": null
+},
+{
+"line": 110,
+"rec": {
+"name": "Hélène Thibault",
+"email": "helene.thibault97@courrier.example",
+"phone": null,
+"street": "39 rue du Moulin",
+"city": "Pont-l'Orrin",
+"postcode": "27188",
+"since": "2021-10-20",
+"owesCents": 0,
+"mayEmail": true,
+"extra": {
+"Remarque": "Paie en mai, toujours"
+}
+},
+"waits": null
+},
+{
+"line": 112,
+"rec": {
+"name": "Luc Côté",
+"email": "luccote@courrier.example",
+"phone": "05559604268",
+"street": "82 rue de l'Église",
+"city": "Beaulac",
+"postcode": "27163",
+"since": null,
+"owesCents": -6585,
+"mayEmail": true,
+"extra": {
+"Remarque": "Paie en mai, toujours"
+}
+},
+"waits": null
+},
+{
+"line": 114,
+"rec": {
+"name": "Amélie Thibault",
+"email": "amelie.thibault92@courrier.example",
+"phone": "05556413717",
+"street": "146 place du Marché",
+"city": "Saint-Méry",
+"postcode": "27021",
+"since": "2017-07-24",
+"owesCents": 0,
+"mayEmail": true,
+"extra": {
+"Remarque": "Dit « bonjour »"
+}
+},
+"waits": null
+},
+{
+"line": 116,
+"rec": {
+"name": "Noël Garnier",
+"email": "noel_garnier14@lacnet.example",
+"phone": "05555084730",
+"street": "112 chemin du Lac",
+"city": "Saint-Méry",
+"postcode": "27021",
+"since": "2013-12-28",
+"owesCents": 0,
+"mayEmail": true,
+"extra": {
+"Remarque": null
+}
+},
+"waits": {
+"line": 116,
+"fields": [
+"since"
+],
+"fix": {
+"since": "28/12/2013"
+},
+"n": 1
+}
+},
+{
+"line": 118,
+"rec": {
+"name": "Céline Françon",
+"email": "celine_francon@courrier.example",
+"phone": "05552626280",
+"street": "79a rue du Moulin",
+"city": "Saint-Méry",
+"postcode": "27021",
+"since": "2015-07-02",
+"owesCents": 0,
+"mayEmail": true,
+"extra": {
+"Remarque": "Paie en mai, toujours"
+}
+},
+"waits": null
+},
+{
+"line": 120,
+"rec": {
+"name": "Noël Thibault",
+"email": "noelthibault42@courrier.example",
+"phone": null,
+"street": "159b rue de l'Église",
+"city": "Saint-Méry",
+"postcode": "27021",
+"since": "2024-03-04",
+"owesCents": 8764,
+"mayEmail": true,
+"extra": {
+"Remarque": null
+}
+},
+"waits": {
+"line": 120,
+"fields": [
+"email",
+"phone"
+],
+"fix": {
+"email": "noelthibault42@courrier.example",
+"phone": "05555027171"
+},
+"n": 1
+}
+},
+{
+"line": 122,
+"rec": {
+"name": "Yves Béranger",
+"email": "yves.beranger7@lacnet.example",
+"phone": null,
+"street": "142 chemin du Lac",
+"city": "Pont-l'Orrin",
+"postcode": "27188",
+"since": "2010-11-09",
+"owesCents": 278102,
+"mayEmail": true,
+"extra": {
+"Remarque": "Dit « bonjour »"
+}
+},
+"waits": null
+},
+{
+"line": 124,
+"rec": {
+"name": "Jérôme Béranger",
+"email": "jerome_beranger@courrier.example",
+"phone": "05558417416",
+"street": "64 chemin du Lac",
+"city": "Beaulac",
+"postcode": "27163",
+"since": "2020-03-23",
+"owesCents": 184123,
+"mayEmail": null,
+"extra": {
+"Remarque": null
+}
+},
+"waits": null
+},
+{
+"line": 126,
+"rec": {
+"name": "Amélie Rousseau",
+"email": "amelie_rousseau@courrier.example",
+"phone": "05558699200",
+"street": "26 quai Vert",
+"city": "Pont-l'Orrin",
+"postcode": "27188",
+"since": "2017-12-04",
+"owesCents": -8234,
+"mayEmail": false,
+"extra": {
+"Remarque": null
+}
+},
+"waits": null
+},
+{
+"line": 128,
+"rec": {
+"name": "Théo Vasseur",
+"email": "theovasseur@courrier.example",
+"phone": "05552045527",
+"street": "122 place du Marché",
+"city": "Beaulac",
+"postcode": "27163",
+"since": "2015-09-27",
+"owesCents": 0,
+"mayEmail": true,
+"extra": {
+"Remarque": "Dit « bonjour »"
+}
+},
+"waits": null
+},
+{
+"line": 130,
+"rec": {
+"name": "Océane Dubois",
+"email": "oceanedubois@courrier.example",
+"phone": "05557752345",
+"street": "68 chemin du Lac",
+"city": "Beaulac",
+"postcode": "27163",
+"since": "2013-08-22",
+"owesCents": 0,
+"mayEmail": true,
+"extra": {
+"Remarque": null
+}
+},
+"waits": null
+},
+{
+"line": 132,
+"rec": {
+"name": "Solène Pelletier",
+"email": "solene_pelletier49@lacnet.example",
+"phone": "05552327808",
+"street": "107 avenue des Tilleuls",
+"city": "Saint-Méry",
+"postcode": "27021",
+"since": "2017-06-22",
+"owesCents": -5615,
+"mayEmail": true,
+"extra": {
+"Remarque": "Dit « bonjour »"
+}
+},
+"waits": null
+},
+{
+"line": 134,
+"rec": {
+"name": "Marguerite Pelletier",
+"email": "marguerite.pelletier@courrier.example",
+"phone": "05555356406",
+"street": "107 quai Vert",
+"city": "Pont-l'Orrin",
+"postcode": "27188",
+"since": "2014-10-28",
+"owesCents": 279395,
+"mayEmail": false,
+"extra": {
+"Remarque": null
+}
+},
+"waits": null
+},
+{
+"line": 136,
+"rec": {
+"name": "Luc Rousseau",
+"email": "luc_rousseau13@lacnet.example",
+"phone": "05556095539",
+"street": "117 avenue des Tilleuls",
+"city": "Beaulac",
+"postcode": "27163",
+"since": "2018-06-24",
+"owesCents": 0,
+"mayEmail": true,
+"extra": {
+"Remarque": "Dit « bonjour »"
+}
+},
+"waits": null
+},
+{
+"line": 138,
+"rec": {
+"name": "Zoé Françon",
+"email": "zoe.francon97@lacnet.example",
+"phone": "05557889167",
+"street": "140 chemin du Lac",
+"city": "Pont-l'Orrin",
+"postcode": "27188",
+"since": "2018-06-03",
+"owesCents": 4677,
+"mayEmail": false,
+"extra": {
+"Remarque": "Paie en mai, toujours"
+}
+},
+"waits": null
+},
+{
+"line": 140,
+"rec": {
+"name": "Jérôme Lefèvre",
+"email": "jeromelefevre@lacnet.example",
+"phone": "05553112691",
+"street": "88 chemin du Lac",
+"city": "Saint-Méry",
+"postcode": "27021",
+"since": "2013-12-15",
+"owesCents": 183838,
+"mayEmail": false,
+"extra": {
+"Remarque": null
+}
+},
+"waits": null
+},
+{
+"line": 142,
+"rec": {
+"name": "Édith Côté",
+"email": "edith_cote@courrier.example",
+"phone": "05558425430",
+"street": "3 quai Vert",
+"city": "Pont-l'Orrin",
+"postcode": "27188",
+"since": "2016-10-04",
+"owesCents": 154912,
+"mayEmail": true,
+"extra": {
+"Remarque": null
+}
+},
+"waits": null
+},
+{
+"line": 144,
+"rec": {
+"name": "Jérôme Thibault",
+"email": "jerome_thibault@courrier.example",
+"phone": "05559867293",
+"street": "33 chemin du Lac",
+"city": "Saint-Méry",
+"postcode": "27021",
+"since": "2018-12-21",
+"owesCents": 0,
+"mayEmail": true,
+"extra": {
+"Remarque": "Paie en mai, toujours"
+}
+},
+"waits": null
+},
+{
+"line": 146,
+"rec": {
+"name": "Céline Lefèvre",
+"email": "celinelefevre@lacnet.example",
+"phone": "05551675551",
+"street": "106 rue du Moulin",
+"city": "Beaulac",
+"postcode": "27163",
+"since": "2018-12-17",
+"owesCents": -2415,
+"mayEmail": true,
+"extra": {
+"Remarque": "Dit « bonjour »"
+}
+},
+"waits": null
+},
+{
+"line": 148,
+"rec": {
+"name": "Jérôme Côté",
+"email": null,
+"phone": "05556984790",
+"street": "81 avenue des Tilleuls",
+"city": "Saint-Méry",
+"postcode": "27021",
+"since": "2019-04-24",
+"owesCents": 0,
+"mayEmail": true,
+"extra": {
+"Remarque": null
+}
+},
+"waits": null
+},
+{
+"line": 150,
+"rec": {
+"name": "Océane Leclerc",
+"email": "oceane.leclerc@courrier.example",
+"phone": "05555069544",
+"street": "139 quai Vert",
+"city": "Pont-l'Orrin",
+"postcode": "27188",
+"since": "2020-12-27",
+"owesCents": 0,
+"mayEmail": true,
+"extra": {
+"Remarque": "Paie en mai, toujours"
+}
+},
+"waits": null
+},
+{
+"line": 152,
+"rec": {
+"name": "Noël Côté",
+"email": "noelcote17@lacnet.example",
+"phone": "05555123683",
+"street": "126 rue du Moulin",
+"city": "Beaulac",
+"postcode": "27163",
+"since": "2023-10-31",
+"owesCents": 9676,
+"mayEmail": true,
+"extra": {
+"Remarque": "Paie en mai, toujours"
+}
+},
+"waits": null
+},
+{
+"line": 154,
+"rec": {
+"name": "Solène Dubois",
+"email": "solene_dubois@courrier.example",
+"phone": "05553266022",
+"street": "143 rue de l'Église",
+"city": "Pont-l'Orrin",
+"postcode": "27188",
+"since": "2024-09-26",
+"owesCents": 1378,
+"mayEmail": true,
+"extra": {
+"Remarque": null
+}
+},
+"waits": null
+},
+{
+"line": 156,
+"rec": {
+"name": "Théo Leclerc",
+"email": "theoleclerc23@lacnet.example",
+"phone": "05557122551",
+"street": "106 avenue des Tilleuls",
+"city": "Saint-Méry",
+"postcode": "27021",
+"since": "2019-04-06",
+"owesCents": -4327,
+"mayEmail": true,
+"extra": {
+"Remarque": null
+}
+},
+"waits": null
+},
+{
+"line": 158,
+"rec": {
+"name": "Luc Pelletier",
+"email": null,
+"phone": "05551713390",
+"street": "102 quai Vert",
+"city": "Pont-l'Orrin",
+"postcode": "27188",
+"since": "2020-07-15",
+"owesCents": 16587,
+"mayEmail": true,
+"extra": {
+"Remarque": "Paie en mai, toujours"
+}
+},
+"waits": null
+},
+{
+"line": 160,
+"rec": {
+"name": "Luc Béranger",
+"email": "luc_beranger@courrier.example",
+"phone": "05557980248",
+"street": "159 quai Vert",
+"city": "Pont-l'Orrin",
+"postcode": "27188",
+"since": "2012-01-10",
+"owesCents": -1079,
+"mayEmail": null,
+"extra": {
+"Remarque": null
+}
+},
+"waits": null
+}
+],
+"columns": [
+[
+"Client",
+[
+"name"
+]
+],
+[
+"Adresse",
+[
+"street",
+"postcode",
+"city"
+]
+],
+[
+"Téléphone",
+[
+"phone"
+]
+],
+[
+"E-mail",
+[
+"email"
+]
+],
+[
+"Client depuis",
+[
+"since"
+]
+],
+[
+"Solde dû",
+[
+"owesCents"
+]
+],
+[
+"Newsletter",
+[
+"mayEmail"
+]
+],
+[
+"Remarque",
+[
+"x"
+]
+]
+],
+"headless": false,
+"id": "h05",
+"customers": [
+{
+"name": "Céline Rousseau",
+"email": "celine_rousseau@courrier.example",
+"phone": "05554146522",
+"street": "149 chemin du Lac",
+"city": "Saint-Méry",
+"postcode": "27021",
+"since": "2016-03-23",
+"owesCents": 0,
+"mayEmail": true,
+"extra": {
+"Remarque": "Paie en mai, toujours"
+}
+},
+{
+"name": "Marguerite Rousseau",
+"email": "marguerite.rousseau@courrier.example",
+"phone": "05552039490",
+"street": "17 rue du Moulin",
+"city": "Saint-Méry",
+"postcode": "27021",
+"since": "2024-11-30",
+"owesCents": 0,
+"mayEmail": false,
+"extra": {
+"Remarque": "Paie en mai, toujours"
+}
+},
+{
+"name": "Pascal Rousseau",
+"email": "pascalrousseau27@lacnet.example",
+"phone": "05553484326",
+"street": "55b rue du Moulin",
+"city": "Beaulac",
+"postcode": "27163",
+"since": "2009-05-21",
+"owesCents": 0,
+"mayEmail": null,
+"extra": {
+"Remarque": "Paie en mai, toujours"
+}
+},
+{
+"name": "Yves Leclerc",
+"email": "yvesleclerc@lacnet.example",
+"phone": "05555372640",
+"street": "28 avenue des Tilleuls",
+"city": "Pont-l'Orrin",
+"postcode": "27188",
+"since": "2019-12-06",
+"owesCents": 0,
+"mayEmail": true,
+"extra": {
+"Remarque": null
+}
+},
+{
+"name": "Jérôme Leclerc",
+"email": "jerome.leclerc65@courrier.example",
+"phone": "05555490123",
+"street": "76 chemin du Lac",
+"city": "Pont-l'Orrin",
+"postcode": "27188",
+"since": "2018-04-15",
+"owesCents": 21069,
+"mayEmail": false,
+"extra": {
+"Remarque": null
+}
+},
+{
+"name": "Solène Béranger",
+"email": "solene.beranger@lacnet.example",
+"phone": "05555419464",
+"street": "113 rue de l'Église",
+"city": "Saint-Méry",
+"postcode": "27021",
+"since": null,
+"owesCents": 206572,
+"mayEmail": true,
+"extra": {
+"Remarque": null
+}
+},
+{
+"name": "Pascal Vasseur",
+"email": "pascal.vasseur@lacnet.example",
+"phone": null,
+"street": "31 rue de l'Église",
+"city": "Saint-Méry",
+"postcode": "27021",
+"since": "2015-04-23",
+"owesCents": 0,
+"mayEmail": null,
+"extra": {
+"Remarque": "Dit « bonjour »"
+}
+},
+{
+"name": "Solène Rousseau",
+"email": null,
+"phone": "05556360180",
+"street": "1a avenue des Tilleuls",
+"city": "Saint-Méry",
+"postcode": "27021",
+"since": "2010-03-27",
+"owesCents": 0,
+"mayEmail": false,
+"extra": {
+"Remarque": null
+}
+},
+{
+"name": "François Moreau",
+"email": "francois_moreau@courrier.example",
+"phone": "05555581889",
+"street": "110 chemin du Lac",
+"city": "Saint-Méry",
+"postcode": "27021",
+"since": "2010-03-11",
+"owesCents": 0,
+"mayEmail": true,
+"extra": {
+"Remarque": null
+}
+},
+{
+"name": "Solène Moreau",
+"email": "solene.moreau80@lacnet.example",
+"phone": "05552564921",
+"street": "141 avenue des Tilleuls",
+"city": "Beaulac",
+"postcode": "27163",
+"since": "2025-05-08",
+"owesCents": 14873,
+"mayEmail": false,
+"extra": {
+"Remarque": null
+}
+},
+{
+"name": "Océane Rousseau",
+"email": "oceane.rousseau@lacnet.example",
+"phone": "05558113795",
+"street": "29 rue du Moulin",
+"city": "Beaulac",
+"postcode": "27163",
+"since": "2012-04-10",
+"owesCents": 0,
+"mayEmail": true,
+"extra": {
+"Remarque": null
+}
+},
+{
+"name": "Théo Pelletier",
+"email": "theopelletier@lacnet.example",
+"phone": "05555705420",
+"street": "21a place du Marché",
+"city": "Pont-l'Orrin",
+"postcode": "27188",
+"since": "2017-08-16",
+"owesCents": -7013,
+"mayEmail": true,
+"extra": {
+"Remarque": null
+}
+},
+{
+"name": "Benoît Dubois",
+"email": "benoitdubois@courrier.example",
+"phone": "05557234234",
+"street": "40 quai Vert",
+"city": "Beaulac",
+"postcode": "27163",
+"since": "2009-09-15",
+"owesCents": 21483,
+"mayEmail": false,
+"extra": {
+"Remarque": null
+}
+},
+{
+"name": "Noël Françon",
+"email": "noel_francon82@lacnet.example",
+"phone": "05553808505",
+"street": "22b rue de l'Église",
+"city": "Pont-l'Orrin",
+"postcode": "27188",
+"since": "2013-08-19",
+"owesCents": 0,
+"mayEmail": true,
+"extra": {
+"Remarque": null
+}
+},
+{
+"name": "Noël Rousseau",
+"email": "noel_rousseau@lacnet.example",
+"phone": "05555461622",
+"street": "45 quai Vert",
+"city": "Beaulac",
+"postcode": "27163",
+"since": "2013-04-22",
+"owesCents": 0,
+"mayEmail": true,
+"extra": {
+"Remarque": null
+}
+},
+{
+"name": "Édith Thibault",
+"email": "edith_thibault81@lacnet.example",
+"phone": "05559055066",
+"street": "128 rue de l'Église",
+"city": "Beaulac",
+"postcode": "27163",
+"since": "2021-03-24",
+"owesCents": 19106,
+"mayEmail": true,
+"extra": {
+"Remarque": null
+}
+},
+{
+"name": "Pascal Garnier",
+"email": "pascal_garnier80@lacnet.example",
+"phone": "05552257854",
+"street": "6 place du Marché",
+"city": "Pont-l'Orrin",
+"postcode": "27188",
+"since": "2012-03-25",
+"owesCents": -7987,
+"mayEmail": false,
+"extra": {
+"Remarque": null
+}
+},
+{
+"name": "François Rousseau",
+"email": "francois.rousseau31@lacnet.example",
+"phone": "05559068714",
+"street": "107 rue de l'Église",
+"city": "Pont-l'Orrin",
+"postcode": "27188",
+"since": "2014-05-15",
+"owesCents": 5473,
+"mayEmail": true,
+"extra": {
+"Remarque": null
+}
+},
+{
+"name": "François Thibault",
+"email": "francois_thibault@courrier.example",
+"phone": "05557385482",
+"street": "59 chemin du Lac",
+"city": "Beaulac",
+"postcode": "27163",
+"since": "2014-04-15",
+"owesCents": 220,
+"mayEmail": false,
+"extra": {
+"Remarque": "Dit « bonjour »"
+}
+},
+{
+"name": "Hélène Béranger",
+"email": "helene_beranger@lacnet.example",
+"phone": "05555443919",
+"street": "73 quai Vert",
+"city": "Beaulac",
+"postcode": "27163",
+"since": "2013-12-26",
+"owesCents": 0,
+"mayEmail": false,
+"extra": {
+"Remarque": null
+}
+},
+{
+"name": "Céline Moreau",
+"email": "celine.moreau@courrier.example",
+"phone": "05557348314",
+"street": "20 quai Vert",
+"city": "Pont-l'Orrin",
+"postcode": "27188",
+"since": "2024-09-19",
+"owesCents": 0,
+"mayEmail": true,
+"extra": {
+"Remarque": null
+}
+},
+{
+"name": "Océane Pelletier",
+"email": "oceane.pelletier@courrier.example",
+"phone": "05559337774",
+"street": "146 quai Vert",
+"city": "Pont-l'Orrin",
+"postcode": "27188",
+"since": "2010-05-01",
+"owesCents": -8152,
+"mayEmail": true,
+"extra": {
+"Remarque": null
+}
+},
+{
+"name": "François Vasseur",
+"email": "francois.vasseur64@courrier.example",
+"phone": "05553648532",
+"street": "82 rue de l'Église",
+"city": "Beaulac",
+"postcode": "27163",
+"since": "2020-12-04",
+"owesCents": 0,
+"mayEmail": false,
+"extra": {
+"Remarque": null
+}
+},
+{
+"name": "Yves Dubois",
+"email": "yvesdubois@courrier.example",
+"phone": "05556473567",
+"street": "150 rue de l'Église",
+"city": "Saint-Méry",
+"postcode": "27021",
+"since": "2024-04-23",
+"owesCents": 9771,
+"mayEmail": true,
+"extra": {
+"Remarque": null
+}
+},
+{
+"name": "Luc Leclerc",
+"email": "luc.leclerc@courrier.example",
+"phone": "05552518761",
+"street": "68 rue de l'Église",
+"city": "Beaulac",
+"postcode": "27163",
+"since": "2016-12-08",
+"owesCents": 0,
+"mayEmail": true,
+"extra": {
+"Remarque": null
+}
+},
+{
+"name": "Zoé Thibault",
+"email": "zoe_thibault@lacnet.example",
+"phone": "05557655948",
+"street": "104 quai Vert",
+"city": "Saint-Méry",
+"postcode": "27021",
+"since": "2020-05-19",
+"owesCents": 11039,
+"mayEmail": true,
+"extra": {
+"Remarque": "Dit « bonjour »"
+}
+},
+{
+"name": "Solène Leclerc",
+"email": "solene_leclerc55@courrier.example",
+"phone": "05555131366",
+"street": "156 place du Marché",
+"city": "Beaulac",
+"postcode": "27163",
+"since": "2017-07-09",
+"owesCents": 8365,
+"mayEmail": true,
+"extra": {
+"Remarque": "Paie en mai, toujours"
+}
+},
+{
+"name": "Yves Thibault",
+"email": "yvesthibault@lacnet.example",
+"phone": "05554467749",
+"street": "76 place du Marché",
+"city": "Beaulac",
+"postcode": "27163",
+"since": "2010-06-09",
+"owesCents": -221,
+"mayEmail": true,
+"extra": {
+"Remarque": null
+}
+},
+{
+"name": "Hélène Garnier",
+"email": "helene_garnier@lacnet.example",
+"phone": "05554503833",
+"street": "95 rue de l'Église",
+"city": "Pont-l'Orrin",
+"postcode": "27188",
+"since": "2015-03-17",
+"owesCents": 17507,
+"mayEmail": true,
+"extra": {
+"Remarque": null
+}
+},
+{
+"name": "Jérôme Garnier",
+"email": "jerome.garnier87@courrier.example",
+"phone": "05552153409",
+"street": "107b rue du Moulin",
+"city": "Pont-l'Orrin",
+"postcode": "27188",
+"since": "2025-10-04",
+"owesCents": 382,
+"mayEmail": true,
+"extra": {
+"Remarque": null
+}
+},
+{
+"name": "Luc Dubois",
+"email": "luc_dubois73@courrier.example",
+"phone": null,
+"street": "15 rue du Moulin",
+"city": "Beaulac",
+"postcode": "27163",
+"since": "2014-03-01",
+"owesCents": 15853,
+"mayEmail": true,
+"extra": {
+"Remarque": null
+}
+},
+{
+"name": "Noël Pelletier",
+"email": "noel_pelletier@lacnet.example",
+"phone": "05556713263",
+"street": "90a place du Marché",
+"city": "Beaulac",
+"postcode": "27163",
+"since": "2022-02-26",
+"owesCents": 0,
+"mayEmail": false,
+"extra": {
+"Remarque": "Paie en mai, toujours"
+}
+},
+{
+"name": "Océane Thibault",
+"email": "oceane.thibault@courrier.example",
+"phone": "05552732141",
+"street": "37 place du Marché",
+"city": "Beaulac",
+"postcode": "27163",
+"since": "2017-09-25",
+"owesCents": 17864,
+"mayEmail": true,
+"extra": {
+"Remarque": null
+}
+},
+{
+"name": "Amélie Béranger",
+"email": "amelie_beranger47@courrier.example",
+"phone": null,
+"street": "104 avenue des Tilleuls",
+"city": "Beaulac",
+"postcode": "27163",
+"since": "2014-08-26",
+"owesCents": 0,
+"mayEmail": true,
+"extra": {
+"Remarque": null
+}
+},
+{
+"name": "Amélie Françon",
+"email": "amelie_francon@lacnet.example",
+"phone": "05554264054",
+"street": "66 quai Vert",
+"city": "Pont-l'Orrin",
+"postcode": "27188",
+"since": "2012-12-31",
+"owesCents": 14245,
+"mayEmail": true,
+"extra": {
+"Remarque": "Paie en mai, toujours"
+}
+},
+{
+"name": "Solène Thibault",
+"email": "solenethibault@courrier.example",
+"phone": "05556332714",
+"street": "37 place du Marché",
+"city": "Beaulac",
+"postcode": "27163",
+"since": "2012-10-09",
+"owesCents": -5080,
+"mayEmail": true,
+"extra": {
+"Remarque": "Paie en mai, toujours"
+}
+},
+{
+"name": "Marguerite Moreau",
+"email": null,
+"phone": "05559105331",
+"street": "111 chemin du Lac",
+"city": "Saint-Méry",
+"postcode": "27021",
+"since": "2024-01-28",
+"owesCents": 0,
+"mayEmail": true,
+"extra": {
+"Remarque": null
+}
+},
+{
+"name": "Benoît Lefèvre",
+"email": "benoit_lefevre@lacnet.example",
+"phone": "05557034267",
+"street": "131 rue du Moulin",
+"city": "Beaulac",
+"postcode": "27163",
+"since": "2021-10-19",
+"owesCents": 12594,
+"mayEmail": false,
+"extra": {
+"Remarque": "Dit « bonjour »"
+}
+},
+{
+"name": "Amélie Leclerc",
+"email": "amelieleclerc@courrier.example",
+"phone": "05555901183",
+"street": "140 place du Marché",
+"city": "Beaulac",
+"postcode": "27163",
+"since": "2019-11-24",
+"owesCents": 13893,
+"mayEmail": true,
+"extra": {
+"Remarque": "Dit « bonjour »"
+}
+},
+{
+"name": "Zoé Vasseur",
+"email": "zoe.vasseur@lacnet.example",
+"phone": null,
+"street": "76 place du Marché",
+"city": "Pont-l'Orrin",
+"postcode": "27188",
+"since": "2011-12-02",
+"owesCents": 194500,
+"mayEmail": false,
+"extra": {
+"Remarque": null
+}
+},
+{
+"name": "Céline Thibault",
+"email": null,
+"phone": "05554589053",
+"street": "153 quai Vert",
+"city": "Saint-Méry",
+"postcode": "27021",
+"since": "2015-12-24",
+"owesCents": 11526,
+"mayEmail": false,
+"extra": {
+"Remarque": "Paie en mai, toujours"
+}
+},
+{
+"name": "Théo Moreau",
+"email": "theo_moreau24@courrier.example",
+"phone": "05558973269",
+"street": "110 place du Marché",
+"city": "Beaulac",
+"postcode": "27163",
+"since": "2020-01-08",
+"owesCents": -3608,
+"mayEmail": true,
+"extra": {
+"Remarque": "Dit « bonjour »"
+}
+},
+{
+"name": "Pascal Leclerc",
+"email": "pascal_leclerc@courrier.example",
+"phone": "05555459549",
+"street": "88 avenue des Tilleuls",
+"city": "Saint-Méry",
+"postcode": "27021",
+"since": "2011-01-12",
+"owesCents": 0,
+"mayEmail": false,
+"extra": {
+"Remarque": "Paie en mai, toujours"
+}
+},
+{
+"name": "Hélène Leclerc",
+"email": "helene.leclerc77@lacnet.example",
+"phone": "05551637170",
+"street": "133a avenue des Tilleuls",
+"city": "Pont-l'Orrin",
+"postcode": "27188",
+"since": "2021-01-18",
+"owesCents": 0,
+"mayEmail": true,
+"extra": {
+"Remarque": "Paie en mai, toujours"
+}
+},
+{
+"name": "Océane Côté",
+"email": null,
+"phone": "05554064639",
+"street": "33 rue du Moulin",
+"city": "Saint-Méry",
+"postcode": "27021",
+"since": "2012-06-15",
+"owesCents": 125779,
+"mayEmail": false,
+"extra": {
+"Remarque": null
+}
+},
+{
+"name": "Yves Vasseur",
+"email": "yves_vasseur80@courrier.example",
+"phone": "05557956422",
+"street": "22 quai Vert",
+"city": "Beaulac",
+"postcode": "27163",
+"since": "2020-08-16",
+"owesCents": 247066,
+"mayEmail": true,
+"extra": {
+"Remarque": "Dit « bonjour »"
+}
+},
+{
+"name": "Théo Béranger",
+"email": null,
+"phone": "05558430094",
+"street": "147 rue du Moulin",
+"city": "Saint-Méry",
+"postcode": "27021",
+"since": "2025-01-07",
+"owesCents": 0,
+"mayEmail": true,
+"extra": {
+"Remarque": null
+}
+},
+{
+"name": "Marguerite Côté",
+"email": "margueritecote@courrier.example",
+"phone": "05553573434",
+"street": "70 rue de l'Église",
+"city": "Pont-l'Orrin",
+"postcode": "27188",
+"since": "2024-02-21",
+"owesCents": 11115,
+"mayEmail": true,
+"extra": {
+"Remarque": null
+}
+},
+{
+"name": "Hélène Pelletier",
+"email": null,
+"phone": "05557840839",
+"street": "123a rue de l'Église",
+"city": "Pont-l'Orrin",
+"postcode": "27188",
+"since": "2014-08-15",
+"owesCents": 0,
+"mayEmail": true,
+"extra": {
+"Remarque": null
+}
+},
+{
+"name": "François Leclerc",
+"email": "francois.leclerc@courrier.example",
+"phone": "05554850150",
+"street": "104 rue du Moulin",
+"city": "Saint-Méry",
+"postcode": "27021",
+"since": "2024-06-07",
+"owesCents": 147812,
+"mayEmail": null,
+"extra": {
+"Remarque": "Dit « bonjour »"
+}
+},
+{
+"name": "Océane Françon",
+"email": "oceane_francon@lacnet.example",
+"phone": "05554788222",
+"street": "120 place du Marché",
+"city": "Pont-l'Orrin",
+"postcode": "27188",
+"since": "2021-04-20",
+"owesCents": 12315,
+"mayEmail": true,
+"extra": {
+"Remarque": "Dit « bonjour »"
+}
+},
+{
+"name": "Édith Pelletier",
+"email": "edith_pelletier@courrier.example",
+"phone": "05556631269",
+"street": "25 place du Marché",
+"city": "Saint-Méry",
+"postcode": "27021",
+"since": "2010-04-21",
+"owesCents": 0,
+"mayEmail": null,
+"extra": {
+"Remarque": null
+}
+},
+{
+"name": "Théo Côté",
+"email": "theo_cote@courrier.example",
+"phone": "05558614402",
+"street": "93 rue de l'Église",
+"city": "Saint-Méry",
+"postcode": "27021",
+"since": "2013-02-12",
+"owesCents": 0,
+"mayEmail": false,
+"extra": {
+"Remarque": null
+}
+},
+{
+"name": "Hélène Thibault",
+"email": "helene.thibault97@courrier.example",
+"phone": null,
+"street": "39 rue du Moulin",
+"city": "Pont-l'Orrin",
+"postcode": "27188",
+"since": "2021-10-20",
+"owesCents": 0,
+"mayEmail": true,
+"extra": {
+"Remarque": "Paie en mai, toujours"
+}
+},
+{
+"name": "Luc Côté",
+"email": "luccote@courrier.example",
+"phone": "05559604268",
+"street": "82 rue de l'Église",
+"city": "Beaulac",
+"postcode": "27163",
+"since": null,
+"owesCents": -6585,
+"mayEmail": true,
+"extra": {
+"Remarque": "Paie en mai, toujours"
+}
+},
+{
+"name": "Amélie Thibault",
+"email": "amelie.thibault92@courrier.example",
+"phone": "05556413717",
+"street": "146 place du Marché",
+"city": "Saint-Méry",
+"postcode": "27021",
+"since": "2017-07-24",
+"owesCents": 0,
+"mayEmail": true,
+"extra": {
+"Remarque": "Dit « bonjour »"
+}
+},
+{
+"name": "Céline Françon",
+"email": "celine_francon@courrier.example",
+"phone": "05552626280",
+"street": "79a rue du Moulin",
+"city": "Saint-Méry",
+"postcode": "27021",
+"since": "2015-07-02",
+"owesCents": 0,
+"mayEmail": true,
+"extra": {
+"Remarque": "Paie en mai, toujours"
+}
+},
+{
+"name": "Yves Béranger",
+"email": "yves.beranger7@lacnet.example",
+"phone": null,
+"street": "142 chemin du Lac",
+"city": "Pont-l'Orrin",
+"postcode": "27188",
+"since": "2010-11-09",
+"owesCents": 278102,
+"mayEmail": true,
+"extra": {
+"Remarque": "Dit « bonjour »"
+}
+},
+{
+"name": "Jérôme Béranger",
+"email": "jerome_beranger@courrier.example",
+"phone": "05558417416",
+"street": "64 chemin du Lac",
+"city": "Beaulac",
+"postcode": "27163",
+"since": "2020-03-23",
+"owesCents": 184123,
+"mayEmail": null,
+"extra": {
+"Remarque": null
+}
+},
+{
+"name": "Amélie Rousseau",
+"email": "amelie_rousseau@courrier.example",
+"phone": "05558699200",
+"street": "26 quai Vert",
+"city": "Pont-l'Orrin",
+"postcode": "27188",
+"since": "2017-12-04",
+"owesCents": -8234,
+"mayEmail": false,
+"extra": {
+"Remarque": null
+}
+},
+{
+"name": "Théo Vasseur",
+"email": "theovasseur@courrier.example",
+"phone": "05552045527",
+"street": "122 place du Marché",
+"city": "Beaulac",
+"postcode": "27163",
+"since": "2015-09-27",
+"owesCents": 0,
+"mayEmail": true,
+"extra": {
+"Remarque": "Dit « bonjour »"
+}
+},
+{
+"name": "Océane Dubois",
+"email": "oceanedubois@courrier.example",
+"phone": "05557752345",
+"street": "68 chemin du Lac",
+"city": "Beaulac",
+"postcode": "27163",
+"since": "2013-08-22",
+"owesCents": 0,
+"mayEmail": true,
+"extra": {
+"Remarque": null
+}
+},
+{
+"name": "Solène Pelletier",
+"email": "solene_pelletier49@lacnet.example",
+"phone": "05552327808",
+"street": "107 avenue des Tilleuls",
+"city": "Saint-Méry",
+"postcode": "27021",
+"since": "2017-06-22",
+"owesCents": -5615,
+"mayEmail": true,
+"extra": {
+"Remarque": "Dit « bonjour »"
+}
+},
+{
+"name": "Marguerite Pelletier",
+"email": "marguerite.pelletier@courrier.example",
+"phone": "05555356406",
+"street": "107 quai Vert",
+"city": "Pont-l'Orrin",
+"postcode": "27188",
+"since": "2014-10-28",
+"owesCents": 279395,
+"mayEmail": false,
+"extra": {
+"Remarque": null
+}
+},
+{
+"name": "Luc Rousseau",
+"email": "luc_rousseau13@lacnet.example",
+"phone": "05556095539",
+"street": "117 avenue des Tilleuls",
+"city": "Beaulac",
+"postcode": "27163",
+"since": "2018-06-24",
+"owesCents": 0,
+"mayEmail": true,
+"extra": {
+"Remarque": "Dit « bonjour »"
+}
+},
+{
+"name": "Zoé Françon",
+"email": "zoe.francon97@lacnet.example",
+"phone": "05557889167",
+"street": "140 chemin du Lac",
+"city": "Pont-l'Orrin",
+"postcode": "27188",
+"since": "2018-06-03",
+"owesCents": 4677,
+"mayEmail": false,
+"extra": {
+"Remarque": "Paie en mai, toujours"
+}
+},
+{
+"name": "Jérôme Lefèvre",
+"email": "jeromelefevre@lacnet.example",
+"phone": "05553112691",
+"street": "88 chemin du Lac",
+"city": "Saint-Méry",
+"postcode": "27021",
+"since": "2013-12-15",
+"owesCents": 183838,
+"mayEmail": false,
+"extra": {
+"Remarque": null
+}
+},
+{
+"name": "Édith Côté",
+"email": "edith_cote@courrier.example",
+"phone": "05558425430",
+"street": "3 quai Vert",
+"city": "Pont-l'Orrin",
+"postcode": "27188",
+"since": "2016-10-04",
+"owesCents": 154912,
+"mayEmail": true,
+"extra": {
+"Remarque": null
+}
+},
+{
+"name": "Jérôme Thibault",
+"email": "jerome_thibault@courrier.example",
+"phone": "05559867293",
+"street": "33 chemin du Lac",
+"city": "Saint-Méry",
+"postcode": "27021",
+"since": "2018-12-21",
+"owesCents": 0,
+"mayEmail": true,
+"extra": {
+"Remarque": "Paie en mai, toujours"
+}
+},
+{
+"name": "Céline Lefèvre",
+"email": "celinelefevre@lacnet.example",
+"phone": "05551675551",
+"street": "106 rue du Moulin",
+"city": "Beaulac",
+"postcode": "27163",
+"since": "2018-12-17",
+"owesCents": -2415,
+"mayEmail": true,
+"extra": {
+"Remarque": "Dit « bonjour »"
+}
+},
+{
+"name": "Jérôme Côté",
+"email": null,
+"phone": "05556984790",
+"street": "81 avenue des Tilleuls",
+"city": "Saint-Méry",
+"postcode": "27021",
+"since": "2019-04-24",
+"owesCents": 0,
+"mayEmail": true,
+"extra": {
+"Remarque": null
+}
+},
+{
+"name": "Océane Leclerc",
+"email": "oceane.leclerc@courrier.example",
+"phone": "05555069544",
+"street": "139 quai Vert",
+"city": "Pont-l'Orrin",
+"postcode": "27188",
+"since": "2020-12-27",
+"owesCents": 0,
+"mayEmail": true,
+"extra": {
+"Remarque": "Paie en mai, toujours"
+}
+},
+{
+"name": "Noël Côté",
+"email": "noelcote17@lacnet.example",
+"phone": "05555123683",
+"street": "126 rue du Moulin",
+"city": "Beaulac",
+"postcode": "27163",
+"since": "2023-10-31",
+"owesCents": 9676,
+"mayEmail": true,
+"extra": {
+"Remarque": "Paie en mai, toujours"
+}
+},
+{
+"name": "Solène Dubois",
+"email": "solene_dubois@courrier.example",
+"phone": "05553266022",
+"street": "143 rue de l'Église",
+"city": "Pont-l'Orrin",
+"postcode": "27188",
+"since": "2024-09-26",
+"owesCents": 1378,
+"mayEmail": true,
+"extra": {
+"Remarque": null
+}
+},
+{
+"name": "Théo Leclerc",
+"email": "theoleclerc23@lacnet.example",
+"phone": "05557122551",
+"street": "106 avenue des Tilleuls",
+"city": "Saint-Méry",
+"postcode": "27021",
+"since": "2019-04-06",
+"owesCents": -4327,
+"mayEmail": true,
+"extra": {
+"Remarque": null
+}
+},
+{
+"name": "Luc Pelletier",
+"email": null,
+"phone": "05551713390",
+"street": "102 quai Vert",
+"city": "Pont-l'Orrin",
+"postcode": "27188",
+"since": "2020-07-15",
+"owesCents": 16587,
+"mayEmail": true,
+"extra": {
+"Remarque": "Paie en mai, toujours"
+}
+},
+{
+"name": "Luc Béranger",
+"email": "luc_beranger@courrier.example",
+"phone": "05557980248",
+"street": "159 quai Vert",
+"city": "Pont-l'Orrin",
+"postcode": "27188",
+"since": "2012-01-10",
+"owesCents": -1079,
+"mayEmail": null,
+"extra": {
+"Remarque": null
+}
+}
+]
+}

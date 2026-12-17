@@ -1,0 +1,17 @@
+@import "tailwindcss";
+@theme {
+  --font-ui: "Barlow Condensed", "Arial Narrow", sans-serif;
+  --font-code: "IBM Plex Mono", ui-monospace, monospace;
+  --color-ink: #0a0c0e;
+  --color-paper: #f2ead8;
+}
+:root { --a: #ffd27a; --p: #12b5aa; color-scheme: dark; }
+html, body, #root { height: 100%; }
+body { background: #050607; color: var(--color-paper); font-family: var(--font-ui); -webkit-font-smoothing: antialiased; user-select: none; }
+@layer base { button, input, textarea { font: inherit; color: inherit; } }
+button:focus-visible, textarea:focus-visible, input:focus-visible { outline: 2px solid var(--a); outline-offset: 2px; }
+.txt-shadow { text-shadow: 0 1px 2px #000c, 0 4px 28px #000a; }
+.plan svg { width: 100%; height: auto; display: block; }
+@keyframes rise { from { opacity: 0; transform: translateY(10px); } }
+.rise { animation: rise .35s cubic-bezier(.2,.8,.2,1) both; }
+@media (prefers-reduced-motion: reduce) { .rise { animation: none; } }

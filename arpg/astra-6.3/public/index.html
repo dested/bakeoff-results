@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Bellwake • Lantern Rest</title>
+    <link rel="icon" href="data:," />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <canvas id="world"></canvas>
+    <div id="veil"></div>
+    <div id="danger"></div>
+    <div id="gate">
+      <div id="title">
+        <div id="crest"></div>
+        <h1>BELLWAKE</h1>
+        <div class="subtitle">The last bells of dusk</div>
+      </div>
+      <div id="choices"></div>
+      <form id="login" class="frame">
+        <div id="returning"></div>
+        <div class="eyebrow rule">Choose a calling</div>
+        <div id="selection"></div>
+        <label for="heroName">Hero name</label>
+        <input
+          id="heroName"
+          maxlength="16"
+          placeholder="Enter your name"
+          required
+          autocomplete="off"
+          spellcheck="false"
+        />
+        <button class="primary" type="submit">Enter Lantern Rest <span>›</span></button>
+        <div id="status">Progress saves on this device</div>
+      </form>
+    </div>
+    <div id="game" hidden>
+      <canvas id="above"></canvas>
+      <div id="profile"></div>
+      <div id="company"></div>
+      <div id="map">
+        <canvas id="radar" width="342" height="342"></canvas>
+        <div id="region"></div>
+      </div>
+      <div id="objective"></div>
+      <div id="boss" hidden></div>
+      <div id="actions"></div>
+      <div id="bar"></div>
+      <div id="talk">
+        <div id="lines"></div>
+        <input id="say" hidden maxlength="160" placeholder="Message the world…" />
+      </div>
+      <div id="toasts"></div>
+      <div id="panel" class="frame" hidden></div>
+      <div id="invitation" class="frame" hidden></div>
+      <div id="tooltip" hidden></div>
+    </div>
+    <button id="audio" class="round"></button>
+    <div id="loading" hidden>Lighting the lanterns…</div>
+    <script type="module" src="game.js"></script>
+  </body>
+</html>

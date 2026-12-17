@@ -1,0 +1,11 @@
+#!/bin/sh
+# Builds everything from a clean checkout. Nothing to compile: the app is plain files and Python's standard library.
+set -e
+DIR="$(cd "$(dirname "$0")" && pwd)"
+cd "$DIR"
+python3 --version >/dev/null
+python3 -m py_compile engine/*.py server/server.py
+./match seed/bank.csv seed/books.csv matches.json
+python3 engine/selftest.py
+mkdir -p state
+echo "build ok"

@@ -1,0 +1,43 @@
+{
+  "expo": {
+    "name": "Petty Court",
+    "slug": "petty-court",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "scheme": "pettycourt",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "light",
+    "backgroundColor": "#111C2E",
+    "splash": {
+      "image": "./assets/splash.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#111C2E"
+    },
+    "ios": {
+      "supportsTablet": false,
+      "bundleIdentifier": "court.petty.app"
+    },
+    "android": {
+      "adaptiveIcon": {
+        "backgroundColor": "#111C2E",
+        "foregroundImage": "./assets/adaptive-icon.png"
+      },
+      "softwareKeyboardLayoutMode": "pan"
+    },
+    "web": {
+      "bundler": "metro",
+      "output": "static",
+      "favicon": "./assets/favicon.png"
+    },
+    "plugins": [
+      "expo-router",
+      "expo-status-bar",
+      "expo-sharing",
+      "expo-font",
+      "expo-audio"
+    ],
+    "experiments": {
+      "typedRoutes": true
+    }
+  }
+}

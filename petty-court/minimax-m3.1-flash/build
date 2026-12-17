@@ -1,0 +1,38 @@
+#!/usr/bin/env bash
+#
+# DOCKET — build script
+#
+# Installs dependencies and exports the app as a static web build in ./dist.
+# Everything it needs comes from npm; nothing is fetched at runtime.
+#
+set -euo pipefail
+
+cd "$(dirname "$0")"
+
+export PLAYWRIGHT_SKIP_BROWSER_DOWNLOAD=1
+export EXPO_NO_TELEMETRY=1
+export EXPO_NO_UPDATE_CHECK=1
+export CI=1
+
+say() { printf '\n\033[1;33m==> %s\033[0m\n' "$1"; }
+
+say "installing dependencies"
+if [ -f bun.lockb ] || [ -f bun.lock ]; then
+  bun install --silent
+else
+  npm install --no-audit --no-fund --loglevel=error
+fi
+
+say "exporting the court for the web"
+rm -rf dist .expo/web/cache 2>/dev/null || true
+
+npx expo export --platform web --output-dir dist --clear
+
+say "checking the export"
+if [ ! -f dist/index.html ]; then
+  echo "!! dist/index.html is missing — the export did not produce a site." >&2
+  exit 1
+fi
+
+printf '\n\033[1;32m✔ built.\033[0m serve it with:  ./run --port 8080\n\n'
+ls -la dist | head -20

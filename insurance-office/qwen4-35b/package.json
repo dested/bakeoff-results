@@ -1,0 +1,14 @@
+{
+  "name": "harbor-pine-portal",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Claims portal for Harbor & Pine Mutual. No runtime dependencies: Node's built-in node:sqlite and node:http.",
+  "engines": { "node": ">=22.5" },
+  "scripts": {
+    "build": "node tools/build.mjs",
+    "start": "node server/index.mjs",
+    "test": "node test/api.test.mjs",
+    "diagnose": "node tools/diagnose.mjs"
+  }
+}

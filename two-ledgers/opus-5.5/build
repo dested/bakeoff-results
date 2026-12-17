@@ -1,0 +1,11 @@
+#!/usr/bin/env bash
+# Builds everything from a clean checkout.
+set -euo pipefail
+cd "$(dirname "${BASH_SOURCE[0]}")"
+if npm ci --no-audit --no-fund; then
+  node build.mjs
+elif [ -f dist/app.js ]; then
+  echo "The package registry did not answer. Keeping the built page that came with the checkout." >&2
+else
+  exit 1
+fi

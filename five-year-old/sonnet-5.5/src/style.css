@@ -1,0 +1,75 @@
+html, body {
+  margin: 0;
+  padding: 0;
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+  position: fixed;
+  background: #8fc9ff;
+  touch-action: none;
+  overscroll-behavior: none;
+  -webkit-user-select: none;
+  user-select: none;
+  -webkit-touch-callout: none;
+  -webkit-tap-highlight-color: transparent;
+}
+canvas {
+  position: fixed;
+  left: 0;
+  top: 0;
+  width: 100%;
+  height: 100%;
+  display: block;
+  touch-action: none;
+}
+
+/* only here to be measured */
+#safe {
+  position: fixed;
+  visibility: hidden;
+  pointer-events: none;
+  padding-top: env(safe-area-inset-top);
+  padding-bottom: env(safe-area-inset-bottom);
+  padding-left: env(safe-area-inset-left);
+  padding-right: env(safe-area-inset-right);
+}
+
+/* the one place with words, and it is for grown-ups */
+#grown {
+  position: fixed;
+  inset: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: rgba(30, 15, 60, 0.6);
+  font: 16px/1.4 system-ui, -apple-system, "Segoe UI", sans-serif;
+  color: #2d1b4a;
+}
+#grown[hidden] { display: none; }
+#grown .card {
+  background: #fff;
+  border-radius: 20px;
+  padding: 18px 22px;
+  width: min(440px, calc(100vw - 32px));
+  max-height: calc(100vh - 32px);
+  overflow: auto;
+  box-sizing: border-box;
+  touch-action: pan-y;
+}
+#grown h1 { font-size: 20px; margin: 0 0 10px; }
+#grown .row { display: flex; align-items: center; justify-content: space-between; gap: 10px; margin: 10px 0; flex-wrap: wrap; }
+#grown button {
+  font: inherit;
+  border: 2px solid #b79be8;
+  background: #f6f0ff;
+  color: #2d1b4a;
+  border-radius: 12px;
+  padding: 9px 14px;
+  cursor: pointer;
+}
+#grown button.on { background: #6d4ab8; border-color: #6d4ab8; color: #fff; }
+#grown button.wide { width: 100%; }
+#grown .keys { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; margin: 12px 0; }
+#grown .keys button { font-size: 22px; padding: 12px; }
+#grown input[type=range] { width: 180px; }
+#grown p.small { font-size: 13px; color: #6a5a86; margin: 10px 0 0; }

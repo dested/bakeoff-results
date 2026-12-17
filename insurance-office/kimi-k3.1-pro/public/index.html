@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#173c32">
+  <meta name="description" content="Harbor & Pine insurance claims operations portal">
+  <title>Harbor & Pine · Claims</title>
+  <link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <section id="auth-screen" class="auth-screen" aria-labelledby="auth-title" hidden>
+    <div class="auth-brand-panel">
+      <a class="brand brand-light" href="./" aria-label="Harbor and Pine home">
+        <svg class="brand-mark" viewBox="0 0 42 48" aria-hidden="true">
+          <path d="M21 3 9 18h6L6 31h11v10h8V31h11L27 18h6L21 3Z" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/>
+          <path d="M3 44h36M4 39c4-3 7-3 11 0s7 3 11 0 7-3 11 0" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+        </svg>
+        <span><strong>HARBOR <i>&amp;</i> PINE</strong><small>INSURANCE · SINCE 1927</small></span>
+      </a>
+      <div class="auth-statement">
+        <p class="eyebrow light">Claims operations</p>
+        <h1 id="auth-title">A steady hand when<br>it matters most.</h1>
+        <p>One clear place to receive losses, support customers, and keep every claim moving.</p>
+      </div>
+      <div class="auth-footnote"><span class="status-dot"></span> Secure internal workspace <span>·</span> December 1, 2026</div>
+    </div>
+    <div class="auth-picker-panel">
+      <div id="auth-loading" class="auth-loading" aria-live="polite">
+        <span class="spinner"></span><span>Opening your workspace…</span>
+      </div>
+      <div id="person-picker" hidden>
+        <p class="eyebrow">Welcome back</p>
+        <h2>Choose your workspace</h2>
+        <p class="muted auth-intro">Select your name to continue. No password is needed for this demonstration environment.</p>
+        <div id="person-picker-groups" class="person-groups"></div>
+        <p class="auth-privacy">Access is scoped to your role and team. Activity is recorded in the claim history.</p>
+      </div>
+    </div>
+  </section>
+
+  <div id="app-shell" class="app-shell" hidden>
+    <aside class="sidebar" aria-label="Primary navigation">
+      <a class="brand brand-light sidebar-brand" href="#morning" aria-label="Harbor and Pine morning dashboard">
+        <svg class="brand-mark" viewBox="0 0 42 48" aria-hidden="true">
+          <path d="M21 3 9 18h6L6 31h11v10h8V31h11L27 18h6L21 3Z" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/>
+          <path d="M3 44h36M4 39c4-3 7-3 11 0s7 3 11 0 7-3 11 0" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+        </svg>
+        <span><strong>HARBOR <i>&amp;</i> PINE</strong><small>CLAIMS OPERATIONS</small></span>
+      </a>
+      <nav id="main-nav" class="main-nav"></nav>
+      <div class="sidebar-bottom">
+        <div class="business-date"><span class="status-dot"></span><div><small>BUSINESS DATE</small><strong>Tuesday, Dec 1</strong></div></div>
+        <button id="person-menu-button" class="person-menu-button" type="button" data-action="person-menu" aria-label="Switch person">
+          <span id="user-avatar" class="avatar">PR</span>
+          <span class="person-menu-copy"><strong id="sidebar-user-name">Loading…</strong><small id="sidebar-user-role"></small></span>
+          <svg viewBox="0 0 20 20" aria-hidden="true"><path d="m6 8 4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.5"/></svg>
+        </button>
+      </div>
+    </aside>
+
+    <div class="workspace">
+      <header class="topbar">
+        <div class="topbar-context"><span id="topbar-section">Morning</span><span id="scope-badge" class="scope-badge"></span></div>
+        <form id="global-search-form" class="global-search" role="search">
+          <svg viewBox="0 0 20 20" aria-hidden="true"><circle cx="8.5" cy="8.5" r="5.5" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="m13 13 4 4" stroke="currentColor" stroke-width="1.5"/></svg>
+          <label class="sr-only" for="global-search">Search claims, customer, or policy last four digits</label>
+          <input id="global-search" name="q" type="search" autocomplete="off" placeholder="Search claims, customers, policy last four…">
+          <kbd>/</kbd>
+        </form>
+        <div class="topbar-actions">
+          <span id="readonly-badge" class="readonly-badge" hidden>Read-only access</span>
+          <button class="icon-button" type="button" data-action="shortcuts" aria-label="Keyboard shortcuts" title="Keyboard shortcuts (?)">
+            <svg viewBox="0 0 20 20" aria-hidden="true"><rect x="2.5" y="5" width="15" height="10" rx="2" fill="none" stroke="currentColor" stroke-width="1.4"/><path d="M5.5 8h.01M8.5 8h.01M11.5 8h.01M14.5 8h.01M5.5 11h.01M8.5 11h.01M11.5 11h3" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
+          </button>
+        </div>
+      </header>
+      <main id="main-content" tabindex="-1"></main>
+    </div>
+  </div>
+
+  <dialog id="app-dialog" class="app-dialog" aria-labelledby="dialog-title">
+    <div id="dialog-content"></div>
+  </dialog>
+
+  <div id="toast-region" class="toast-region" aria-live="polite" aria-atomic="false"></div>
+  <div id="route-announcer" class="sr-only" aria-live="polite"></div>
+  <audio id="film-audio" preload="auto" loop hidden aria-label="Gentle ambient soundtrack"></audio>
+  <script type="module" src="./app.js"></script>
+</body>
+</html>

@@ -1,0 +1,64 @@
+{
+  "expo": {
+    "name": "Docket",
+    "slug": "docket-petty-courts",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/images/icon.png",
+    "scheme": "docket",
+    "userInterfaceStyle": "dark",
+    "backgroundColor": "#16111F",
+    "primaryColor": "#E24B2E",
+    "splash": {
+      "backgroundColor": "#16111F",
+      "image": "./assets/images/splash-icon.png",
+      "resizeMode": "contain"
+    },
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.docket.pettycourts"
+    },
+    "android": {
+      "package": "com.docket.pettycourts",
+      "adaptiveIcon": {
+        "backgroundColor": "#16111F",
+        "foregroundImage": "./assets/images/android-icon-foreground.png",
+        "backgroundImage": "./assets/images/android-icon-background.png",
+        "monochromeImage": "./assets/images/android-icon-monochrome.png"
+      },
+      "predictiveBackGestureEnabled": false
+    },
+    "web": {
+      "bundler": "metro",
+      "output": "single",
+      "favicon": "./assets/images/favicon.png",
+      "name": "Docket — Court for Petty Crimes",
+      "shortName": "Docket",
+      "themeColor": "#16111F",
+      "backgroundColor": "#16111F",
+      "description": "Take your friends to court over nothing. No account, no server, no mercy."
+    },
+    "plugins": [
+      "expo-router",
+      "expo-audio",
+      "expo-sharing",
+      [
+        "expo-splash-screen",
+        {
+          "backgroundColor": "#16111F",
+          "image": "./assets/images/splash-icon.png",
+          "imageWidth": 160
+        }
+      ],
+      [
+        "expo-image-picker",
+        {
+          "photosPermission": "Docket needs your photos so you can attach evidence to a case."
+        }
+      ]
+    ],
+    "experiments": {
+      "typedRoutes": false
+    }
+  }
+}

@@ -1,0 +1,400 @@
+{
+"file": "garden gate.csv",
+"what": "title line, then 12 rows without headings",
+"rows": 12,
+"waiting": [
+{
+"line": 7,
+"fields": [
+"email"
+],
+"fix": {
+"email": "harold.parkhurst29@post.example"
+},
+"n": 1
+}
+],
+"records": [
+{
+"line": 3,
+"rec": {
+"name": "Tomas Finnegan",
+"email": "tomas.finnegan@lakemail.example",
+"phone": "5554272628",
+"street": "1523 Whistler Ln",
+"city": "Harrow Landing",
+"postcode": "04163",
+"since": null,
+"owesCents": 0,
+"mayEmail": null,
+"extra": {}
+},
+"waits": null
+},
+{
+"line": 4,
+"rec": {
+"name": "Albert Núñez",
+"email": "albert_nunez@orrinnet.example",
+"phone": "5552326609",
+"street": "1157 Creamery Rd",
+"city": "Harrow Landing",
+"postcode": "04163",
+"since": null,
+"owesCents": 10231,
+"mayEmail": null,
+"extra": {}
+},
+"waits": null
+},
+{
+"line": 5,
+"rec": {
+"name": "Cecil Ouellette",
+"email": "cecilouellette@post.example",
+"phone": "5559451650",
+"street": "1255 Kettle Pond Rd",
+"city": "Harrow Landing",
+"postcode": "04163",
+"since": null,
+"owesCents": 10662,
+"mayEmail": null,
+"extra": {}
+},
+"waits": null
+},
+{
+"line": 6,
+"rec": {
+"name": "Otis Jarvis",
+"email": "otisjarvis1@orrinnet.example",
+"phone": null,
+"street": "1588 Dam Rd",
+"city": "Birchmere",
+"postcode": "04107",
+"since": null,
+"owesCents": 0,
+"mayEmail": null,
+"extra": {}
+},
+"waits": null
+},
+{
+"line": 7,
+"rec": {
+"name": "Harold Parkhurst",
+"email": "harold.parkhurst29@post.example",
+"phone": "5557444392",
+"street": "1192 Quarry Rd",
+"city": "Cutter's Bend",
+"postcode": "04188",
+"since": null,
+"owesCents": 0,
+"mayEmail": null,
+"extra": {}
+},
+"waits": {
+"line": 7,
+"fields": [
+"email"
+],
+"fix": {
+"email": "harold.parkhurst29@post.example"
+},
+"n": 1
+}
+},
+{
+"line": 8,
+"rec": {
+"name": "Renée Aguilar",
+"email": "renee_aguilar36@lakemail.example",
+"phone": "5557107235",
+"street": "1401 Perch Cove Rd",
+"city": "Orrin Falls",
+"postcode": "04021",
+"since": null,
+"owesCents": 0,
+"mayEmail": null,
+"extra": {}
+},
+"waits": null
+},
+{
+"line": 9,
+"rec": {
+"name": "Vernon Fairbanks",
+"email": "vernon_fairbanks@orrinnet.example",
+"phone": null,
+"street": "1401 Mill St",
+"city": "Little Sedge",
+"postcode": "04033",
+"since": null,
+"owesCents": 0,
+"mayEmail": null,
+"extra": {}
+},
+"waits": null
+},
+{
+"line": 10,
+"rec": {
+"name": "Amy Vogel",
+"email": "amyvogel@post.example",
+"phone": "5555053714",
+"street": "813 Cattail Ln",
+"city": "Little Sedge",
+"postcode": "04033",
+"since": null,
+"owesCents": 7944,
+"mayEmail": null,
+"extra": {}
+},
+"waits": null
+},
+{
+"line": 11,
+"rec": {
+"name": "Angela Marchetti",
+"email": "angela_marchetti17@post.example",
+"phone": "5558176099",
+"street": "1316 Old Ferry Rd",
+"city": "Birchmere",
+"postcode": "04107",
+"since": null,
+"owesCents": 0,
+"mayEmail": null,
+"extra": {}
+},
+"waits": null
+},
+{
+"line": 12,
+"rec": {
+"name": "Joyce Castellano",
+"email": "joycecastellano@orrinnet.example",
+"phone": "5556062619",
+"street": "593 Dam Rd",
+"city": "Orrin Falls",
+"postcode": "04021",
+"since": null,
+"owesCents": 0,
+"mayEmail": null,
+"extra": {}
+},
+"waits": null
+},
+{
+"line": 13,
+"rec": {
+"name": "Cecil Leung",
+"email": "cecilleung@post.example",
+"phone": "5559613734",
+"street": "516 Stone Bridge Rd",
+"city": "Orrin Falls",
+"postcode": "04021",
+"since": null,
+"owesCents": -6427,
+"mayEmail": null,
+"extra": {}
+},
+"waits": null
+},
+{
+"line": 14,
+"rec": {
+"name": "Keisha Duarte",
+"email": "keisha.duarte@shoreline.example",
+"phone": "5554398842",
+"street": "1809 Whistler Ln",
+"city": "Marl Bay",
+"postcode": "04219",
+"since": null,
+"owesCents": 4569,
+"mayEmail": null,
+"extra": {}
+},
+"waits": null
+}
+],
+"columns": [
+[
+"Column 1",
+[
+"name"
+]
+],
+[
+"Column 2",
+[
+"street"
+]
+],
+[
+"Column 3",
+[
+"city"
+]
+],
+[
+"Column 4",
+[
+"postcode"
+]
+],
+[
+"Column 5",
+[
+"email"
+]
+],
+[
+"Column 6",
+[
+"phone"
+]
+],
+[
+"Column 7",
+[
+"owesCents"
+]
+]
+],
+"headless": true,
+"id": "g25",
+"customers": [
+{
+"name": "Tomas Finnegan",
+"email": "tomas.finnegan@lakemail.example",
+"phone": "5554272628",
+"street": "1523 Whistler Ln",
+"city": "Harrow Landing",
+"postcode": "04163",
+"since": null,
+"owesCents": 0,
+"mayEmail": null,
+"extra": {}
+},
+{
+"name": "Albert Núñez",
+"email": "albert_nunez@orrinnet.example",
+"phone": "5552326609",
+"street": "1157 Creamery Rd",
+"city": "Harrow Landing",
+"postcode": "04163",
+"since": null,
+"owesCents": 10231,
+"mayEmail": null,
+"extra": {}
+},
+{
+"name": "Cecil Ouellette",
+"email": "cecilouellette@post.example",
+"phone": "5559451650",
+"street": "1255 Kettle Pond Rd",
+"city": "Harrow Landing",
+"postcode": "04163",
+"since": null,
+"owesCents": 10662,
+"mayEmail": null,
+"extra": {}
+},
+{
+"name": "Otis Jarvis",
+"email": "otisjarvis1@orrinnet.example",
+"phone": null,
+"street": "1588 Dam Rd",
+"city": "Birchmere",
+"postcode": "04107",
+"since": null,
+"owesCents": 0,
+"mayEmail": null,
+"extra": {}
+},
+{
+"name": "Renée Aguilar",
+"email": "renee_aguilar36@lakemail.example",
+"phone": "5557107235",
+"street": "1401 Perch Cove Rd",
+"city": "Orrin Falls",
+"postcode": "04021",
+"since": null,
+"owesCents": 0,
+"mayEmail": null,
+"extra": {}
+},
+{
+"name": "Vernon Fairbanks",
+"email": "vernon_fairbanks@orrinnet.example",
+"phone": null,
+"street": "1401 Mill St",
+"city": "Little Sedge",
+"postcode": "04033",
+"since": null,
+"owesCents": 0,
+"mayEmail": null,
+"extra": {}
+},
+{
+"name": "Amy Vogel",
+"email": "amyvogel@post.example",
+"phone": "5555053714",
+"street": "813 Cattail Ln",
+"city": "Little Sedge",
+"postcode": "04033",
+"since": null,
+"owesCents": 7944,
+"mayEmail": null,
+"extra": {}
+},
+{
+"name": "Angela Marchetti",
+"email": "angela_marchetti17@post.example",
+"phone": "5558176099",
+"street": "1316 Old Ferry Rd",
+"city": "Birchmere",
+"postcode": "04107",
+"since": null,
+"owesCents": 0,
+"mayEmail": null,
+"extra": {}
+},
+{
+"name": "Joyce Castellano",
+"email": "joycecastellano@orrinnet.example",
+"phone": "5556062619",
+"street": "593 Dam Rd",
+"city": "Orrin Falls",
+"postcode": "04021",
+"since": null,
+"owesCents": 0,
+"mayEmail": null,
+"extra": {}
+},
+{
+"name": "Cecil Leung",
+"email": "cecilleung@post.example",
+"phone": "5559613734",
+"street": "516 Stone Bridge Rd",
+"city": "Orrin Falls",
+"postcode": "04021",
+"since": null,
+"owesCents": -6427,
+"mayEmail": null,
+"extra": {}
+},
+{
+"name": "Keisha Duarte",
+"email": "keisha.duarte@shoreline.example",
+"phone": "5554398842",
+"street": "1809 Whistler Ln",
+"city": "Marl Bay",
+"postcode": "04219",
+"since": null,
+"owesCents": 4569,
+"mayEmail": null,
+"extra": {}
+}
+]
+}

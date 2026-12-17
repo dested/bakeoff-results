@@ -1,0 +1,76 @@
+* { box-sizing:border-box; -webkit-tap-highlight-color: transparent }
+body { margin:0; background:#020508; overflow:hidden; user-select:none; color:#fcfbf6; font:14px/1.5 system-ui,sans-serif; overscroll-behavior:none }
+canvas { display:block; width:100vw; height:100dvh; touch-action:none; cursor:none }
+#dock, #tools, #species { display:flex; align-items:center; gap:2px }
+#dock,#species {
+  position:fixed; padding:6px; bottom:calc(26px + env(safe-area-inset-bottom)); left:50%; transform:translateX(-50%);
+  border:1px solid rgba(222,238,255,.23); background:rgba(14,16,21,.79);
+  backdrop-filter:blur(22px) saturate(128%); border-radius:999px;
+  box-shadow:0 4px 24px #0005,0 1px 3px #0003,inset 0 .5px .5px #fff1;
+}
+#dock { transition:opacity .35s, translate .35s; opacity:0; pointer-events:none; translate:0 6px }
+.ready #dock { opacity:1; pointer-events:auto; translate:0 0 }
+.ready.idle #dock:not(:hover,:focus-within) { opacity:0; pointer-events:none; translate:0 9px; transition-duration:1s }
+.film #dock, .film #cursor, [hidden] { display:none !important }
+button {
+  font:500 13.5px/1 system-ui,sans-serif; letter-spacing:-.15px; cursor:pointer;
+  display:flex; align-items:center; justify-content:center; gap:7px; height:40px; padding:0 15px;
+  border-radius:28px; border:0; background:none; color:#eeeef0; touch-action:manipulation;
+  transition:background .16s,color .16s,scale .12s;
+}
+button:focus-visible { outline:2px solid #c7faff; outline-offset:2px }
+@media(hover:hover) {button:hover { background:#ffffff1a; color:white }}
+button:active { scale:.93 }
+#tools button[aria-pressed=true] { color:#101218; background:#f6f5ef; box-shadow:0 2px 8px #0002 }
+svg { flex-shrink:0; width:20px; height:20px; fill:none; stroke:currentColor; stroke-width:1.7; stroke-linecap:round; stroke-linejoin:round }
+.icon { width:39px; padding:0 }
+.icon svg { width:18px; height:18px }
+#music svg { width:20px; height:20px }
+#expand { margin-right:2px }
+.separator { margin:0 7px; height:19px; width:1px; background:#fff3 }
+#music[aria-pressed=false] .bar { opacity:.6 }
+#music[aria-pressed=true] .mute, .play, .paused .bars, .exit, :fullscreen .enter { display:none }
+.paused .play, :fullscreen .exit { display:block }
+#species { position:absolute; bottom:calc(100% + 9px); padding:3px 6px; gap:0; background:rgba(14,16,21,.95) }
+#species button { width:38px; height:38px; padding:0 }
+#species button:after {
+  content:""; width:18px; height:18px; border-radius:50%; background:var(--tint);
+  box-shadow:inset 1px 1px 3px #fff8,0 0 10px color-mix(in srgb,var(--tint) 32%,transparent);
+}
+#species button[aria-pressed=true]:after { outline:1.5px solid var(--tint); outline-offset:3px }
+.jade { --tint:#56f6dc } .ember { --tint:#ff9b45 } .iris { --tint:#9b9bff }
+#cursor {
+  position:fixed; top:0; left:0; width:30px; height:30px; border:1px solid rgba(255,255,255,.86);
+  border-radius:50%; pointer-events:none; opacity:0;
+  box-shadow:0 1px 5px #0006,inset 0 1px 5px #0004;
+  transition: opacity .22s, width .18s, height .18s;
+}
+#cursor:after {
+  content:""; display:block; width:4px; height:4px; border-radius:50%;
+  position:absolute; top:50%; left:50%; transform:translate(-50%,-50%); background:var(--tint,#fff);
+  box-shadow:0 0 4px #000b;
+}
+.pointing:not(.idle) #cursor { opacity:1 }
+#error { position:fixed; left:50%; top:48%; translate:-50% -50%; text-align:center; max-width:360px }
+@media (max-width:500px) {
+  #dock { bottom:calc(16px + env(safe-area-inset-bottom)); padding:4px }
+  button { padding:0 9px; gap:4px; font-size:13px; height:44px }
+  #tools button { min-width:44px }
+  .separator { margin:0 4px }
+}
+@media (max-width:360px) { #expand { display:none } }
+/* Keep the instrument positions fixed as the selected tool changes. */
+@media (min-width:361px) and (max-width:500px) {
+  #tools button { padding:0 7px }
+  #tools svg {width:18px;height:18px}
+  .icon { width:35px }
+  #species { left:52% }
+}
+@media (max-width:360px) {
+  #tools button { width:47px }
+  #tools span {display:none}
+  #species { left:49% }
+}
+@media (prefers-reduced-motion: reduce) {
+  button, #cursor, #dock {transition:none}
+}

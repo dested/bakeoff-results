@@ -1,0 +1,16 @@
+#!/usr/bin/env bash
+set -euo pipefail
+cd "$(dirname "$0")"
+
+PORT=""
+while [ $# -gt 0 ]; do
+  case "$1" in
+    --port) PORT="$2"; shift 2 ;;
+    --port=*) PORT="${1#--port=}"; shift ;;
+    *) echo "usage: ./run --port <n>" >&2; exit 2 ;;
+  esac
+done
+if [ -z "$PORT" ]; then echo "usage: ./run --port <n>" >&2; exit 2; fi
+if [ ! -f dist/index.html ]; then echo "dist/index.html missing — run ./build first" >&2; exit 1; fi
+
+exec python3 "$(dirname "$0")/serve.py" "$PORT" dist

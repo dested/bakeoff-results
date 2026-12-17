@@ -1,0 +1,12 @@
+#!/usr/bin/env bash
+# Builds everything into dist/. `./build --models` also re-sculpts the porcelain (about 30 s, 3 threads).
+set -euo pipefail
+cd "$(dirname "$0")"
+[ -d node_modules/three ] && [ -d node_modules/esbuild ] || npm ci --no-audit --no-fund
+if [ "${1:-}" = "--models" ] || [ ! -s src/assets/models.bin ]; then mkdir -p src/assets; node tools/models/build.mjs; fi
+rm -rf dist; mkdir -p dist
+npx esbuild src/main.js --bundle --format=esm --target=es2022 --minify --outfile=dist/main.js --log-level=warning
+npx esbuild src/render/painter.worker.js --bundle --format=iife --target=es2022 --minify --outfile=dist/painter.worker.js --log-level=warning
+cp src/index.html src/icon.svg src/assets/models.bin dist/
+cp node_modules/@fontsource/abril-fatface/files/abril-fatface-latin-400-normal.woff2 dist/abril.woff2
+echo "built: $(du -sh dist | cut -f1) in dist/"

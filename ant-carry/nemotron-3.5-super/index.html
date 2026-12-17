@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ants carry a T through two slits</title>
+<style>
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html, body { width: 100%; height: 100%; overflow: hidden; background: #090d1a; color: #e8e8e8; font-family: ui-monospace, SF Mono, Menlo, Consolas, monospace; }
+#canvas { display: block; width: 100vw; height: 100vh; background: #0b1124; cursor: crosshair; }
+#ui { position: absolute; top: 12px; left: 12px; pointer-events: none; }
+#ui > * { pointer-events: auto; }
+.panel { background: rgba(10, 16, 36, 0.72); border: 1px solid #2c3a5f; border-radius: 8px; padding: 10px 14px; margin-bottom: 8px; backdrop-filter: blur(6px); }
+h1 { font-size: 12px; letter-spacing: 2.5px; text-transform: uppercase; color: #9fb3d8; margin-bottom: 8px; }
+.row { display: flex; gap: 8px; align-items: center; margin-top: 6px; flex-wrap: wrap; }
+label { font-size: 12px; color: #8fa0c8; white-space: nowrap; }
+button { font: inherit; background: #16213f; border: 1px solid #3e5072; color: #d8dee9; padding: 4px 10px; border-radius: 4px; cursor: pointer; font-size: 12px; }
+button:hover { border-color: #7aa2ff; color: #fff; }
+button.active { background: #233a5f; border-color: #7aa2ff; color: #fff; }
+input[type=range] { width: 150px; cursor: pointer; }
+#status { font-size: 13px; color: #c8d2e8; min-height: 18px; }
+.ok { color: #6ee18a; }
+.bad { color: #ff8a8a; }
+.hint { font-size: 11px; color: #6b7a9c; margin-top: 7px; line-height: 1.5; }
+#film { position: absolute; inset: 0; background: rgba(2, 5, 12, 0.55); display: none; align-items: center; justify-content: center; color: #7a8aa8; font-size: 17px; letter-spacing: 4px; text-transform: uppercase; pointer-events: none; }
+body.film #ui { display: none; }
+</style>
+</head>
+<body>
+<canvas id="canvas"></canvas>
+<div id="film">FILM</div>
+<div id="ui">
+  <div class="panel">
+    <h1>Ants carry a T through two slits</h1>
+    <div class="row"><label>Ants</label>     <input type="range" id="ants" min="5" max="160" step="5" value="24"></div>
+    <div class="row"><button id="btnAdd">+ drop ant</button> <button id="btnRem">- remove ant</button> <button id="btnSeed">new seed</button></div>
+    <div class="row"><label>Speed</label>
+      <button class="spd" data-s="1">1&times;</button>
+      <button class="spd" data-s="5">5&times;</button>
+      <button class="spd" data-s="20">20&times;</button>
+      <button class="spd" data-s="max">max</button>
+    </div>
+    <div id="status"></div>
+    <div class="hint">Click the canvas to drop an ant; click an ant to remove it. A weak scent strengthens toward the nest (upper right) and shows only locally. Ants grip the T and pull; when a push gets stuck they back off and grip elsewhere. The crowd figures the rest out &mdash; there is no planner.</div>
+  </div>
+</div>
+<script src="sim.js"></script>
+</body>
+</html>

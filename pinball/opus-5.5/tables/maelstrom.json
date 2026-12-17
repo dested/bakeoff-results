@@ -1,0 +1,641 @@
+{
+  "id": "maelstrom",
+  "name": "Maelstrom",
+  "tagline": "Something down there is awake",
+  "order": 1,
+  "theme": {"palette": {"ink": "#071a26", "deep": "#0d3b4a", "teal": "#17737a", "foam": "#f4e7ca", "coral": "#ee4a2c", "brass": "#eaa83c", "aqua": "#58d0c4", "blood": "#8f1d25"}, "font": "Shrikhand", "gi": "#ffd29a", "cabinet": "deep", "trim": "chrome", "display": "#ff8a2a", "room": ["#2a1a12", "#123543"], "rubber": "#f4ecd8", "flipper": "foam", "flipperRubber": "coral"},
+  "balls": 3,
+  "ballSave": 10,
+  "parts": [
+    {"type": "wall", "id": "railL", "path": [[58, 420], [58, 140, 189], [150, 85], [150, 135]], "material": "metal", "height": 24},
+    {"type": "wall", "id": "railR", "path": [[410, 420], [410, 132, 171], [300, 90], [300, 135]], "material": "metal", "height": 24},
+    {"type": "wall", "id": "div1", "path": [[200, 92], [200, 135]], "thickness": 5, "material": "plastic", "color": "coral"},
+    {"type": "wall", "id": "div2", "path": [[250, 92], [250, 135]], "thickness": 5, "material": "plastic", "color": "coral"},
+    {"type": "gate", "id": "topGate", "from": [150, 33], "to": [150, 85], "angle": 0},
+    {"type": "lane", "id": "laneS", "at": [175, 112], "bank": "sea", "label": "S", "rotate": true, "score": 500, "color": "aqua"},
+    {"type": "lane", "id": "laneE", "at": [225, 112], "bank": "sea", "label": "E", "rotate": true, "score": 500, "color": "aqua"},
+    {"type": "lane", "id": "laneA", "at": [275, 112], "bank": "sea", "label": "A", "rotate": true, "score": 500, "color": "aqua"},
+    {"type": "bumper", "id": "bumpL", "at": [172, 208], "score": 250, "color": "coral", "label": "⚓"},
+    {"type": "bumper", "id": "bumpR", "at": [292, 208], "score": 250, "color": "coral", "label": "⚓"},
+    {"type": "bumper", "id": "bumpC", "at": [234, 278], "score": 250, "color": "brass", "label": "✺"},
+    {"type": "spinner", "id": "spinL", "at": [35, 350], "width": 42, "score": 60, "color": "coral"},
+    {"type": "lane", "id": "orbitL", "at": [35, 290], "score": 2500},
+    {"type": "lane", "id": "orbitR", "at": [435, 330], "score": 2500},
+    {"type": "ramp", "id": "rampL", "path": [[88, 452, 0], [88, 330, 46], [88, 170, 96, 70], [391, 170, 104, 70], [391, 705, 26]], "width": 54, "style": "plastic", "wireFrom": 250, "score": 7500, "color": "teal"},
+    {"type": "ramp", "id": "rampR", "path": [[380, 452, 0], [380, 330, 44], [380, 132, 78, 60], [80, 132, 74, 60], [80, 705, 26]], "width": 54, "style": "plastic", "wireFrom": 250, "score": 7500, "color": "coral"},
+    {"type": "wall", "id": "lair", "path": [[190, 410], [190, 342, 44], [280, 342, 44], [280, 410]], "material": "metal", "height": 26},
+    {"type": "post", "id": "lairPostL", "at": [190, 412], "r": 6},
+    {"type": "post", "id": "lairPostR", "at": [280, 412], "r": 6},
+    {"type": "target", "id": "dropA", "at": [209, 408], "width": 24, "drop": true, "bank": "guard", "score": 1000, "hold": true, "color": "coral"},
+    {"type": "target", "id": "dropB", "at": [235, 408], "width": 24, "drop": true, "bank": "guard", "score": 1000, "hold": true, "color": "coral"},
+    {"type": "target", "id": "dropC", "at": [261, 408], "width": 24, "drop": true, "bank": "guard", "score": 1000, "hold": true, "color": "coral"},
+    {"type": "hole", "id": "maw", "at": [235, 370], "r": 20, "hold": 1100, "kick": {"angle": 90, "speed": 900, "spread": 4}, "style": "pit", "score": 2500},
+    {"type": "disc", "id": "whirl", "at": [235, 505], "r": 56, "rpm": 90, "color": "teal", "color2": "foam"},
+    {"type": "magnet", "id": "undertow", "at": [235, 505], "r": 90, "strength": 12000},
+    {"type": "kickback", "id": "kick", "at": [33, 880], "lit": true, "color": "brass"},
+    {"type": "target", "id": "tD", "at": [21.5, 571], "facing": 344, "width": 24, "bank": "deep", "label": "D", "color": "brass"},
+    {"type": "target", "id": "tE", "at": [29.5, 600], "facing": 344, "width": 24, "bank": "deep", "label": "E", "color": "brass"},
+    {"type": "target", "id": "tE2", "at": [441.5, 600], "facing": 196, "width": 24, "bank": "deep", "label": "E", "color": "brass"},
+    {"type": "target", "id": "tP", "at": [449.5, 571], "facing": 196, "width": 24, "bank": "deep", "label": "P", "color": "brass"},
+    {"type": "light", "id": "arrOL", "at": [36, 468], "shape": "arrow", "r": 12, "color": "brass"},
+    {"type": "light", "id": "arrRL", "at": [90, 512], "shape": "arrow", "r": 13, "color": "coral"},
+    {"type": "light", "id": "arrRR", "at": [379, 512], "shape": "arrow", "r": 13, "color": "coral"},
+    {"type": "light", "id": "arrOR", "at": [433, 468], "shape": "arrow", "r": 12, "color": "brass"},
+    {"type": "light", "id": "lock1", "at": [196, 592], "shape": "star", "r": 12, "color": "coral"},
+    {"type": "light", "id": "lock2", "at": [274, 592], "shape": "star", "r": 12, "color": "coral"},
+    {"type": "light", "id": "f20", "at": [163, 664], "shape": "round", "r": 11, "label": "20", "color": "aqua"},
+    {"type": "light", "id": "f40", "at": [197, 684], "shape": "round", "r": 11, "label": "40", "color": "aqua"},
+    {"type": "light", "id": "f60", "at": [235, 691], "shape": "round", "r": 11, "label": "60", "color": "aqua"},
+    {"type": "light", "id": "f80", "at": [273, 684], "shape": "round", "r": 11, "label": "80", "color": "aqua"},
+    {"type": "light", "id": "f100", "at": [307, 664], "shape": "round", "r": 11, "label": "100", "color": "coral"},
+    {"type": "light", "id": "x2", "at": [188, 812], "shape": "round", "r": 9.5, "label": "2X", "color": "foam"},
+    {"type": "light", "id": "x3", "at": [219, 826], "shape": "round", "r": 9.5, "label": "3X", "color": "foam"},
+    {"type": "light", "id": "x4", "at": [251, 826], "shape": "round", "r": 9.5, "label": "4X", "color": "foam"},
+    {"type": "light", "id": "x5", "at": [282, 812], "shape": "round", "r": 9.5, "label": "5X", "color": "foam"},
+    {"type": "light", "id": "shootAgain", "at": [235, 958], "shape": "round", "r": 13, "label": "AGAIN", "color": "coral"},
+    {"type": "toy", "id": "kraken", "model": "kraken", "at": [235, 318], "scale": 0.92, "color": "coral", "color2": "foam", "reactsTo": "maw"},
+    {"type": "toy", "id": "armNW", "model": "tentacle", "at": [34, 26], "scale": 0.5, "angle": 35, "color": "coral", "color2": "foam", "raise": "multiball || locks > 0", "sink": 190},
+    {"type": "toy", "id": "armNE", "model": "tentacle", "at": [480, 26], "scale": 0.5, "angle": 145, "color": "coral", "color2": "foam", "raise": "multiball || locks > 1", "sink": 190},
+    {"type": "toy", "id": "armW1", "model": "tentacle", "at": [-62, 250, -40], "scale": 1.12, "angle": -8, "color": "coral", "color2": "foam", "raise": "multiball", "sink": 460},
+    {"type": "toy", "id": "armW2", "model": "tentacle", "at": [-62, 640, -40], "scale": 0.8, "angle": 12, "color": "coral", "color2": "foam", "raise": "multiball", "sink": 360},
+    {"type": "toy", "id": "armE1", "model": "tentacle", "at": [576, 290, -40], "scale": 1.12, "angle": 188, "color": "coral", "color2": "foam", "raise": "multiball", "sink": 460},
+    {"type": "toy", "id": "armE2", "model": "tentacle", "at": [576, 600, -40], "scale": 0.8, "angle": 168, "color": "coral", "color2": "foam", "raise": "multiball", "sink": 360}
+  ],
+  "rules": [
+    {"on": "game start", "do": [{"light": {"arrRL": "on", "arrRR": "on", "arrOL": "on", "arrOR": "on", "lock1": "on"}}]},
+    {"on": "ball start", "do": [{"set": {"combo": 0}}]},
+    {"on": "complete sea", "do": [{"set": {"bonusX": "min(5, bonusX + 1)"}}, {"light": {"x2": "on"}}, {"if": "bonusX >= 3", "do": [{"light": {"x3": "on"}}]}, {"if": "bonusX >= 4", "do": [{"light": {"x4": "on"}}]}, {"if": "bonusX >= 5", "do": [{"light": {"x5": "on"}}]}, {"score": 5000, "show": "S - E - A", "sub": "BONUS {bonusX}X", "fx": "waves", "sound": "complete", "ms": 1400}]},
+    {"on": "ball drain", "do": [{"light": {"x2": "off", "x3": "off", "x4": "off", "x5": "off"}}]},
+    {"on": "lit guard", "do": [{"sound": "chimeMid"}]},
+    {"on": "complete guard", "do": [{"score": 10000, "sound": "complete", "lightshow": "chase", "show": "THE LAIR IS OPEN", "sub": "SHOOT THE KRAKEN", "fx": "zoom"}, {"if": "!multiball && locks == 0", "do": [{"light": {"lock1": "blink"}}]}, {"if": "!multiball && locks == 1", "do": [{"light": {"lock2": "blink"}}]}]},
+    {"on": "hit maw", "if": "!multiball", "do": [{"reset": "guard"}, {"set": {"locks": "locks + 1"}}, {"emit": "deeper"}, {"if": "locks == 1", "do": [{"light": {"lock1": "on"}, "lock": "maw", "score": 15000, "sound": "lock", "show": "BALL 1 SWALLOWED", "sub": "ONE MORE WAKES IT", "fx": "waves", "ms": 2200, "lightshow": "sweep"}]}, {"if": "locks >= 2", "do": [{"light": {"lock2": "on"}}, {"emit": "release the kraken"}]}]},
+    {"on": "release the kraken", "do": [{"score": 25000, "multiball": 3, "sound": "roar", "show": "KRAKEN!", "sub": "MULTIBALL", "fx": "shake", "ms": 3200, "shake": 1, "lightshow": "spiral"}, {"disc": {"whirl": 320}, "set": {"jl": 0, "jr": 0, "jackpots": 0}, "light": {"arrRL": "blink", "arrRR": "blink", "arrOL": "off", "arrOR": "off"}}]},
+    {"on": "hit maw", "if": "multiball && jl && jr", "do": [{"score": "150000 + jackpots * 25000", "sound": "superJackpot", "show": "SUPER JACKPOT", "sub": "{150000 + jackpots * 25000}", "fx": "burst", "ms": 2600, "lightshow": "strobe", "shake": 1}, {"set": {"jl": 0, "jr": 0, "jackpots": "jackpots + 1"}, "light": {"arrRL": "blink", "arrRR": "blink"}, "reset": "guard"}]},
+    {"on": "multiball end", "do": [{"disc": {"whirl": 90}, "set": {"locks": 0, "jl": 0, "jr": 0}, "reset": "guard", "light": {"lock1": "off", "lock2": "off", "arrRL": "on", "arrRR": "on", "arrOL": "on", "arrOR": "on"}, "show": "IT SINKS AGAIN", "fx": "waves"}]},
+    {"on": ["hit rampL", "hit rampR"], "do": [{"emit": "deeper"}, {"set": {"combo": "combo + 1"}, "timer": {"combo": 7}}, {"if": "combo > 1 && !multiball", "do": [{"score": "combo * 5000", "show": "{combo} RAMPS RUNNING", "sub": "{combo * 5000}", "sound": "complete", "fx": "rays", "ms": 1300}]}]},
+    {"on": "hit rampL", "if": "multiball && !jl", "do": [{"set": {"jl": 1}, "light": {"arrRL": "off"}}, {"emit": "jackpot"}]},
+    {"on": "hit rampR", "if": "multiball && !jr", "do": [{"set": {"jr": 1}, "light": {"arrRR": "off"}}, {"emit": "jackpot"}]},
+    {"on": "jackpot", "do": [{"score": 50000, "sound": "jackpot", "show": "JACKPOT", "sub": "50,000", "fx": "burst", "ms": 1900, "lightshow": "flash", "shake": 0.6}, {"if": "jl && jr", "do": [{"light": {"dropA": "on", "dropB": "on", "dropC": "on"}, "show": "SHOOT THE LAIR", "sub": "SUPER JACKPOT", "fx": "zoom"}]}]},
+    {"on": "timer combo", "do": [{"set": {"combo": 0}}]},
+    {"on": ["hit orbitL", "hit orbitR"], "do": [{"emit": "deeper"}, {"sound": "whoosh"}]},
+    {"on": "hit spinL", "do": [{"sound": "spinner"}]},
+    {"on": "complete deep", "do": [{"score": 10000, "show": "UNDERTOW", "sub": "IT PULLS YOU DOWN", "fx": "waves", "sound": "modeStart", "ms": 2200, "lightshow": "spiral"}, {"magnet": {"undertow": 4200}, "disc": {"whirl": 420}, "light": {"kick": "on"}, "timer": {"undertow": 5}}, {"emit": "deeper"}]},
+    {"on": "timer undertow", "do": [{"disc": {"whirl": "multiball ? 320 : 90"}}]},
+    {"on": "deeper", "do": [{"set": {"depth": "depth + 10"}, "bonus": 1500}, {"if": "depth >= 20", "do": [{"light": {"f20": "on"}}]}, {"if": "depth >= 40", "do": [{"light": {"f40": "on"}}]}, {"if": "depth >= 60", "do": [{"light": {"f60": "on"}}]}, {"if": "depth >= 80", "do": [{"light": {"f80": "on"}}]}, {"if": "depth >= 100", "do": [{"emit": "the trench"}]}]},
+    {"on": "the trench", "do": [{"set": {"depth": 0, "mult": 2, "trench": "trench + 1"}, "timer": {"trench": 30}, "light": {"f20": "blink", "f40": "blink", "f60": "blink", "f80": "blink", "f100": "blink"}, "score": 50000, "show": "THE TRENCH", "sub": "EVERYTHING DOUBLE", "fx": "rays", "ms": 2600, "sound": "superJackpot", "lightshow": "spiral"}, {"if": "trench == 2", "do": [{"extraBall": true}]}]},
+    {"on": "timer trench", "do": [{"set": {"mult": 1}, "light": {"f20": "off", "f40": "off", "f60": "off", "f80": "off", "f100": "off"}}]}
+  ],
+  "howTo": ["Sink the three red targets to open the lair.", "Feed the kraken: multiball. It already has one.", "In multiball, ramps are jackpots.", "Both ramps hit? Shoot the lair again.", "D-E-E-P starts the undertow.", "Every big shot goes 10 fathoms deeper."],
+  "vars": {"locks": 1, "depth": 0, "combo": 0, "jl": 0, "jr": 0, "jackpots": 0, "trench": 0},
+  "music": {
+   "title": "Maelstrom",
+   "bpm": 138,
+   "key": "D",
+   "scale": "dorian",
+   "tracks": {
+    "guitar": {
+     "inst": "surfGuitar",
+     "gain": 1.2,
+     "pan": -0.1,
+     "octave": 3
+    },
+    "chug": {
+     "inst": "mutedGuitar",
+     "gain": 0.42,
+     "pan": 0.32
+    },
+    "bass": {
+     "inst": "uprightBass",
+     "gain": 0.85
+    },
+    "accordion": {
+     "inst": "accordion",
+     "gain": 1.1,
+     "pan": 0.24,
+     "octave": 4
+    },
+    "squeeze": {
+     "inst": "accordion",
+     "gain": 0.5,
+     "pan": 0.42,
+     "octave": 4,
+     "minIntensity": 0.35
+    },
+    "strings": {
+     "inst": "strings",
+     "gain": 0.5,
+     "pan": -0.2,
+     "minIntensity": 0.25
+    },
+    "brass": {
+     "inst": "brass",
+     "gain": 0.62,
+     "pan": -0.28,
+     "minIntensity": 0.55
+    },
+    "horns": {
+     "inst": "brass",
+     "gain": 1.15,
+     "pan": -0.12
+    },
+    "lowBrass": {
+     "inst": "lowBrass",
+     "gain": 0.5,
+     "pan": 0.1,
+     "octave": 2,
+     "minIntensity": 0.7
+    },
+    "choir": {
+     "inst": "choir",
+     "gain": 0.42,
+     "octave": 4,
+     "minIntensity": 0.8
+    },
+    "theremin": {
+     "inst": "theremin",
+     "gain": 0.4,
+     "pan": 0.12,
+     "echo": 0.25
+    },
+    "ooh": {
+     "inst": "choirOoh",
+     "gain": 0.4,
+     "octave": 4
+    },
+    "tremolo": {
+     "inst": "tremoloStrings",
+     "gain": 0.4,
+     "pan": -0.15
+    },
+    "vibes": {
+     "inst": "vibraphone",
+     "gain": 0.6,
+     "pan": 0.22,
+     "echo": 0.3
+    },
+    "harp": {
+     "inst": "harp",
+     "gain": 0.4,
+     "pan": -0.3,
+     "echo": 0.2
+    },
+    "kit": {
+     "inst": "drums",
+     "gain": 0.72
+    },
+    "perc": {
+     "inst": "drums",
+     "gain": 0.36,
+     "reverb": 0.25,
+     "minIntensity": 0.45
+    }
+   },
+   "patterns": {
+    "surf": {
+     "kick": "x...xx.. | x...xx.x",
+     "snare": "..xx..x.",
+     "hat": "xoxoxoxo",
+     "crash": "X | . | . | . | . | . | . | ."
+    },
+    "surfRide": {
+     "kick": "x...xx.. | x...xx.x",
+     "snare": "..xx..X. | ..xx..Xo",
+     "ride": "xoxoxoxo",
+     "crash": "X | . | . | . | x | . | . | ."
+    },
+    "shanty": {
+     "kick": "x.x.x.x.",
+     "snare": "..x...x. | ..x...xo",
+     "ride": "x.xox.xo",
+     "openHat": ".......x | ........",
+     "crash": "x | . | . | . | x | . | . | ."
+    },
+    "swellPerc": {
+     "taiko": "X..x..x.",
+     "tambourine": "..x...x."
+    },
+    "storm": {
+     "taiko": "X.....x.....x...",
+     "tomLow": "x..ox..ox..ox.ox",
+     "tomMid": "..o...x...o...x.",
+     "hat": "x...x...x...x..."
+    },
+    "double": {
+     "kick": "x.x.x.x.",
+     "snare": ".x.x.x.X",
+     "ride": "x.x.x.x.",
+     "crash": "X | . | . | . | x | . | . | ."
+    },
+    "bigPerc": {
+     "taiko": "X..x..x.X..x.ox.",
+     "tambourine": "x.o.x.o.x.o.x.o."
+    },
+    "bassA": "D2 - D2 D2 A2 - D3 A2 | G2 - G2 G2 D3 - B2 G2 | C2 - C2 C2 G2 - C3 G2 | A1 - A1 A1 E2 - A2 C#2 | D2 - D2 D2 A2 - D3 D2 | C2 - C2 C2 G2 - C3 C2 | Bb1 - Bb1 Bb1 F2 - Bb2 Bb1 | A1 - A1 A1 C#2 - E2 C#2",
+    "bassA2": "D2 - D2 D2 A2 - D3 A2 | G2 - G2 G2 D3 - B2 G2 | C2 - C2 C2 G2 - C3 G2 | A1 - A1 A1 E2 - A2 C#2 | D2 - D2 D2 A2 - D3 D2 | C2 - C2 C2 G2 - C3 C2 | Bb1 - Bb1 Bb1 A1 - C#2 - | D2 - A1 A1 D2 - E2 -",
+    "bassB": "F2 - F2 F2 C3 - A2 F2 | C2 - C2 C2 G2 - E2 C2 | G2 - G2 G2 D3 - Bb2 G2 | D2 - D2 D2 A2 - F2 D2 | F2 - F2 F2 C3 - A2 F2 | E2 - E2 E2 G2 - C3 C2 | Bb1 - Bb1 Bb1 F2 - D2 Bb1 | A1 - A1 A1 E2 - C#2 E2",
+    "hook": "D3 - - D3 F3 - A3 - | B3 - A3 F3 G3 - - - | E3 - - E3 G3 - C4 - | C4 - B3 G3 A3 - - - | D4 - - C4 A3 - F3 - | C4 - - Bb3 G3 - E3 - | Bb3 - - A3 F3 - D3 - | C#3 - E3 - A3 - G3 E3",
+    "hookEnd": "D3 - - D3 F3 - A3 - | B3 - A3 F3 G3 - - - | E3 - - E3 G3 - C4 - | C4 - B3 G3 A3 - - - | D4 - - C4 A3 - F3 - | C4 - - Bb3 G3 - E3 - | Bb3 - A3 G3 E3 - C#3 - | D3! - - - - - . .",
+    "hookThirds": "F4 - - F4 A4 - D5 - | D5 - C5 A4 B4 - - - | G4 - - G4 C5 - E5 - | E5 - D5 B4 C5 - - - | F5 - - E5 C5 - A4 - | E5 - - D5 Bb4 - G4 - | D5 - C5 Bb4 G4 - E4 - | F4 - - - - - . .",
+    "chorus": "C5 - - - A4 - C5 - | G4 - - - - - E4 G4 | Bb4 - - - G4 - Bb4 - | A4 - - - - - . . | C5 - D5 E5 F5 - F5 - | G5 - - F5 E5 - C5 - | F5 - - E5 D5 - Bb4 - | C#5 - E5 - A5! - - -"
+   },
+   "sections": {
+    "A1": {
+     "chords": "Dm | G7 | C | Am | Dm | C | Bb | A7",
+     "parts": {
+      "guitar": "@hook",
+      "bass": "@bassA",
+      "accordion": ". | . . . . . B4' D5' B4' | . | . . . . . C5' E5' C5' | . | . | . | . . . . . C#5 E5 G5",
+      "squeeze": ". . x' . . . x' .",
+      "strings": ". | . | . | . | x? - - - | x? - - - | x - - - | x - - -",
+      "brass": ". | . . . . . . x' x!' | . | . . . . . . x' x!' | x!' . . . . . . . | x!' . . . . . . . | x!' . . . . . . . | x - - - - - . .",
+      "lowBrass": ". | . | . | . | r - - - | r - - - | r - - - | r - - -",
+      "kit": "@surf",
+      "perc": "@swellPerc"
+     },
+     "fill": {
+      "kick": "x.......x.......",
+      "snare": "x.xxx.x.........",
+      "tomHigh": "........xx......",
+      "tomMid": "..........xx....",
+      "tomLow": "............xxxX"
+     },
+     "dynamics": {
+      "strings": [
+       0.6,
+       0.6,
+       0.7,
+       1.1
+      ]
+     }
+    },
+    "A2": {
+     "like": "A1",
+     "chords": "Dm | G7 | C | Am | Dm | C | Bb A7 | Dm",
+     "parts": {
+      "guitar": "@hookEnd",
+      "bass": "@bassA2",
+      "accordion": "D5' . . . . . . . | . . . . D5' B4' G4' B4' | . | . . . . E5' C5' A4' C5' | F5? - - E5? C5? - A4? - | E5? - - D5? Bb4? - G4? - | D5? - C5? Bb4? G4? - E4? - | F4 - - - . . A4 Bb4",
+      "chug": "r' r' r' r5' r' r' r5' r'",
+      "strings": ". | . | . | . | x? - - - | x? - - - | x - x - | x - - -",
+      "lowBrass": ". | . | . | . | r - - - | r - - - | r - r - | r - - -",
+      "brass": "x!' . . . . . . . | . . . . . . x' x!' | . | . . . . . . x' x!' | x!' . . . . . . . | x!' . . . . . . . | x!' . . . x!' . . . | x! - - . . . . ."
+     },
+     "fill": {
+      "kick": "x.....x.x.......",
+      "snare": "....x.....xxxxXX",
+      "crash": "x..............."
+     }
+    },
+    "B": {
+     "chords": "F | C | Gm | Dm | F | C/E | Bb | A7",
+     "parts": {
+      "accordion": "@chorus",
+      "guitar": ". | . . C3 E3 G3 - C4 - | . | . . D3 F3 A3 - D4 - | . | . | . . . . . . D3 F3 | A3*4 A3*4 C#4*4 E4*4",
+      "chug": "r' r' r5' r' r' r5' r' r5'",
+      "squeeze": ". . x' . . . x' .",
+      "bass": "@bassB",
+      "strings": "x - - - | x - - - | x - - - | x - - - | x - - - | x - - - | x - - - | x - - -",
+      "brass": ". | . | . | . | x!' . . . . . . . | x!' . . . . . . . | x!' . . . . . . . | x' . x' . x! - - -",
+      "lowBrass": "r - - - | r - - - | r - - - | r - - - | r - - - | r - - - | r - - - | r - - -",
+      "kit": "@shanty",
+      "perc": "@swellPerc"
+     },
+     "fill": {
+      "kick": "x...x...x...x...",
+      "snare": "x..xx..xx.xxXxXX",
+      "tomLow": "........x.x.x.x."
+     },
+     "dynamics": {
+      "strings": [
+       0.6,
+       0.7,
+       1
+      ],
+      "chug": [
+       0.8,
+       1
+      ],
+      "guitar": [
+       0.65,
+       0.65,
+       0.75
+      ],
+      "accordion": [
+       1,
+       1.1
+      ]
+     }
+    },
+    "A3": {
+     "like": "A2",
+     "parts": {
+      "accordion": "@hookThirds",
+      "strings": "x - - - | x - - - | x - - - | x - - - | x - - - | x - - - | x - x - | x - - .",
+      "choir": ". | . | . | . | x - - - | x - - - | x - x - | x - - .",
+      "kit": "@surfRide"
+     }
+    },
+    "storm": {
+     "chords": "Dm | Bb/D Dm | Eb | Dm | Dm | Dm C | Gm | A7",
+     "parts": {
+      "guitar": "D3*2 D3*2 F3*2 D3*2 Eb3*2 D3*2 C#3*2 D3*2 | D3*2 D3*2 Bb3*2 D3*2 A3*2 F3*2 Eb3*2 D3*2 | Eb3*2 Eb3*2 G3*2 Eb3*2 F3*2 Eb3*2 D3*2 Eb3*2 | D3*2 D3*2 F3*2 D3*2 Eb3*2 D3*2 C#3*2 D3*2 | D3*2 D3*2 F3*2 D3*2 Eb3*2 D3*2 C#3*2 D3*2 | D3*2 D3*2 A3*2 D3*2 G3*2 F3*2 E3*2 D3*2 | G3*2 G3*2 Bb3*2 G3*2 A3*2 G3*2 F#3*2 G3*2 | A3*2 A3*2 C#4*2 A3*2 Bb3*2 A3*2 G3*2 E3*2",
+      "theremin": "A4 - - - - - - - | ~Bb4 - - - ~A4 - - - | ~G4 - - - ~Bb4 - - - | ~A4 - - - - - . . | ~D5 - - - - - - - | ~F5 - - - ~E5 - - - | ~D5 - - - ~Bb4 - ~G4 - | ~C#5 - - - ~E5 - - -",
+      "bass": "D2 . . D2 . . D2 . | D2 . . D2 . . A1 . | Eb2 . . Eb2 . . Eb2 . | D2 . . D2 . . A1 . | D2 . . D2 . . D2 . | D2 . . D2 C2 . C2 . | G2 . . G2 . . D2 . | A1 . . A1 . . C#2 .",
+      "strings": ". | . | . | . | x - - - | x - x - | x - - - | x - - -",
+      "choir": "x - - - | x - x - | x - - - | x - - - | x - - - | x - x - | x - - - | x - - -",
+      "brass": ". | . | . | . | . | . | x' . . x' . . x' . | x' . . x' . . x! -",
+      "lowBrass": "r - - - - - . . | . | r - - - - - . . | r - - - - - . . | r - - - - - . . | . | r - - - - - . . | r - - - - - - -",
+      "kit": "@storm",
+      "perc": {
+       "taiko": "x..x..x.",
+       "swell": ". | . | . | . | . | . | . | x"
+      }
+     },
+     "fill": {
+      "taiko": "X..x..x.X.x.xxXX",
+      "tomLow": "x..x..x.x.xxxxxx",
+      "tomMid": "..x..x..x.x.x.x.",
+      "snare": "............xxXX"
+     },
+     "dynamics": {
+      "guitar": [
+       0.75,
+       0.8,
+       1
+      ],
+      "kit": [
+       0.75,
+       0.85,
+       1
+      ],
+      "strings": [
+       0.5,
+       0.6,
+       1.1
+      ]
+     }
+    },
+    "vamp": {
+     "chords": "Dm | Dm | Eb | A7",
+     "parts": {
+      "chug": "D3 D3 F3 D3 Eb3 D3 C#3 D3 | D3 D3 F3 D3 G3 F3 Eb3 D3 | Eb3 Eb3 G3 Eb3 F3 Eb3 D3 Eb3 | A2 A2 C#3 A2 Bb2 A2 C#3 E3",
+      "bass": "D2 . . D2 . . D2 . | D2 . . D2 . . A1 . | Eb2 . . Eb2 . . Eb2 . | A1 . . A1 . . C#2 .",
+      "tremolo": "A4 - - - - - - - | Bb4 - - - A4 - - - | Bb4 - - - G4 - - - | A4 - - - C#5 - E5 -",
+      "guitar": ". | . . . . . . . . | . | . . . . A3?*2 A3*2 C#4*2 E4!*2",
+      "vibes": "A4? . . . . . . . | . . . . . D5? . . | . | .",
+      "kit": {
+       "hat": "x.xox.xo",
+       "kick": "x.....x. | x.....x. | x.....x. | x.x.x.x.",
+       "rim": "..x...x. | ..x...x. | ..x...x. | ..x.x.xx",
+       "tomLow": ". | . | . | ....x.xx",
+       "swell": ". | . | . | x"
+      }
+     },
+     "dynamics": {
+      "tremolo": [
+       0.35,
+       0.5,
+       1.1
+      ],
+      "chug": [
+       0.95,
+       1.15
+      ],
+      "kit": [
+       0.7,
+       0.8,
+       1
+      ]
+     }
+    },
+    "M1": {
+     "chords": "Dm | G7 | C | Am | Dm | C | Bb | A7",
+     "parts": {
+      "guitar": "D4*6 - - D4*2 F4*4 - A4*4 - | B4*4 - A4*2 F4*2 G4*8 - - - | E4*6 - - E4*2 G4*4 - C5*4 - | C5*4 - B4*2 G4*2 A4*8 - - - | D5*6 - - C5*2 A4*4 - F4*4 - | C5*6 - - Bb4*2 G4*4 - E4*4 - | Bb4*6 - - A4*2 F4*4 - D4*4 - | C#4*4 - E4*4 - A4*4 - G4*2 E4*2",
+      "horns": "D4! - - D4 F4 - A4 - | B4 - A4 F4 G4 - - - | E4! - - E4 G4 - C5 - | C5 - B4 G4 A4 - - - | D5! - - C5 A4 - F4 - | C5! - - Bb4 G4 - E4 - | Bb4! - - A4 F4 - D4 - | C#4 - E4 - A4! - - -",
+      "choir": "x - - - | x - - - | x - - - | x - - - | x - - - | x - - - | x - - - | x - - -",
+      "lowBrass": "r - r r r5 - r - | % | % | % | % | % | % | %",
+      "accordion": "v1 v2 v3 v2 v4 v3 v2 v3",
+      "bass": "r r5 r8 r5 r r5 r8 r5",
+      "kit": "@double",
+      "perc": "@bigPerc"
+     },
+     "fill": {
+      "kick": "x.x.x.x.x.x.x.x.",
+      "snare": "x.xxx.xxx.xxXXXX",
+      "tomLow": "....x.x.....x.x.",
+      "taiko": "X...X...X.X.X.X."
+     },
+     "dynamics": {
+      "accordion": [
+       0.55,
+       0.55
+      ],
+      "guitar": [
+       0.68,
+       0.68
+      ]
+     }
+    },
+    "M2": {
+     "like": "M1",
+     "chords": "Dm | G7 | C | Am | Dm | C | Bb A7 | Dm",
+     "parts": {
+      "guitar": "@hookThirds",
+      "choir": "x - - - | x - - - | x - - - | x - - - | x - - - | x - - - | x - x - | x - - -",
+      "lowBrass": "r - r r r5 - r - | % | % | % | % | % | r - r - r - r - | r - r r r - . .",
+      "horns": "D4! - - D4 F4 - A4 - | B4 - A4 F4 G4 - - - | E4! - - E4 G4 - C5 - | C5 - B4 G4 A4 - - - | D5! - - C5 A4 - F4 - | C5! - - Bb4 G4 - E4 - | Bb4! - A4 G4 E4 - C#4 - | D4! - - - D4' D4' D4! -",
+      "strings": "D5 - - - - - - - | D5 - - - B4 - - - | C5 - - - - - - - | C5 - - - E5 - - - | F5 - - - - - - - | E5 - - - - - - - | D5 - - - C#5 - - - | D5 - - - - - - -"
+     }
+    },
+    "M3": {
+     "chords": "F | C | Gm | Dm | F | C/E | Bb | A7",
+     "parts": {
+      "horns": "@chorus",
+      "accordion": "v1 v2 v3 v2 v4 v3 v2 v3",
+      "guitar": "r*4 r5*4 r8*4 r5*4",
+      "choir": "x - - - | x - - - | x - - - | x - - - | x - - - | x - - - | x - - - | x - - -",
+      "strings": "F5 - - - - - - - | E5 - - - - - - - | D5 - - - - - - - | D5 - - - - - - - | F5 - - - A5 - - - | G5 - - - - - - - | F5 - - - D5 - - - | E5 - - - C#5 - - -",
+      "lowBrass": "r - - r r5 - r -",
+      "bass": "r r5 r8 r5 r r5 r8 r5",
+      "kit": "@double",
+      "perc": "@bigPerc"
+     },
+     "fill": {
+      "kick": "x.x.x.x.x.x.x.x.",
+      "snare": "x..xx..xx.xxXXXX",
+      "taiko": "X...X...X.X.X.X."
+     },
+     "dynamics": {
+      "accordion": [
+       0.45,
+       0.5
+      ],
+      "guitar": [
+       0.6,
+       0.8
+      ]
+     }
+    },
+    "harbour": {
+     "chords": "Dm(add9) | % | Bbmaj7 | % | Gm6 | % | A7sus4 | A7",
+     "parts": {
+      "guitar": "D3 - - - - - D3 - | F3 - - - A3 - - - | Bb3 - - - A3 - F3 - | G3 - - - - - - - | G3 - - - - - G3 - | Bb3 - - - E4 - - - | D4 - - - - - - - | C#4 - - - - - . .",
+      "vibes": ". | . . . . . . E5? D5? | . | . . A4? D5 F5 - - - | . | . . . . . . D5? Bb4? | . . A4? D5 E5 - - - | . . E5 - C#5? - A4? -",
+      "bass": "r - - - - - r5 - | r - - - - - - - | r - - - - - r5 - | r - - - - - - - | r - - - - - r5 - | r - - - - - - - | r - - - - - r5 - | r - - - C#2 - - -",
+      "ooh": "x - - - | - - - - | x - - - | - - - - | x - - - | - - - - | x - - - | x - - -",
+      "kit": {
+       "sea": "x | . | . | . | x | . | . | .",
+       "ride": "x...o...",
+       "rim": "......o. | ........",
+       "taiko": "o | . | o | . | o | . | o | ......o."
+      }
+     },
+     "dynamics": {
+      "ooh": [
+       0.6,
+       0.9
+      ]
+     }
+    },
+    "deep": {
+     "like": "harbour",
+     "chords": "Dm | % | C | % | Bb | % | A7sus4 | A7",
+     "parts": {
+      "guitar": ". | . . . . . D3? F3? A3? | . | . . . . . C3? E3? G3? | . | . . . . . Bb2? D3? F3? | A2 - - - D3 - - - | C#3 - - - E3 - - -",
+      "theremin": "D5 - - - - - ~C5 - | ~A4 - - - ~F4 - - - | C5 - - - - - ~Bb4 - | ~G4 - - - ~E4 - - - | Bb4 - - - - - ~A4 - | ~F4 - - - ~D4 - - - | ~E4 - - - - - - - | ~C#5 - - - - - . .",
+      "vibes": "v1 . v2 . v3 . v2 . | v4 . v3 . v2 . . .",
+      "ooh": "x - - - | - - - - | x - - - | - - - - | x - - - | - - - - | x - - - | x - - -"
+     },
+     "dynamics": {
+      "vibes": [
+       0.6,
+       0.75
+      ],
+      "ooh": [
+       0.7,
+       1
+      ]
+     }
+    },
+    "cadence": {
+     "chords": "Bb A7 | Dm | Dm",
+     "parts": {
+      "guitar": "Bb3! - A3 G3 E3 - C#3 - | D3! - - - - - - - | . ",
+      "brass": "x - - - x - - - | x! - - - - - . . | .",
+      "lowBrass": "r - - - r - - - | r - - - - - . . | .",
+      "strings": "x - - - x - - - | x - - - - - - - | - - - - . . . .",
+      "bass": "Bb1 - - - A1 - C#2 - | D2 - - - - - - - | .",
+      "kit": {
+       "taiko": "X...x...X...x.xx | X | .",
+       "crash": ". | X | .",
+       "swell": "x | . | .",
+       "sea": ". | x | ."
+      }
+     }
+    },
+    "lullaby": {
+     "chords": "F | C | Gm | Dm | F | C/E | Bb | A7sus4 A7",
+     "parts": {
+      "vibes": "C5 - - - A4 - C5 - | G4 - - - - - E4? G4? | Bb4 - - - G4 - Bb4 - | A4 - - - - - . . | C5 - D5? E5? F5 - - - | G5 - - F5? E5 - C5 - | F5 - - E5? D5 - Bb4 - | D5 - - - C#5 - - -",
+      "harp": "r? . r5? . r8? . r5? . | % | % | % | % | % | % | r? . r5? . r8? . . .",
+      "ooh": "x - - - | x - - - | x - - - | x - - - | x - - - | x - - - | x - - - | x - x -",
+      "bass": "r? - - - - - - -",
+      "kit": {
+       "sea": "x | . | . | . | x | . | . | ."
+      }
+     },
+     "dynamics": {
+      "ooh": [
+       0.6,
+       0.85
+      ]
+     }
+    }
+   },
+   "states": {
+    "attract": {
+     "form": [
+      "harbour",
+      "deep"
+     ],
+     "bpm": 92
+    },
+    "plunge": {
+     "form": [
+      "vamp"
+     ]
+    },
+    "play": {
+     "form": [
+      "A1",
+      "A2",
+      "B",
+      "A3",
+      "storm",
+      "B",
+      "A3"
+     ],
+     "enter": "beat"
+    },
+    "multiball": {
+     "form": [
+      "M1",
+      "M2",
+      "M3",
+      "M2"
+     ],
+     "bpm": 156,
+     "transpose": 2
+    },
+    "gameover": {
+     "form": [
+      "cadence",
+      "lullaby"
+     ],
+     "loopFrom": 1,
+     "bpm": 96
+    }
+   }
+  },
+  "art": [
+    {"kind": "fill", "color": "ink"},
+    {"kind": "gradient", "at": [235, 505], "r": 640, "color": "#1d8a8c", "color2": "ink"},
+    {"kind": "spiral", "at": [235, 505], "r": 760, "count": 7, "angle": 330, "width": 0.46, "color": "deep"},
+    {"kind": "spiral", "at": [235, 505], "r": 760, "count": 7, "angle": 330, "width": 0.16, "color": "ink", "opacity": 0.75},
+    {"kind": "halftone", "at": [235, 505], "r": 330, "spacing": 7, "color": "aqua", "opacity": 0.3},
+    {"kind": "spiral", "at": [235, 505], "r": 700, "count": 7, "angle": 330, "width": 0.05, "color": "foam", "opacity": 0.9},
+    {"kind": "stars", "count": 70, "r": 3.4, "color": "foam", "opacity": 0.5, "seed": 4},
+    {"kind": "halftone", "at": [235, 1010], "r": 250, "spacing": 7, "color": "blood", "opacity": 0.9},
+    {"kind": "halftone", "at": [235, 90], "r": 230, "spacing": 7, "color": "brass", "opacity": 0.35},
+    {"kind": "tentacle", "points": [[330, 360], [392, 430], [384, 560], [330, 640], [352, 742], [432, 800], [440, 900], [380, 985], [300, 975]], "width": 46, "width2": 5, "color": "blood", "color2": "brass", "stroke": "ink", "strokeWidth": 3.4, "flip": true},
+    {"kind": "tentacle", "points": [[140, 360], [78, 430], [86, 560], [140, 640], [118, 742], [40, 800], [30, 900], [90, 985], [170, 975]], "width": 46, "width2": 5, "color": "blood", "color2": "brass", "stroke": "ink", "strokeWidth": 3.4},
+    {"kind": "tentacle", "points": [[205, 345], [128, 352], [60, 300], [44, 200], [96, 120], [166, 130], [176, 176], [146, 190]], "width": 44, "width2": 4, "color": "coral", "color2": "foam", "stroke": "ink", "strokeWidth": 3.4, "flip": true},
+    {"kind": "tentacle", "points": [[265, 345], [342, 352], [410, 300], [426, 200], [374, 120], [304, 130], [294, 176], [324, 190]], "width": 44, "width2": 4, "color": "coral", "color2": "foam", "stroke": "ink", "strokeWidth": 3.4},
+    {"kind": "tentacle", "points": [[215, 360], [150, 410], [118, 520], [150, 630], [222, 650], [246, 616], [226, 596]], "width": 50, "width2": 4, "color": "coral", "color2": "foam", "stroke": "ink", "strokeWidth": 3.4},
+    {"kind": "tentacle", "points": [[255, 360], [322, 410], [356, 520], [322, 636], [240, 700], [150, 716], [96, 680], [104, 640], [130, 642]], "width": 50, "width2": 4, "color": "coral", "color2": "foam", "stroke": "ink", "strokeWidth": 3.4, "flip": true},
+    {"kind": "circle", "at": [235, 505], "r": 74, "color": "ink"},
+    {"kind": "rings", "at": [235, 505], "r": 84, "r2": 62, "count": 2, "color": "foam", "color2": "brass", "width": 2.4},
+    {"kind": "path", "d": "M-60 10 L-48 26 L44 26 L62 4 L40 8 L-40 8 Z M-30 6 L-30 -44 M4 6 L4 -56 M30 6 L30 -38 M-30 -42 Q-10 -30 -28 -10 L-46 -10 Q-34 -26 -30 -42 Z M4 -54 Q28 -38 6 -12 L-18 -12 Q0 -32 4 -54 Z M30 -36 Q48 -24 32 -6 L14 -6 Q28 -20 30 -36 Z", "at": [235, 892], "angle": -9, "width": 0.86, "color": "foam", "stroke": "ink", "strokeWidth": 2.6},
+    {"kind": "waves", "at": [135, 905], "size": [200, 70], "spacing": 17, "r": 52, "width": 4, "color": "teal", "color2": "aqua"},
+    {"kind": "text", "at": [235, 768], "text": "Maelstrom", "fontSize": 31, "color": "foam", "stroke": "ink", "strokeWidth": 8, "arc": 460},
+    {"kind": "text", "at": [235, 646], "text": "FATHOMS", "font": "Barlow Condensed", "fontSize": 13, "tracking": 3, "color": "foam", "stroke": "ink", "strokeWidth": 4},
+    {"kind": "grain", "count": 16000, "color": "#000000", "color2": "#ffffff", "opacity": 0.07}
+  ],
+  "backglass": [
+    {"kind": "fill", "color": "ink"},
+    {"kind": "gradient", "at": [300, 330], "r": 420, "color": "#1d8a8c", "color2": "ink"},
+    {"kind": "sunburst", "at": [300, 330], "count": 34, "color": "deep", "opacity": 0.8},
+    {"kind": "circle", "at": [300, 150], "r": 92, "color": "brass"},
+    {"kind": "halftone", "at": [300, 150], "r": 170, "spacing": 7, "color": "coral", "opacity": 0.7},
+    {"kind": "tentacle", "points": [[60, 430], [40, 300], [110, 200], [90, 90], [170, 50], [214, 96], [180, 128]], "width": 56, "width2": 5, "color": "coral", "color2": "foam", "stroke": "ink", "strokeWidth": 3.4, "flip": true},
+    {"kind": "tentacle", "points": [[540, 430], [560, 300], [490, 200], [510, 90], [430, 50], [386, 96], [420, 128]], "width": 56, "width2": 5, "color": "coral", "color2": "foam", "stroke": "ink", "strokeWidth": 3.4},
+    {"kind": "tentacle", "points": [[170, 430], [150, 340], [210, 270], [190, 200], [236, 180]], "width": 50, "width2": 5, "color": "blood", "color2": "brass", "stroke": "ink", "strokeWidth": 3.4, "flip": true},
+    {"kind": "tentacle", "points": [[430, 430], [450, 340], [390, 270], [410, 200], [364, 180]], "width": 50, "width2": 5, "color": "blood", "color2": "brass", "stroke": "ink", "strokeWidth": 3.4},
+    {"kind": "path", "d": "M-60 10 L-48 26 L44 26 L62 4 L40 8 L-40 8 Z M-30 6 L-30 -44 M4 6 L4 -56 M30 6 L30 -38 M-30 -42 Q-10 -30 -28 -10 L-46 -10 Q-34 -26 -30 -42 Z M4 -54 Q28 -38 6 -12 L-18 -12 Q0 -32 4 -54 Z M30 -36 Q48 -24 32 -6 L14 -6 Q28 -20 30 -36 Z", "at": [300, 168], "angle": -12, "width": 1.5, "color": "foam", "stroke": "ink", "strokeWidth": 3},
+    {"kind": "waves", "at": [0, 225], "size": [600, 190], "spacing": 30, "r": 110, "width": 9, "color": "teal", "color2": "deep"},
+    {"kind": "text", "at": [300, 292], "text": "Maelstrom", "fontSize": 112, "color": "foam", "stroke": "ink", "strokeWidth": 26},
+    {"kind": "text", "at": [300, 365], "text": "SOMETHING DOWN THERE IS AWAKE", "font": "Barlow Condensed", "fontSize": 25, "tracking": 5, "color": "brass", "stroke": "ink", "strokeWidth": 8},
+    {"kind": "grain", "count": 9000, "color": "#000000", "color2": "#ffffff", "opacity": 0.08}
+  ]
+}

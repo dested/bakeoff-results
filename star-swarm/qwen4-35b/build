@@ -1,0 +1,11 @@
+#!/usr/bin/env bash
+set -euo pipefail
+cd "$(dirname "$0")"
+
+for f in js/*.js server.js tools/*.js tools/*.mjs; do
+  [ -f "$f" ] && node --check "$f"
+done
+
+node tools/check.mjs
+date -u +"%Y-%m-%dT%H:%M:%SZ" > .buildstamp
+echo "build ok"

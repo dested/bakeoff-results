@@ -1,0 +1,206 @@
+{
+"file": "six.csv",
+"what": "6 rows, one person three times",
+"rows": 6,
+"waiting": [],
+"records": [
+{
+"line": 2,
+"rec": {
+"name": "Hugh Garrison",
+"email": "hugh.garrison@post.example",
+"phone": "5559908766",
+"street": "1299 Stone Bridge Rd",
+"city": "Harrow Landing",
+"postcode": "04163",
+"since": "2011-07-10",
+"owesCents": 6499,
+"mayEmail": null,
+"extra": {}
+},
+"waits": null
+},
+{
+"line": 3,
+"rec": {
+"name": "Diane Padilla",
+"email": "diane_padilla35@shoreline.example",
+"phone": "5559427616",
+"street": "1364 Heron Way",
+"city": "Cutter's Bend",
+"postcode": "04188",
+"since": "2020-06-25",
+"owesCents": 0,
+"mayEmail": null,
+"extra": {}
+},
+"waits": null
+},
+{
+"line": 4,
+"rec": {
+"name": "DIANE Padilla",
+"email": "DIANE_PADILLA35@SHORELINE.EXAMPLE",
+"phone": null,
+"street": "1364 Heron Way",
+"city": "Cutter's Bend",
+"postcode": "04188",
+"since": null,
+"owesCents": 4200,
+"mayEmail": null,
+"extra": {}
+},
+"waits": null
+},
+{
+"line": 5,
+"rec": {
+"name": "Emily Vogel",
+"email": "emilyvogel@lakemail.example",
+"phone": "5555486542",
+"street": "839 Boathouse Ln",
+"city": "Harrow Landing",
+"postcode": "04163",
+"since": "2011-03-06",
+"owesCents": 0,
+"mayEmail": null,
+"extra": {}
+},
+"waits": null
+},
+{
+"line": 6,
+"rec": {
+"name": "Diane Padilla",
+"email": "diane_padilla35@shoreline.example",
+"phone": "5552223344",
+"street": "9 Main St",
+"city": "Cutter's Bend",
+"postcode": "04188",
+"since": null,
+"owesCents": null,
+"mayEmail": null,
+"extra": {}
+},
+"waits": null
+},
+{
+"line": 7,
+"rec": {
+"name": "Francis Birdsall",
+"email": "francisbirdsall@post.example",
+"phone": "5555634347",
+"street": "1841 Sawmill Rd",
+"city": "Marl Bay",
+"postcode": "04219",
+"since": "2025-07-12",
+"owesCents": 270866,
+"mayEmail": null,
+"extra": {}
+},
+"waits": null
+}
+],
+"columns": [
+[
+"Name",
+[
+"name"
+]
+],
+[
+"Phone",
+[
+"phone"
+]
+],
+[
+"Email",
+[
+"email"
+]
+],
+[
+"Street",
+[
+"street"
+]
+],
+[
+"Town",
+[
+"city"
+]
+],
+[
+"Zip",
+[
+"postcode"
+]
+],
+[
+"Since",
+[
+"since"
+]
+],
+[
+"Owes",
+[
+"owesCents"
+]
+]
+],
+"headless": false,
+"id": "t05",
+"customers": [
+{
+"name": "Hugh Garrison",
+"email": "hugh.garrison@post.example",
+"phone": "5559908766",
+"street": "1299 Stone Bridge Rd",
+"city": "Harrow Landing",
+"postcode": "04163",
+"since": "2011-07-10",
+"owesCents": 6499,
+"mayEmail": null,
+"extra": {}
+},
+{
+"name": "Diane Padilla",
+"email": "diane_padilla35@shoreline.example",
+"phone": "5552223344",
+"street": "9 Main St",
+"city": "Cutter's Bend",
+"postcode": "04188",
+"since": "2020-06-25",
+"owesCents": 4200,
+"mayEmail": null,
+"extra": {}
+},
+{
+"name": "Emily Vogel",
+"email": "emilyvogel@lakemail.example",
+"phone": "5555486542",
+"street": "839 Boathouse Ln",
+"city": "Harrow Landing",
+"postcode": "04163",
+"since": "2011-03-06",
+"owesCents": 0,
+"mayEmail": null,
+"extra": {}
+},
+{
+"name": "Francis Birdsall",
+"email": "francisbirdsall@post.example",
+"phone": "5555634347",
+"street": "1841 Sawmill Rd",
+"city": "Marl Bay",
+"postcode": "04219",
+"since": "2025-07-12",
+"owesCents": 270866,
+"mayEmail": null,
+"extra": {}
+}
+]
+}

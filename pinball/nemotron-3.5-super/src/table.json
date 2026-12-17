@@ -1,0 +1,45 @@
+{
+  "id": "classic",
+  "width": 600,
+  "height": 1020,
+  "gravity": [0, 720],
+  "spawn": [300, 820],
+  "launchSpeed": 1500,
+  "walls": [
+    { "p1": [24, 30], "p2": [24, 985], "thickness": 10, "bounce": 0.4, "friction": 0.15 },
+    { "p1": [576, 30], "p2": [576, 985], "thickness": 10, "bounce": 0.4, "friction": 0.15 },
+    { "p1": [24, 30], "p2": [576, 30], "thickness": 10, "bounce": 0.5, "friction": 0.1 },
+    { "p1": [24, 985], "p2": [150, 1010], "thickness": 10, "bounce": 0.35, "friction": 0.2 },
+    { "p1": [450, 1010], "p2": [576, 985], "thickness": 10, "bounce": 0.35, "friction": 0.2 },
+    { "p1": [160, 830], "p2": [130, 950], "thickness": 10, "bounce": 0.5, "friction": 0.15 },
+    { "p1": [440, 830], "p2": [470, 950], "thickness": 10, "bounce": 0.5, "friction": 0.15 },
+    { "p1": [130, 950], "p2": [160, 990], "thickness": 10, "bounce": 0.4, "friction": 0.2 },
+    { "p1": [440, 990], "p2": [470, 950], "thickness": 10, "bounce": 0.4, "friction": 0.2 },
+    { "p1": [150, 1010], "p2": [230, 1010], "thickness": 10, "bounce": 0.3, "friction": 0.2 },
+    { "p1": [370, 1010], "p2": [450, 1010], "thickness": 10, "bounce": 0.3, "friction": 0.2 },
+    { "p1": [230, 1010], "p2": [245, 900], "thickness": 10, "bounce": 0.5, "friction": 0.15 },
+    { "p1": [370, 1010], "p2": [355, 900], "thickness": 10, "bounce": 0.5, "friction": 0.15 }
+  ],
+  "flippers": [
+    { "id": "left", "pivot": [160, 960], "length": 115, "thickness": 14, "rest": -0.25, "flipped": -1.15, "speed": 11, "spring": 30, "damping": 5, "side": "left" },
+    { "id": "right", "pivot": [440, 960], "length": 115, "thickness": 14, "rest": -0.25, "flipped": -2.05, "speed": 11, "spring": 30, "damping": 5, "side": "right" }
+  ],
+  "bumpers": [
+    { "x": 185, "y": 430, "radius": 30, "bounce": 0.85, "score": 100 },
+    { "x": 300, "y": 340, "radius": 30, "bounce": 0.85, "score": 100 },
+    { "x": 415, "y": 430, "radius": 30, "bounce": 0.85, "score": 100 }
+  ],
+  "slingshots": [
+    { "p1": [145, 790], "p2": [215, 730], "kick": 900 },
+    { "p1": [385, 730], "p2": [455, 790], "kick": 900 }
+  ],
+  "targets": [
+    { "x": 150, "y": 105, "w": 52, "h": 22, "score": 500 },
+    { "x": 298, "y": 85, "w": 52, "h": 22, "score": 500 },
+    { "x": 446, "y": 105, "w": 52, "h": 22, "score": 500 }
+  ],
+  "lanes": [
+    { "p1": [175, 890], "p2": [215, 800], "score": 1000 },
+    { "p1": [425, 890], "p2": [385, 800], "score": 1000 }
+  ]
+}

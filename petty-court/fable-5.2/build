@@ -1,0 +1,14 @@
+#!/usr/bin/env bash
+# Installs dependencies and exports the app for the web into ./dist
+set -euo pipefail
+cd "$(dirname "$0")"
+export CI=1
+export EXPO_NO_TELEMETRY=1
+if [ -f package-lock.json ]; then
+  npm ci --no-audit --no-fund
+else
+  npm install --no-audit --no-fund
+fi
+rm -rf dist
+npx expo export --platform web --output-dir dist
+echo "Exported to ./dist"

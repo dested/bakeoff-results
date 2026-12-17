@@ -1,0 +1,60 @@
+{
+  "expo": {
+    "name": "Roo Court",
+    "slug": "roo-court",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/images/icon.png",
+    "scheme": "roocourt",
+    "userInterfaceStyle": "light",
+    "backgroundColor": "#F3EADB",
+    "ios": {
+      "supportsTablet": false,
+      "bundleIdentifier": "com.roocourt.app"
+    },
+    "android": {
+      "package": "com.roocourt.app",
+      "adaptiveIcon": {
+        "backgroundColor": "#F5B82E",
+        "foregroundImage": "./assets/images/icon.png"
+      }
+    },
+    "web": {
+      "output": "single",
+      "favicon": "./assets/images/favicon.png",
+      "name": "Roo Court",
+      "shortName": "Roo Court",
+      "themeColor": "#F3EADB",
+      "backgroundColor": "#F3EADB"
+    },
+    "plugins": [
+      [
+        "expo-router",
+        {
+          "asyncRoutes": false
+        }
+      ],
+      "expo-audio",
+      "expo-sharing",
+      [
+        "expo-splash-screen",
+        {
+          "backgroundColor": "#F5B82E",
+          "image": "./assets/images/splash.png",
+          "imageWidth": 160
+        }
+      ],
+      [
+        "expo-image-picker",
+        {
+          "photosPermission": "Roo Court needs your photos to admit them into evidence.",
+          "cameraPermission": "Roo Court needs the camera to photograph the scene of the crime."
+        }
+      ],
+      "expo-asset"
+    ],
+    "experiments": {
+      "typedRoutes": false
+    }
+  }
+}

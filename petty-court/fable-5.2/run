@@ -1,0 +1,5 @@
+#!/usr/bin/env bash
+# Serves the web export. Usage: ./run --port 8080
+set -euo pipefail
+cd "$(dirname "$0")"
+exec node scripts/serve.mjs "$@"

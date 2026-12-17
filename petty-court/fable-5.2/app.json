@@ -1,0 +1,44 @@
+{
+  "expo": {
+    "name": "Tiny Claims",
+    "slug": "tiny-claims",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/images/icon.png",
+    "scheme": "tinyclaims",
+    "userInterfaceStyle": "light",
+    "ios": {
+      "supportsTablet": false,
+      "infoPlist": {
+        "NSCameraUsageDescription": "Tiny Claims uses the camera so you can photograph the evidence.",
+        "NSPhotoLibraryUsageDescription": "Tiny Claims lets you pick a photo to submit as evidence."
+      }
+    },
+    "android": {
+      "adaptiveIcon": {
+        "backgroundColor": "#FFC83D",
+        "foregroundImage": "./assets/images/icon.png"
+      }
+    },
+    "web": {
+      "output": "single",
+      "bundler": "metro",
+      "favicon": "./assets/images/favicon.png"
+    },
+    "plugins": [
+      "expo-router",
+      [
+        "expo-splash-screen",
+        {
+          "backgroundColor": "#FFC83D",
+          "image": "./assets/images/splash-icon.png",
+          "imageWidth": 160
+        }
+      ],
+      "expo-audio",
+      "expo-sharing",
+      "expo-font",
+      "expo-asset"
+    ]
+  }
+}

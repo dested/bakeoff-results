@@ -139,6 +139,7 @@ A pinball table with real weight in the ball
 | Opus 5.5, xhigh | 6 of 6 | $42.43 | 2 h 10 min | [opus-5.5](pinball/opus-5.5) |
 | Qwen4 35B | 6 of 6 | $0.14 | 49 min | [qwen4-35b](pinball/qwen4-35b) |
 | Sonnet 5.5, xhigh | 6 of 6 | $20.16 | 2 h 34 min | [sonnet-5.5](pinball/sonnet-5.5) |
+| Nemotron 3.5 Super | 3 of 6 | $2.01 | 22 min | [nemotron-3.5-super](pinball/nemotron-3.5-super) |
 
 ### Star swarm
 
@@ -280,11 +281,13 @@ A phone app where friends sue each other over nothing
 | Model | Checks passed | Cost | Time | Code |
 | --- | --- | --- | --- | --- |
 | DeepSeek V4.1 Flash | 6 of 6 | $0.49 | 55 min | [deepseek-v4.1-flash](petty-court/deepseek-v4.1-flash) |
+| Fable 5.2, xhigh | 6 of 6 | $155.39 | 3 h 7 min | [fable-5.2](petty-court/fable-5.2) |
 | Gemini 4 Neon, xhigh | 6 of 6 | $5.68 | 42 min | [neon-4](petty-court/neon-4) |
 | GPT-6.3 Astra, xhigh | 6 of 6 | $11.49 | 36 min | [astra-6.3](petty-court/astra-6.3) |
 | Hy4 | 6 of 6 | $0.76 | 1 h 39 min | [hy4](petty-court/hy4) |
 | Kimi K3.1 Pro | 6 of 6 | $4.31 | 1 h 4 min | [kimi-k3.1-pro](petty-court/kimi-k3.1-pro) |
 | MiniMax M3.1 Flash | 6 of 6 | $0.77 | 1 h 1 min | [minimax-m3.1-flash](petty-court/minimax-m3.1-flash) |
+| Opus 5.5, xhigh | 6 of 6 | $98.17 | 3 h 32 min | [opus-5.5](petty-court/opus-5.5) |
 | Qwen4 35B | 6 of 6 | $0.15 | 51 min | [qwen4-35b](petty-court/qwen4-35b) |
 | Mistral Large 4 | 5 of 6 | $1.52 | 53 min | [mistral-large-4](petty-court/mistral-large-4) |
 | MiMo V2.6 Pro | 4 of 6 | $0.63 | 1 h 39 min | [mimo-v2.6-pro](petty-court/mimo-v2.6-pro) |

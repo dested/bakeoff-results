@@ -1,0 +1,5 @@
+#!/usr/bin/env bash
+# Builds dist/ from src/ and assets/. No dependencies beyond Node.
+set -euo pipefail
+cd "$(dirname "$0")"
+node scripts/build.mjs

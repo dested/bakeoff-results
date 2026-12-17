@@ -1,0 +1,6 @@
+#!/usr/bin/env bash
+# ./run --port <n>  serves the built page at http://127.0.0.1:<n>/
+set -euo pipefail
+cd "$(dirname "$0")"
+[ -f dist/index.html ] || ./build
+exec node server.mjs "$@"

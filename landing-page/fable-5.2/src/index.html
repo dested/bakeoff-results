@@ -1,0 +1,678 @@
+<!doctype html>
+<html lang="en" data-finish="brass" style="--lit:3">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Porchlight. A lamp that shows who's home.</title>
+<meta name="description" content="Porchlight is a small brass lamp for the front door. Everybody in the family has a switch. Press yours when you get home, and it glows. No app, no account, no internet.">
+<meta name="theme-color" content="#130e09">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='16' r='15' fill='%23130e09'/%3E%3Ccircle cx='16' cy='16' r='9' fill='%23c79b45'/%3E%3Ccircle cx='16' cy='16' r='6.5' fill='%23ffc45a'/%3E%3C/svg%3E">
+<link rel="preload" href="fonts/fraunces.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/fraunces-italic.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/instrument-sans.woff2" as="font" type="font/woff2" crossorigin>
+<style>
+@font-face{font-family:"Fraunces";src:url(fonts/fraunces.woff2) format("woff2");font-weight:100 900;font-style:normal;font-display:swap}
+@font-face{font-family:"Fraunces";src:url(fonts/fraunces-italic.woff2) format("woff2");font-weight:100 900;font-style:italic;font-display:swap}
+@font-face{font-family:"Instrument Sans";src:url(fonts/instrument-sans.woff2) format("woff2");font-weight:400 700;font-style:normal;font-display:swap}
+
+:root{
+  --night:#130e09; --night-2:#1b140c;
+  --dusk:#0e1418;
+  --cream:#f6eddc; --paper:#ecdfc6;
+  --ink:#241a10; --ink-soft:#574733; --brass-ink:#644a12;
+  --brass:#dfbc70; --amber:#ffb648;
+  --on-night:#f6ecd8; --on-night-soft:#cdbda2;
+  --rule:#cdbb98;
+  --serif:"Fraunces",Georgia,"Times New Roman",serif;
+  --sans:"Instrument Sans",system-ui,-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+  --pad:clamp(1rem,4.4vw,5rem);
+  --max:82rem;
+  --edge:max(var(--pad),calc((100vw - 88rem) / 2 + var(--pad)));
+}
+*,*::before,*::after{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;text-size-adjust:100%;scroll-behavior:smooth}
+body{margin:0;background:var(--night);color:var(--ink);font-family:var(--sans);font-size:clamp(1rem,.94rem + .28vw,1.1875rem);line-height:1.55;-webkit-font-smoothing:antialiased}
+h1,h2,h3,p,ol,ul,dl,dd,figure,fieldset{margin:0;padding:0}
+ol,ul{list-style:none}
+fieldset{border:0;min-width:0}
+a{color:inherit}
+h1,h2,h3,.serif{font-family:var(--serif);font-weight:400;font-optical-sizing:auto}
+h2{font-size:clamp(2.1rem,1.1rem + 3.7vw,4.5rem);line-height:1.02;letter-spacing:-.022em;text-wrap:balance}
+.vh{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+.skip{position:absolute;left:1rem;top:-4rem;z-index:10;background:var(--amber);color:#1c1105;padding:.6rem 1rem;border-radius:.4rem;font-weight:600;text-decoration:none}
+.skip:focus{top:1rem}
+:focus-visible{outline:3px solid var(--amber);outline-offset:3px;border-radius:2px}
+.light :focus-visible{outline-color:#3b2a08}
+.wrap{max-width:calc(var(--max) + 6rem);margin:0 auto;padding-inline:var(--pad)}
+.kicker{font-size:.8125rem;font-weight:600;letter-spacing:.14em;text-transform:uppercase}
+
+.grain::after{content:"";position:absolute;inset:0;z-index:-1;pointer-events:none;opacity:.07;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 1  0 0 0 0 1  0 0 0 0 1  0 0 0 .6 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E")}
+
+/* ---------- hero ---------- */
+.hero{position:relative;isolation:isolate;overflow:hidden;color:var(--on-night);background:radial-gradient(120% 80% at 50% 100%,#2b1d0f 0%,#1b130b 46%,var(--night) 100%)}
+.bar{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:1.15rem var(--pad);max-width:calc(var(--max) + 6rem);margin:0 auto}
+.mark{display:inline-flex;align-items:center;gap:.6rem;font-family:var(--serif);font-size:1.45rem;font-weight:500;letter-spacing:-.015em;text-decoration:none}
+.mark i{width:.62em;height:.62em;border-radius:50%;background:radial-gradient(circle at 42% 38%,#fff8dc,#ffc35c 50%,#dc8318);box-shadow:0 0 .75em .1em rgba(255,170,64,.75)}
+.bar-nav{display:none;gap:clamp(1.1rem,2.4vw,2.5rem);font-size:.9375rem;color:var(--on-night-soft)}
+.bar-nav a{text-decoration:none;padding:.45rem 0;border-bottom:1px solid transparent}
+.bar-nav a:hover{color:var(--on-night);border-bottom-color:rgba(223,188,112,.6)}
+@media(min-width:860px){.bar-nav{display:flex}}
+.bar-cta{font-size:.9375rem;font-weight:600;text-decoration:none;padding:.55rem 1rem;border:1px solid rgba(223,188,112,.55);border-radius:99px;color:var(--brass);white-space:nowrap}
+.bar-cta:hover{background:rgba(223,188,112,.12)}
+
+.hero-grid{display:grid;grid-template-columns:minmax(0,1fr);grid-template-areas:"h" "lede" "stage" "form"}
+.hero h1{grid-area:h;margin:clamp(1.25rem,4vw,3rem) var(--edge) 0;font-size:clamp(2.7rem,1.05rem + 6.3vw,7.4rem);line-height:.96;letter-spacing:-.032em;font-weight:380}
+.hero h1 em{display:block;font-style:italic;font-weight:340;color:var(--brass);letter-spacing:-.025em}
+.lede{grid-area:lede;margin:1.25rem var(--edge) 0;max-width:34rem;color:var(--on-night-soft)}
+.lede strong{color:var(--on-night);font-weight:500}
+.hero .signup{grid-area:form;margin:1.5rem var(--edge) 2.5rem}
+.stage{grid-area:stage;position:relative;padding:clamp(3.75rem,9vw,6.5rem) 0 0}
+@media(min-width:900px){
+  .hero-grid{grid-template-columns:minmax(0,1.12fr) minmax(0,.88fr);grid-template-areas:"h lede" "h form" "stage stage";align-items:start}
+  .hero h1{margin-right:0}
+  .lede{margin:calc(clamp(1.25rem,4vw,3rem) + .9rem) var(--edge) 0 clamp(1.5rem,3vw,3.5rem);max-width:none}
+  .hero .signup{margin:1.4rem var(--edge) 0 clamp(1.5rem,3vw,3.5rem);max-width:none}
+  .stage{padding-top:clamp(4rem,6.5vw,6rem)}
+}
+.wallglow{position:absolute;left:50%;bottom:0;width:min(150%,1700px);height:150%;transform:translateX(-50%);z-index:-1;pointer-events:none;
+  background:radial-gradient(46% 46% at 50% 74%,rgba(255,170,66,.5) 0,rgba(255,146,44,.2) 38%,rgba(255,140,40,.06) 62%,transparent 78%);
+  opacity:calc(.05 + var(--lit) * .15);transition:opacity .7s ease}
+.lamp-wrap{container-type:inline-size;width:100%;max-width:54rem;margin:0 auto;padding-inline:clamp(.5rem,3vw,3rem)}
+
+/* ---------- the lamp (all CSS, all em: 40em wide) ---------- */
+.lamp{position:relative;width:40em;font-size:2.5cqw;margin:0 auto}
+.lamp::after{content:"";position:absolute;left:2%;right:2%;bottom:-.75em;height:1.6em;z-index:-1;background:radial-gradient(50% 50% at 50% 50%,rgba(0,0,0,.8),transparent 72%)}
+.lamp-body{--metal:linear-gradient(180deg,#86621f 0%,#d3ab59 7%,#fcecb6 15.5%,#efcf82 23%,#c69a42 45%,#976f28 69%,#6a4a16 86%,#a07a33 95%,#50360e 100%);
+  position:relative;height:8.4em;margin:0 1.1em;border-radius:.85em;display:flex;justify-content:center;
+  background:repeating-linear-gradient(90deg,rgba(255,255,255,.04) 0 1px,rgba(0,0,0,.035) 1px 3px),var(--metal);
+  box-shadow:inset 0 0 0 .06em rgba(52,30,4,.65),0 1.1em 1.1em -.45em rgba(0,0,0,.8)}
+.cap{position:absolute;top:-.34em;bottom:-.34em;width:2.15em;border-radius:.5em;
+  background:repeating-linear-gradient(180deg,rgba(40,22,0,.2) 0 .07em,transparent .07em .25em),var(--metal);
+  box-shadow:inset 0 0 0 .06em rgba(52,30,4,.6),0 .5em .7em -.2em rgba(0,0,0,.7)}
+.cap.l{left:-1.1em}.cap.r{right:-1.1em}
+.switches{display:grid;grid-template-columns:repeat(6,5.75em)}
+.sw{all:unset;box-sizing:border-box;position:relative;display:grid;place-items:center;cursor:pointer;-webkit-tap-highlight-color:transparent;touch-action:manipulation}
+.sw::before{content:"";position:absolute;left:50%;top:50%;width:22em;height:22em;margin:-11em 0 0 -11em;border-radius:50%;pointer-events:none;z-index:-1;
+  background:radial-gradient(circle,rgba(255,184,84,.6) 0,rgba(255,156,54,.24) 26%,rgba(255,140,40,.08) 48%,transparent 68%);
+  opacity:0;transition:opacity .55s ease}
+.sw[aria-pressed="true"]::before{opacity:1}
+.lens{position:relative;z-index:2;display:block;width:4.5em;height:4.5em;border-radius:50%;
+  background:linear-gradient(180deg,#fff3c6 0%,#cfa44e 34%,#73511a 100%);
+  box-shadow:0 .14em .28em rgba(0,0,0,.6),inset 0 0 0 .05em rgba(50,30,5,.6);transition:transform .14s ease}
+.lens::before,.lens::after{content:"";position:absolute;inset:.42em;border-radius:50%}
+.lens::before{background:radial-gradient(58% 40% at 35% 23%,rgba(255,244,214,.4),transparent 72%),radial-gradient(circle at 50% 62%,#6d5532 0%,#3d2c16 52%,#1c130a 100%);
+  box-shadow:inset 0 .16em .36em rgba(0,0,0,.75),0 0 0 .07em #2a1c08}
+.lens::after{background:radial-gradient(58% 40% at 35% 23%,rgba(255,255,255,.55),transparent 72%),radial-gradient(circle at 50% 48%,#fffdf0 0%,#fff0b8 22%,#ffd373 47%,#ffab3c 74%,#e3831a 100%);
+  box-shadow:0 0 1em .16em rgba(255,188,88,.9),0 0 3.2em .9em rgba(255,150,50,.42),inset 0 0 .5em rgba(255,255,255,.5);
+  opacity:0;transition:opacity .38s ease}
+.sw[aria-pressed="true"] .lens::after,.lens.lit::after{opacity:1}
+.sw:hover .lens{transform:scale(1.025)}
+.sw:active .lens{transform:scale(.95)}
+.sw:focus-visible{outline:none}
+.sw:focus-visible .lens{box-shadow:0 0 0 .2em #130e09,0 0 0 .42em #fff}
+.feet{position:relative;z-index:1;display:flex;justify-content:space-between;padding:0 6.6em;height:.85em}
+.feet i{width:3.4em;border-radius:0 0 .3em .3em;background:linear-gradient(90deg,#4a3410,#b08a3c 45%,#4a3410)}
+[data-finish="black"] .lamp-body{--metal:linear-gradient(180deg,#1b1a19 0%,#55524e 7%,#96918a 15.5%,#56534f 23%,#2c2b29 45%,#1b1a19 69%,#0c0c0b 86%,#2f2d2a 95%,#060606 100%)}
+[data-finish="black"] .lamp-body,[data-finish="black"] .cap{box-shadow:inset 0 0 0 .06em rgba(0,0,0,.8),0 1.1em 1.1em -.45em rgba(0,0,0,.8)}
+[data-finish="black"] .cap{background:repeating-linear-gradient(180deg,rgba(0,0,0,.35) 0 .07em,transparent .07em .25em),var(--metal)}
+[data-finish="black"] .feet i{background:linear-gradient(90deg,#0b0b0b,#3a3835 45%,#0b0b0b)}
+
+.shelf{position:relative;margin-top:-1px;border-top:1px solid #8c6c44;background:linear-gradient(180deg,#5a4128 0,#3a2817 .5rem,#1d140b .5rem,#120c07 100%)}
+.shelf::before{content:"";position:absolute;left:50%;top:0;width:min(70rem,120%);height:.5rem;transform:translateX(-50%);pointer-events:none;
+  background:radial-gradient(50% 100% at 50% 0,rgba(255,196,110,.85),transparent 70%);opacity:calc(var(--lit) * .16);transition:opacity .7s ease}
+.shelf-in{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:.75rem 1.5rem;max-width:calc(var(--max) + 6rem);margin:0 auto;padding:1.35rem var(--pad) 1.4rem}
+.status{display:flex;flex-wrap:wrap;align-items:baseline;gap:.1rem .6em;font-family:var(--serif);font-size:clamp(1.15rem,1rem + .7vw,1.6rem);letter-spacing:-.01em}
+.status [data-status]{white-space:nowrap}
+.status .hint{font-family:var(--sans);font-size:.9375rem;letter-spacing:0;color:var(--on-night-soft);white-space:nowrap}
+.finish{display:flex;align-items:center;gap:.25rem;padding:.25rem;border:1px solid rgba(223,188,112,.4);border-radius:99px}
+.finish label{position:relative;cursor:pointer}
+.finish input{position:absolute;inset:0;opacity:0;margin:0;cursor:pointer}
+.finish span{display:flex;align-items:center;gap:.5rem;padding:.4rem .95rem .4rem .7rem;border-radius:99px;font-size:.9375rem;font-weight:500;color:var(--on-night-soft)}
+.finish span::before{content:"";width:.95rem;height:.95rem;border-radius:50%;box-shadow:inset 0 0 0 1px rgba(255,255,255,.35)}
+.finish .brass::before{background:linear-gradient(160deg,#fbe9ae,#b88a36 60%,#6f4f18)}
+.finish .black::before{background:linear-gradient(160deg,#8d8881,#262524 60%,#050505)}
+.finish input:checked + span{background:var(--on-night);color:#1c1309}
+.finish input:focus-visible + span{outline:3px solid var(--amber);outline-offset:2px}
+
+/* ---------- email form ---------- */
+.signup{max-width:32rem}
+.signup label{display:block;font-size:.9375rem;color:var(--on-night-soft);margin-bottom:.6rem}
+.signup .row{display:flex;gap:.5rem;flex-wrap:wrap}
+.signup input{flex:999 1 9rem;min-width:0;font:inherit;font-size:1rem;color:#1c1309;background:#fff9ea;border:2px solid transparent;border-radius:.6rem;padding:.8rem 1rem}
+.signup input::placeholder{color:#6a5943;opacity:1}
+.signup input[aria-invalid="true"]{border-color:#ff8f73}
+.signup button{font:inherit;font-size:1rem;font-weight:600;cursor:pointer;color:#1c1105;background:linear-gradient(180deg,#ffd27a,#ffb13d);border:0;border-radius:.6rem;padding:.8rem 1.35rem;white-space:nowrap;flex:1 0 auto;box-shadow:inset 0 1px 0 rgba(255,255,255,.55),0 0 1.6rem rgba(255,170,64,.25);transition:transform .12s ease,box-shadow .2s ease}
+.signup button:hover{box-shadow:inset 0 1px 0 rgba(255,255,255,.55),0 0 2.2rem rgba(255,170,64,.5)}
+.signup button:active{transform:translateY(1px)}
+.signup button[disabled]{opacity:.7;cursor:progress}
+.msg{min-height:1.5em;margin-top:.6rem;font-size:.9375rem;color:var(--on-night-soft)}
+.msg.err{color:#ffb9a6}
+.msg button.link,.done button.link{all:unset;cursor:pointer;text-decoration:underline;text-underline-offset:.18em;color:var(--brass);font-weight:600}
+.msg button.link:focus-visible,.done button.link:focus-visible{outline:3px solid var(--amber);outline-offset:3px}
+.done{display:none;gap:.9rem;align-items:flex-start}
+.done i{flex:none;width:1.5rem;height:1.5rem;margin-top:.2rem;border-radius:50%;background:radial-gradient(circle at 45% 40%,#fffdf0,#ffd373 45%,#f39a2a);box-shadow:0 0 1.2rem .2rem rgba(255,170,64,.6)}
+.done p{color:var(--on-night)}
+.done b{font-weight:600;overflow-wrap:anywhere}
+.done small{display:block;margin-top:.35rem;font-size:.9375rem;color:var(--on-night-soft)}
+.signup.is-done .row,.signup.is-done label,.signup.is-done .msg{display:none}
+.signup.is-done .done{display:flex}
+
+/* ---------- what it does ---------- */
+.light{background:var(--cream);color:var(--ink)}
+.does{padding:clamp(4rem,9vw,8.5rem) 0 clamp(3.5rem,8vw,7rem)}
+.does h2{max-width:14ch}
+.does .sub{margin-top:1.25rem;max-width:36rem;color:var(--ink-soft)}
+.steps{display:grid;gap:0;margin-top:clamp(2.5rem,5vw,4.5rem);border-top:1px solid var(--rule)}
+.steps li{display:grid;grid-template-columns:auto minmax(0,1fr);gap:.35rem 1.25rem;padding:1.6rem 0;border-bottom:1px solid var(--rule);align-items:start}
+.steps .n{grid-row:span 2;font-family:var(--serif);font-size:1rem;color:var(--brass-ink);padding-top:.5rem;min-width:1.5rem}
+.steps h3{font-size:clamp(1.6rem,1.2rem + 1.4vw,2.3rem);line-height:1.08;letter-spacing:-.018em}
+.steps p{color:var(--ink-soft);max-width:26rem}
+.steps .pic{grid-column:2;display:flex;gap:.45rem;margin-top:.9rem;font-size:min(.62rem,2.6vw);padding:.6rem .75rem;border-radius:99px;background:#1b130b;width:max-content}
+.steps .pic .lens{width:3.4em;height:3.4em}
+.steps .pic .lens::before,.steps .pic .lens::after{inset:.34em}
+.steps .pic .lens::after{box-shadow:0 0 .8em .1em rgba(255,188,88,.9),inset 0 0 .5em rgba(255,255,255,.5)}
+.steps .pic .lens.on::after{opacity:1}
+@media(min-width:860px){
+  .steps{grid-template-columns:repeat(3,1fr);border-bottom:1px solid var(--rule)}
+  .steps li{border-bottom:0;padding:2rem 2rem 2.25rem 0;grid-template-columns:1fr;grid-auto-rows:max-content}
+  .steps li + li{padding-left:2rem;border-left:1px solid var(--rule)}
+  .steps .n{grid-row:auto;padding:0 0 1.5rem}
+  .steps .pic{grid-column:1}
+}
+
+.scene{margin-top:clamp(2.5rem,5vw,4.5rem);border-radius:1rem;overflow:hidden;background:radial-gradient(80% 90% at 70% 80%,#2a1c0e 0%,#17110a 60%,#120d08 100%);color:var(--on-night)}
+.scene svg{display:block;width:100%;height:auto}
+@media(max-width:640px){.scene svg g *{vector-effect:non-scaling-stroke}.scene svg g{stroke-width:1.2}}
+.scene .g{opacity:calc(.1 + var(--lit) * .15);transition:opacity .6s ease}
+.scene ellipse.g{opacity:calc(var(--lit) * .07)}
+.scene .d{fill:#4a3a22;transition:fill .35s ease}
+.scene .d.on{fill:#ffe6a6;filter:drop-shadow(0 0 3px #ffb648)}
+.scene figcaption{display:flex;flex-wrap:wrap;gap:.15rem 1.5rem;padding:1rem clamp(1rem,3vw,2rem) 1.25rem;border-top:1px solid #3a2a18;font-family:var(--serif);font-size:clamp(1.05rem,.95rem + .5vw,1.35rem);letter-spacing:-.01em}
+.scene figcaption span:last-child{color:var(--brass)}
+.lamp-body::after{content:"PORCHLIGHT" / "";position:absolute;left:0;right:0;bottom:.62em;text-align:center;font-family:var(--sans);font-weight:600;font-size:.46em;letter-spacing:.5em;text-indent:.5em;color:rgba(58,34,4,.78);text-shadow:0 .08em 0 rgba(255,236,180,.42);pointer-events:none}
+[data-finish="black"] .lamp-body::after{color:rgba(0,0,0,.85);text-shadow:0 .08em 0 rgba(255,255,255,.16)}
+@container (max-width:640px){.lamp-body::after{display:none}}
+@container (min-width:641px){
+  .lens::before{background:radial-gradient(58% 40% at 35% 23%,rgba(255,244,214,.4),transparent 72%),repeating-radial-gradient(circle at 50% 50%,rgba(255,236,190,.07) 0 .05em,transparent .05em .24em),radial-gradient(circle at 50% 62%,#6d5532 0%,#3d2c16 52%,#1c130a 100%)}
+  .lens::after{background:radial-gradient(58% 40% at 35% 23%,rgba(255,255,255,.55),transparent 72%),repeating-radial-gradient(circle at 50% 50%,rgba(214,120,20,.13) 0 .05em,transparent .05em .24em),radial-gradient(circle at 50% 48%,#fffdf0 0%,#fff0b8 22%,#ffd373 47%,#ffab3c 74%,#e3831a 100%)}
+}
+
+/* ---------- brass band ---------- */
+.nots{background:repeating-linear-gradient(90deg,rgba(255,255,255,.05) 0 1px,rgba(0,0,0,.025) 1px 4px),linear-gradient(180deg,#f0d38c 0%,#e4bd69 40%,#d2a650 100%);color:#1d1305;padding:clamp(3.5rem,8vw,7.5rem) 0;border-top:1px solid #f8e6b4;border-bottom:1px solid #8c6a26}
+.nots .big{font-family:var(--serif);font-weight:420;font-size:clamp(2.6rem,.9rem + 7.6vw,8.5rem);line-height:.93;letter-spacing:-.035em}
+.nots .big span{display:block}
+.nots .big span:nth-child(2){font-style:italic;font-weight:360}
+.nots .small{margin-top:clamp(1.5rem,3vw,2.5rem);max-width:35rem;font-size:1.0625em;color:#2c1e08}
+@media(min-width:1000px){.nots .wrap{display:grid;grid-template-columns:1fr minmax(0,22rem);gap:3rem;align-items:end}}
+
+/* ---------- two lamps ---------- */
+.pair{position:relative;isolation:isolate;background:radial-gradient(90% 60% at 50% 0,#17222a 0%,var(--dusk) 60%);color:var(--on-night);padding:clamp(4rem,9vw,8.5rem) 0}
+.pair .head{display:grid;gap:1.25rem 4rem}
+.pair .head p{color:#c5cbcc;max-width:34rem}
+@media(min-width:900px){.pair .head{grid-template-columns:1.1fr .9fr;align-items:end}}
+.houses{display:grid;grid-template-columns:minmax(0,1fr);align-items:center;margin-top:clamp(2.25rem,5vw,4rem);margin-inline:calc(var(--pad) * -1 + .5rem)}
+.room{position:relative;overflow:hidden;border-radius:1rem;border:1px solid #4a3620;background:radial-gradient(90% 85% at 50% 82%,#3b2813 0%,#21170d 58%,#171009 100%);padding:clamp(3.25rem,8vw,5rem) 0 0;isolation:isolate}
+.room .lamp-wrap{padding-inline:.5rem}
+.room .ledge{height:clamp(3rem,5vw,3.75rem);border-top:1px solid #8c6c44;background:linear-gradient(180deg,#5a4128 0,#3a2817 .4rem,#1d140b .4rem,#130d07 100%);display:flex;align-items:center;padding:0 1.1rem;margin-top:-1px}
+.room figcaption{font-size:.9375rem;color:var(--on-night-soft);padding-top:.35rem}
+.room figcaption b{font-family:var(--serif);font-weight:500;font-size:1.15rem;color:var(--on-night);margin-right:.5em;letter-spacing:-.01em}
+.radio{display:flex;flex-direction:column;align-items:center;gap:.5rem;padding:.9rem 0;color:#c5cbcc;font-size:.875rem;text-align:center}
+.radio .dots{display:flex;flex-direction:column;gap:.5rem}
+.radio .dots i{width:.4rem;height:.4rem;border-radius:50%;background:#56646b}
+.radio .dots i:nth-child(n+5){display:none}
+.radio.ping .dots i{animation:hop .7s ease both;animation-delay:calc(var(--k) * 75ms)}
+.radio.ping.rev .dots i{animation-delay:calc((8 - var(--k)) * 75ms)}
+@keyframes hop{0%,100%{background:#56646b;transform:scale(1)}40%{background:#ffc45a;transform:scale(1.9);box-shadow:0 0 .7rem rgba(255,180,70,.9)}}
+@media(min-width:900px){
+  .houses{grid-template-columns:minmax(0,1fr) clamp(7rem,13vw,11rem) minmax(0,1fr);margin-inline:0}
+  .radio{padding:0 .5rem}
+  .radio .dots{flex-direction:row;gap:clamp(.35rem,.8vw,.7rem)}
+  .radio .dots i:nth-child(n+5){display:block}
+}
+.pair .try{margin-top:1.75rem;color:#c5cbcc;font-size:.9375rem}
+.pair .try b{color:var(--on-night);font-weight:600}
+
+/* ---------- story ---------- */
+.story{padding:clamp(4rem,9vw,8.5rem) 0}
+.story .kicker{color:var(--brass-ink)}
+.story .tale{margin-top:1.5rem;font-family:var(--serif);font-size:clamp(1.75rem,1rem + 3.1vw,3.9rem);line-height:1.08;letter-spacing:-.022em;max-width:22ch;text-wrap:balance}
+.story .tale em{font-style:italic;color:var(--brass-ink)}
+.story .grid{display:grid;gap:2.5rem 4rem}
+.story .made{align-self:end;border-top:1px solid var(--rule);padding-top:1.25rem;max-width:24rem;color:var(--ink-soft)}
+.story .made b{display:block;font-family:var(--serif);font-weight:400;font-size:clamp(1.5rem,1.2rem + 1vw,2rem);line-height:1.12;letter-spacing:-.015em;color:var(--ink);margin-bottom:.6rem}
+@media(min-width:1000px){.story .grid{grid-template-columns:minmax(0,1fr) minmax(0,22rem)}}
+
+/* ---------- facts ---------- */
+.facts{background:var(--paper);padding:clamp(3.5rem,8vw,7.5rem) 0;border-top:1px solid var(--rule)}
+.facts .grid{display:grid;gap:2rem 4rem}
+.facts h2{font-size:clamp(1.9rem,1.1rem + 2.6vw,3.25rem)}
+.facts .note{margin-top:1rem;color:var(--ink-soft);max-width:22rem}
+.facts dl{border-top:1px solid #b9a47c}
+.facts dl div{display:grid;grid-template-columns:minmax(6.5rem,9rem) 1fr;gap:1rem;padding:.95rem 0;border-bottom:1px solid #b9a47c}
+.facts dt{font-size:.8125rem;font-weight:600;letter-spacing:.12em;text-transform:uppercase;color:var(--brass-ink);padding-top:.4em}
+.facts dd{font-family:var(--serif);font-size:clamp(1.15rem,1rem + .6vw,1.5rem);line-height:1.25;letter-spacing:-.01em}
+.facts dd small{display:block;font-family:var(--sans);font-size:.9375rem;letter-spacing:0;color:var(--ink-soft);margin-top:.2rem;line-height:1.45}
+.cells{display:inline-flex;gap:.3rem;vertical-align:-.12em;margin-right:.6rem}
+.cells i{position:relative;width:.6rem;height:1.25rem;border-radius:.14rem;background:linear-gradient(90deg,#3a2a12,#8a6a34 45%,#2b1e0c)}
+.cells i::before{content:"";position:absolute;left:28%;right:28%;top:-.14rem;height:.14rem;border-radius:.06rem .06rem 0 0;background:#5a4420}
+@media(min-width:1000px){.facts .grid{grid-template-columns:minmax(0,.8fr) minmax(0,1.5fr)}}
+
+/* ---------- order ---------- */
+.order{position:relative;isolation:isolate;overflow:hidden;background:radial-gradient(110% 80% at 50% 110%,#3a2511 0%,#1b130b 55%,var(--night) 100%);color:var(--on-night);padding:clamp(4rem,9vw,8.5rem) 0 clamp(3.5rem,7vw,6rem)}
+.order h2 em{font-style:italic;color:var(--brass)}
+.order .grid{display:grid;gap:2.5rem 4rem;margin-top:clamp(2.25rem,5vw,4rem)}
+.prices{display:grid;gap:1rem}
+.price{padding:1.5rem 1.5rem 1.6rem;border:1px solid rgba(223,188,112,.32);border-radius:1rem;background:rgba(255,220,150,.045)}
+.price h3{font-family:var(--sans);font-size:.8125rem;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:var(--brass)}
+.price .amt{font-family:var(--serif);font-size:clamp(3rem,2rem + 3.4vw,4.75rem);line-height:1;letter-spacing:-.03em;margin:.7rem 0 .8rem}
+.price .amt sup{font-size:.42em;vertical-align:.95em;margin-right:.08em;color:var(--on-night-soft)}
+.price p:last-child{color:var(--on-night-soft);font-size:.9375rem}
+@media(min-width:560px){.prices{grid-template-columns:1fr 1fr}}
+@media(min-width:1000px){.order .grid{grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);align-items:start}}
+.order .signup label{font-family:var(--serif);font-size:clamp(1.35rem,1.1rem + .9vw,1.75rem);line-height:1.2;color:var(--on-night);letter-spacing:-.012em;margin-bottom:1rem}
+.order .fine{margin-top:1.25rem;font-size:.9375rem;color:var(--on-night-soft);max-width:30rem}
+
+footer{background:#0d0906;color:var(--on-night-soft);font-size:.9375rem;padding:2rem 0 2.5rem;border-top:1px solid #2a1e11}
+footer .wrap{display:flex;flex-wrap:wrap;gap:.75rem 2.5rem;align-items:baseline;justify-content:space-between}
+footer .mark{font-size:1.2rem;color:var(--on-night)}
+footer a{text-underline-offset:.2em}
+
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  *,*::before,*::after{transition-duration:0s!important;animation:none!important}
+}
+@media (forced-colors:active){
+  .sw[aria-pressed="true"] .lens{background:Highlight;forced-color-adjust:none}
+}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to the page</a>
+
+<header class="hero grain">
+  <div class="bar">
+    <a class="mark" href="#top" id="top" aria-label="Porchlight, top of page"><i></i>Porchlight</a>
+    <nav class="bar-nav" aria-label="On this page"><a href="#how">How it works</a><a href="#two">One for Grandma</a><a href="#story">Who made it</a><a href="#facts">Details</a></nav>
+    <a class="bar-cta" href="#list">Tell me when</a>
+  </div>
+
+  <div class="hero-grid">
+    <h1>Who&rsquo;s home? <em>Look at the lamp.</em></h1>
+
+    <p class="lede">Porchlight is a small brass lamp that sits by your front door. Everybody in the family has one switch on it. <strong>Get home, press yours, and it glows. Leave, and press it again.</strong></p>
+
+    <form class="signup" novalidate data-signup>
+      <label for="email-top">Orders open on the first of the month. Leave your email and we&rsquo;ll tell you when.</label>
+      <div class="row">
+        <input id="email-top" name="email" type="email" inputmode="email" autocomplete="email" autocapitalize="off" spellcheck="false" placeholder="you@example.com" aria-describedby="msg-top">
+        <button type="submit">Tell me when</button>
+      </div>
+      <p class="msg" id="msg-top" role="status" aria-live="polite"></p>
+      <div class="done" role="status" aria-live="polite" tabindex="-1"><i></i><p></p></div>
+    </form>
+
+    <div class="stage">
+      <div class="wallglow"></div>
+      <div class="lamp-wrap">
+        <div class="lamp" role="group" aria-label="A Porchlight with six switches. Press one to turn its light on or off.">
+          <div class="lamp-body">
+            <span class="cap l"></span>
+            <div class="switches">
+              <button type="button" class="sw" data-i="0" aria-pressed="true" aria-label="Switch 1"><span class="lens"></span></button>
+              <button type="button" class="sw" data-i="1" aria-pressed="true" aria-label="Switch 2"><span class="lens"></span></button>
+              <button type="button" class="sw" data-i="2" aria-pressed="false" aria-label="Switch 3"><span class="lens"></span></button>
+              <button type="button" class="sw" data-i="3" aria-pressed="true" aria-label="Switch 4"><span class="lens"></span></button>
+              <button type="button" class="sw" data-i="4" aria-pressed="false" aria-label="Switch 5"><span class="lens"></span></button>
+              <button type="button" class="sw" data-i="5" aria-pressed="false" aria-label="Switch 6"><span class="lens"></span></button>
+            </div>
+            <span class="cap r"></span>
+          </div>
+          <div class="feet"><i></i><i></i></div>
+        </div>
+      </div>
+      <div class="shelf">
+        <div class="shelf-in">
+          <p class="status"><span data-status aria-live="polite">Three home, three out.</span><span class="hint">Go on, press one.</span></p>
+          <fieldset class="finish">
+            <legend class="vh">Finish</legend>
+            <label><input type="radio" name="finish" value="brass" checked><span class="brass">Brass</span></label>
+            <label><input type="radio" name="finish" value="black"><span class="black">Black</span></label>
+          </fieldset>
+        </div>
+      </div>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+
+<section class="light does" id="how">
+  <div class="wrap">
+    <h2>That is all it&nbsp;does.</h2>
+    <p class="sub">A switch for each person, and a light behind each switch. Up to six of you.</p>
+    <ol class="steps">
+      <li>
+        <span class="n">1</span>
+        <h3>You get home.</h3>
+        <p>You press your switch. It glows.</p>
+        <span class="pic" aria-hidden="true"><span class="lens on"></span></span>
+      </li>
+      <li>
+        <span class="n">2</span>
+        <h3>You leave.</h3>
+        <p>You press it again. It goes dark.</p>
+        <span class="pic" aria-hidden="true"><span class="lens"></span></span>
+      </li>
+      <li>
+        <span class="n">3</span>
+        <h3>Anybody can look.</h3>
+        <p>The glow is warm, and you can see it from the top of the stairs.</p>
+        <span class="pic" aria-hidden="true" data-mini><span class="lens on"></span><span class="lens on"></span><span class="lens"></span><span class="lens on"></span><span class="lens"></span><span class="lens"></span></span>
+      </li>
+    </ol>
+
+    <figure class="scene">
+      <svg viewBox="0 0 900 440" role="img" aria-label="A drawing of a hall seen from the side. Stairs come down on the left. By the front door on the right, a Porchlight glows on a small table.">
+        <defs>
+          <radialGradient id="sg" cx="50%" cy="50%" r="50%"><stop offset="0" stop-color="#ffb050" stop-opacity=".62"/><stop offset=".35" stop-color="#ff9a3a" stop-opacity=".22"/><stop offset="1" stop-color="#ff9a3a" stop-opacity="0"/></radialGradient>
+          <linearGradient id="sb" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fbe9ae"/><stop offset=".45" stop-color="#c69a42"/><stop offset="1" stop-color="#6a4a16"/></linearGradient>
+        </defs>
+        <circle class="g" cx="635" cy="318" r="330" fill="url(#sg)"/>
+        <path d="M400 400v-35h-40v-35h-40v-35h-40v-35h-40v-35h-40v-35h-40v-35h-40v-35H20V400Z" fill="#1d150c"/>
+        <g fill="none" stroke="#b39356" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M20 400H880"/>
+          <path d="M400 400v-35h-40v-35h-40v-35h-40v-35h-40v-35h-40v-35h-40v-35h-40v-35H20"/>
+          <g stroke-width="1.2" opacity=".75"><path d="M380 365v-72"/><path d="M340 330v-72"/><path d="M300 295v-72"/><path d="M260 260v-72"/><path d="M220 225v-72"/><path d="M180 190v-72"/><path d="M140 155v-72"/><path d="M100 120v-72"/><path d="M60 120v-72"/></g>
+          <path d="M400 310.5 100 48H20" stroke-width="3"/>
+          <path d="M400 400v-98M100 120V40" stroke-width="4"/>
+          <rect x="470" y="170" width="70" height="90"/><rect x="479" y="179" width="52" height="72" opacity=".55"/>
+          <path d="M565 333h140M580 336v64M690 336v64" stroke-width="2.4"/>
+          <rect x="745" y="150" width="120" height="250"/><rect x="753" y="158" width="104" height="242"/>
+          <g opacity=".7"><rect x="765" y="250" width="36" height="58"/><rect x="809" y="250" width="36" height="58"/><rect x="765" y="322" width="36" height="58"/><rect x="809" y="322" width="36" height="58"/></g>
+          <rect x="765" y="172" width="80" height="60" rx="3" fill="#182730"/><path d="M805 172v60"/>
+        </g>
+        <path class="sight" d="M64 78 592 314" fill="none" stroke="#ffc56a" stroke-width="1.6" stroke-dasharray="1 9" stroke-linecap="round"/>
+        <circle cx="58" cy="75" r="5" fill="#ffc56a"/>
+        <circle cx="761" cy="318" r="3.6" fill="#dfbc70"/>
+        <rect x="762" y="401" width="86" height="5" rx="1" fill="#3d2c18"/>
+        <ellipse class="g" cx="635" cy="403" rx="170" ry="7" fill="#ffb050" opacity=".3"/>
+        <rect x="596" y="309" width="78" height="22" rx="4" fill="url(#sb)"/>
+        <rect x="592" y="308" width="7" height="24" rx="2" fill="url(#sb)"/><rect x="671" y="308" width="7" height="24" rx="2" fill="url(#sb)"/>
+        <circle class="d on" data-d="0" cx="607.5" cy="320" r="3.7"/><circle class="d on" data-d="1" cx="618.5" cy="320" r="3.7"/><circle class="d" data-d="2" cx="629.5" cy="320" r="3.7"/><circle class="d on" data-d="3" cx="640.5" cy="320" r="3.7"/><circle class="d" data-d="4" cx="651.5" cy="320" r="3.7"/><circle class="d" data-d="5" cx="662.5" cy="320" r="3.7"/>
+      </svg>
+      <figcaption><span>The front door.</span> <span>The lamp beside it.</span> <span>The view from the top of the stairs.</span></figcaption>
+    </figure>
+  </div>
+</section>
+
+<section class="nots">
+  <div class="wrap">
+    <p class="big"><span>No app.</span> <span>No account.</span> <span>No internet.</span></p>
+    <p class="small">Nothing to download. Nothing to sign in to. Nothing to go offline, because it was never online. Porchlight knows what you tell it with your thumb, and nothing else.</p>
+  </div>
+</section>
+
+<section class="pair grain" id="two">
+  <div class="wrap">
+    <div class="head">
+      <h2>And one for Grandma&rsquo;s hall.</h2>
+      <p>If Grandma lives two streets away, a second Porchlight in her hall shows the same lights. The two lamps reach each other over their own radio, up to three kilometres. Still no internet.</p>
+    </div>
+    <div class="houses">
+      <figure class="room" data-room="0">
+        <div class="lamp-wrap">
+          <div class="lamp" role="group" aria-label="The Porchlight in your hall">
+            <div class="lamp-body">
+              <span class="cap l"></span>
+              <div class="switches">
+                <button type="button" class="sw" data-i="0" aria-pressed="true" aria-label="Your hall, switch 1"><span class="lens"></span></button>
+                <button type="button" class="sw" data-i="1" aria-pressed="true" aria-label="Your hall, switch 2"><span class="lens"></span></button>
+                <button type="button" class="sw" data-i="2" aria-pressed="false" aria-label="Your hall, switch 3"><span class="lens"></span></button>
+                <button type="button" class="sw" data-i="3" aria-pressed="true" aria-label="Your hall, switch 4"><span class="lens"></span></button>
+                <button type="button" class="sw" data-i="4" aria-pressed="false" aria-label="Your hall, switch 5"><span class="lens"></span></button>
+                <button type="button" class="sw" data-i="5" aria-pressed="false" aria-label="Your hall, switch 6"><span class="lens"></span></button>
+              </div>
+              <span class="cap r"></span>
+            </div>
+            <div class="feet"><i></i><i></i></div>
+          </div>
+        </div>
+        <figcaption class="ledge"><span><b>Your hall</b></span></figcaption>
+      </figure>
+
+      <div class="radio" data-radio aria-hidden="true">
+        <span class="dots"><i style="--k:0"></i><i style="--k:1"></i><i style="--k:2"></i><i style="--k:3"></i><i style="--k:4"></i><i style="--k:5"></i><i style="--k:6"></i><i style="--k:7"></i><i style="--k:8"></i></span>
+        <span>its own radio<br>up to 3&nbsp;km</span>
+      </div>
+
+      <figure class="room" data-room="1">
+        <div class="lamp-wrap">
+          <div class="lamp" role="group" aria-label="The Porchlight in Grandma's hall">
+            <div class="lamp-body">
+              <span class="cap l"></span>
+              <div class="switches">
+                <button type="button" class="sw" data-i="0" aria-pressed="true" aria-label="Grandma's hall, switch 1"><span class="lens"></span></button>
+                <button type="button" class="sw" data-i="1" aria-pressed="true" aria-label="Grandma's hall, switch 2"><span class="lens"></span></button>
+                <button type="button" class="sw" data-i="2" aria-pressed="false" aria-label="Grandma's hall, switch 3"><span class="lens"></span></button>
+                <button type="button" class="sw" data-i="3" aria-pressed="true" aria-label="Grandma's hall, switch 4"><span class="lens"></span></button>
+                <button type="button" class="sw" data-i="4" aria-pressed="false" aria-label="Grandma's hall, switch 5"><span class="lens"></span></button>
+                <button type="button" class="sw" data-i="5" aria-pressed="false" aria-label="Grandma's hall, switch 6"><span class="lens"></span></button>
+              </div>
+              <span class="cap r"></span>
+            </div>
+            <div class="feet"><i></i><i></i></div>
+          </div>
+        </div>
+        <figcaption class="ledge"><span><b>Grandma&rsquo;s hall</b>two streets away</span></figcaption>
+      </figure>
+    </div>
+    <p class="try"><b>Press a switch on either lamp.</b> Both show the same lights. So does the one at the top of this page.</p>
+  </div>
+</section>
+
+<section class="light story" id="story">
+  <div class="wrap grid">
+    <div>
+      <p class="kicker">Where it came from</p>
+      <p class="tale">Ines Okafor is a nurse on night shifts. Her kids wanted to know whether she was home <em>without waking her up.</em> So she made a lamp.</p>
+    </div>
+    <p class="made"><b>Made in Duluth, Minnesota.</b>Every Porchlight comes out of one workshop there. Eleven people work in it.</p>
+  </div>
+</section>
+
+<section class="light facts" id="facts">
+  <div class="wrap grid">
+    <div>
+      <h2>Everything there is to know.</h2>
+      <p class="note">It is a short list. That is the idea.</p>
+    </div>
+    <dl>
+      <div><dt>What it does</dt><dd>Shows who is home.</dd></div>
+      <div><dt>People</dt><dd>Up to six, with one switch each.</dd></div>
+      <div><dt>Finish</dt><dd>Brass, or black.</dd></div>
+      <div><dt>Light</dt><dd>A warm glow.<small>You can see it from the top of the stairs.</small></dd></div>
+      <div><dt>Power</dt><dd><span class="cells" aria-hidden="true"><i></i><i></i><i></i><i></i></span>Four AA batteries.<small>It runs for a year on them.</small></dd></div>
+      <div><dt>A second lamp</dt><dd>Shows the same lights, up to three kilometres away.<small>Over its own radio.</small></dd></div>
+      <div><dt>It needs</dt><dd>No app, no account and no internet.</dd></div>
+      <div><dt>Made</dt><dd>In a workshop of eleven people in Duluth, Minnesota.</dd></div>
+      <div><dt>Price</dt><dd>$140. Two for $250.</dd></div>
+    </dl>
+  </div>
+</section>
+
+<section class="order grain" id="list">
+  <div class="wrap">
+    <h2>Orders open on the first <em>of the month.</em></h2>
+    <div class="grid">
+      <div class="prices">
+        <div class="price">
+          <h3>One Porchlight</h3>
+          <p class="amt"><sup>$</sup>140</p>
+          <p>One lamp by one front door, for up to six people. Brass or black.</p>
+        </div>
+        <div class="price">
+          <h3>Two Porchlights</h3>
+          <p class="amt"><sup>$</sup>250</p>
+          <p>One for your hall and one for Grandma&rsquo;s. Both show the same lights.</p>
+        </div>
+      </div>
+      <div>
+        <form class="signup" novalidate data-signup>
+          <label for="email-end">Until then, leave your email address and we&rsquo;ll tell you when they do.</label>
+          <div class="row">
+            <input id="email-end" name="email" type="email" inputmode="email" autocomplete="email" autocapitalize="off" spellcheck="false" placeholder="you@example.com" aria-describedby="msg-end">
+            <button type="submit">Tell me when</button>
+          </div>
+          <p class="msg" id="msg-end" role="status" aria-live="polite"></p>
+          <div class="done" role="status" aria-live="polite" tabindex="-1"><i></i><p></p></div>
+        </form>
+        <p class="fine">An email address is the only thing we ask for. The lamp itself never asks for anything.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <a class="mark" href="#top"><i></i>Porchlight</a>
+    <span>A lamp that shows who&rsquo;s home. Made in Duluth, Minnesota.</span>
+    <a href="#top">Back to the top</a>
+  </div>
+</footer>
+
+<script>
+(function(){
+  var root=document.documentElement;
+  var home=[1,1,0,1,0,0];
+  var words=['Nobody','One','Two','Three','Four','Five','Everybody'];
+  var switches=[].slice.call(document.querySelectorAll('.sw'));
+  var statusEl=document.querySelector('[data-status]');
+  var mini=[].slice.call(document.querySelectorAll('[data-mini] .lens'));
+  var sdots=[].slice.call(document.querySelectorAll('[data-d]'));
+  var radio=document.querySelector('[data-radio]');
+  var hint=document.querySelector('.hint');
+
+  function say(n){
+    if(n===0)return "Nobody\u2019s home.";
+    if(n===6)return "Everybody\u2019s home.";
+    return words[n]+' home, '+words[6-n].toLowerCase()+' out.';
+  }
+  function paint(){
+    var n=0,i;
+    for(i=0;i<6;i++)n+=home[i];
+    switches.forEach(function(b){b.setAttribute('aria-pressed',home[+b.dataset.i]?'true':'false')});
+    mini.forEach(function(m,k){m.classList.toggle('on',!!home[k])});
+    sdots.forEach(function(d){d.classList.toggle('on',!!home[+d.getAttribute('data-d')])});
+    root.style.setProperty('--lit',n);
+    statusEl.textContent=say(n);
+  }
+  document.addEventListener('click',function(e){
+    var b=e.target.closest&&e.target.closest('.sw');
+    if(!b)return;
+    var i=+b.dataset.i;
+    home[i]=home[i]?0:1;
+    paint();
+    if(hint){hint.textContent=home[i]?'Press it again when you leave.':'Press it when you get home.';}
+    var room=b.closest('[data-room]');
+    if(room&&radio){
+      radio.classList.remove('ping');
+      radio.classList.toggle('rev',room.dataset.room==='1');
+      void radio.offsetWidth;
+      radio.classList.add('ping');
+    }
+  });
+
+  // finish: brass or black
+  [].forEach.call(document.querySelectorAll('input[name="finish"]'),function(r){
+    r.addEventListener('change',function(){if(r.checked)root.setAttribute('data-finish',r.value)});
+  });
+
+  // ---- the email list ----
+  var LOCAL=/^[A-Za-z0-9.!#$%&'*+\/=?^_`{|}~-]+$/;
+  var DOMAIN=/^(?:[A-Za-z0-9](?:[A-Za-z0-9-]{0,61}[A-Za-z0-9])?\.)+[A-Za-z]{2,}$/;
+  var TYPOS={'gmial.com':'gmail.com','gmai.com':'gmail.com','gmail.con':'gmail.com','gmail.co':'gmail.com','gmal.com':'gmail.com','gnail.com':'gmail.com','gmail.cm':'gmail.com','gmaill.com':'gmail.com',
+    'hotmial.com':'hotmail.com','hotmail.con':'hotmail.com','hotmai.com':'hotmail.com','hotmal.com':'hotmail.com',
+    'yaho.com':'yahoo.com','yahooo.com':'yahoo.com','yahoo.con':'yahoo.com','yhoo.com':'yahoo.com',
+    'outlok.com':'outlook.com','outlook.con':'outlook.com','outloo.com':'outlook.com',
+    'icloud.con':'icloud.com','iclod.com':'icloud.com','icoud.com':'icloud.com'};
+  function check(raw){
+    var v=(raw||'').trim();
+    if(!v)return{err:'Type your email address in the box first.'};
+    if(/\s/.test(v))return{err:'There is a space in that. Email addresses can\u2019t have spaces.'};
+    var parts=v.split('@');
+    if(parts.length<2)return{err:'That is missing its @. It should look like name@example.com.'};
+    if(parts.length>2)return{err:'That has more than one @ in it.'};
+    var local=parts[0],domain=parts[1];
+    if(!local)return{err:'There is nothing before the @.'};
+    if(!domain)return{err:'There is nothing after the @. It should look like name@example.com.'};
+    if(local.length>64||!LOCAL.test(local)||local[0]==='.'||local[local.length-1]==='.'||local.indexOf('..')>-1)
+      return{err:'The part before the @ has something in it that email doesn\u2019t allow.'};
+    if(domain.indexOf('.')<0)return{err:'\u201c'+domain+'\u201d needs an ending, like .com or .org.'};
+    if(!DOMAIN.test(domain)||v.length>254)return{err:'\u201c'+domain+'\u201d doesn\u2019t look like a place email can go.'};
+    var fix=TYPOS[domain.toLowerCase()];
+    return{ok:v,fix:fix?local+'@'+fix:null};
+  }
+  var forms=[].slice.call(document.querySelectorAll('[data-signup]'));
+  var confirmed='';
+  function finish(email,already){
+    forms.forEach(function(f){
+      var p=f.querySelector('.done p');
+      p.textContent='';
+      p.appendChild(document.createTextNode(already?'You were already on the list. ':'You\u2019re on the list. '));
+      var s=document.createElement('small');
+      s.appendChild(document.createTextNode('We\u2019ll write to '));
+      var b=document.createElement('b');b.textContent=email;s.appendChild(b);
+      s.appendChild(document.createTextNode(' when orders open, on the first of the month. '));
+      var again=document.createElement('button');again.type='button';again.className='link';again.textContent='Use a different address';
+      again.addEventListener('click',function(){
+        forms.forEach(function(g){g.classList.remove('is-done');g.querySelector('input').value='';g.querySelector('.msg').textContent='';});
+        f.querySelector('input').focus();
+      });
+      s.appendChild(again);
+      p.appendChild(s);
+      f.classList.add('is-done');
+    });
+  }
+  forms.forEach(function(f){
+    var input=f.querySelector('input'),msg=f.querySelector('.msg'),btn=f.querySelector('button[type=submit]');
+    function fail(text){
+      msg.className='msg err';msg.textContent=text;
+      input.setAttribute('aria-invalid','true');input.focus();
+    }
+    input.addEventListener('input',function(){
+      if(input.getAttribute('aria-invalid')){input.removeAttribute('aria-invalid');msg.className='msg';msg.textContent='';}
+    });
+    f.addEventListener('submit',function(e){
+      e.preventDefault();
+      var r=check(input.value);
+      if(r.err)return fail(r.err);
+      if(r.fix&&confirmed!==r.ok){
+        confirmed=r.ok;
+        msg.className='msg';msg.textContent='Did you mean ';
+        var use=document.createElement('button');use.type='button';use.className='link';use.textContent=r.fix;
+        use.addEventListener('click',function(){input.value=r.fix;msg.textContent='';f.requestSubmit?f.requestSubmit():btn.click();});
+        msg.appendChild(use);
+        msg.appendChild(document.createTextNode('? If not, press the button again.'));
+        return;
+      }
+      input.removeAttribute('aria-invalid');
+      msg.className='msg';msg.textContent='Adding you\u2026';
+      btn.disabled=true;
+      var done=function(already){btn.disabled=false;finish(r.ok,already);f.querySelector('.done').focus({preventScroll:true});};
+      fetch('api/list',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({email:r.ok})})
+        .then(function(res){return res.json().then(function(j){return{status:res.status,j:j}})})
+        .then(function(o){
+          if(o.j&&o.j.ok)return done(!!o.j.already);
+          btn.disabled=false;
+          if(o.status===422)return fail('That doesn\u2019t look like an email address. It should look like name@example.com.');
+          fail('That didn\u2019t go through. Please try once more.');
+        })
+        .catch(function(){btn.disabled=false;fail('We couldn\u2019t reach the list just now. Please try once more.');});
+    });
+  });
+})();
+</script>
+</body>
+</html>

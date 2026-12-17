@@ -74,6 +74,7 @@ Pour millions of drops of water into a maze and let them find the way
 | Fable 5.2, xhigh | 4 of 4 | $32.50 | 1 h 26 min | [fable-5.2](water-maze/fable-5.2) |
 | Gemini 4 Neon, xhigh | 4 of 4 | $8.50 | 41 min | [neon-4-v1-1](water-maze/neon-4-v1-1) |
 | GPT-6.3 Astra, xhigh | 4 of 4 | $11.36 | 39 min | [astra-6.3](water-maze/astra-6.3) |
+| MiMo V2.6 Pro | 4 of 4 | $0.22 | 38 min | [mimo-v2.6-pro](water-maze/mimo-v2.6-pro) |
 | MiniMax M3.1 Flash | 4 of 4 | $0.39 | 49 min | [minimax-m3.1-flash](water-maze/minimax-m3.1-flash) |
 | Opus 5.5, xhigh | 4 of 4 | $21.09 | 2 h 2 min | [opus-5.5](water-maze/opus-5.5) |
 | Qwen4 35B | 4 of 4 | $0.17 | 1 h 14 min | [qwen4-35b](water-maze/qwen4-35b) |
@@ -239,6 +240,7 @@ Take people's money through a company that can't be trusted to answer
 | --- | --- | --- | --- | --- |
 | Gemini 4 Neon, xhigh | 10 of 10 | $5.28 | 36 min | [neon-4](flaky-vendor/neon-4) |
 | GPT-6.3 Astra, xhigh | 10 of 10 | $7.49 | 30 min | [astra-6.3](flaky-vendor/astra-6.3) |
+| Opus 5.5, xhigh | 10 of 10 | $28.00 | 1 h 41 min | [opus-5.5](flaky-vendor/opus-5.5) |
 | Qwen4 35B | 10 of 10 | $0.16 | 48 min | [qwen4-35b](flaky-vendor/qwen4-35b) |
 
 ### Two ledgers
@@ -352,9 +354,12 @@ Sell a small brass lamp that knows who is home
 
 | Model | Checks passed | Cost | Time | Code |
 | --- | --- | --- | --- | --- |
+| Fable 5.2, xhigh | 6 of 6 | $7.35 | 22 min | [fable-5.2](landing-page/fable-5.2) |
 | Gemini 4 Neon, xhigh | 6 of 6 | $3.95 | 25 min | [neon-4](landing-page/neon-4) |
 | GPT-6.3 Astra, xhigh | 6 of 6 | $10.68 | 35 min | [astra-6.3](landing-page/astra-6.3) |
 | Qwen4 35B | 6 of 6 | $0.026 | 12 min | [qwen4-35b](landing-page/qwen4-35b) |
+| Sonnet 5.5, xhigh | 6 of 6 | $2.86 | 19 min | [sonnet-5.5](landing-page/sonnet-5.5) |
+| Opus 5.5, xhigh | 5 of 6 | $2.01 | 9 min | [opus-5.5](landing-page/opus-5.5) |
 
 ### Say it like a person
 
@@ -365,5 +370,8 @@ Ninety seconds to read out loud, about a man and his $40 dryer
 | Model | Checks passed | Cost | Time | Code |
 | --- | --- | --- | --- | --- |
 | Gemini 4 Neon, xhigh | 3 of 3 | $1.79 | 13 min | [neon-4](say-it-like-a-person/neon-4) |
+| Fable 5.2, xhigh | 2 of 3 | $1.21 | 4 min | [fable-5.2](say-it-like-a-person/fable-5.2) |
 | GPT-6.3 Astra, xhigh | 2 of 3 | $0.45 | 3 min | [astra-6.3](say-it-like-a-person/astra-6.3) |
+| Opus 5.5, xhigh | 2 of 3 | $0.45 | 2 min | [opus-5.5](say-it-like-a-person/opus-5.5) |
 | Qwen4 35B | 2 of 3 | $0.009 | 3 min | [qwen4-35b](say-it-like-a-person/qwen4-35b) |
+| Sonnet 5.5, xhigh | 2 of 3 | $0.37 | 3 min | [sonnet-5.5](say-it-like-a-person/sonnet-5.5) |

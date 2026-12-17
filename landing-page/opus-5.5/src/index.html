@@ -1,0 +1,202 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Porchlight — a lamp by the door that shows who’s home</title>
+<meta name="description" content="Porchlight is a small brass lamp for the front door with one switch for each person. Press yours when you get home and it glows. No app, no account, no internet. $140. Orders open January 1.">
+<meta name="theme-color" content="#12151c">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="preload" href="/fonts/fraunces.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/fonts/instrument-sans.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<!--DEFS-->
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="top">
+  <div class="wrap top-in">
+    <a class="mark" href="/" aria-label="Porchlight, home">
+      <svg viewBox="0 0 40 24" aria-hidden="true" focusable="false"><path d="M4 20a16 16 0 0 1 32 0z" fill="currentColor"/><path d="M20 20 8.3 8.8M20 20l-6-14.3M20 20V4M20 20l6-14.3M20 20 31.7 8.8" stroke="#12151c" stroke-width="1.6"/><rect x="2" y="19.5" width="36" height="3.5" rx="1" fill="currentColor"/></svg>
+      Porchlight
+    </a>
+    <nav aria-label="Sections">
+      <a href="#how">How it works</a>
+      <a href="#ines">Why it exists</a>
+      <a href="#two">Two houses</a>
+      <a href="#details">Details</a>
+      <a class="nav-cta" href="#order">$140 · Jan 1</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+<section class="hero" aria-labelledby="hero-title">
+  <div class="wrap hero-in">
+    <div class="hero-copy">
+      <p class="eyebrow">Orders open January 1</p>
+      <h1 id="hero-title">Know who’s home without waking anyone.</h1>
+      <p class="lede">Porchlight is a small brass lamp for the front door, with one switch for each person in the family. Press yours when you get home, and it glows. Press it again when you leave.</p>
+      <p class="nots"><span>No app.</span> <span>No account.</span> <span>No internet.</span></p>
+      <form class="notify" action="/api/notify" method="post" novalidate>
+        <label for="email-hero">Get one email when orders open</label>
+        <div class="field">
+          <input id="email-hero" name="email" type="email" autocomplete="email" inputmode="email" spellcheck="false" placeholder="you@example.com" aria-describedby="email-hero-msg" required>
+          <button type="submit">Tell me</button>
+        </div>
+        <p class="msg" id="email-hero-msg" role="status" aria-live="polite"></p>
+      </form>
+      <p class="price-line">$140 for one. $250 for two.</p>
+    </div>
+
+    <div class="scene" role="group" aria-label="Try it: a Porchlight by the front door">
+      <div class="wall-glow" aria-hidden="true"></div>
+      <div class="lamp-box hero-lamp" data-lamp="home">
+        <!--LAMP {"label":"Porchlight in brass. Its lit panes show who is home.","cls":"sync"}-->
+        <div class="switches" role="group" aria-label="Switches. Press one to come home or leave."><!--SWITCHES hero--></div>
+      </div>
+      <div class="shelf" aria-hidden="true"></div>
+      <div class="names" aria-hidden="true"><!--NAMES--></div>
+      <div class="scene-foot">
+        <p class="status" aria-live="polite"><span class="count">4</span> of 6 home<span class="last"></span></p>
+        <fieldset class="finish">
+          <legend class="sr">Finish</legend>
+          <label><input type="radio" name="finish" value="brass" checked><span class="chip brass"></span>Brass</label>
+          <label><input type="radio" name="finish" value="black"><span class="chip black"></span>Black</label>
+        </fieldset>
+      </div>
+      <p class="try">Press a switch. These are pretend people.</p>
+    </div>
+  </div>
+</section>
+
+<section class="how paper" id="how" aria-labelledby="how-title">
+  <div class="wrap">
+    <h2 id="how-title">That is all it does.</h2>
+    <ol class="steps">
+      <li>
+        <span class="n" aria-hidden="true">1</span>
+        <h3>One switch each</h3>
+        <p>Up to six people share one lamp. Everybody has a switch, and a pane of glass above it.</p>
+      </li>
+      <li>
+        <span class="n" aria-hidden="true">2</span>
+        <h3>Home? Press it.</h3>
+        <p>Your pane glows. The light is warm, and you can see it from the top of the stairs.</p>
+      </li>
+      <li>
+        <span class="n" aria-hidden="true">3</span>
+        <h3>Leaving? Press it again.</h3>
+        <p>Your pane goes dark. Nobody has to text, call, or knock on a door to find out.</p>
+      </li>
+    </ol>
+    <div class="plain">
+      <p>There is no app, no account and no internet. Porchlight doesn’t know where anybody is. It only knows what you tell it, one press at a time.</p>
+    </div>
+  </div>
+</section>
+
+<section class="ines night" id="ines" aria-labelledby="ines-title">
+  <div class="wrap ines-in">
+    <div class="clock" aria-hidden="true">
+      <svg viewBox="0 0 200 200"><circle cx="100" cy="100" r="92" fill="none" stroke="currentColor" stroke-opacity=".25" stroke-width="2"/><g stroke="currentColor" stroke-opacity=".5" stroke-width="2"><line x1="100" y1="14" x2="100" y2="24"/><line x1="186" y1="100" x2="176" y2="100"/><line x1="100" y1="186" x2="100" y2="176"/><line x1="14" y1="100" x2="24" y2="100"/></g><path d="M100 100 L100 8 A92 92 0 0 1 192 100 Z" fill="#f2b45a" fill-opacity=".14"/><line x1="100" y1="100" x2="100" y2="40" stroke="#f3ece0" stroke-width="5" stroke-linecap="round"/><line x1="100" y1="100" x2="148" y2="112" stroke="#f3ece0" stroke-width="4" stroke-linecap="round"/><circle cx="100" cy="100" r="6" fill="#f2b45a"/></svg>
+    </div>
+    <div>
+      <p class="eyebrow">Why it exists</p>
+      <h2 id="ines-title">It started with a nurse on night shifts.</h2>
+      <p>Ines Okafor is a nurse who works nights. Her kids wanted to know whether she was home, without waking her up to find out.</p>
+      <p>So she made a lamp for the front door. If her pane is lit, she’s home. Let her sleep. Nobody has to open a door to check.</p>
+      <p>Porchlight is made in Duluth, Minnesota, in a workshop of eleven people.</p>
+    </div>
+  </div>
+</section>
+
+<section class="two paper" id="two" aria-labelledby="two-title">
+  <div class="wrap">
+    <div class="two-head">
+      <p class="eyebrow">Two houses</p>
+      <h2 id="two-title">Grandma can see the same lights.</h2>
+      <p>If grandma lives two streets away, put a second Porchlight in her hall. It shows the same lights as yours, over its own radio, up to three kilometres away. That’s a little under two miles, with no Wi-Fi and no phone in between.</p>
+    </div>
+    <div class="houses">
+      <figure class="house">
+        <div class="lamp-box small" data-lamp="home">
+          <!--LAMP {"label":"Your Porchlight. Press its switches.","cls":"sync"}-->
+          <div class="switches" role="group" aria-label="Switches on your lamp"><!--SWITCHES two--></div>
+        </div>
+        <figcaption><strong>Your hall</strong> Press a switch here.</figcaption>
+      </figure>
+      <div class="radio" aria-hidden="true">
+        <svg viewBox="0 0 160 60" preserveAspectRatio="none"><path d="M4 30 H156" stroke="currentColor" stroke-width="2" stroke-dasharray="2 8" stroke-linecap="round" fill="none"/></svg>
+        <span>up to 3 km</span>
+      </div>
+      <figure class="house">
+        <div class="lamp-box small" data-lamp="away">
+          <!--LAMP {"label":"Grandma’s Porchlight, showing the same lights.","cls":"sync"}-->
+        </div>
+        <figcaption><strong>Grandma’s hall</strong> The same lights come on.</figcaption>
+      </figure>
+    </div>
+  </div>
+</section>
+
+<section class="details paper" id="details" aria-labelledby="details-title">
+  <div class="wrap details-in">
+    <div class="finishes" aria-hidden="true">
+      <div class="lamp-box tiny">
+        <!--LAMP {"label":"Brass","cls":"lit-all"}-->
+        <span>Brass</span>
+      </div>
+      <div class="lamp-box tiny is-black">
+        <!--LAMP {"label":"Black","cls":"lit-all"}-->
+        <span>Black</span>
+      </div>
+    </div>
+    <div>
+      <h2 id="details-title">The details</h2>
+      <dl class="specs">
+        <div><dt>Finish</dt><dd>Brass, or black</dd></div>
+        <div><dt>People</dt><dd>Up to six, one switch each</dd></div>
+        <div><dt>Light</dt><dd>Warm. You can see it from the top of the stairs.</dd></div>
+        <div><dt>Power</dt><dd>Four AA batteries, for about a year</dd></div>
+        <div><dt>Second lamp</dt><dd>Same lights, over its own radio, up to 3 km apart</dd></div>
+        <div><dt>Needs</dt><dd>Nothing else. No app, no account, no internet.</dd></div>
+        <div><dt>Made in</dt><dd>Duluth, Minnesota, by a workshop of eleven people</dd></div>
+      </dl>
+    </div>
+  </div>
+</section>
+
+<section class="order night" id="order" aria-labelledby="order-title">
+  <div class="wrap order-in">
+    <div>
+      <p class="eyebrow">Orders open January 1</p>
+      <h2 id="order-title">One for your door. One for hers.</h2>
+      <div class="prices">
+        <div class="price"><p class="amt">$140</p><p>One Porchlight</p></div>
+        <div class="price"><p class="amt">$250</p><p>Two Porchlights, for two houses</p></div>
+      </div>
+    </div>
+    <form class="notify" action="/api/notify" method="post" novalidate>
+      <label for="email-order">Leave your email. We’ll write once, the day orders open.</label>
+      <div class="field">
+        <input id="email-order" name="email" type="email" autocomplete="email" inputmode="email" spellcheck="false" placeholder="you@example.com" aria-describedby="email-order-msg" required>
+        <button type="submit">Tell me</button>
+      </div>
+      <p class="msg" id="email-order-msg" role="status" aria-live="polite"></p>
+    </form>
+  </div>
+</section>
+</main>
+
+<footer class="foot">
+  <div class="wrap foot-in">
+    <p class="mark small"><svg viewBox="0 0 40 24" aria-hidden="true" focusable="false"><path d="M4 20a16 16 0 0 1 32 0z" fill="currentColor"/><rect x="2" y="19.5" width="36" height="3.5" rx="1" fill="currentColor"/></svg>Porchlight</p>
+    <p>Made in Duluth, Minnesota.</p>
+    <p>© 2026 Porchlight</p>
+  </div>
+</footer>
+<script src="app.js" defer></script>
+</body>
+</html>

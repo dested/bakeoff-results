@@ -1,0 +1,201 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Porchlight — a brass lamp that shows who’s home</title>
+<meta name="description" content="Porchlight is a small brass lamp for your front door. Everybody in the family has one switch. Press yours when you get home and it glows. No app, no account, no internet. $140, or $250 for two.">
+<meta name="theme-color" content="#130f0b">
+<meta property="og:title" content="Porchlight">
+<meta property="og:description" content="A small brass lamp that shows who’s home. One switch each. No app, no account, no internet.">
+<meta property="og:type" content="website">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%23130f0b'/%3E%3Cpath d='M9 25V14a7 7 0 0 1 14 0v11z' fill='%23ffb94e'/%3E%3Crect x='7' y='25' width='18' height='2.5' rx='1' fill='%23c99338'/%3E%3C/svg%3E">
+<link rel="preload" href="/fonts/fraunces.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/fonts/hanken.woff2" as="font" type="font/woff2" crossorigin>
+<style>{{css}}</style>
+</head>
+<body id="top">
+{{defs}}
+<a class="skip" href="#main">Skip to the page</a>
+
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="#top" aria-label="Porchlight, back to top">
+      <svg viewBox="0 0 22 26" aria-hidden="true"><defs><radialGradient id="mk" cx=".5" cy=".62" r=".6"><stop offset="0" stop-color="#fffbe6"/><stop offset=".5" stop-color="#ffc766"/><stop offset="1" stop-color="#f0922a"/></radialGradient></defs><path d="M3 22V11a8 8 0 0 1 16 0v11z" fill="url(#mk)"/><rect x="1" y="22" width="20" height="3" rx="1.2" fill="#c99338"/></svg>
+      Porchlight
+    </a>
+    <nav aria-label="Sections">
+      <a href="#how">How it works</a>
+      <a href="#pair">Two homes</a>
+      <a href="#lamp">The lamp</a>
+      <a href="#ines">Who makes it</a>
+    </nav>
+    <a class="btn small" href="#join">Get notified</a>
+  </div>
+</header>
+
+<main id="main">
+<section class="hero">
+  <div class="wrap hero-grid">
+    <div class="hero-text">
+      <p class="pill"><i></i>Orders open on the first of the month</p>
+      <h1>Is everyone <span class="warm">home?</span></h1>
+      <p class="lead">Porchlight is a small brass lamp that sits by your front door. When you get home, press your switch and it glows. When you leave, press it again.</p>
+      <p class="small">That’s all it does. No app, no account, no internet.</p>
+    </div>
+
+    <div class="hero-lamp">
+      {{lamp:hero}}
+      <p class="cap" id="hero-cap" aria-live="polite">Two lights are on. Press a switch to add yours.</p>
+    </div>
+
+    <div class="hero-form">
+      {{form:hero}}
+      <p class="price-line">$140, or $250 for two. In brass or in black.</p>
+    </div>
+  </div>
+</section>
+
+<section id="how" class="paper sec">
+  <div class="wrap">
+    <div class="sec-head">
+      <p class="eyebrow">How it works</p>
+      <h2>Everybody gets one switch. Press yours on the way in.</h2>
+    </div>
+    <ol class="steps">
+      <li>
+        <span class="n">01</span>
+        <div class="strip" aria-hidden="true"><i class="on"></i><i></i><i></i><i></i><i></i><i></i></div>
+        <h3>Get home. Press yours.</h3>
+        <p>Every person in the family has one switch on the lamp. Press yours and your light glows, warm enough to see from the top of the stairs.</p>
+      </li>
+      <li>
+        <span class="n">02</span>
+        <div class="strip" aria-hidden="true"><i class="on"></i><i></i><i class="on"></i><i class="on"></i><i></i><i></i></div>
+        <h3>Everyone can see.</h3>
+        <p>Nobody has to text, and nobody has to be woken up to be asked. A glance at the lamp says who is in.</p>
+      </li>
+      <li>
+        <span class="n">03</span>
+        <div class="strip" aria-hidden="true"><i></i><i></i><i class="on"></i><i class="on"></i><i></i><i></i></div>
+        <h3>Leave. Press it again.</h3>
+        <p>One more press on the way out and your light goes dark. The lamp shows who is home right now, and nothing else.</p>
+      </li>
+    </ol>
+  </div>
+</section>
+
+<section class="band" aria-labelledby="leaves-out">
+  <div class="wrap">
+    <h2 class="sr" id="leaves-out">What it leaves out</h2>
+    <p class="big" aria-hidden="false"><span>No app.</span><span>No account.</span><span class="dimmer">No internet.</span></p>
+    <p class="sub">Nothing to install, nothing to sign in to, nothing to go offline. Porchlight is a lamp with six switches, and it runs for a year on four AA batteries.</p>
+  </div>
+</section>
+
+<section class="night hallway" aria-labelledby="hall-h">
+  <div class="wrap hall-copy">
+    <p class="eyebrow">From the top of the stairs</p>
+    <h2 id="hall-h">Nobody has to come downstairs to check.</h2>
+    <p class="lead">The glow is warm, and you can see it from the top of the stairs. One look tells you who is in.</p>
+  </div>
+  <div class="hall" role="img" aria-label="A drawing of a dark hallway seen from the top of the stairs, past a banister. A Porchlight glows on a table beside the front door, three of its six lights on.">{{hall}}</div>
+</section>
+
+<section id="pair" class="night pair sec">
+  <div class="wrap">
+    <p class="eyebrow">Two homes</p>
+    <h2>Grandma’s hall shows the same lights.</h2>
+    <p class="lead">She lives two streets away. Put a second Porchlight in her hall and it shows what yours shows, over its own radio, up to three kilometres <span class="mute">(just under two miles)</span>. There is no wifi to set up and no internet to go down.</p>
+
+    <div class="pair-stage">
+      <figure>
+        {{lamp:pairA}}
+        <figcaption>Your hall</figcaption>
+      </figure>
+      <div class="link" id="link" aria-hidden="true"><span class="km">up to 3 km<small>its own radio</small></span><i class="pk"></i></div>
+      <figure>
+        {{lamp:pairB}}
+        <figcaption>Grandma’s hall</figcaption>
+      </figure>
+    </div>
+    <p class="cap" id="pair-cap" aria-live="polite">Press a switch on either lamp.</p>
+  </div>
+</section>
+
+<section id="lamp" class="paper sec">
+  <div class="wrap lamp-grid">
+    <div class="stage">
+      <div class="lamp-wrap">{{lamp:product}}</div>
+      <fieldset class="finish">
+        <legend>Finish</legend>
+        <label><input type="radio" name="finish" value="brass" checked><span class="b">Brass</span></label>
+        <label><input type="radio" name="finish" value="black"><span class="k">Black</span></label>
+      </fieldset>
+      <p class="cap" id="finish-cap" aria-live="polite">Brass. Press the switches; they’re live.</p>
+    </div>
+
+    <div class="spec">
+      <p class="eyebrow">The lamp</p>
+      <h2>A small lamp that does one thing.</h2>
+      <dl class="facts">
+        <div><dt>Switches</dt><dd>One each, for up to six people</dd></div>
+        <div><dt>Glow</dt><dd>Warm, and you can see it from the top of the stairs</dd></div>
+        <div><dt>Power</dt><dd>Four AA batteries, and a year of light</dd></div>
+        <div><dt>Radio</dt><dd>Its own, up to 3 km between two lamps</dd></div>
+        <div><dt>Finish</dt><dd>Brass, or black</dd></div>
+        <div><dt>Needs</dt><dd>No app, no account, no internet</dd></div>
+      </dl>
+      <div class="prices">
+        <div class="price"><p class="pn">One Porchlight</p><p class="amt">$140</p><p class="pd">One lamp, with a switch for each of up to six people.</p></div>
+        <div class="price two"><p class="pn">Two Porchlights</p><p class="amt">$250</p><p class="pd">One for your hall, one for grandma’s. That’s $30 less than two on their own.</p></div>
+      </div>
+      <div class="cta"><a class="btn dark" href="#join">Tell me when orders open</a><span>Orders open on the first of the month.</span></div>
+    </div>
+  </div>
+</section>
+
+<section id="ines" class="paper2 sec story">
+  <div class="wrap split">
+    <div class="l">
+    <p class="eyebrow">Where it came from</p>
+    <h2>Made by a nurse who works nights.</h2>
+    </div>
+    <div class="r">
+    <p class="quote">Ines Okafor’s kids wanted to know whether she was home without waking her up.</p>
+    <p class="body">So she made a lamp with a switch for each of them, and one for her. If hers is glowing, she’s in, and nobody has to wake her to ask.</p>
+    <p class="body">Today Porchlight is made in a workshop of eleven people in Duluth, Minnesota.</p>
+    <div class="stats">
+      <div><b>11</b><span>people in the workshop</span></div>
+      <div><b>Duluth</b><span>Minnesota</span></div>
+    </div>
+    </div>
+  </div>
+</section>
+
+<section id="join" class="night join sec">
+  <div class="wrap split">
+    <div class="l">
+    <p class="eyebrow">Orders open on the first of the month</p>
+    <h2>Be there when the lamps go on sale.</h2>
+    <p class="lead">Leave your email and we’ll write once, on the day orders open.</p>
+    </div>
+    <div class="r">
+    {{form:join}}
+    <p class="recap"><span><b>$140</b> for one</span><span><b>$250</b> for two</span><span>Brass or black</span></p>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <a class="brand" href="#top">Porchlight</a>
+    <nav class="fnav" aria-label="Footer"><a href="#how">How it works</a><a href="#pair">Two homes</a><a href="#lamp">The lamp</a><a href="#ines">Who makes it</a><a href="#join">Get notified</a></nav>
+    <p>Made in Duluth, Minnesota, by a workshop of eleven. Every picture of the lamp on this page is a drawing.</p>
+  </div>
+</footer>
+
+<script>{{js}}</script>
+</body>
+</html>

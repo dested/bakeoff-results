@@ -1,0 +1,6 @@
+#!/usr/bin/env bash
+# ./run --port <n>  serves dist/ at http://127.0.0.1:<n>/
+set -euo pipefail
+cd "$(dirname "$0")"
+[ -d dist ] || ./build
+exec node server.mjs "$@"

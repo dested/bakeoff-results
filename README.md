@@ -353,7 +353,9 @@ Build a small room in Blender that you'd want to walk into
 | --- | --- | --- | --- | --- |
 | Gemini 4 Neon, xhigh | 4 of 4 | $5.08 | 34 min | [neon-4](blender-room/neon-4) |
 | GPT-6.3 Astra, xhigh | 4 of 4 | $6.01 | 30 min | [astra-6.3](blender-room/astra-6.3) |
+| Opus 5.5, xhigh | 4 of 4 | $12.78 | 1 h 14 min | [opus-5.5](blender-room/opus-5.5) |
 | Qwen4 35B | 4 of 4 | $0.12 | 1 h 47 min | [qwen4-35b](blender-room/qwen4-35b) |
+| Sonnet 5.5, xhigh | 4 of 4 | $6.52 | 1 h 2 min | [sonnet-5.5](blender-room/sonnet-5.5) |
 
 ### Creature that walks
 
@@ -421,6 +423,7 @@ Ninety seconds to read out loud, about a man and his $40 dryer
 | Model | Checks passed | Cost | Time | Code |
 | --- | --- | --- | --- | --- |
 | Gemini 4 Neon, xhigh | 3 of 3 | $1.79 | 13 min | [neon-4](say-it-like-a-person/neon-4) |
+| DeepSeek V4.1 Flash | 2 of 3 | $0.046 | 6 min | [deepseek-v4.1-flash](say-it-like-a-person/deepseek-v4.1-flash) |
 | Fable 5.2, xhigh | 2 of 3 | $1.21 | 4 min | [fable-5.2](say-it-like-a-person/fable-5.2) |
 | GPT-6.3 Astra, xhigh | 2 of 3 | $0.45 | 3 min | [astra-6.3](say-it-like-a-person/astra-6.3) |
 | Opus 5.5, xhigh | 2 of 3 | $0.45 | 2 min | [opus-5.5](say-it-like-a-person/opus-5.5) |

@@ -1,0 +1,8 @@
+#!/usr/bin/env bash
+# Builds room.blend and room.png (1920x1200) from nothing but make.py.
+set -euo pipefail
+cd "$(dirname "$0")"
+BLENDER="${BLENDER:-blender}"
+"$BLENDER" --background --factory-startup --python make.py
+test -s room.png && test -s room.blend
+echo "built room.png and room.blend"

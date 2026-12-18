@@ -1,0 +1,690 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover">
+<title>Slime</title>
+<link rel="icon" href="data:,">
+<style>
+  html,body{margin:0;height:100%;background:#03040a;overflow:hidden;overscroll-behavior:none}
+  body{font:13px/1.3 system-ui,-apple-system,"Segoe UI",sans-serif;color:#dfe6ff;-webkit-user-select:none;user-select:none;-webkit-tap-highlight-color:transparent}
+  canvas{position:fixed;inset:0;width:100vw;height:100vh;display:block;touch-action:none;cursor:crosshair}
+  #bar{position:fixed;left:50%;bottom:calc(16px + env(safe-area-inset-bottom));transform:translateX(-50%);display:flex;gap:4px;padding:5px;border-radius:999px;
+       background:rgba(8,10,20,.42);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border:1px solid rgba(255,255,255,.07);opacity:.34;transition:opacity .6s}
+  #bar.awake,#bar:hover{opacity:.95}
+  #bar button,#snd{all:unset;box-sizing:border-box;width:44px;height:44px;border-radius:50%;display:grid;place-items:center;cursor:pointer;color:#c9d2f2;transition:background .2s,color .2s,box-shadow .2s}
+  #bar button svg,#snd svg{width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
+  #bar button:hover{background:rgba(255,255,255,.08)}
+  #bar button.on{background:rgba(255,255,255,.13);color:#fff;box-shadow:0 0 0 1.5px var(--c,#ffd27a) inset,0 0 18px -4px var(--c,#ffd27a)}
+  #bar .sep{width:1px;margin:8px 3px;background:rgba(255,255,255,.12)}
+  #snd.off{color:#6b7391}
+  #hint{position:fixed;left:50%;bottom:calc(78px + env(safe-area-inset-bottom));transform:translateX(-50%);white-space:nowrap;letter-spacing:.04em;font-size:12px;color:rgba(225,232,255,.75);
+        text-shadow:0 1px 8px #000;opacity:0;transition:opacity 1.2s;pointer-events:none}
+  #hint.show{opacity:1}
+  #stats{position:fixed;left:8px;top:8px;font:11px ui-monospace,monospace;color:#9fb0e0;opacity:.8;pointer-events:none;white-space:pre}
+  #err{position:fixed;inset:0;display:none;place-items:center;text-align:center;padding:2em;font-size:16px}
+</style>
+</head>
+<body>
+<canvas id="c"></canvas>
+<div id="bar">
+  <button data-tool="1" style="--c:#b8ffbf" title="Feed — 1" aria-label="Feed"><svg viewBox="0 0 24 24"><path d="M12 3.5c3.2 4 5.5 6.8 5.5 10a5.5 5.5 0 0 1-11 0c0-3.2 2.300-6 5.500-10z"/><path d="M9.500 14.200a2.600 2.600 0 0 0 2.300 2.500"/></svg></button>
+  <button data-tool="2" style="--c:#ff6a86" title="Cut — 2" aria-label="Cut"><svg viewBox="0 0 24 24"><path d="M4.500 19.500 19.500 4.500"/><path d="M4.500 12.500l3 3M12.500 4.500l3 3" opacity=".55"/></svg></button>
+  <button data-tool="3" style="--c:#ffd27a" title="Seed a colony — 3" aria-label="Seed"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="2.400"/><path d="M12 3.500v3M12 17.500v3M3.500 12h3M17.500 12h3M6 6l2.100 2.100M15.900 15.900 18 18M18 6l-2.100 2.100M8.100 15.900 6 18"/></svg></button>
+  <button data-tool="4" style="--c:#8fdcff" title="Swirl — 4" aria-label="Swirl"><svg viewBox="0 0 24 24"><path d="M12 12a2 2 0 1 1 2 2 4.500 4.500 0 1 1-4.500-4.500 7 7 0 1 1 7 7"/></svg></button>
+  <span class="sep"></span>
+  <button id="snd" title="Sound — M" aria-label="Sound"><svg viewBox="0 0 24 24"><path d="M4.500 9.500h3l4-3.500v12l-4-3.500h-3z"/><path class="w" d="M15 9.200a4 4 0 0 1 0 5.600M17.600 6.800a7.400 7.400 0 0 1 0 10.400"/></svg></button>
+</div>
+<div id="hint">drag to feed · 1 feed · 2 cut · 3 seed · 4 swirl</div>
+<div id="stats"></div>
+<div id="err"></div>
+
+<script>
+'use strict';
+(() => {
+const Q = new URLSearchParams(location.search);
+const FILM = Q.has('film') && Q.get('film') !== '0';
+const qn = (k, d) => Q.has(k) ? parseFloat(Q.get(k)) : d;
+const canvas = document.getElementById('c');
+const $ = id => document.getElementById(id);
+const fail = msg => { const e = $('err'); e.style.display = 'grid'; e.textContent = msg; window.__slime = { agents: 0, species: 0, error: msg }; };
+
+const gl = canvas.getContext('webgl2', { antialias: false, alpha: false, depth: false, stencil: false, powerPreference: 'high-performance', preserveDrawingBuffer: false });
+if (!gl) return fail('This needs WebGL2.');
+if (!gl.getExtension('EXT_color_buffer_float')) return fail('This needs float render targets (EXT_color_buffer_float).');
+gl.getExtension('OES_texture_float_linear');
+
+// ───────────────────────── shaders ─────────────────────────
+const VS_TRI = `#version 300 es
+void main(){ vec2 p = vec2(float((gl_VertexID<<1)&2), float(gl_VertexID&2)); gl_Position = vec4(p*2.0-1.0, 0.0, 1.0); }`;
+
+const HASH = `
+uint hash(uint x){ x ^= x >> 16; x *= 0x7feb352dU; x ^= x >> 15; x *= 0x846ca68bU; x ^= x >> 16; return x; }
+float rnd(inout uint s){ s = hash(s + 0x9e3779b9U); return float(s >> 8) * (1.0/16777216.0); }
+`;
+const HEAD = `#version 300 es
+precision highp float; precision highp int; precision highp sampler2D;
+`;
+
+// every agent starts inside one of a handful of colonies, facing outward
+const FS_INIT = HEAD + HASH + `
+uniform vec2 uRes; uniform float uSeed; uniform vec4 uCol[18]; uniform int uPer;
+out vec4 o;
+void main(){
+  ivec2 ip = ivec2(gl_FragCoord.xy);
+  uint s = hash(uint(ip.x) + uint(ip.y)*7919u + uint(uSeed)*104729u);
+  float r = rnd(s);
+  int sp = r < 0.40 ? 0 : (r < 0.76 ? 1 : 2);
+  int j = min(int(rnd(s)*float(uPer)), uPer-1);
+  vec4 c = uCol[sp + 3*j];
+  float ang = rnd(s)*6.2831853;
+  float rr = c.z * sqrt(rnd(s));
+  vec2 p = mod(c.xy + rr*vec2(cos(ang), sin(ang)), uRes);
+  if (rnd(s) < 0.38) p = vec2(rnd(s), rnd(s))*uRes;
+  o = vec4(p, ang, float(sp));
+}`;
+
+// the whole behaviour of one agent: sense three points ahead, turn, step
+const FS_AGENT = HEAD + HASH + `
+uniform sampler2D uAgents; uniform sampler2D uTrail;
+uniform vec2 uRes; uniform float uFrame; uniform float uRespawn;
+uniform vec4 uP0[3];   // sensor angle, turn angle, sensor distance, speed
+uniform vec4 uP1[3];   // crowding limit, appetite, wander, spore threshold
+uniform vec3 uW[3];    // how each species feels about the three trails
+uniform vec4 uPtr[4]; uniform vec4 uPtrInfo[4];
+out vec4 o;
+vec3 M; vec3 W; float sat; float fw; float ownC;
+float sense(vec2 p, float ang, float so){
+  vec4 t = textureLod(uTrail, (p + so*vec2(cos(ang), sin(ang)))/uRes, 0.0);
+  float own = dot(t.rgb, M); ownC = own;
+  return dot(t.rgb, W) - max(0.0, own - sat)*2.0 + (t.a > 0.0 ? t.a*fw : t.a*10.0);
+}
+float sdSeg(vec2 p, vec2 a, vec2 b){ vec2 pa = p-a, ba = b-a; float h = clamp(dot(pa,ba)/max(dot(ba,ba),1e-4), 0.0, 1.0); return length(pa - ba*h); }
+void main(){
+  ivec2 ip = ivec2(gl_FragCoord.xy);
+  vec4 a = texelFetch(uAgents, ip, 0);
+  int sp = int(a.w + 0.5);
+  vec4 P0 = uP0[sp]; vec4 P1 = uP1[sp]; W = uW[sp];
+  M = vec3(sp == 0, sp == 1, sp == 2); sat = P1.x; fw = P1.y;
+  uint s = hash(uint(ip.x) ^ hash(uint(ip.y)*7919u + uint(uFrame)*104729u));
+  float r1 = rnd(s), r2 = rnd(s), r3 = rnd(s);
+  vec2 p = a.xy; float h = a.z;
+  float F = sense(p, h, P0.z); float ownF = ownC;
+  float L = sense(p, h + P0.x, P0.z);
+  float R = sense(p, h - P0.x, P0.z);
+  float turn = P0.y * (0.55 + 0.9*r1);
+  if (F >= L && F >= R) h += (r2 - 0.5)*P1.z;
+  else if (F < L && F < R) h += (r2 < 0.5 ? turn : -turn);
+  else if (L > R) h += turn;
+  else h -= turn;
+
+  for (int i = 0; i < 4; i++) {
+    vec4 pi = uPtrInfo[i];
+    if (pi.x < 0.5) continue;
+    vec4 pt = uPtr[i];
+    vec2 d = p - pt.zw;
+    float dist = length(d);
+    if (pi.x > 3.5) {            // swirl: bend headings into a vortex
+      float rad = pi.y;
+      if (dist < rad) {
+        float k = 1.0 - dist/rad; k *= k;
+        vec2 dn = d/(dist + 1e-3);
+        vec2 want = normalize(vec2(-dn.y, dn.x) - dn*0.42);
+        vec2 nd = mix(vec2(cos(h), sin(h)), want, min(0.85, k*1.6));
+        h = atan(nd.y, nd.x);
+      }
+    } else if (pi.x > 2.5) {     // seed: agents of one species are carried to the cursor
+      if (abs(pi.z - float(sp)) < 0.5 && r3 < pi.w) {
+        float ang = rnd(s)*6.2831853;
+        p = pt.zw + sqrt(rnd(s))*pi.y*0.8*vec2(cos(ang), sin(ang));
+        h = ang;
+      }
+    } else if (pi.x > 1.5) {     // cut: flee the blade
+      float ds = sdSeg(p, pt.xy, pt.zw);
+      if (ds < pi.y*2.2) {
+        vec2 away = p - mix(pt.xy, pt.zw, 0.5);
+        h = atan(away.y, away.x) + (r2 - 0.5)*2.4;
+      }
+    }
+  }
+  p += vec2(cos(h), sin(h))*P0.w;
+  // spores: a few agents always drift off to start again elsewhere, more of them where it is badly overcrowded
+  if (rnd(s) < uRespawn + (ownF > P1.w ? 0.003 : 0.0)) { p = vec2(rnd(s), rnd(s))*uRes; h = rnd(s)*6.2831853; }
+  p = mod(p, uRes);
+  o = vec4(p, h, a.w);
+}`;
+
+const VS_DEP = `#version 300 es
+precision highp float; precision highp int; precision highp sampler2D;
+uniform sampler2D uAgents; uniform vec2 uRes; uniform int uAW; uniform vec3 uDep;
+out vec3 vC;
+void main(){
+  ivec2 ip = ivec2(gl_VertexID % uAW, gl_VertexID / uAW);
+  vec4 a = texelFetch(uAgents, ip, 0);
+  int sp = int(a.w + 0.5);
+  vC = vec3(sp == 0, sp == 1, sp == 2) * uDep;
+  gl_Position = vec4((floor(a.xy) + 0.5)/uRes*2.0 - 1.0, 0.0, 1.0);
+  gl_PointSize = 1.0;
+}`;
+const FS_DEP = HEAD + `in vec3 vC; out vec4 o; void main(){ o = vec4(vC, 0.0); }`;
+
+// trails spread and fade; species erode each other; brushes write food / scars
+const FS_FIELD = HEAD + `
+uniform sampler2D uTrail; uniform vec2 uRes; uniform vec3 uDecay; uniform vec3 uDiff; uniform float uEat;
+uniform vec4 uPtr[4]; uniform vec4 uPtrInfo[4];
+out vec4 o;
+float sdSeg(vec2 p, vec2 a, vec2 b){ vec2 pa = p-a, ba = b-a; float h = clamp(dot(pa,ba)/max(dot(ba,ba),1e-4), 0.0, 1.0); return length(pa - ba*h); }
+void main(){
+  vec2 px = 1.0/uRes; vec2 uv = gl_FragCoord.xy*px;
+  vec4 c = textureLod(uTrail, uv, 0.0);
+  vec4 b = 0.25*(textureLod(uTrail, uv + px*vec2( 0.5, 0.5), 0.0) + textureLod(uTrail, uv + px*vec2(-0.5, 0.5), 0.0)
+               + textureLod(uTrail, uv + px*vec2( 0.5,-0.5), 0.0) + textureLod(uTrail, uv + px*vec2(-0.5,-0.5), 0.0));
+  vec3 t = mix(c.rgb, b.rgb, uDiff) * uDecay;
+  vec3 m = min(t, vec3(1.5));
+  t *= 1.0 - uEat*vec3(m.g, m.b, m.r);      // cyan wears gold, magenta wears cyan, gold wears magenta
+  float f = mix(c.a, b.a, 0.7);
+  f *= f > 0.0 ? 0.9972 : 0.976;
+  f -= max(f, 0.0) * min(t.r + t.g + t.b, 3.0) * 0.0045;   // food gets eaten
+  for (int i = 0; i < 4; i++) {
+    vec4 pi = uPtrInfo[i];
+    if (pi.x < 0.5 || pi.x > 3.5) continue;
+    float d = sdSeg(gl_FragCoord.xy, uPtr[i].xy, uPtr[i].zw);
+    if (pi.x < 1.5) { float k = 1.0 - smoothstep(pi.y*0.25, pi.y, d); float halo = 1.0 - smoothstep(pi.y*0.5, pi.y*4.5, d); f = max(min(1.6, f + k*0.42), f < 0.0 ? f : 0.30*halo*halo); }
+    else if (pi.x < 2.5) { float k = 1.0 - smoothstep(pi.y*0.55, pi.y, d); t *= 1.0 - k; f = mix(f, -1.25, k); }
+    else { float k = 1.0 - smoothstep(0.0, pi.y*0.5, d); t += k*0.22*vec3(pi.z < 0.5, abs(pi.z-1.0) < 0.5, pi.z > 1.5); }
+  }
+  o = vec4(min(t, vec3(8.0)), clamp(f, -1.6, 1.6));
+}`;
+
+const FS_VIEW = HEAD + `
+uniform sampler2D uTrail; uniform vec2 uRes; uniform float uTime; uniform float uFade; uniform float uGain;
+uniform vec4 uPtr[4]; uniform vec4 uPtrInfo[4];
+out vec4 o;
+vec3 dens(vec3 t){ return 1.0 - exp(-t*uGain); }
+vec3 ramp(vec3 lo, vec3 mid, vec3 hi, float d){
+  vec3 c = mix(lo, mid, smoothstep(0.0, 0.55, d));
+  c = mix(c, hi, smoothstep(0.5, 1.0, d));
+  return c * smoothstep(0.0, 0.16, d) * (0.25 + 0.75*d);
+}
+float hgt(vec2 uv){ vec3 d = dens(textureLod(uTrail, uv, 1.2).rgb); return d.r + d.g + d.b; }
+vec3 soft(vec2 uv, float lod){ vec2 o = exp2(lod)*0.5/uRes; return 0.25*(textureLod(uTrail, uv + o, lod).rgb + textureLod(uTrail, uv - o, lod).rgb + textureLod(uTrail, uv + vec2(o.x, -o.y), lod).rgb + textureLod(uTrail, uv + vec2(-o.x, o.y), lod).rgb); }
+float n2(vec2 p){ return fract(sin(dot(p, vec2(12.9898, 78.233))) * 43758.5453); }
+void main(){
+  vec2 px = 1.0/uRes; vec2 uv = gl_FragCoord.xy*px;
+  vec4 t0 = textureLod(uTrail, uv, 0.0);
+  vec3 t1 = textureLod(uTrail, uv, 1.0).rgb;
+  vec3 d = dens(mix(t0.rgb, t1, 0.35));
+  vec3 g = dens((soft(uv, 2.5)*0.55 + soft(uv, 4.5)*0.45) * 0.9);
+
+  const vec3 A0 = vec3(0.42,0.085,0.012), A1 = vec3(1.00,0.56,0.085), A2 = vec3(1.00,0.88,0.54);
+  const vec3 B0 = vec3(0.012,0.13,0.40), B1 = vec3(0.06,0.66,0.92), B2 = vec3(0.74,0.98,1.00);
+  const vec3 C0 = vec3(0.24,0.012,0.30), C1 = vec3(0.90,0.11,0.50), C2 = vec3(1.00,0.66,0.82);
+
+  vec2 q = uv - 0.5;
+  vec3 col = vec3(0.012, 0.014, 0.032) * (1.25 - 1.5*dot(q, q));
+  col += (A1*g.r + B1*g.g + C1*g.b) * 0.30;
+  vec3 body = ramp(A0, A1, A2, d.r) + ramp(B0, B1, B2, d.g) + ramp(C0, C1, C2, d.b);
+
+  // wet relief: light the trail as if its density were height
+  vec2 e = px*1.6;
+  float hc = d.r + d.g + d.b;
+  float gx = hgt(uv + vec2(e.x, 0.0)) - hgt(uv - vec2(e.x, 0.0));
+  float gy = hgt(uv + vec2(0.0, e.y)) - hgt(uv - vec2(0.0, e.y));
+  vec3 n = normalize(vec3(-gx*2.6, -gy*2.6, 1.0));
+  vec3 Ld = normalize(vec3(-0.45, 0.62, 0.64));
+  float diff = dot(n, Ld);
+  float spec = pow(max(dot(n, normalize(Ld + vec3(0.0, 0.0, 1.0))), 0.0), 36.0);
+  body *= 0.62 + 0.62*diff;
+  body += spec * 0.55 * smoothstep(0.08, 0.7, hc) * vec3(1.0, 0.97, 0.92);
+  col += body;
+
+  float fp = max(t0.a, 0.0), fn = clamp(-t0.a, 0.0, 1.0);
+  float fd = fp*0.22 + smoothstep(0.25, 1.3, fp)*0.9;
+  col += vec3(0.34, 0.95, 0.48) * fd * 0.40 + vec3(0.9, 1.0, 0.8) * fd*fd * 0.14;
+  col *= 1.0 - 0.93*smoothstep(0.0, 0.6, fn);
+  col += vec3(0.95, 0.12, 0.26) * smoothstep(0.02, 0.25, fn)*(1.0 - smoothstep(0.25, 0.7, fn)) * 0.34;
+
+  for (int i = 0; i < 4; i++) {
+    vec4 pi = uPtrInfo[i];
+    if (pi.x < 0.5) continue;
+    float dd = length(gl_FragCoord.xy - uPtr[i].zw);
+    float rr = pi.x > 3.5 ? pi.y*0.42 : (pi.x > 2.5 ? pi.y*0.8 : pi.y);
+    float ring = 1.0 - smoothstep(0.0, 1.6, abs(dd - rr));
+    vec3 rc = pi.x < 1.5 ? vec3(0.6,1.0,0.65) : pi.x < 2.5 ? vec3(1.0,0.35,0.45) : pi.x < 3.5 ? vec3(1.0,0.9,0.7) : vec3(0.6,0.85,1.0);
+    col += rc * ring * 0.32;
+  }
+
+  col = 1.0 - exp(-col*1.55);
+  col = pow(col, vec3(0.94));
+  col *= 1.0 - 0.42*dot(q, q)*1.6;
+  col += (n2(gl_FragCoord.xy + fract(uTime)*91.7) - 0.5) / 255.0;
+  o = vec4(col*uFade, 1.0);
+}`;
+
+function compile(type, src) {
+  const s = gl.createShader(type); gl.shaderSource(s, src); gl.compileShader(s);
+  if (!gl.getShaderParameter(s, gl.COMPILE_STATUS)) { console.error(gl.getShaderInfoLog(s), src.split('\n').map((l, i) => (i + 1) + ': ' + l).join('\n')); throw new Error('shader: ' + gl.getShaderInfoLog(s)); }
+  return s;
+}
+function program(vs, fs) {
+  const p = gl.createProgram();
+  gl.attachShader(p, compile(gl.VERTEX_SHADER, vs)); gl.attachShader(p, compile(gl.FRAGMENT_SHADER, fs));
+  gl.linkProgram(p);
+  if (!gl.getProgramParameter(p, gl.LINK_STATUS)) throw new Error('link: ' + gl.getProgramInfoLog(p));
+  const u = {}; const n = gl.getProgramParameter(p, gl.ACTIVE_UNIFORMS);
+  for (let i = 0; i < n; i++) { const info = gl.getActiveUniform(p, i); const name = info.name.replace(/\[0\]$/, ''); u[name] = gl.getUniformLocation(p, info.name); }
+  return { p, u };
+}
+let PI, PA, PD, PF, PV;
+try {
+  PI = program(VS_TRI, FS_INIT); PA = program(VS_TRI, FS_AGENT); PD = program(VS_DEP, FS_DEP);
+  PF = program(VS_TRI, FS_FIELD); PV = program(VS_TRI, FS_VIEW);
+} catch (e) { return fail('Shader error: ' + e.message); }
+const vao = gl.createVertexArray(); gl.bindVertexArray(vao);
+
+// ───────────────────────── state ─────────────────────────
+const AW = 2048;
+const coarse = matchMedia('(pointer: coarse)').matches;
+let simW = 0, simH = 0, S = 1;
+let targetRows = 0, rows = 0, ceilRows = 0;
+let agentTex = [], agentFB = [], trailTex = [], trailFB = [], ai = 0, ti = 0;
+let steps = 0, seedN = (Math.random() * 1e6) | 0;
+const ptrU = new Float32Array(16), ptrI = new Float32Array(16);
+// pointer slots: 0..2 user fingers, 3 autopilot
+const slots = [0, 1, 2, 3].map(() => ({ on: false, id: -1, x: 0, y: 0, px: 0, py: 0, tool: 0, sp: 0, fresh: true, acc: 0, last: 0 }));
+let tool = 1, seedSp = 0, shownTool = 1;
+
+function makeTex(ifmt, w, h, levels, filterMin, filterMag, wrap) {
+  const t = gl.createTexture(); gl.bindTexture(gl.TEXTURE_2D, t);
+  gl.texStorage2D(gl.TEXTURE_2D, levels, ifmt, w, h);
+  gl.texParameteri(gl.TEXTURE_2D, gl.TEXTURE_MIN_FILTER, filterMin); gl.texParameteri(gl.TEXTURE_2D, gl.TEXTURE_MAG_FILTER, filterMag);
+  gl.texParameteri(gl.TEXTURE_2D, gl.TEXTURE_WRAP_S, wrap); gl.texParameteri(gl.TEXTURE_2D, gl.TEXTURE_WRAP_T, wrap);
+  const f = gl.createFramebuffer(); gl.bindFramebuffer(gl.FRAMEBUFFER, f);
+  gl.framebufferTexture2D(gl.FRAMEBUFFER, gl.COLOR_ATTACHMENT0, gl.TEXTURE_2D, t, 0);
+  return [t, f];
+}
+function tri() { gl.drawArrays(gl.TRIANGLES, 0, 3); }
+
+function setup() {
+  const dpr = Math.min(window.devicePixelRatio || 1, 2);
+  const cw = Math.max(64, Math.round(innerWidth * dpr)), ch = Math.max(64, Math.round(innerHeight * dpr));
+  const cap = 2.4e6 * qn('scale', 1) * qn('scale', 1);
+  const k = Math.min(qn('scale', 1), Math.sqrt(cap / (cw * ch)));
+  simW = Math.max(64, Math.round(cw * Math.min(1, k))); simH = Math.max(64, Math.round(ch * Math.min(1, k)));
+  canvas.width = simW; canvas.height = simH;
+  S = Math.max(0.42, Math.min(simW, simH * 1.6) / 1400);
+  // agents: about 1.5 per pixel, 3.1 million at 1080p
+  let want = Q.has('agents') ? qn('agents', 1e6) : Math.min(3145728, Math.max(1048576, simW * simH * 1.52));
+  if (!Q.has('agents') && coarse) want = Math.min(want, 1310720);
+  targetRows = Math.max(16, Math.min(2048, Math.ceil(want / AW)));
+  rows = targetRows; ceilRows = targetRows;
+
+  for (const t of agentTex.concat(trailTex)) gl.deleteTexture(t);
+  for (const f of agentFB.concat(trailFB)) gl.deleteFramebuffer(f);
+  agentTex = []; agentFB = []; trailTex = []; trailFB = [];
+  const levels = Math.floor(Math.log2(Math.max(simW, simH))) + 1;
+  for (let i = 0; i < 2; i++) {
+    let [t, f] = makeTex(gl.RGBA32F, AW, targetRows, 1, gl.NEAREST, gl.NEAREST, gl.CLAMP_TO_EDGE); agentTex.push(t); agentFB.push(f);
+    [t, f] = makeTex(gl.RGBA16F, simW, simH, levels, gl.LINEAR_MIPMAP_LINEAR, gl.LINEAR, gl.REPEAT); trailTex.push(t); trailFB.push(f);
+    gl.viewport(0, 0, simW, simH); gl.clearColor(0, 0, 0, 0); gl.clear(gl.COLOR_BUFFER_BIT);
+  }
+  reseed();
+}
+
+function reseed() {
+  ai = 0; ti = 0; seedN++;
+  gl.disable(gl.BLEND);
+  for (let i = 0; i < 2; i++) { gl.bindFramebuffer(gl.FRAMEBUFFER, trailFB[i]); gl.viewport(0, 0, simW, simH); gl.clearColor(0, 0, 0, 0); gl.clear(gl.COLOR_BUFFER_BIT); }
+  // colonies on a jittered grid so the opening is spread across the dish
+  const per = 5, cols = 5, rws = 3; const cells = [];
+  for (let i = 0; i < cols * rws; i++) cells.push(i);
+  for (let i = cells.length - 1; i > 0; i--) { const j = (Math.random() * (i + 1)) | 0; [cells[i], cells[j]] = [cells[j], cells[i]]; }
+  const col = new Float32Array(18 * 4);
+  for (let i = 0; i < per * 3; i++) {
+    const c = cells[i], cx = c % cols, cy = (c / cols) | 0;
+    col[i * 4] = (cx + 0.2 + 0.6 * Math.random()) / cols * simW;
+    col[i * 4 + 1] = (cy + 0.2 + 0.6 * Math.random()) / rws * simH;
+    col[i * 4 + 2] = (28 + 70 * Math.random() * Math.random()) * S;
+    col[i * 4 + 3] = i % 3;
+  }
+  gl.bindFramebuffer(gl.FRAMEBUFFER, agentFB[0]); gl.viewport(0, 0, AW, targetRows);
+  gl.useProgram(PI.p);
+  gl.uniform2f(PI.u.uRes, simW, simH); gl.uniform1f(PI.u.uSeed, seedN % 9973); gl.uniform4fv(PI.u.uCol, col); gl.uniform1i(PI.u.uPer, per);
+  tri();
+}
+
+// ───────────────────────── species ─────────────────────────
+// base temperament of each species; slow seasons bend these so the dish never settles
+const P0 = new Float32Array(12), P1 = new Float32Array(12), Wm = new Float32Array(9);
+const dep = new Float32Array(3);
+function params(t) {
+  const s = Math.sin, d = S;
+  // gold: classic vein builder
+  P0.set([0.40 * (1 + 0.30 * s(t / 23)), 0.78, 11 * d * (1 + 0.35 * s(t / 31 + 1)), 1.15 * d], 0);
+  P1.set([2.3, 6.0, 0.06, 2.75], 0);
+  // cyan: fast, far-sighted runners that braid into long rivers
+  P0.set([0.21, 0.20 * (1 + 0.40 * s(t / 19)), 30 * d * (1 + 0.30 * s(t / 27 + 2)), 2.35 * d], 4);
+  P1.set([2.2, 5.0, 0.03, 2.65], 4);
+  // magenta: slow, short-sighted, hates crowds; curdles into cells and lace
+  P0.set([0.95 * (1 + 0.22 * s(t / 29 + 4)), 1.05, 7 * d, 0.82 * d], 8);
+  P1.set([0.62 * (1 + 0.40 * s(t / 17)), 7.0, 0.16, 1.7], 8);
+  const k = 0.75 + 0.55 * s(t / 41), k2 = 0.75 + 0.55 * s(t / 53 + 2);
+  Wm.set([1, -0.65 * k, 0.28 * k2,   0.32 * k2, 1, -0.7 * k,   -0.7 * k, 0.30 * k2, 1]);
+  const dens = (AW * rows) / (simW * simH);
+  dep[0] = 0.050 / dens; dep[1] = 0.036 / dens; dep[2] = 0.072 / dens;
+}
+const TOOL_R = [0, 24, 13, 64, 300];
+
+function uploadPtr(prog) { gl.uniform4fv(prog.u.uPtr, ptrU); gl.uniform4fv(prog.u.uPtrInfo, ptrI); }
+
+function simStep() {
+  const t = steps / 60;
+  params(t);
+  autopilot(t);
+  const active = AW * rows;
+  for (let i = 0; i < 4; i++) {
+    const sl = slots[i];
+    if (sl.on) {
+      if (sl.fresh) { sl.px = sl.x; sl.py = sl.y; }
+      ptrU.set([sl.px, sl.py, sl.x, sl.y], i * 4);
+      ptrI.set([sl.tool, TOOL_R[sl.tool] * S, sl.sp, 0.004], i * 4);
+      toolSound(sl, t);
+      sl.px = sl.x; sl.py = sl.y; sl.fresh = false;
+    } else ptrI[i * 4] = 0;
+  }
+  gl.disable(gl.BLEND);
+  // 1. agents sense and move
+  gl.bindFramebuffer(gl.FRAMEBUFFER, agentFB[1 - ai]); gl.viewport(0, 0, AW, rows);
+  gl.useProgram(PA.p);
+  gl.activeTexture(gl.TEXTURE0); gl.bindTexture(gl.TEXTURE_2D, agentTex[ai]);
+  gl.activeTexture(gl.TEXTURE1); gl.bindTexture(gl.TEXTURE_2D, trailTex[ti]);
+  gl.uniform1i(PA.u.uAgents, 0); gl.uniform1i(PA.u.uTrail, 1);
+  gl.uniform2f(PA.u.uRes, simW, simH); gl.uniform1f(PA.u.uFrame, steps % 1000003); gl.uniform1f(PA.u.uRespawn, 0.0003);
+  gl.uniform4fv(PA.u.uP0, P0); gl.uniform4fv(PA.u.uP1, P1); gl.uniform3fv(PA.u.uW, Wm);
+  uploadPtr(PA);
+  tri(); ai = 1 - ai;
+  // 2. every agent leaves a mark
+  gl.activeTexture(gl.TEXTURE1); gl.bindTexture(gl.TEXTURE_2D, null);
+  gl.bindFramebuffer(gl.FRAMEBUFFER, trailFB[ti]); gl.viewport(0, 0, simW, simH);
+  gl.enable(gl.BLEND); gl.blendFunc(gl.ONE, gl.ONE);
+  gl.useProgram(PD.p);
+  gl.activeTexture(gl.TEXTURE0); gl.bindTexture(gl.TEXTURE_2D, agentTex[ai]);
+  gl.uniform1i(PD.u.uAgents, 0); gl.uniform2f(PD.u.uRes, simW, simH); gl.uniform1i(PD.u.uAW, AW); gl.uniform3fv(PD.u.uDep, dep);
+  gl.drawArrays(gl.POINTS, 0, active);
+  gl.disable(gl.BLEND);
+  // 3. trails spread, fade, and get painted on
+  gl.bindFramebuffer(gl.FRAMEBUFFER, trailFB[1 - ti]);
+  gl.useProgram(PF.p);
+  gl.bindTexture(gl.TEXTURE_2D, trailTex[ti]);
+  gl.uniform1i(PF.u.uTrail, 0); gl.uniform2f(PF.u.uRes, simW, simH);
+  gl.uniform3f(PF.u.uDecay, 0.930, 0.956, 0.905); gl.uniform3f(PF.u.uDiff, 0.50, 0.34, 0.78); gl.uniform1f(PF.u.uEat, 0.055);
+  uploadPtr(PF);
+  tri(); ti = 1 - ti;
+  steps++;
+}
+
+let fade = 0;
+function render(now) {
+  gl.bindFramebuffer(gl.FRAMEBUFFER, null); gl.viewport(0, 0, simW, simH);
+  gl.activeTexture(gl.TEXTURE0); gl.bindTexture(gl.TEXTURE_2D, trailTex[ti]);
+  gl.generateMipmap(gl.TEXTURE_2D);
+  gl.useProgram(PV.p);
+  gl.uniform1i(PV.u.uTrail, 0); gl.uniform2f(PV.u.uRes, simW, simH); gl.uniform1f(PV.u.uTime, now * 0.001);
+  gl.uniform1f(PV.u.uFade, fade); gl.uniform1f(PV.u.uGain, 0.95);
+  uploadPtr(PV);
+  tri();
+}
+
+// ───────────────────────── sound ─────────────────────────
+const Snd = (() => {
+  let ctx = null, master, bus, muted = Q.has('mute'), noiseBuf;
+  const PENTA = [0, 3, 5, 7, 10];
+  const note = i => 146.83 * Math.pow(2, (Math.floor(i / 5) * 12 + PENTA[((i % 5) + 5) % 5]) / 12);
+  const CHORDS = [
+    [73.42, 110.0, 174.61, 261.63, 329.63],
+    [58.27, 87.31, 146.83, 220.0, 329.63],
+    [87.31, 130.81, 220.0, 329.63, 392.0],
+    [65.41, 98.0, 164.81, 233.08, 293.66],
+  ];
+  const voices = []; let chord = 0;
+  function init() {
+    const AC = window.AudioContext || window.webkitAudioContext; if (!AC || ctx) return;
+    try { ctx = new AC({ latencyHint: 'interactive' }); } catch (e) { return; }
+    master = ctx.createGain(); master.gain.value = 0;
+    const comp = ctx.createDynamicsCompressor(); comp.threshold.value = -16; comp.ratio.value = 4;
+    master.connect(comp); comp.connect(ctx.destination);
+    // a soft hall made from decaying noise
+    const len = Math.floor(ctx.sampleRate * 3.4), ir = ctx.createBuffer(2, len, ctx.sampleRate);
+    for (let c = 0; c < 2; c++) { const d = ir.getChannelData(c); let lp = 0; for (let i = 0; i < len; i++) { const x = (Math.random() * 2 - 1) * Math.pow(1 - i / len, 2.6); lp += (x - lp) * 0.35; d[i] = lp; } }
+    const rev = ctx.createConvolver(); rev.buffer = ir; const wet = ctx.createGain(); wet.gain.value = 0.9; rev.connect(wet); wet.connect(master);
+    bus = ctx.createGain(); bus.connect(master); bus.connect(rev);
+    noiseBuf = ctx.createBuffer(1, ctx.sampleRate, ctx.sampleRate); { const d = noiseBuf.getChannelData(0); for (let i = 0; i < d.length; i++) d[i] = Math.random() * 2 - 1; }
+    // drone: five breathing voices
+    const lp = ctx.createBiquadFilter(); lp.type = 'lowpass'; lp.frequency.value = 780; lp.Q.value = 0.4; lp.connect(bus);
+    const lfoF = ctx.createOscillator(), lfoG = ctx.createGain(); lfoF.frequency.value = 0.043; lfoG.gain.value = 340; lfoF.connect(lfoG); lfoG.connect(lp.frequency); lfoF.start();
+    CHORDS[0].forEach((f, i) => {
+      const g = ctx.createGain(); g.gain.value = 0.05 / (1 + i * 0.35);
+      const pan = ctx.createStereoPanner(); pan.pan.value = (i % 2 ? 1 : -1) * 0.15 * i; g.connect(pan); pan.connect(lp);
+      const o1 = ctx.createOscillator(), o2 = ctx.createOscillator(); o1.type = 'sine'; o2.type = 'triangle';
+      o1.frequency.value = f; o2.frequency.value = f; o1.detune.value = -5; o2.detune.value = 6;
+      const g2 = ctx.createGain(); g2.gain.value = 0.5; o1.connect(g); o2.connect(g2); g2.connect(g);
+      const l = ctx.createOscillator(), lg = ctx.createGain(); l.frequency.value = 0.05 + i * 0.023; lg.gain.value = g.gain.value * 0.6; l.connect(lg); lg.connect(g.gain);
+      o1.start(); o2.start(); l.start(); voices.push([o1, o2]);
+    });
+    setInterval(() => { if (ctx.state !== 'running') return; chord = (chord + 1) % CHORDS.length; const t = ctx.currentTime; voices.forEach((v, i) => v.forEach(o => o.frequency.setTargetAtTime(CHORDS[chord][i], t, 1.8))); }, 15000);
+    const amb = () => { if (ctx.state === 'running' && !document.hidden) pluck(note(5 + ((Math.random() * 9) | 0)), 0.10 + Math.random() * 0.08, Math.random() * 2 - 1, 2.2); setTimeout(amb, 1500 + Math.random() * 3200); };
+    setTimeout(amb, 1800);
+    master.gain.setTargetAtTime(muted ? 0 : 0.85, ctx.currentTime + 0.05, 1.2);
+    resume();
+  }
+  function resume() { if (ctx && ctx.state !== 'running') ctx.resume().catch(() => {}); }
+  function ok() { return ctx && ctx.state === 'running' && !muted; }
+  function env(g, t, a, peak, dec) { g.gain.setValueAtTime(0.0001, t); g.gain.exponentialRampToValueAtTime(peak, t + a); g.gain.exponentialRampToValueAtTime(0.0001, t + a + dec); }
+  function pluck(f, vel, pan, dec = 1.1, type = 'sine') {
+    if (!ok()) return; const t = ctx.currentTime;
+    const o = ctx.createOscillator(), o2 = ctx.createOscillator(), g = ctx.createGain(), g2 = ctx.createGain(), p = ctx.createStereoPanner();
+    o.type = type; o.frequency.value = f; o2.type = 'sine'; o2.frequency.value = f * 2.005; g2.gain.value = 0.22;
+    env(g, t, 0.006, Math.max(0.001, vel), dec); p.pan.value = Math.max(-1, Math.min(1, pan));
+    o.connect(g); o2.connect(g2); g2.connect(g); g.connect(p); p.connect(bus);
+    o.start(t); o2.start(t); o.stop(t + dec + 0.1); o2.stop(t + dec + 0.1);
+  }
+  function swish(pan, vel = 0.3) {
+    if (!ok()) return; const t = ctx.currentTime;
+    const n = ctx.createBufferSource(); n.buffer = noiseBuf; n.loop = true;
+    const bp = ctx.createBiquadFilter(); bp.type = 'bandpass'; bp.Q.value = 1.6;
+    bp.frequency.setValueAtTime(5200, t); bp.frequency.exponentialRampToValueAtTime(420, t + 0.42);
+    const g = ctx.createGain(), p = ctx.createStereoPanner(); p.pan.value = pan; env(g, t, 0.012, vel, 0.45);
+    n.connect(bp); bp.connect(g); g.connect(p); p.connect(bus); n.start(t); n.stop(t + 0.6);
+  }
+  function bloom(f, pan) {
+    if (!ok()) return; const t = ctx.currentTime;
+    const o = ctx.createOscillator(), g = ctx.createGain(), p = ctx.createStereoPanner(); o.type = 'triangle';
+    o.frequency.setValueAtTime(f * 0.5, t); o.frequency.exponentialRampToValueAtTime(f, t + 0.5);
+    g.gain.setValueAtTime(0.0001, t); g.gain.exponentialRampToValueAtTime(0.22, t + 0.35); g.gain.exponentialRampToValueAtTime(0.0001, t + 1.8);
+    p.pan.value = pan; o.connect(g); g.connect(p); p.connect(bus); o.start(t); o.stop(t + 1.9);
+  }
+  function setMuted(m) { muted = m; if (ctx) master.gain.setTargetAtTime(m ? 0 : 0.85, ctx.currentTime, 0.15); }
+  return { init, resume, pluck, swish, bloom, note, setMuted, get muted() { return muted; }, get state() { return ctx ? ctx.state : 'none'; } };
+})();
+
+// each tool has a voice; pitch follows height on screen, pan follows left/right
+function toolSound(sl, t) {
+  const pan = (sl.x / simW) * 2 - 1, yN = sl.y / simH;
+  const moved = Math.hypot(sl.x - sl.px, sl.y - sl.py);
+  const first = sl.fresh; sl.acc += moved;
+  const wall = performance.now();
+  if (sl.tool === 1) {
+    if (first || (sl.acc > 70 * S && wall - sl.last > 85) || wall - sl.last > 420) { Snd.pluck(Snd.note(2 + Math.round(yN * 12)), 0.2, pan, 0.9); sl.acc = 0; sl.last = wall; }
+  } else if (sl.tool === 2) {
+    if (first || (sl.acc > 160 * S && wall - sl.last > 140)) { Snd.swish(pan, 0.34); Snd.pluck(Snd.note(-3 + Math.round(yN * 4)), 0.16, pan, 0.5, 'triangle'); sl.acc = 0; sl.last = wall; }
+  } else if (sl.tool === 3) {
+    if (first) { Snd.bloom(Snd.note([0, 2, 4][sl.sp] + 0), pan); sl.last = wall; }
+    else if (wall - sl.last > 150) { Snd.pluck(Snd.note(5 + sl.sp * 2 + ((Math.random() * 3) | 0)), 0.09, pan, 0.35); sl.last = wall; }
+  } else if (sl.tool === 4) {
+    if (first || wall - sl.last > 170) { sl.n = ((sl.n || 0) + 1) % 8; Snd.pluck(Snd.note(7 + [0, 2, 4, 6, 4, 2, 5, 3][sl.n] + Math.round(yN * 3)), 0.11, pan, 1.5); sl.last = wall; }
+  }
+}
+
+// ───────────────────────── autopilot (film + idle) ─────────────────────────
+const ease = u => u * u * (3 - 2 * u);
+const asp = () => simW / simH;
+const line = (x0, y0, x1, y1) => u => { const e = ease(u); return [x0 + (x1 - x0) * e, y0 + (y1 - y0) * e]; };
+const spot = (x, y, r = 0.012) => u => [x + r * Math.cos(u * 9) / asp(), y + r * Math.sin(u * 9)];
+const wave = (x0, x1, y, amp, n, ph = 0) => u => { const e = ease(u); return [x0 + (x1 - x0) * e, y + amp * Math.sin(ph + e * n * 6.2832)]; };
+const spiral = (cx, cy, r0, r1, turns, ph = 0) => u => { const e = ease(u), r = r0 + (r1 - r0) * e, a = ph + e * turns * 6.2832; return [cx + r * Math.cos(a) / asp(), cy + r * Math.sin(a)]; };
+const G = (t0, dur, tl, path, sp = 0) => ({ t0, dur, tool: tl, path, sp });
+// the film: one unbroken take, played with the same four tools a visitor has
+const SCRIPT = [
+  G(3.4, 5.2, 1, wave(0.07, 0.93, 0.5, 0.26, 1.15, 0.4)),
+  G(9.6, 1.0, 3, spot(0.24, 0.30), 0),
+  G(11.0, 1.0, 3, spot(0.76, 0.66), 1),
+  G(12.4, 1.0, 3, spot(0.60, 0.24), 2),
+  G(15.6, 0.75, 2, line(0.10, 0.22, 0.90, 0.74)),
+  G(16.9, 0.75, 2, line(0.86, 0.16, 0.22, 0.86)),
+  G(20.0, 7.0, 4, spiral(0.5, 0.5, 0.02, 0.16, 1.1)),
+  G(28.0, 5.2, 1, spiral(0.5, 0.5, 0.05, 0.40, 2.2, 1.0)),
+  G(34.4, 2.4, 2, spiral(0.30, 0.50, 0.21, 0.21, 1.0)),
+  G(37.6, 0.9, 3, spot(0.30, 0.50), 2),
+  G(39.0, 0.9, 3, spot(0.82, 0.30), 0),
+  G(40.4, 0.9, 3, spot(0.70, 0.78), 1),
+  G(42.6, 6.0, 4, wave(0.18, 0.84, 0.5, 0.16, 1.0, 3.1)),
+  G(49.4, 0.7, 2, line(0.50, 0.06, 0.50, 0.94)),
+  G(50.6, 4.4, 1, spiral(0.5, 0.5, 0.33, 0.33, 1.0, -1.57)),
+  G(55.4, 1.0, 3, spot(0.5, 0.5), 0),
+];
+let script = FILM ? SCRIPT.slice() : [];
+let gest = null, nextIdle = FILM ? 62 : 16, lastUser = -1e9, userActive = false;
+function randomGesture(t) {
+  const r = Math.random(), x = 0.12 + 0.76 * Math.random(), y = 0.15 + 0.7 * Math.random();
+  if (r < 0.34) return Math.random() < 0.5 ? G(t, 4.5, 1, wave(0.08 + 0.2 * Math.random(), 0.92 - 0.2 * Math.random(), y, 0.12 + 0.12 * Math.random(), 0.8 + Math.random(), Math.random() * 6))
+                                         : G(t, 4.5, 1, spiral(x, y, 0.04, 0.16 + 0.16 * Math.random(), 1.6, Math.random() * 6));
+  if (r < 0.64) return G(t, 1.0, 3, spot(x, y), (Math.random() * 3) | 0);
+  if (r < 0.88) return G(t, 5.5, 4, spiral(x, y, 0.02, 0.12, 1.0, Math.random() * 6));
+  return G(t, 0.8, 2, line(x, y, 1 - x + 0.1 * (Math.random() - 0.5), 1 - y));
+}
+function autopilot(t) {
+  const sl = slots[3];
+  if (userActive) { gest = null; sl.on = false; return; }
+  if (!gest) {
+    if (script.length && t >= script[0].t0) { gest = script.shift(); if (t > gest.t0 + gest.dur) gest = null; }
+    else if (!script.length && t >= nextIdle) gest = randomGesture(t);
+    if (gest) { sl.on = true; sl.fresh = true; sl.tool = gest.tool; sl.sp = gest.sp; sl.acc = 0; sl.last = 0; showTool(gest.tool, gest.sp); wake(); }
+  }
+  if (gest) {
+    const u = (t - gest.t0) / gest.dur;
+    if (u >= 1) { gest = null; sl.on = false; nextIdle = t + 3.5 + Math.random() * 5; showTool(tool, seedSp); return; }
+    const [x, y] = gest.path(Math.max(0, u));
+    sl.x = x * simW; sl.y = (1 - y) * simH;
+  }
+}
+
+// ───────────────────────── input ─────────────────────────
+const bar = $('bar'), hint = $('hint');
+const SPC = ['#ffc85e', '#6fdcff', '#ff6fb1'];
+let wakeT = 0;
+function wake() { bar.classList.add('awake'); clearTimeout(wakeT); wakeT = setTimeout(() => bar.classList.remove('awake'), 2600); }
+function showTool(tl, sp) {
+  shownTool = tl;
+  bar.querySelectorAll('button[data-tool]').forEach(b => { b.classList.toggle('on', +b.dataset.tool === tl); if (b.dataset.tool === '3') b.style.setProperty('--c', SPC[sp % 3]); });
+}
+function setTool(tl) { tool = tl; showTool(tl, seedSp); wake(); }
+bar.querySelectorAll('button[data-tool]').forEach(b => b.addEventListener('click', e => { setTool(+b.dataset.tool); Snd.resume(); Snd.pluck(Snd.note(4 + tool * 2), 0.14, 0, 0.5); }));
+$('snd').addEventListener('click', () => { Snd.resume(); Snd.setMuted(!Snd.muted); $('snd').classList.toggle('off', Snd.muted); });
+if (Q.has('mute')) $('snd').classList.add('off');
+bar.addEventListener('pointerdown', e => e.stopPropagation());
+
+function toSim(e) { const r = canvas.getBoundingClientRect(); return [(e.clientX - r.left) / r.width * simW, (1 - (e.clientY - r.top) / r.height) * simH]; }
+function userTouch() { lastUser = performance.now(); userActive = true; nextIdle = steps / 60 + 22; script = []; hint.classList.remove('show'); }
+canvas.addEventListener('pointerdown', e => {
+  e.preventDefault(); Snd.resume(); userTouch(); wake();
+  const sl = slots.slice(0, 3).find(s => !s.on); if (!sl) return;
+  try { canvas.setPointerCapture(e.pointerId); } catch (_) {}
+  const [x, y] = toSim(e);
+  sl.on = true; sl.id = e.pointerId; sl.x = x; sl.y = y; sl.fresh = true; sl.acc = 0; sl.last = 0;
+  sl.tool = (e.button === 2) ? 2 : tool;
+  if (sl.tool === 3) { sl.sp = seedSp; seedSp = (seedSp + 1) % 3; showTool(tool, seedSp); }
+});
+canvas.addEventListener('pointermove', e => {
+  const sl = slots.slice(0, 3).find(s => s.on && s.id === e.pointerId);
+  if (sl) { const [x, y] = toSim(e); sl.x = x; sl.y = y; lastUser = performance.now(); }
+  else if (e.pointerType === 'mouse') wake();
+});
+const up = e => {
+  const sl = slots.slice(0, 3).find(s => s.on && s.id === e.pointerId); if (sl) { sl.on = false; sl.id = -1; }
+  if (!slots.slice(0, 3).some(s => s.on)) userActive = false;
+};
+canvas.addEventListener('pointerup', up); canvas.addEventListener('pointercancel', up); canvas.addEventListener('lostpointercapture', up);
+canvas.addEventListener('contextmenu', e => e.preventDefault());
+addEventListener('keydown', e => {
+  Snd.resume();
+  if (e.key >= '1' && e.key <= '4') setTool(+e.key);
+  else if (e.key === 'm' || e.key === 'M') $('snd').click();
+  else if (e.key === 'r' || e.key === 'R') { reseed(); steps = 0; }
+  else if (e.key === 'f' || e.key === 'F') { if (document.fullscreenElement) document.exitFullscreen(); else document.documentElement.requestFullscreen().catch(() => {}); }
+});
+let rsT = 0;
+addEventListener('resize', () => { clearTimeout(rsT); rsT = setTimeout(() => { setup(); warm(30); }, 220); });
+
+// ───────────────────────── loop ─────────────────────────
+function warm(n) { for (let i = 0; i < n; i++) simStep(); }
+let lockMed = 0, futile = 0, prevMed = 0, justCut = false;
+let last = 0, acc = 0, win = [], calm = 0, fps = 60, frames = 0, t0 = 0, paused = false;
+const TURBO = qn('turbo', 1) | 0, STATS = Q.has('stats');
+let winT = 0;
+function adapt(dt, now) {
+  if (dt > 1500) { win.length = 0; winT = 0; return; }      // tab was hidden
+  win.push(dt); winT += dt;
+  if (win.length < 40 && (winT < 1600 || win.length < 5)) return;
+  const srt = win.slice().sort((a, b) => a - b), med = srt[srt.length >> 1], p80 = srt[Math.floor(srt.length * 0.8)]; win.length = 0; winT = 0;
+  fps = 1000 / med;
+  if (now - t0 < 1500 || Q.has('fixed')) return;
+  // if shedding agents does not make frames shorter, the display (not the sim) sets the pace: put them back
+  if (lockMed < 0) { lockMed = med; return; }               // first window after putting them back: baseline
+  if (lockMed > 0) { if (med > lockMed * 1.3) { lockMed = 0; futile = 0; } else return; }
+  const slow = med > 18.6 || p80 > 24;
+  if (justCut) { futile = (slow && med > prevMed * 0.9) ? futile + 1 : 0; justCut = false; }
+  if (slow && futile >= 3) { rows = targetRows; ceilRows = targetRows; lockMed = -1; futile = 0; calm = 0; return; }
+  if (slow) {          // dropping frames: shed agents, proportionally
+    const nr = Math.max(96, Math.floor(rows * Math.max(0.55, Math.min(0.88, 16.7 / med * 0.93))));
+    if (nr < rows) { prevMed = med; justCut = true; ceilRows = Math.max(96, Math.floor(rows * 0.94)); rows = nr; }
+    calm = 0;
+  } else if (++calm >= 4 && rows < Math.min(ceilRows, targetRows)) {
+    rows = Math.min(ceilRows, targetRows, Math.ceil(rows * 1.07));
+  }
+  if (calm > 60) { ceilRows = Math.min(targetRows, Math.ceil(ceilRows * 1.05)); calm = 4; }
+}
+function frame(now) {
+  requestAnimationFrame(frame);
+  if (!last) { last = now; t0 = now; }
+  const dt = now - last; last = now; frames++;
+  adapt(dt, now);
+  acc = Math.min(acc + dt * 0.06, 2);
+  if (acc >= 0.98 && !paused) { acc = Math.max(0, acc - 1); for (let i = 0; i < TURBO; i++) simStep(); }
+  fade = Math.min(1, (now - t0) / 900 + 0.25);
+  render(now);
+  if (STATS && frames % 20 === 0) $('stats').textContent = `${fps.toFixed(0)} fps  ${(AW * rows / 1e6).toFixed(2)}M agents  ${simW}x${simH}  t=${(steps / 60).toFixed(1)}s  audio:${Snd.state}`;
+}
+
+window.__slime = {
+  get agents() { return AW * rows; },
+  species: 3,
+  get fps() { return fps; },
+  get steps() { return steps; },
+  get resolution() { return [simW, simH]; },
+  get audio() { return Snd.state; },
+  step(n = 1) { for (let i = 0; i < n; i++) simStep(); render(performance.now()); },
+  pause(p = true) { paused = p; },
+  reseed() { reseed(); steps = 0; },
+};
+
+setup();
+showTool(tool, seedSp);
+warm(qn('warm', coarse ? 40 : 100) | 0);
+Snd.init();
+['pointerdown', 'keydown', 'touchstart'].forEach(ev => addEventListener(ev, () => Snd.resume(), { capture: true, passive: true }));
+if (!FILM) { setTimeout(() => hint.classList.add('show'), 1500); setTimeout(() => hint.classList.remove('show'), 9000); bar.classList.add('awake'); setTimeout(() => bar.classList.remove('awake'), 5000); }
+requestAnimationFrame(frame);
+})();
+</script>
+</body>
+</html>

@@ -1,0 +1,7 @@
+#!/usr/bin/env bash
+# Nothing to compile: the whole thing is one hand-written page with no dependencies.
+set -e
+cd "$(dirname "$0")"
+test -f public/index.html
+node -e "require('fs').accessSync('server.js')"
+echo "build ok"

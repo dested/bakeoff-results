@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>The Keeper and the Whale</title>
+<style>
+  html, body { margin: 0; height: 100%; background: #000; overflow: hidden; }
+  canvas { display: block; width: 100vw; height: 100vh; cursor: crosshair; touch-action: none; }
+  body.film canvas { cursor: none; }
+  /* Only ever shown if the shader fails to compile. */
+  #err { position: fixed; inset: 0; margin: 0; padding: 24px; color: #f88; background: #100;
+         font: 13px/1.4 monospace; white-space: pre-wrap; overflow: auto; }
+</style>
+</head>
+<body>
+<canvas id="c"></canvas>
+<pre id="err" hidden></pre>
+<script src="main.js"></script>
+</body>
+</html>

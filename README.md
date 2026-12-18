@@ -12,6 +12,7 @@ Two minutes of music, computed from nothing
 
 | Model | Checks passed | Cost | Time | Code |
 | --- | --- | --- | --- | --- |
+| Fable 5.2, xhigh | 6 of 6 | $6.37 | 22 min | [fable-5.2](js-song/fable-5.2) (1 left out) |
 | Gemini 4 Neon, xhigh | 6 of 6 | $4.09 | 27 min | [neon-4](js-song/neon-4) (1 left out) |
 | GPT-6.3 Astra, xhigh | 6 of 6 | $5.55 | 30 min | [astra-6.3](js-song/astra-6.3) (1 left out) |
 | Opus 5.5, xhigh | 6 of 6 | $2.52 | 14 min | [opus-5.5](js-song/opus-5.5) (1 left out) |
@@ -51,6 +52,7 @@ Paint one unforgettable scene with nothing but maths
 | Model | Checks passed | Cost | Time | Code |
 | --- | --- | --- | --- | --- |
 | DeepSeek V4.1 Flash | 4 of 4 | $0.34 | 31 min | [deepseek-v4.1-flash](shader-scene/deepseek-v4.1-flash) |
+| Fable 5.2, xhigh | 4 of 4 | $8.45 | 24 min | [fable-5.2](shader-scene/fable-5.2) |
 | Gemini 4 Neon, xhigh | 4 of 4 | $5.94 | 40 min | [neon-4](shader-scene/neon-4) |
 | GLM-5.4 | 4 of 4 | $1.12 | 24 min | [glm-5.4](shader-scene/glm-5.4) |
 | GPT-6.3 Astra, xhigh | 4 of 4 | $6.77 | 31 min | [astra-6.3](shader-scene/astra-6.3) |
@@ -67,6 +69,7 @@ A living slime mold you can play with, a million agents strong
 
 | Model | Checks passed | Cost | Time | Code |
 | --- | --- | --- | --- | --- |
+| Fable 5.2, xhigh | 6 of 6 | $8.70 | 37 min | [fable-5.2](slime/fable-5.2) |
 | GPT-6.3 Astra, xhigh | 6 of 6 | $12.92 | 47 min | [astra-6.3](slime/astra-6.3) (1 left out) |
 | Opus 5.5, xhigh | 6 of 6 | $5.65 | 39 min | [opus-5.5](slime/opus-5.5) |
 | Gemini 4 Neon, xhigh | 5 of 6 | $2.27 | 1 h 0 min | [neon-4](slime/neon-4) |

@@ -1,0 +1,4 @@
+#!/bin/sh
+# Builds song.wav from nothing but the code in song.js (Node, no dependencies).
+cd "$(dirname "$0")" || exit 1
+exec node song.js

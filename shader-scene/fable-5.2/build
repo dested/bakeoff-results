@@ -1,0 +1,10 @@
+#!/usr/bin/env bash
+# Nothing to compile: the page is plain HTML + JS and the shader is compiled by
+# the browser.  This just checks that everything the server needs is present.
+set -e
+cd "$(dirname "$0")"
+for f in index.html main.js scene.glsl server.js; do
+  [ -s "$f" ] || { echo "missing $f" >&2; exit 1; }
+done
+command -v node >/dev/null || { echo "node is required" >&2; exit 1; }
+echo "build ok"

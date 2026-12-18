@@ -1,0 +1,5 @@
+#!/bin/sh
+# Builds everything from a clean checkout: room.blend and room.png (1920 x 1200).
+cd "$(dirname "$0")" || exit 1
+export PYTHONDONTWRITEBYTECODE=1
+exec blender -t 8 --background --python make.py

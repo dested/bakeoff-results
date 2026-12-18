@@ -1,0 +1,10 @@
+#!/usr/bin/env bash
+# Builds everything from a clean checkout: creature.blend, creature.glb, still.png, walk.mp4
+set -euo pipefail
+HERE="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
+BLENDER="${BLENDER:-blender}"
+"$BLENDER" --background --factory-startup --python "$HERE/make.py" -- --out "$HERE" "$@"
+for f in creature.blend creature.glb still.png walk.mp4; do
+  [ -s "$HERE/$f" ] || { echo "missing $f" >&2; exit 1; }
+done
+echo "build complete"

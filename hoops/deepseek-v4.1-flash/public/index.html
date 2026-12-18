@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>RIMFIRE — 2-on-2 Arcade Hoops</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23150a36'/%3E%3Ccircle cx='32' cy='32' r='21' fill='%23ff7a1a'/%3E%3Cpath d='M11 32h42M32 11v42M18 17c18 12 18 18 0 30M46 17c-18 12-18 18 0 30' fill='none' stroke='%23150a36' stroke-width='3.4'/%3E%3C/svg%3E" />
+  <link rel="stylesheet" href="/style.css" />
+  <style>
+    html,body{margin:0;height:100%;background:#080418;color:#fff;overflow:hidden}
+    #boot{position:fixed;inset:0;display:flex;align-items:center;justify-content:center;flex-direction:column;gap:18px;background:radial-gradient(circle at 50% 40%,#341263 0%,#0b0522 65%,#05020e 100%);z-index:9999;font-family:Impact,'Arial Black',sans-serif}
+    #boot .b1{font-size:clamp(48px,9vw,140px);letter-spacing:4px;color:#ffe14a;text-shadow:0 4px 0 #ff3d81,0 0 34px #ff3d81}
+    #boot .b2{font-size:15px;letter-spacing:6px;color:#b9fff2;opacity:.8}
+    #boot.gone{opacity:0;pointer-events:none;transition:opacity .35s ease}
+  </style>
+</head>
+<body>
+  <div id="boot"><div class="b1">RIMFIRE</div><div class="b2">HEATING UP THE ARENA…</div></div>
+  <div id="app"></div>
+  <script type="module" src="/app.js"></script>
+</body>
+</html>

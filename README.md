@@ -218,6 +218,7 @@ Two on two, over the rim: arcade basketball with huge dunks
 
 | Model | Checks passed | Cost | Time | Code |
 | --- | --- | --- | --- | --- |
+| DeepSeek V4.1 Flash | 5 of 5 | $1.13 | 1 h 20 min | [deepseek-v4.1-flash](hoops/deepseek-v4.1-flash) |
 | Fable 5.2, xhigh | 5 of 5 | $102.35 | 1 h 59 min | [fable-5.2](hoops/fable-5.2) |
 | Gemini 4 Neon, xhigh | 5 of 5 | $5.76 | 36 min | [neon-4](hoops/neon-4) |
 | GPT-6.3 Astra, xhigh | 5 of 5 | $8.54 | 35 min | [astra-6.3](hoops/astra-6.3) |
@@ -351,6 +352,7 @@ Build a small room in Blender that you'd want to walk into
 
 | Model | Checks passed | Cost | Time | Code |
 | --- | --- | --- | --- | --- |
+| Fable 5.2, xhigh | 4 of 4 | $28.94 | 50 min | [fable-5.2](blender-room/fable-5.2) |
 | Gemini 4 Neon, xhigh | 4 of 4 | $5.08 | 34 min | [neon-4](blender-room/neon-4) |
 | GPT-6.3 Astra, xhigh | 4 of 4 | $6.01 | 30 min | [astra-6.3](blender-room/astra-6.3) |
 | Opus 5.5, xhigh | 4 of 4 | $12.78 | 1 h 14 min | [opus-5.5](blender-room/opus-5.5) |
@@ -367,6 +369,7 @@ Model a creature in Blender and make it walk
 | --- | --- | --- | --- | --- |
 | Gemini 4 Neon, xhigh | 4 of 4 | $9.52 | 1 h 6 min | [neon-4](blender-creature/neon-4) |
 | GPT-6.3 Astra, xhigh | 4 of 4 | $8.62 | 40 min | [astra-6.3](blender-creature/astra-6.3) (1 left out) |
+| Opus 5.5, xhigh | 4 of 4 | $16.34 | 1 h 50 min | [opus-5.5](blender-creature/opus-5.5) |
 | Qwen4 35B | 4 of 4 | $0.13 | 57 min | [qwen4-35b](blender-creature/qwen4-35b) |
 
 ### Kaiju

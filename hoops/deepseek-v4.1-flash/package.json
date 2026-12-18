@@ -1,0 +1,20 @@
+{
+  "name": "rimfire",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "RIMFIRE - 2-on-2 arcade basketball",
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "start": "node scripts/serve.mjs"
+  },
+  "dependencies": {
+    "three": "0.187.0"
+  },
+  "devDependencies": {
+    "@fontsource/bungee": "5.3.1",
+    "@fontsource/rajdhani": "5.3.1",
+    "esbuild": "0.28.2",
+    "playwright-core": "1.66.1"
+  }
+}

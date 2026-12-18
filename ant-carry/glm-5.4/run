@@ -1,0 +1,3 @@
+#!/usr/bin/env bash
+# Serves the simulation at http://127.0.0.1:<port>/  (./run --port <n>)
+cd "$(dirname "$0")" && exec node tools/serve.mjs "$@"

@@ -1,0 +1,11 @@
+#!/bin/sh
+# Nothing needs compiling: the shader is compiled by the browser at runtime.
+# This checks that everything is in place and syntactically sound.
+set -e
+cd "$(dirname "$0")"
+node --check server.js
+node --check page.js
+node --check audio.js
+node build-check.js
+chmod +x run build
+echo "build ok"

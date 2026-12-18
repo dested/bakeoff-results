@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" href="data:,"><title>Ants carry a T through two slits</title>
+<style>
+  :root { --panel: rgba(24,20,16,0.78); --ink: #f1e9dc; --dim: #b9ad9a; --amber: #ffb347; --cyan: #4fd8ff; --pink: #ff6ad5; --grey: #bdbdbd; }
+  html, body { margin: 0; height: 100%; overflow: hidden; background: #2a2622; font-family: ui-sans-serif, system-ui, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; color: var(--ink); }
+  canvas { display: block; cursor: crosshair; }
+  body.film canvas { cursor: none; }
+  .panel { position: absolute; background: var(--panel); border: 1px solid rgba(255,255,255,0.08); border-radius: 10px; padding: 10px 14px; font-size: 13px; line-height: 1.45; backdrop-filter: blur(6px); box-shadow: 0 4px 18px rgba(0,0,0,0.25); }
+  #status { left: 16px; top: 16px; min-width: 260px; }
+  #status .big { font-size: 20px; font-weight: 600; letter-spacing: 0.3px; display: flex; gap: 14px; align-items: baseline; }
+  #status .big small { font-size: 12px; color: var(--dim); font-weight: 400; }
+  .row { display: flex; gap: 12px; flex-wrap: wrap; margin-top: 4px; color: var(--dim); }
+  .row b { color: var(--ink); font-weight: 600; font-variant-numeric: tabular-nums; }
+  .legend { margin-top: 8px; display: grid; grid-template-columns: 1fr 1fr; gap: 2px 14px; font-size: 12px; color: var(--dim); }
+  .legend span { display: flex; align-items: center; gap: 6px; }
+  .dot { width: 9px; height: 9px; border-radius: 50%; display: inline-block; box-shadow: 0 0 0 1px rgba(0,0,0,0.5) inset; }
+  #controls { right: 16px; top: 16px; width: 268px; }
+  #controls h3 { margin: 0 0 6px; font-size: 11px; text-transform: uppercase; letter-spacing: 1.2px; color: var(--dim); font-weight: 600; }
+  .btns { display: flex; gap: 4px; margin-bottom: 10px; }
+  button, select, input[type=text] { font: inherit; font-size: 12px; color: var(--ink); background: rgba(255,255,255,0.07); border: 1px solid rgba(255,255,255,0.12); border-radius: 6px; padding: 4px 8px; cursor: pointer; }
+  button:hover { background: rgba(255,255,255,0.14); }
+  button.on { background: rgba(255,179,71,0.9); color: #2a1a08; border-color: transparent; font-weight: 600; }
+  .btns button { flex: 1; padding: 4px 2px; }
+  .line { display: flex; align-items: center; justify-content: space-between; gap: 8px; margin: 6px 0; color: var(--dim); }
+  .line input[type=range] { flex: 1; accent-color: var(--amber); }
+  .line b { color: var(--ink); min-width: 30px; text-align: right; font-variant-numeric: tabular-nums; }
+  .checks { display: grid; grid-template-columns: 1fr 1fr; gap: 4px 8px; margin: 6px 0; font-size: 12px; color: var(--dim); }
+  .checks label { display: flex; align-items: center; gap: 6px; cursor: pointer; }
+  .checks input { accent-color: var(--amber); }
+  #seed { width: 90px; }
+  .help { margin-top: 6px; font-size: 11.5px; color: var(--dim); line-height: 1.5; }
+  .help.hide { display: none; }
+  #jam.jam { color: #ff8a5c; } #jam.move { color: #9be38a; } #jam.home { color: var(--amber); }
+  body.film #controls, body.film #help { display: none; }
+  body.film #status { background: rgba(24,20,16,0.55); padding: 8px 12px; font-size: 12px; }
+  body.film #status .big { font-size: 15px; }
+  body.film #status .row.dim { display: none; }
+</style>
+</head>
+<body>
+<canvas id="c"></canvas>
+
+<div id="status" class="panel">
+  <div class="big"><span><small>seed</small> <span id="seedLabel">1</span></span><span><small>time</small> <span id="time">0:00</span></span><span><small>slits</small> <span id="slits">0 / 2</span></span><span id="jam" class="move">moving</span></div>
+  <div class="row"><span><b id="speedLabel">1×</b></span><span><b id="nAnts">160</b> ants</span></div>
+  <div class="legend">
+    <span><i class="dot" style="background:var(--amber)"></i>toward the scent <b id="nScent">0</b></span>
+    <span><i class="dot" style="background:var(--cyan)"></i>following the motion <b id="nConform">0</b></span>
+    <span><i class="dot" style="background:var(--pink)"></i>trying a direction <b id="nRandom">0</b></span>
+    <span><i class="dot" style="background:var(--grey)"></i>holding on <b id="nHold">0</b></span>
+    <span><i class="dot" style="background:transparent;border:1px solid #8a7a66"></i>searching <b id="nWalk">0</b></span>
+  </div>
+</div>
+
+<div id="controls" class="panel">
+  <h3>Speed</h3>
+  <div class="btns">
+    <button data-speed="1">1×</button><button data-speed="2">2×</button><button data-speed="5">5×</button><button data-speed="10">10×</button><button data-speed="20">20×</button><button data-speed="max">max</button>
+  </div>
+  <div class="line"><span>Ants</span><input id="ants" type="range" min="20" max="400" step="5" value="160"><b id="antsLabel">160</b></div>
+  <div class="line"><span>Seed</span><input id="seed" type="text" value="1"><button id="again">restart</button><button id="new" style="white-space:nowrap">new seed</button></div>
+  <div class="checks">
+    <label><input id="arrows" type="checkbox" checked> intent arrows</label>
+    <label><input id="trail" type="checkbox" checked> trail</label>
+    <label><input id="scent" type="checkbox"> scent field</label>
+    <label><input id="sound" type="checkbox" checked> sound</label>
+    <label><button id="zoom" style="width:100%">zoom on load (Z)</button></label>
+  </div>
+  <div id="help" class="help">
+    Left-click or drag: drop ants. Right-click: remove ants near the pointer.<br>
+    Keys: 1–6 speed · R new seed · Shift+R restart · A arrows · T trail · S scent · Z zoom · M sound<br>
+    <span style="opacity:.8">/?seed=<i>n</i>&amp;speed=max &nbsp;·&nbsp; window.__ants</span>
+  </div>
+</div>
+
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>

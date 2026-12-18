@@ -1,0 +1,680 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Porchlight — a light by the door that says you're home</title>
+<meta name="description" content="Porchlight is a small brass lamp. Everyone in the family has one switch on it. Press yours when you get home, and it glows. No app, no account, no internet.">
+<meta name="theme-color" content="#111215">
+<link rel="preload" href="fonts/fraunces.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/inter.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Crect width='24' height='24' rx='5' fill='%23111215'/%3E%3Cpath d='M6 20v-8a6 6 0 0 1 12 0v8' fill='none' stroke='%23e2b455' stroke-width='2.4' stroke-linecap='round'/%3E%3Ccircle cx='12' cy='13' r='3' fill='%23ffbd6e'/%3E%3C/svg%3E">
+<style>@font-face{font-family:"Fraunces";src:url(fonts/fraunces.woff2) format("woff2");font-weight:100 900;font-display:swap}
+@font-face{font-family:"Inter";src:url(fonts/inter.woff2) format("woff2");font-weight:100 900;font-display:swap}
+@property --lit{syntax:"<number>";inherits:true;initial-value:1}
+:root{
+  --ink:#1c1813;--muted:#584f45;--paper:#f6f0e6;--paper-2:#ece3d4;--line:#d9cdb9;
+  --brass:#e2b455;--brass-hover:#f0c66f;--brass-ink:#1b1305;--brass-text:#7a5310;
+  --night:#111215;--night-2:#1a1b20;--night-3:#24252b;--night-ink:#f3ece0;--night-muted:#b8b0a4;--night-line:#34353c;
+  --good:#bfe8b0;--bad:#ffb4a8;
+  --display:"Fraunces",Georgia,"Times New Roman",serif;
+  --body:"Inter",system-ui,-apple-system,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;
+  --gutter:clamp(1.1rem,4.5vw,4.5rem);--max:1360px;
+  --focus:var(--brass);
+  --step-0:clamp(1rem,.95rem + .25vw,1.125rem);
+  --step-1:clamp(1.15rem,1.05rem + .5vw,1.4rem);
+  --step-2:clamp(1.5rem,1.2rem + 1.4vw,2.25rem);
+  --step-3:clamp(2rem,1.2rem + 3vw,3.4rem);
+  --step-4:clamp(2.4rem,1rem + 4.6vw,4.8rem);
+}
+*,*::before,*::after{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;scroll-padding-top:1rem}
+@media (prefers-reduced-motion:no-preference){html{scroll-behavior:smooth}}
+body{margin:0;background:var(--paper);color:var(--ink);font:400 var(--step-0)/1.6 var(--body);-webkit-font-smoothing:antialiased}
+h1,h2,h3{font-family:var(--display);font-weight:500;line-height:1.08;letter-spacing:-.01em;margin:0;text-wrap:balance}
+h1{font-size:var(--step-4);font-variation-settings:"SOFT" 50}
+h2{font-size:var(--step-3)}
+h3{font-size:var(--step-2);line-height:1.2}
+p{margin:0}
+a{color:inherit}
+img,svg{max-width:100%}
+button,input{font:inherit;color:inherit}
+:focus-visible{outline:3px solid var(--focus);outline-offset:3px;border-radius:4px}
+.section:not(.section-night){--focus:#8a5f14}
+.wrap{max-width:var(--max);margin-inline:auto;padding-inline:var(--gutter)}
+.lede{font-size:var(--step-1);line-height:1.5;max-width:38ch}
+.muted{color:var(--muted)}
+.skip{position:absolute;left:1rem;top:-4rem;background:var(--brass);color:var(--brass-ink);padding:.6rem 1rem;border-radius:6px;z-index:10;font-weight:600}
+.skip:focus{top:1rem}
+.eyebrow{font-weight:600;font-size:.8rem;letter-spacing:.12em;text-transform:uppercase;color:var(--brass-text);margin-bottom:1rem}
+.site-header{position:absolute;inset:0 0 auto;z-index:2;color:var(--night-ink)}
+.site-header .wrap{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding-block:1.1rem}
+.brand{display:inline-flex;align-items:center;gap:.55rem;text-decoration:none;font-family:var(--display);font-weight:600;font-size:1.35rem;letter-spacing:-.01em}
+.brand svg{width:1.35rem;height:1.35rem;color:var(--brass)}
+.nav{display:flex;align-items:center;gap:1.5rem}
+.nav a{text-decoration:none;font-size:.95rem;font-weight:500;color:var(--night-muted);padding:.4rem 0}
+.nav a:hover{color:var(--night-ink)}
+.nav a.btn{color:var(--brass-ink)}.nav a.btn:hover{color:var(--brass-ink)}
+@media (max-width:760px){.nav .nav-link{display:none}}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:.5rem;border:2px solid transparent;border-radius:999px;padding:.8rem 1.5rem;min-height:3rem;font-weight:600;font-size:1rem;text-decoration:none;cursor:pointer;transition:background-color .2s,border-color .2s,transform .1s;line-height:1.2}
+.btn:active{transform:translateY(1px)}
+.btn-brass{background:var(--brass);color:var(--brass-ink);border-color:var(--brass)}
+.btn-brass:hover{background:var(--brass-hover);border-color:var(--brass-hover)}
+.btn-ghost{background:transparent;color:var(--night-ink);border-color:rgba(243,236,224,.45)}
+.btn-ghost:hover{border-color:var(--night-ink)}
+.btn-dark{background:var(--ink);color:var(--paper);border-color:var(--ink)}
+.btn-dark:hover{background:#3a3229;border-color:#3a3229}
+.btn[disabled]{opacity:.7;cursor:progress}
+.btn.is-done[disabled]{opacity:1;cursor:default}
+.hero{position:relative;background:var(--night);color:var(--night-ink);overflow:hidden;isolation:isolate}
+.hero::before{content:"";position:absolute;inset:auto 0 0 0;height:30%;background:linear-gradient(to top,rgba(0,0,0,.5),transparent);pointer-events:none}
+.hero::after{content:"";position:absolute;inset:auto 0 0 0;height:1px;background:rgba(243,236,224,.12)}
+.hero-grid{position:relative;display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr);gap:var(--gutter);align-items:center;min-height:min(88vh,860px);padding-top:6.5rem;padding-bottom:4rem}
+.hero-copy .lede{color:var(--night-muted);margin-top:1.4rem;max-width:34ch}
+.hero-cta{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:2rem}
+.hero-price{margin-top:1.4rem;font-size:.95rem;color:var(--night-muted)}
+.hero-price strong{color:var(--night-ink);font-weight:600}
+.lamp{--lit:1;--metal:url(#g-brass);--press:1;display:block;width:100%;height:auto;overflow:visible;transition:--lit .45s ease}
+.lamp .metal{fill:var(--metal)}
+.lamp .lit{opacity:var(--lit)}
+.lamp .unlit{opacity:calc(1 - var(--lit))}
+.lamp .yours{transform:scaleY(var(--press));transform-box:fill-box;transform-origin:center;transition:transform .08s}
+.is-away .lamp{--lit:0}
+.lamp-button{display:block;background:none;border:0;padding:0;margin:0 auto;cursor:pointer;width:min(100%,460px)}
+.lamp-static{cursor:default}
+@media (min-width:1600px){.hero .lamp-button{width:min(100%,520px)}}
+.lamp-button:active{--press:.55}
+.lamp-button:focus-visible{outline:3px solid var(--brass);outline-offset:10px;border-radius:32px}
+.lamp-stage{text-align:center}
+.lamp-hint{display:inline-flex;align-items:center;gap:.5rem;margin-top:.6rem;font-size:.95rem;font-weight:500;color:var(--night-muted);border:1px solid rgba(243,236,224,.25);border-radius:999px;padding:.45rem .9rem;transition:border-color .2s,color .2s;pointer-events:none}
+.lamp-button:hover + .lamp-hint{border-color:var(--night-ink);color:var(--night-ink)}
+.lamp-hint .dot{width:.55rem;height:.55rem;border-radius:50%;background:var(--brass);box-shadow:0 0 10px 2px rgba(255,190,110,.8);transition:background-color .45s,box-shadow .45s}
+.is-away .lamp-hint .dot{background:#4a4b52;box-shadow:none}
+.lamp-status{margin-top:.75rem;font-size:.95rem;color:var(--night-muted);min-height:1.5em}
+.lamp-caption{font-size:.85rem;color:var(--night-muted);margin-top:1.2rem}
+@media (prefers-reduced-motion:no-preference){.lamp .lit.globe{animation:breathe 4.5s ease-in-out infinite}.is-away .lamp .lit.globe{animation:none}}
+@keyframes breathe{50%{opacity:.9}}
+@media (max-width:860px){
+  .hero-grid{grid-template-columns:minmax(0,1fr);padding-top:6rem;padding-bottom:3rem;min-height:0;gap:1.5rem}
+  .hero-lamp{order:-1}
+  .lamp-button{width:min(72%,300px)}
+  .lamp-caption{display:none}
+}
+.section{padding-block:clamp(3.5rem,9vw,7.5rem)}
+.section-night{background:var(--night-2);color:var(--night-ink)}
+.section-night .muted{color:var(--night-muted)}
+.section-night .eyebrow{color:var(--brass)}
+.section-head{max-width:46ch;margin-bottom:clamp(2rem,5vw,3.5rem)}
+.section-head p{margin-top:1rem;font-size:var(--step-1);line-height:1.5}
+.section-night .section-head p{color:var(--night-muted)}
+.steps{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(1.5rem,3vw,3rem);counter-reset:step}
+.step{position:relative;padding-top:4.2rem}
+.step::before{counter-increment:step;content:counter(step);position:absolute;top:0;left:0;width:3rem;height:3rem;border-radius:50%;display:grid;place-items:center;font-family:var(--display);font-weight:600;font-size:1.35rem;color:var(--brass-ink);background:var(--brass)}
+.step h3{margin-bottom:.5rem}
+.step p{color:var(--muted)}
+@media (max-width:720px){.steps{grid-template-columns:minmax(0,1fr)}}
+.houses{display:grid;grid-template-columns:minmax(0,1fr) minmax(12rem,auto) minmax(0,1fr);gap:clamp(1rem,3vw,3rem);align-items:center}
+.house{text-align:center}
+.house .lamp-button{width:min(100%,340px)}
+.house-label{margin-top:.5rem;font-weight:600}
+.house-label small{display:block;font-weight:400;color:var(--night-muted);font-size:.9rem}
+.link{display:flex;flex-direction:column;align-items:center;gap:.75rem;text-align:center;color:var(--night-muted);font-size:1rem}
+.link::before,.link::after{content:"";width:2px;height:clamp(2rem,6vw,4rem);background:repeating-linear-gradient(to bottom,var(--night-line) 0 6px,transparent 6px 12px)}
+.link svg{width:2rem;height:2rem;color:var(--brass);flex:none}
+.link span{display:flex;flex-direction:column;align-items:center;gap:.5rem}
+.link span{display:inline-flex;align-items:center;gap:.5rem;white-space:nowrap}
+.link svg{width:1.1rem;height:1.1rem;color:var(--brass)}
+.houses-wrap{padding-top:1rem}
+.not-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1px;background:var(--line);border:1px solid var(--line);border-radius:16px;overflow:hidden}
+.not{background:var(--paper);padding:clamp(1.5rem,3vw,2.5rem)}
+.not h3{font-size:var(--step-2)}
+.not p{color:var(--muted);margin-top:.5rem}
+.battery{display:flex;align-items:center;gap:1rem;margin-top:2rem;padding:1rem 1.25rem;background:var(--paper-2);border-radius:12px}
+.battery svg{width:2.4rem;height:2.4rem;flex:none;color:var(--brass-text)}
+@media (max-width:720px){.not-grid{grid-template-columns:minmax(0,1fr)}}
+.story{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:clamp(2rem,5vw,5rem);align-items:start}
+.story-text p+p{margin-top:1rem}
+.story-text p{color:var(--muted);font-size:var(--step-0)}
+.story-text p.lead{color:var(--ink);font-size:var(--step-1);line-height:1.5}
+.story-art{border-radius:20px;background:var(--night);padding:clamp(1.5rem,3vw,3rem);display:grid;place-items:center;min-height:320px}
+.story-art .lamp-button{width:min(100%,300px)}
+.story-art p{color:var(--night-muted);text-align:center;font-size:.95rem;margin-top:.5rem}
+@media (max-width:860px){.story{grid-template-columns:minmax(0,1fr)}.story-art{order:-1;min-height:0}}
+.details{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(2rem,5vw,5rem);align-items:start}
+.specs{margin:0;border-top:1px solid var(--line)}
+.specs div{display:grid;grid-template-columns:minmax(7rem,9rem) minmax(0,1fr);gap:1rem;padding:.9rem 0;border-bottom:1px solid var(--line)}
+.specs dt{color:var(--muted);font-weight:500}
+.specs dd{margin:0}
+.finishes{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:1rem;margin-top:1.5rem}
+.finish{margin:0;text-align:center}
+.finish .lamp-button{width:100%;max-width:220px;background:var(--paper-2);border-radius:18px;padding:.6rem}
+.lamp--black .lamp{--metal:url(#g-black)}
+.finish figcaption{font-size:.95rem;font-weight:600;margin-top:.4rem}
+.finish small{display:block;color:var(--muted);font-weight:400}
+@media (max-width:860px){.details{grid-template-columns:minmax(0,1fr)}}
+.signup{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(2rem,5vw,5rem);align-items:center}
+.signup h2{max-width:14ch}
+.signup p{color:var(--night-muted);margin-top:1rem;max-width:40ch}
+.form{display:grid;gap:.6rem}
+.form label{font-weight:600}
+.field{display:flex;flex-wrap:wrap;gap:.6rem}
+.form input{flex:1 1 12rem;min-width:0;height:3.2rem;padding:0 1rem;border-radius:10px;border:2px solid #6a6b74;background:var(--night-3);color:var(--night-ink);transition:border-color .2s}
+.form input::placeholder{color:#a19a8f}
+.form input:focus{outline:none;border-color:var(--brass)}
+.form input[aria-invalid="true"]{border-color:#ff8f80}
+.form .btn{height:3.2rem;padding-inline:1.4rem}
+.form-message{min-height:1.6em;font-size:.95rem}
+.form-message.error{color:var(--bad)}
+.form-message.ok{color:var(--good)}
+.form-note{font-size:.85rem;color:var(--night-muted)}
+@media (max-width:860px){.signup{grid-template-columns:minmax(0,1fr)}}
+.site-footer{background:var(--night);color:var(--night-muted);font-size:.9rem}
+.site-footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:1rem;padding-block:2rem}
+.site-footer .brand{font-size:1.15rem;color:var(--night-ink)}
+.site-footer a{color:inherit}
+@media (max-width:400px){.hero-cta .btn{width:100%}.form .btn{width:100%}}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{transition:none!important;animation:none!important}}
+@media (max-width:720px){
+  .houses{grid-template-columns:minmax(0,1fr)}
+  .link{flex-direction:row;max-width:none;gap:1rem}
+  .link::before,.link::after{flex:1;width:auto;height:2px;background:repeating-linear-gradient(to right,var(--night-line) 0 6px,transparent 6px 12px)}
+  .link span{flex-direction:row}
+}</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+  <defs>
+    <linearGradient id="g-brass" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#4a3410"/><stop offset=".16" stop-color="#9a6f24"/><stop offset=".36" stop-color="#e2bd62"/><stop offset=".5" stop-color="#f7e6a8"/><stop offset=".64" stop-color="#d4a94e"/><stop offset=".84" stop-color="#7d5a1c"/><stop offset="1" stop-color="#3d2a0c"/>
+    </linearGradient>
+    <linearGradient id="g-black" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#080809"/><stop offset=".16" stop-color="#232326"/><stop offset=".36" stop-color="#4e4e54"/><stop offset=".5" stop-color="#6c6c73"/><stop offset=".64" stop-color="#45454b"/><stop offset=".84" stop-color="#1a1a1d"/><stop offset="1" stop-color="#060607"/>
+    </linearGradient>
+    <linearGradient id="g-shade" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#fff0c8" stop-opacity=".22"/><stop offset=".45" stop-color="#000" stop-opacity="0"/><stop offset="1" stop-color="#000" stop-opacity=".5"/>
+    </linearGradient>
+    <radialGradient id="g-glass" cx=".38" cy=".32" r=".8">
+      <stop offset="0" stop-color="#f4eee3"/><stop offset=".45" stop-color="#d6ccbd"/><stop offset="1" stop-color="#8f8577"/>
+    </radialGradient>
+    <radialGradient id="g-lit" cx=".5" cy=".5" r=".5">
+      <stop offset="0" stop-color="#fffbf2"/><stop offset=".3" stop-color="#ffe6bd"/><stop offset=".65" stop-color="#ffb96a"/><stop offset="1" stop-color="#ee9a44"/>
+    </radialGradient>
+    <radialGradient id="g-halo" cx=".5" cy=".5" r=".5">
+      <stop offset="0" stop-color="#ffc478" stop-opacity=".5"/><stop offset=".3" stop-color="#ffaa50" stop-opacity=".2"/><stop offset=".65" stop-color="#ff9636" stop-opacity=".05"/><stop offset="1" stop-color="#ff9636" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="g-shadow" cx=".5" cy=".5" r=".5">
+      <stop offset="0" stop-color="#000" stop-opacity=".6"/><stop offset="1" stop-color="#000" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="g-spill" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ffd28a" stop-opacity=".75"/><stop offset="1" stop-color="#ffd28a" stop-opacity="0"/>
+    </linearGradient>
+
+      </defs>
+</svg>
+
+<header class="site-header">
+  <div class="wrap">
+    <a class="brand" href="#top" aria-label="Porchlight, back to top">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 21v-8.5a7 7 0 0 1 14 0V21" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/><circle cx="12" cy="13" r="3.1" fill="#ffbd6e"/></svg>
+      Porchlight
+    </a>
+    <nav class="nav" aria-label="Page">
+      <a class="nav-link" href="#how">How it works</a>
+      <a class="nav-link" href="#story">The story</a>
+      <a class="nav-link" href="#details">Details</a>
+      <a class="btn btn-brass" href="#order">Leave an email</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero" id="top" aria-labelledby="hero-title">
+    <div class="wrap hero-grid">
+      <div class="hero-copy">
+        <h1 id="hero-title">A light by the door that says you&rsquo;re home.</h1>
+        <p class="lede">Porchlight is a small brass lamp. Everyone in the family has one switch on it. Press yours when you get home, and it glows &mdash; on yours, and on Grandma&rsquo;s, two streets away.</p>
+        <div class="hero-cta">
+          <a class="btn btn-brass" href="#order">Leave your email</a>
+          <a class="btn btn-ghost" href="#how">How it works</a>
+        </div>
+        <p class="hero-price"><strong>$140</strong>, or <strong>$250 for two</strong>. &nbsp;Orders open on the first of the month.</p>
+      </div>
+      <div class="hero-lamp lamp-stage">
+        <button type="button" class="lamp-button" data-switch aria-pressed="true" aria-label="Your switch. The light is on. Press to switch it off.">
+          <svg class="lamp" viewBox="0 0 400 520" aria-hidden="true" focusable="false">
+    <circle class="lit" cx="200" cy="212" r="260" fill="url(#g-halo)"/>
+    <ellipse class="lit" cx="200" cy="480" rx="210" ry="30" fill="url(#g-halo)" opacity=".45"/>
+<ellipse cx="200" cy="484" rx="176" ry="20" fill="url(#g-shadow)"/>
+    <!-- foot -->
+    <path class="metal" d="M92 462v12a108 14 0 0 0 216 0v-12z"/>
+    <ellipse class="metal" cx="200" cy="462" rx="108" ry="14"/>
+    <ellipse cx="200" cy="462" rx="108" ry="14" fill="url(#g-shade)"/>
+    <!-- switches, one for each person -->
+    <g fill="#3a2a0e">
+      <ellipse cx="118" cy="464.5" rx="6.5" ry="3.8"/><ellipse cx="159" cy="470" rx="6.5" ry="3.8"/><ellipse cx="241" cy="470" rx="6.5" ry="3.8"/><ellipse cx="282" cy="464.5" rx="6.5" ry="3.8"/><ellipse cx="200" cy="447" rx="6.5" ry="3.8"/>
+    </g>
+    <g fill="#f3d27c">
+      <ellipse cx="118" cy="463.5" rx="5" ry="2.8"/><ellipse cx="159" cy="469" rx="5" ry="2.8"/><ellipse cx="241" cy="469" rx="5" ry="2.8"/><ellipse cx="282" cy="463.5" rx="5" ry="2.8"/><ellipse cx="200" cy="446" rx="5" ry="2.8"/>
+    </g>
+    <ellipse cx="200" cy="471.5" rx="7" ry="4" fill="#3a2a0e"/>
+    <ellipse class="yours" cx="200" cy="470.5" rx="5.5" ry="3" fill="#fff1c2"/>
+    <!-- body -->
+    <path class="metal" d="M186 318v40c0 52-30 86-62 96h152c-32-10-62-44-62-96v-40z"/>
+    <path d="M186 318v40c0 52-30 86-62 96h152c-32-10-62-44-62-96v-40z" fill="url(#g-shade)"/>
+    <rect class="metal" x="184" y="296" width="32" height="30" rx="3"/>
+    <!-- globe -->
+    <circle class="unlit" cx="200" cy="212" r="80" fill="url(#g-glass)"/>
+    <circle class="unlit" cx="200" cy="212" r="80" fill="none" stroke="#6f665a" stroke-opacity=".5"/>
+    <circle class="lit globe" cx="200" cy="212" r="80" fill="url(#g-lit)"/>
+    <ellipse class="unlit" cx="170" cy="178" rx="20" ry="11" fill="#fff" opacity=".6" transform="rotate(-35 170 178)"/>
+    <path class="lit" d="M186 318v40c0 52-30 86-62 96h152c-32-10-62-44-62-96v-40z" fill="url(#g-spill)" opacity=".5"/>
+    <rect class="lit" x="184" y="296" width="32" height="30" rx="3" fill="url(#g-spill)" opacity=".5"/>
+    <!-- cup -->
+    <path class="metal" d="M158 282q42-14 84 0l-7 30q-35 11-70 0z"/>
+    <path class="lit" d="M158 282q42-14 84 0l-7 30q-35 11-70 0z" fill="url(#g-spill)" opacity=".55"/>
+    <path d="M158 282q42-14 84 0" fill="none" stroke="#fff4cf" stroke-opacity=".55" stroke-width="1.5"/>
+</svg>
+        </button>
+        <p class="lamp-hint"><span class="dot" aria-hidden="true"></span><span data-switch-label>Press your switch</span></p>
+        <p class="lamp-status" aria-live="polite" data-status>You&rsquo;re home. The light is on.</p>
+        <p class="lamp-caption">Brass, with a switch for each person. Up to six.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="how" aria-labelledby="how-title">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="eyebrow">How it works</p>
+        <h2 id="how-title">That is all it does.</h2>
+      </div>
+      <ol class="steps">
+        <li class="step"><h3>Come home. Press your switch.</h3><p>Each person has their own switch on the lamp. Yours is yours.</p></li>
+        <li class="step"><h3>It glows, warm.</h3><p>On your lamp, and on every other Porchlight on your radio, up to three kilometres away. You can see it from the top of the stairs.</p></li>
+        <li class="step"><h3>Leave. Press it again.</h3><p>The light goes out, in every hall that has one. No app, no account, no internet.</p></li>
+      </ol>
+    </div>
+  </section>
+
+  <section class="section section-night" aria-labelledby="houses-title">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="eyebrow">Two houses</p>
+        <h2 id="houses-title">Two streets away, the same light.</h2>
+        <p>If Grandma lives two streets away, a second Porchlight in her hall shows the same lights as yours. It talks to yours over its own radio.</p>
+      </div>
+      <div class="houses-wrap">
+        <div class="houses">
+          <div class="house">
+            <button type="button" class="lamp-button" data-switch aria-pressed="true" aria-label="Your switch, in your hall. The light is on. Press to switch it off.">
+              <svg class="lamp" viewBox="0 0 400 520" aria-hidden="true" focusable="false">
+    <circle class="lit" cx="200" cy="212" r="260" fill="url(#g-halo)"/>
+    <ellipse class="lit" cx="200" cy="480" rx="210" ry="30" fill="url(#g-halo)" opacity=".45"/>
+<ellipse cx="200" cy="484" rx="176" ry="20" fill="url(#g-shadow)"/>
+    <!-- foot -->
+    <path class="metal" d="M92 462v12a108 14 0 0 0 216 0v-12z"/>
+    <ellipse class="metal" cx="200" cy="462" rx="108" ry="14"/>
+    <ellipse cx="200" cy="462" rx="108" ry="14" fill="url(#g-shade)"/>
+    <!-- switches, one for each person -->
+    <g fill="#3a2a0e">
+      <ellipse cx="118" cy="464.5" rx="6.5" ry="3.8"/><ellipse cx="159" cy="470" rx="6.5" ry="3.8"/><ellipse cx="241" cy="470" rx="6.5" ry="3.8"/><ellipse cx="282" cy="464.5" rx="6.5" ry="3.8"/><ellipse cx="200" cy="447" rx="6.5" ry="3.8"/>
+    </g>
+    <g fill="#f3d27c">
+      <ellipse cx="118" cy="463.5" rx="5" ry="2.8"/><ellipse cx="159" cy="469" rx="5" ry="2.8"/><ellipse cx="241" cy="469" rx="5" ry="2.8"/><ellipse cx="282" cy="463.5" rx="5" ry="2.8"/><ellipse cx="200" cy="446" rx="5" ry="2.8"/>
+    </g>
+    <ellipse cx="200" cy="471.5" rx="7" ry="4" fill="#3a2a0e"/>
+    <ellipse class="yours" cx="200" cy="470.5" rx="5.5" ry="3" fill="#fff1c2"/>
+    <!-- body -->
+    <path class="metal" d="M186 318v40c0 52-30 86-62 96h152c-32-10-62-44-62-96v-40z"/>
+    <path d="M186 318v40c0 52-30 86-62 96h152c-32-10-62-44-62-96v-40z" fill="url(#g-shade)"/>
+    <rect class="metal" x="184" y="296" width="32" height="30" rx="3"/>
+    <!-- globe -->
+    <circle class="unlit" cx="200" cy="212" r="80" fill="url(#g-glass)"/>
+    <circle class="unlit" cx="200" cy="212" r="80" fill="none" stroke="#6f665a" stroke-opacity=".5"/>
+    <circle class="lit globe" cx="200" cy="212" r="80" fill="url(#g-lit)"/>
+    <ellipse class="unlit" cx="170" cy="178" rx="20" ry="11" fill="#fff" opacity=".6" transform="rotate(-35 170 178)"/>
+    <path class="lit" d="M186 318v40c0 52-30 86-62 96h152c-32-10-62-44-62-96v-40z" fill="url(#g-spill)" opacity=".5"/>
+    <rect class="lit" x="184" y="296" width="32" height="30" rx="3" fill="url(#g-spill)" opacity=".5"/>
+    <!-- cup -->
+    <path class="metal" d="M158 282q42-14 84 0l-7 30q-35 11-70 0z"/>
+    <path class="lit" d="M158 282q42-14 84 0l-7 30q-35 11-70 0z" fill="url(#g-spill)" opacity=".55"/>
+    <path d="M158 282q42-14 84 0" fill="none" stroke="#fff4cf" stroke-opacity=".55" stroke-width="1.5"/>
+</svg>
+            </button>
+            <p class="house-label">Your hall<small>Your switch</small></p>
+          </div>
+          <div class="link" aria-hidden="true"><span><svg viewBox="0 0 24 24"><path d="M4.9 4.9a10 10 0 0 0 0 14.2M19.1 4.9a10 10 0 0 1 0 14.2M8 8a6 6 0 0 0 0 8M16 8a6 6 0 0 1 0 8" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/><circle cx="12" cy="12" r="2" fill="currentColor"/></svg>Its own radio, up to 3&nbsp;km</span></div>
+          <div class="house">
+            <button type="button" class="lamp-button" data-switch aria-pressed="true" aria-label="Grandma's switch, in her hall. The light is on. Press to switch it off.">
+              <svg class="lamp" viewBox="0 0 400 520" aria-hidden="true" focusable="false">
+    <circle class="lit" cx="200" cy="212" r="260" fill="url(#g-halo)"/>
+    <ellipse class="lit" cx="200" cy="480" rx="210" ry="30" fill="url(#g-halo)" opacity=".45"/>
+<ellipse cx="200" cy="484" rx="176" ry="20" fill="url(#g-shadow)"/>
+    <!-- foot -->
+    <path class="metal" d="M92 462v12a108 14 0 0 0 216 0v-12z"/>
+    <ellipse class="metal" cx="200" cy="462" rx="108" ry="14"/>
+    <ellipse cx="200" cy="462" rx="108" ry="14" fill="url(#g-shade)"/>
+    <!-- switches, one for each person -->
+    <g fill="#3a2a0e">
+      <ellipse cx="118" cy="464.5" rx="6.5" ry="3.8"/><ellipse cx="159" cy="470" rx="6.5" ry="3.8"/><ellipse cx="241" cy="470" rx="6.5" ry="3.8"/><ellipse cx="282" cy="464.5" rx="6.5" ry="3.8"/><ellipse cx="200" cy="447" rx="6.5" ry="3.8"/>
+    </g>
+    <g fill="#f3d27c">
+      <ellipse cx="118" cy="463.5" rx="5" ry="2.8"/><ellipse cx="159" cy="469" rx="5" ry="2.8"/><ellipse cx="241" cy="469" rx="5" ry="2.8"/><ellipse cx="282" cy="463.5" rx="5" ry="2.8"/><ellipse cx="200" cy="446" rx="5" ry="2.8"/>
+    </g>
+    <ellipse cx="200" cy="471.5" rx="7" ry="4" fill="#3a2a0e"/>
+    <ellipse class="yours" cx="200" cy="470.5" rx="5.5" ry="3" fill="#fff1c2"/>
+    <!-- body -->
+    <path class="metal" d="M186 318v40c0 52-30 86-62 96h152c-32-10-62-44-62-96v-40z"/>
+    <path d="M186 318v40c0 52-30 86-62 96h152c-32-10-62-44-62-96v-40z" fill="url(#g-shade)"/>
+    <rect class="metal" x="184" y="296" width="32" height="30" rx="3"/>
+    <!-- globe -->
+    <circle class="unlit" cx="200" cy="212" r="80" fill="url(#g-glass)"/>
+    <circle class="unlit" cx="200" cy="212" r="80" fill="none" stroke="#6f665a" stroke-opacity=".5"/>
+    <circle class="lit globe" cx="200" cy="212" r="80" fill="url(#g-lit)"/>
+    <ellipse class="unlit" cx="170" cy="178" rx="20" ry="11" fill="#fff" opacity=".6" transform="rotate(-35 170 178)"/>
+    <path class="lit" d="M186 318v40c0 52-30 86-62 96h152c-32-10-62-44-62-96v-40z" fill="url(#g-spill)" opacity=".5"/>
+    <rect class="lit" x="184" y="296" width="32" height="30" rx="3" fill="url(#g-spill)" opacity=".5"/>
+    <!-- cup -->
+    <path class="metal" d="M158 282q42-14 84 0l-7 30q-35 11-70 0z"/>
+    <path class="lit" d="M158 282q42-14 84 0l-7 30q-35 11-70 0z" fill="url(#g-spill)" opacity=".55"/>
+    <path d="M158 282q42-14 84 0" fill="none" stroke="#fff4cf" stroke-opacity=".55" stroke-width="1.5"/>
+</svg>
+            </button>
+            <p class="house-label">Grandma&rsquo;s hall<small>Two streets away</small></p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" aria-labelledby="not-title">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="eyebrow">What it doesn&rsquo;t need</p>
+        <h2 id="not-title">No app. No account. No internet.</h2>
+        <p>Porchlight does one thing, and does it without any of that. You press a switch, and a light comes on.</p>
+      </div>
+      <div class="not-grid">
+        <div class="not"><h3>No app</h3><p>Nothing to download, nothing to open, no notifications.</p></div>
+        <div class="not"><h3>No account</h3><p>No sign-up, no password, no family plan.</p></div>
+        <div class="not"><h3>No internet</h3><p>The lamps speak to each other over their own radio.</p></div>
+      </div>
+      <div class="battery">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="7" width="18" height="10" rx="2" fill="none" stroke="currentColor" stroke-width="2"/><path d="M22 10v4" stroke="currentColor" stroke-width="2" stroke-linecap="round"/><path d="M5.5 10v4M9 10v4M12.5 10v4" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+        <p>Four AA batteries, and it glows for a year.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="story" aria-labelledby="story-title" style="background:var(--paper-2)">
+    <div class="wrap story">
+      <div class="story-text">
+        <p class="eyebrow">The story</p>
+        <h2 id="story-title">Made by a nurse on night shifts.</h2>
+        <p class="lead" style="margin-top:1rem">Ines Okafor works nights as a nurse. Her kids wanted to know whether she was home, without waking her up to ask.</p>
+        <p>So she made a lamp that would answer them: a warm glow by the front door that they could see from the top of the stairs, and a switch that was hers alone.</p>
+        <p>Today Porchlight is made in a workshop of eleven people in Duluth, Minnesota.</p>
+      </div>
+      <div class="story-art">
+        <div>
+          <button type="button" class="lamp-button" data-switch aria-pressed="true" aria-label="Ines's switch. The light is on. Press to switch it off.">
+            <svg class="lamp" viewBox="0 0 400 520" aria-hidden="true" focusable="false">
+    <circle class="lit" cx="200" cy="212" r="260" fill="url(#g-halo)"/>
+    <ellipse class="lit" cx="200" cy="480" rx="210" ry="30" fill="url(#g-halo)" opacity=".45"/>
+<ellipse cx="200" cy="484" rx="176" ry="20" fill="url(#g-shadow)"/>
+    <!-- foot -->
+    <path class="metal" d="M92 462v12a108 14 0 0 0 216 0v-12z"/>
+    <ellipse class="metal" cx="200" cy="462" rx="108" ry="14"/>
+    <ellipse cx="200" cy="462" rx="108" ry="14" fill="url(#g-shade)"/>
+    <!-- switches, one for each person -->
+    <g fill="#3a2a0e">
+      <ellipse cx="118" cy="464.5" rx="6.5" ry="3.8"/><ellipse cx="159" cy="470" rx="6.5" ry="3.8"/><ellipse cx="241" cy="470" rx="6.5" ry="3.8"/><ellipse cx="282" cy="464.5" rx="6.5" ry="3.8"/><ellipse cx="200" cy="447" rx="6.5" ry="3.8"/>
+    </g>
+    <g fill="#f3d27c">
+      <ellipse cx="118" cy="463.5" rx="5" ry="2.8"/><ellipse cx="159" cy="469" rx="5" ry="2.8"/><ellipse cx="241" cy="469" rx="5" ry="2.8"/><ellipse cx="282" cy="463.5" rx="5" ry="2.8"/><ellipse cx="200" cy="446" rx="5" ry="2.8"/>
+    </g>
+    <ellipse cx="200" cy="471.5" rx="7" ry="4" fill="#3a2a0e"/>
+    <ellipse class="yours" cx="200" cy="470.5" rx="5.5" ry="3" fill="#fff1c2"/>
+    <!-- body -->
+    <path class="metal" d="M186 318v40c0 52-30 86-62 96h152c-32-10-62-44-62-96v-40z"/>
+    <path d="M186 318v40c0 52-30 86-62 96h152c-32-10-62-44-62-96v-40z" fill="url(#g-shade)"/>
+    <rect class="metal" x="184" y="296" width="32" height="30" rx="3"/>
+    <!-- globe -->
+    <circle class="unlit" cx="200" cy="212" r="80" fill="url(#g-glass)"/>
+    <circle class="unlit" cx="200" cy="212" r="80" fill="none" stroke="#6f665a" stroke-opacity=".5"/>
+    <circle class="lit globe" cx="200" cy="212" r="80" fill="url(#g-lit)"/>
+    <ellipse class="unlit" cx="170" cy="178" rx="20" ry="11" fill="#fff" opacity=".6" transform="rotate(-35 170 178)"/>
+    <path class="lit" d="M186 318v40c0 52-30 86-62 96h152c-32-10-62-44-62-96v-40z" fill="url(#g-spill)" opacity=".5"/>
+    <rect class="lit" x="184" y="296" width="32" height="30" rx="3" fill="url(#g-spill)" opacity=".5"/>
+    <!-- cup -->
+    <path class="metal" d="M158 282q42-14 84 0l-7 30q-35 11-70 0z"/>
+    <path class="lit" d="M158 282q42-14 84 0l-7 30q-35 11-70 0z" fill="url(#g-spill)" opacity=".55"/>
+    <path d="M158 282q42-14 84 0" fill="none" stroke="#fff4cf" stroke-opacity=".55" stroke-width="1.5"/>
+</svg>
+          </button>
+          <p>One switch for each person. Up to six.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="details" aria-labelledby="details-title">
+    <div class="wrap details">
+      <div>
+        <p class="eyebrow">The details</p>
+        <h2 id="details-title">Small, brass, and done.</h2>
+        <p class="muted" style="margin-top:1rem;max-width:40ch">It sits by the front door. The glow is warm, and you can see it from the top of the stairs.</p>
+        <div class="finishes">
+          <figure class="finish">
+            <div class="lamp-button lamp-static"><svg class="lamp" viewBox="0 0 400 520" aria-hidden="true" focusable="false">
+    <circle class="lit" cx="200" cy="212" r="260" fill="url(#g-halo)"/>
+    <ellipse class="lit" cx="200" cy="480" rx="210" ry="30" fill="url(#g-halo)" opacity=".45"/>
+<ellipse cx="200" cy="484" rx="176" ry="20" fill="url(#g-shadow)"/>
+    <!-- foot -->
+    <path class="metal" d="M92 462v12a108 14 0 0 0 216 0v-12z"/>
+    <ellipse class="metal" cx="200" cy="462" rx="108" ry="14"/>
+    <ellipse cx="200" cy="462" rx="108" ry="14" fill="url(#g-shade)"/>
+    <!-- switches, one for each person -->
+    <g fill="#3a2a0e">
+      <ellipse cx="118" cy="464.5" rx="6.5" ry="3.8"/><ellipse cx="159" cy="470" rx="6.5" ry="3.8"/><ellipse cx="241" cy="470" rx="6.5" ry="3.8"/><ellipse cx="282" cy="464.5" rx="6.5" ry="3.8"/><ellipse cx="200" cy="447" rx="6.5" ry="3.8"/>
+    </g>
+    <g fill="#f3d27c">
+      <ellipse cx="118" cy="463.5" rx="5" ry="2.8"/><ellipse cx="159" cy="469" rx="5" ry="2.8"/><ellipse cx="241" cy="469" rx="5" ry="2.8"/><ellipse cx="282" cy="463.5" rx="5" ry="2.8"/><ellipse cx="200" cy="446" rx="5" ry="2.8"/>
+    </g>
+    <ellipse cx="200" cy="471.5" rx="7" ry="4" fill="#3a2a0e"/>
+    <ellipse class="yours" cx="200" cy="470.5" rx="5.5" ry="3" fill="#fff1c2"/>
+    <!-- body -->
+    <path class="metal" d="M186 318v40c0 52-30 86-62 96h152c-32-10-62-44-62-96v-40z"/>
+    <path d="M186 318v40c0 52-30 86-62 96h152c-32-10-62-44-62-96v-40z" fill="url(#g-shade)"/>
+    <rect class="metal" x="184" y="296" width="32" height="30" rx="3"/>
+    <!-- globe -->
+    <circle class="unlit" cx="200" cy="212" r="80" fill="url(#g-glass)"/>
+    <circle class="unlit" cx="200" cy="212" r="80" fill="none" stroke="#6f665a" stroke-opacity=".5"/>
+    <circle class="lit globe" cx="200" cy="212" r="80" fill="url(#g-lit)"/>
+    <ellipse class="unlit" cx="170" cy="178" rx="20" ry="11" fill="#fff" opacity=".6" transform="rotate(-35 170 178)"/>
+    <path class="lit" d="M186 318v40c0 52-30 86-62 96h152c-32-10-62-44-62-96v-40z" fill="url(#g-spill)" opacity=".5"/>
+    <rect class="lit" x="184" y="296" width="32" height="30" rx="3" fill="url(#g-spill)" opacity=".5"/>
+    <!-- cup -->
+    <path class="metal" d="M158 282q42-14 84 0l-7 30q-35 11-70 0z"/>
+    <path class="lit" d="M158 282q42-14 84 0l-7 30q-35 11-70 0z" fill="url(#g-spill)" opacity=".55"/>
+    <path d="M158 282q42-14 84 0" fill="none" stroke="#fff4cf" stroke-opacity=".55" stroke-width="1.5"/>
+</svg></div>
+            <figcaption>Brass<small>$140, or $250 for two</small></figcaption>
+          </figure>
+          <figure class="finish">
+            <div class="lamp-button lamp-static lamp--black"><svg class="lamp" viewBox="0 0 400 520" aria-hidden="true" focusable="false">
+    <circle class="lit" cx="200" cy="212" r="260" fill="url(#g-halo)"/>
+    <ellipse class="lit" cx="200" cy="480" rx="210" ry="30" fill="url(#g-halo)" opacity=".45"/>
+<ellipse cx="200" cy="484" rx="176" ry="20" fill="url(#g-shadow)"/>
+    <!-- foot -->
+    <path class="metal" d="M92 462v12a108 14 0 0 0 216 0v-12z"/>
+    <ellipse class="metal" cx="200" cy="462" rx="108" ry="14"/>
+    <ellipse cx="200" cy="462" rx="108" ry="14" fill="url(#g-shade)"/>
+    <!-- switches, one for each person -->
+    <g fill="#3a2a0e">
+      <ellipse cx="118" cy="464.5" rx="6.5" ry="3.8"/><ellipse cx="159" cy="470" rx="6.5" ry="3.8"/><ellipse cx="241" cy="470" rx="6.5" ry="3.8"/><ellipse cx="282" cy="464.5" rx="6.5" ry="3.8"/><ellipse cx="200" cy="447" rx="6.5" ry="3.8"/>
+    </g>
+    <g fill="#f3d27c">
+      <ellipse cx="118" cy="463.5" rx="5" ry="2.8"/><ellipse cx="159" cy="469" rx="5" ry="2.8"/><ellipse cx="241" cy="469" rx="5" ry="2.8"/><ellipse cx="282" cy="463.5" rx="5" ry="2.8"/><ellipse cx="200" cy="446" rx="5" ry="2.8"/>
+    </g>
+    <ellipse cx="200" cy="471.5" rx="7" ry="4" fill="#3a2a0e"/>
+    <ellipse class="yours" cx="200" cy="470.5" rx="5.5" ry="3" fill="#fff1c2"/>
+    <!-- body -->
+    <path class="metal" d="M186 318v40c0 52-30 86-62 96h152c-32-10-62-44-62-96v-40z"/>
+    <path d="M186 318v40c0 52-30 86-62 96h152c-32-10-62-44-62-96v-40z" fill="url(#g-shade)"/>
+    <rect class="metal" x="184" y="296" width="32" height="30" rx="3"/>
+    <!-- globe -->
+    <circle class="unlit" cx="200" cy="212" r="80" fill="url(#g-glass)"/>
+    <circle class="unlit" cx="200" cy="212" r="80" fill="none" stroke="#6f665a" stroke-opacity=".5"/>
+    <circle class="lit globe" cx="200" cy="212" r="80" fill="url(#g-lit)"/>
+    <ellipse class="unlit" cx="170" cy="178" rx="20" ry="11" fill="#fff" opacity=".6" transform="rotate(-35 170 178)"/>
+    <path class="lit" d="M186 318v40c0 52-30 86-62 96h152c-32-10-62-44-62-96v-40z" fill="url(#g-spill)" opacity=".5"/>
+    <rect class="lit" x="184" y="296" width="32" height="30" rx="3" fill="url(#g-spill)" opacity=".5"/>
+    <!-- cup -->
+    <path class="metal" d="M158 282q42-14 84 0l-7 30q-35 11-70 0z"/>
+    <path class="lit" d="M158 282q42-14 84 0l-7 30q-35 11-70 0z" fill="url(#g-spill)" opacity=".55"/>
+    <path d="M158 282q42-14 84 0" fill="none" stroke="#fff4cf" stroke-opacity=".55" stroke-width="1.5"/>
+</svg></div>
+            <figcaption>Black<small>Same lamp, same light</small></figcaption>
+          </figure>
+        </div>
+      </div>
+      <dl class="specs">
+        <div><dt>Price</dt><dd>$140. Two for $250.</dd></div>
+        <div><dt>People</dt><dd>Up to six, with one switch each.</dd></div>
+        <div><dt>Range</dt><dd>Up to three kilometres between Porchlights.</dd></div>
+        <div><dt>Power</dt><dd>Four AA batteries. Runs for a year.</dd></div>
+        <div><dt>Connection</dt><dd>Its own radio. No app, account or internet.</dd></div>
+        <div><dt>Finish</dt><dd>Brass, or black.</dd></div>
+        <div><dt>Made in</dt><dd>A workshop of eleven people in Duluth, Minnesota.</dd></div>
+        <div><dt>Made by</dt><dd>Ines Okafor, a nurse on night shifts.</dd></div>
+      </dl>
+    </div>
+  </section>
+
+  <section class="section section-night" id="order" aria-labelledby="order-title" style="background:var(--night)">
+    <div class="wrap signup">
+      <div>
+        <p class="eyebrow">Orders</p>
+        <h2 id="order-title">Be there when orders open.</h2>
+        <p>Orders open on the first of the month. Until then, leave an email address and we&rsquo;ll write to you when they do.</p>
+      </div>
+      <form class="form" id="signup" novalidate>
+        <label for="email">Email address</label>
+        <div class="field">
+          <input type="email" id="email" name="email" autocomplete="email" inputmode="email" spellcheck="false" placeholder="you@example.com" aria-describedby="email-message email-note" required>
+          <button class="btn btn-brass" type="submit" data-submit>Keep me posted</button>
+        </div>
+        <p class="form-message" id="email-message" role="status" aria-live="polite"></p>
+        <p class="form-note" id="email-note">No account needed. Just an email address.</p>
+      </form>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <a class="brand" href="#top">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 21v-8.5a7 7 0 0 1 14 0V21" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/><circle cx="12" cy="13" r="3.1" fill="#ffbd6e"/></svg>
+      Porchlight
+    </a>
+    <p>Made in a workshop of eleven people in Duluth, Minnesota.</p>
+  </div>
+</footer>
+
+<script>(function () {
+  var root = document.documentElement;
+  var switches = Array.prototype.slice.call(document.querySelectorAll('[data-switch]'));
+  var status = document.querySelector('[data-status]');
+  var labels = document.querySelectorAll('[data-switch-label]');
+  var home = true;
+
+  function paint() {
+    root.classList.toggle('is-away', !home);
+    switches.forEach(function (b) {
+      b.setAttribute('aria-pressed', String(home));
+      b.setAttribute('aria-label', b.getAttribute('data-label') + (home ? ' The light is on. Press to switch it off.' : ' The light is off. Press to switch it on.'));
+    });
+    for (var i = 0; i < labels.length; i++) labels[i].textContent = home ? 'Press your switch' : 'Out. Press it when you\u2019re back';
+    if (status) status.textContent = home ? 'You\u2019re home. The light is on.' : 'You\u2019re out. The light is off, in every hall.';
+  }
+  switches.forEach(function (b) {
+    b.setAttribute('data-label', b.getAttribute('aria-label').replace(/ The light is on\..*/, ''));
+    b.addEventListener('click', function () { home = !home; paint(); });
+  });
+  paint();
+
+  var form = document.getElementById('signup');
+  if (!form) return;
+  var input = document.getElementById('email');
+  var message = document.getElementById('email-message');
+  var button = form.querySelector('[data-submit]');
+  var busy = false;
+
+  function say(text, kind) {
+    message.textContent = text;
+    message.className = 'form-message' + (kind ? ' ' + kind : '');
+    input.setAttribute('aria-invalid', kind === 'error' ? 'true' : 'false');
+  }
+
+  function check(value) {
+    var v = value.trim();
+    if (!v) return 'Please enter an email address.';
+    if (v.length > 254) return 'That address is too long to be real.';
+    if (/[\s<>()\[\]\\,;:"]/.test(v)) return 'That address has a character in it that email addresses can\u2019t contain. Check for a stray space or comma.';
+    var at = v.split('@');
+    if (at.length === 1) return 'That address is missing an @. It looks like name@example.com.';
+    if (at.length > 2) return 'There\u2019s more than one @ in that address. Check for a typo.';
+    var local = at[0], domain = at[1];
+    if (!local) return 'There\u2019s nothing before the @. It looks like name@example.com.';
+    if (local.length > 64) return 'The part before the @ is too long. Check for a typo.';
+    if (!/^[A-Za-z0-9!#$%&'*+/=?^_`{|}~.-]+$/.test(local) || local.startsWith('.') || local.endsWith('.') || local.includes('..')) return 'The part before the @ doesn\u2019t look right. Check for a stray dot.';
+    if (!domain.includes('.')) return 'The part after the @ needs a dot, like example.com.';
+    if (!/^[A-Za-z0-9.-]+$/.test(domain) || domain.startsWith('.') || domain.startsWith('-') || domain.endsWith('-') || domain.includes('..') || domain.endsWith('.')) return 'The part after the @ doesn\u2019t look right. Check for a typo in the domain.';
+    var parts = domain.split('.');
+    var last = parts[parts.length - 1];
+    if (!/^[A-Za-z]{2,}$/.test(last)) return 'The ending of the address looks too short. Something like .com or .org.';
+    if (parts.some(function (p) { return !p.length || p.length > 63 || p.startsWith('-') || p.endsWith('-'); })) return 'The part after the @ doesn\u2019t look right. Check for a typo in the domain.';
+    return '';
+  }
+
+  form.addEventListener('submit', function (e) {
+    e.preventDefault();
+    if (busy) return;
+    var problem = check(input.value);
+    if (problem) {
+      say(problem, 'error');
+      input.focus();
+      return;
+    }
+    busy = true;
+    button.disabled = true;
+    button.textContent = 'Adding you\u2026';
+    input.removeAttribute('aria-invalid');
+    var address = input.value.trim();
+    say('', '');
+    window.setTimeout(function () {
+      input.value = '';
+      input.disabled = true;
+      button.disabled = true;
+      button.textContent = 'You\u2019re on the list';
+      button.classList.add('is-done');
+      say('Thank you. We\u2019ll write to ' + address + ' when orders open on the first of the month.', 'ok');
+      busy = false;
+    }, 450);
+  });
+
+  input.addEventListener('input', function () {
+    if (input.getAttribute('aria-invalid') === 'true' && !check(input.value)) say('', '');
+  });
+  input.addEventListener('blur', function () {
+    if (input.value.trim() && !busy) {
+      var problem = check(input.value);
+      if (problem) say(problem, 'error');
+    }
+  });
+})();</script>
+</body>
+</html>

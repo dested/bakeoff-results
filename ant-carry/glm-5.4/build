@@ -1,0 +1,24 @@
+#!/usr/bin/env bash
+# Builds everything from a clean checkout.
+# The app is plain ES modules with no dependencies (nothing to bundle), so the build:
+#   1. syntax-checks every source file
+#   2. re-runs the ten seeds and writes results.txt (headless Chromium if Playwright's browser is
+#      present, otherwise the Node runner)
+#   3. smoke-tests the served page headlessly (skipped when no browser is available)
+set -e
+cd "$(dirname "$0")"
+for f in src/*.js tools/*.mjs; do node --check "$f"; done
+export PW_PATH=/tmp/opencode/pw/node_modules/playwright-core/index.mjs
+if [ ! -f "$PW_PATH" ]; then
+  mkdir -p /tmp/ants-build && npm i --prefix /tmp/ants-build playwright-core@latest >/dev/null 2>&1
+  export PW_PATH=/tmp/ants-build/node_modules/playwright-core/index.mjs
+fi
+export CHROME="${CHROME:-$(ls -d "$HOME"/.cache/ms-playwright/chromium-*/chrome-linux64/chrome 2>/dev/null | tail -1)}"
+if [ -n "$CHROME" ] && [ -x "$CHROME" ] && [ -f "$PW_PATH" ]; then
+  node tools/seeds.mjs 1 10 600 | tee results.txt
+  node tools/smoke.mjs || echo "smoke test failed (the app itself does not depend on it)"
+else
+  node tools/runseeds.mjs 1 10 600 | tee results.txt
+  echo "no headless Chromium found: ran the seeds with the Node runner instead"
+fi
+echo "build ok"

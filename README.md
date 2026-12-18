@@ -27,6 +27,7 @@ A swarm of ants carries a big T through a maze, and no ant knows the plan
 | DeepSeek V4.1 Flash | 4 of 4 | $0.34 | 43 min | [deepseek-v4.1-flash](ant-carry/deepseek-v4.1-flash) |
 | Fable 5.2, xhigh | 4 of 4 | $20.80 | 1 h 34 min | [fable-5.2](ant-carry/fable-5.2) |
 | Gemini 4 Neon, xhigh | 4 of 4 | $5.37 | 35 min | [neon-4](ant-carry/neon-4) |
+| GLM-5.4 | 4 of 4 | $2.75 | 40 min | [glm-5.4](ant-carry/glm-5.4) |
 | GPT-6.3 Astra, xhigh | 4 of 4 | $6.06 | 25 min | [astra-6.3](ant-carry/astra-6.3) |
 | Hy4 | 4 of 4 | $0.35 | 1 h 35 min | [hy4](ant-carry/hy4) |
 | Kimi K3.1 Pro | 4 of 4 | $4.21 | 1 h 40 min | [kimi-k3.1-pro](ant-carry/kimi-k3.1-pro) |
@@ -48,6 +49,7 @@ Paint one unforgettable scene with nothing but maths
 | Model | Checks passed | Cost | Time | Code |
 | --- | --- | --- | --- | --- |
 | Gemini 4 Neon, xhigh | 4 of 4 | $5.94 | 40 min | [neon-4](shader-scene/neon-4) |
+| GLM-5.4 | 4 of 4 | $1.12 | 24 min | [glm-5.4](shader-scene/glm-5.4) |
 | GPT-6.3 Astra, xhigh | 4 of 4 | $6.77 | 31 min | [astra-6.3](shader-scene/astra-6.3) |
 | Kimi K3.1 Pro | 4 of 4 | $0.93 | 29 min | [kimi-k3.1-pro](shader-scene/kimi-k3.1-pro) |
 | Qwen4 35B | 4 of 4 | $0.092 | 35 min | [qwen4-35b](shader-scene/qwen4-35b) |
@@ -382,6 +384,7 @@ Sell a small brass lamp that knows who is home
 | Kimi K3.1 Pro | 6 of 6 | $1.24 | 25 min | [kimi-k3.1-pro](landing-page/kimi-k3.1-pro) |
 | Qwen4 35B | 6 of 6 | $0.026 | 12 min | [qwen4-35b](landing-page/qwen4-35b) |
 | Sonnet 5.5, xhigh | 6 of 6 | $2.86 | 19 min | [sonnet-5.5](landing-page/sonnet-5.5) |
+| GLM-5.4 | 5 of 6 | $1.16 | 16 min | [glm-5.4](landing-page/glm-5.4) |
 | Opus 5.5, xhigh | 5 of 6 | $2.01 | 9 min | [opus-5.5](landing-page/opus-5.5) |
 
 ### Say it like a person

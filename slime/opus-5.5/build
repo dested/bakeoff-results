@@ -1,0 +1,10 @@
+#!/usr/bin/env bash
+# Nothing to compile: the app is plain HTML + JS + WGSL served as static files.
+# This script just checks that the files are present and executable bits are set.
+set -euo pipefail
+cd "$(dirname "$0")"
+for f in public/index.html public/main.js public/audio.js public/shaders.js public/director.js; do
+  [ -f "$f" ] || { echo "missing $f" >&2; exit 1; }
+done
+chmod +x run
+echo "build ok (static site in ./public, no dependencies)"

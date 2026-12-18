@@ -1,0 +1,296 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>RIM RIOT — audio lab</title>
+<style>
+  html, body { margin: 0; background: #0b0d14; color: #dfe6f5; font: 13px/1.35 system-ui, sans-serif; }
+  h1 { font-size: 16px; margin: 8px 10px 2px; } h2 { font-size: 13px; margin: 10px 10px 4px; color: #ffb347; text-transform: uppercase; letter-spacing: 1px; }
+  .row { margin: 0 8px; display: flex; flex-wrap: wrap; gap: 4px; align-items: center; }
+  button { background: #1c2233; color: #e8eefc; border: 1px solid #39425e; border-radius: 4px; padding: 4px 8px; font: 12px system-ui; cursor: pointer; }
+  button:hover { background: #2a3350; } button:active { background: #ff7a1a; color: #000; }
+  label { margin-right: 10px; } input[type=range] { vertical-align: middle; width: 110px; }
+  #status { margin: 4px 10px; color: #8fe38f; font-family: monospace; }
+  #tiles { display: flex; flex-wrap: wrap; gap: 2px; padding: 2px; }
+  #tiles canvas { display: block; background: #000; }
+  .selftest #live { display: none; }
+  a { color: #7fc4ff; }
+</style>
+</head>
+<body>
+<div id="live">
+  <h1>RIM RIOT audio lab <small>— <a href="?selftest=1">self-test</a> · <a href="?selftest=1&group=sfx">sfx</a> · <a href="?selftest=1&group=crowd">crowd</a> · <a href="?selftest=1&group=music">music</a> · <a href="?selftest=1&group=voice">voice</a> · <a href="?selftest=1&group=mix">mix</a></small></h1>
+  <div id="status">…</div>
+  <h2>Volumes</h2><div class="row" id="vols"></div>
+  <h2>SFX</h2><div class="row"><label>x <input type="range" id="sx" min="-12.5" max="12.5" step="0.5" value="0"></label><label>pitch <input type="range" id="sp" min="0.5" max="2" step="0.05" value="1"></label><label>vol <input type="range" id="sv" min="0" max="1.5" step="0.05" value="1"></label></div>
+  <div class="row" id="sfx"></div>
+  <h2>Music</h2><div class="row" id="music"></div>
+  <h2>Crowd</h2><div class="row" id="crowd"></div>
+  <h2>Announcer</h2><div class="row" id="voice"></div>
+  <h2>Misc</h2><div class="row" id="misc"></div>
+</div>
+<div id="tiles"></div>
+<script type="module">
+import { createAudio, LINES, DEFAULT_VOLUMES } from '../src/audio/audio.js';
+import { makeKit, buildMix } from '../src/audio/core.js';
+import { SFX_NAMES, playSfx } from '../src/audio/sfx.js';
+import { createCrowd } from '../src/audio/crowd.js';
+import { createSongPlayer, SONGS, SONG_NAMES } from '../src/audio/music.js';
+import { buildVoiceChain, buildFire } from '../src/audio/fx.js';
+import { lineToBuffer } from '../src/audio/voice.js';
+
+const Q = new URLSearchParams(location.search);
+const $ = (id) => document.getElementById(id);
+const btn = (parent, label, fn) => { const b = document.createElement('button'); b.textContent = label; b.onclick = fn; $(parent).appendChild(b); return b; };
+
+// ---------------------------------------------------------------- live panel
+const audio = createAudio();
+window.audio = audio;
+if (!Q.get('bare')) audio.init();
+if (Q.get('auto')) { audio.music(Q.get('auto')); audio.crowd(0.5); }
+setInterval(() => {
+  const c = audio.ctx;
+  $('status').textContent = `ctx: ${audio.state}  ready: ${audio.ready}  t=${c ? c.currentTime.toFixed(2) : '-'}  sr=${c ? c.sampleRate : '-'}  music=${audio.musicName}  speaking=${audio.speaking}`;
+}, 200);
+for (const key of Object.keys(DEFAULT_VOLUMES)) {
+  const l = document.createElement('label'); l.textContent = key + ' ';
+  const r = document.createElement('input'); r.type = 'range'; r.min = 0; r.max = 1; r.step = 0.01; r.value = DEFAULT_VOLUMES[key];
+  r.oninput = () => audio.setVolumes({ [key]: +r.value }); l.appendChild(r); $('vols').appendChild(l);
+}
+for (const n of SFX_NAMES) btn('sfx', n, () => audio.sfx(n, { x: +$('sx').value, pitch: +$('sp').value, vol: +$('sv').value }));
+for (const n of SONG_NAMES) btn('music', n, () => audio.music(n));
+btn('music', 'stop', () => audio.music(null));
+for (const l of [0, 0.1, 0.25, 0.4, 0.6, 0.8, 1]) btn('crowd', 'level ' + l, () => audio.crowd(l));
+for (const s of [0.2, 0.5, 0.8, 1]) btn('crowd', 'cheer ' + s, () => audio.cheer(s));
+for (const s of [0.4, 0.7, 1]) btn('crowd', 'groan ' + s, () => audio.groan(s));
+btn('crowd', 'chant stomp', () => audio.chant('stomp')); btn('crowd', 'chant clap', () => audio.chant('clap')); btn('crowd', 'chant off', () => audio.chant(null));
+for (const key of Object.keys(LINES)) btn('voice', key, () => { const t = audio.say(key, { priority: 2 }); if (t) $('status').textContent = '“' + t + '”'; });
+btn('misc', 'fire on', () => audio.setFire(true)); btn('misc', 'fire off', () => audio.setFire(false));
+btn('misc', 'pause', () => audio.pause(true)); btn('misc', 'resume', () => audio.pause(false));
+btn('misc', 'stop all', () => audio.stopAll());
+btn('misc', 'big moment', () => { audio.sfx('dunkBig', { x: 9 }); audio.cheer(1); setTimeout(() => audio.say('dunkBig', { priority: 3 }), 250); });
+
+// ---------------------------------------------------------------- offline rendering
+const SR = 44100;
+async function renderOffline(dur, build) {
+  const ctx = new OfflineAudioContext(4, Math.ceil(SR * dur), SR);
+  const k = makeKit(ctx);
+  const merger = ctx.createChannelMerger(4); merger.connect(ctx.destination);
+  const fin = ctx.createGain(); fin.channelCount = 2; fin.channelCountMode = 'explicit';
+  const mix = buildMix(k, fin);
+  const s1 = ctx.createChannelSplitter(2); fin.connect(s1); s1.connect(merger, 0, 0); s1.connect(merger, 1, 1);
+  const tap = ctx.createGain(); tap.channelCount = 2; tap.channelCountMode = 'explicit'; mix.pre.connect(tap);
+  const s2 = ctx.createChannelSplitter(2); tap.connect(s2); s2.connect(merger, 0, 2); s2.connect(merger, 1, 3);
+  build(k, mix);
+  const buf = await ctx.startRendering();
+  return [0, 1, 2, 3].map((c) => buf.getChannelData(c));
+}
+
+const T0 = 0.05;
+const items = [];
+const add = (group, id, dur, build) => items.push({ group, id, dur, build });
+// calibration tones straight into the sfx bus (shows the gain of the master chain at two levels)
+for (const [name, amp] of [['cal -30dB', 0.0316], ['cal -12dB', 0.25], ['cal 0dB', 1.0], ['cal +6dB', 2.0]]) {
+  add('mix', name, 0.6, (k, mix) => { const o = k.osc('sine', 1000, T0, 0.5); const g = k.gain(0); k.line(g.gain, T0, [[0, 0], [0.01, amp / 0.9 / 0.9], [0.4, amp / 0.9 / 0.9], [0.44, 0]]); o.connect(g); g.connect(mix.sfx); });
+}
+for (const n of SFX_NAMES) {
+  let d = 1;
+  add('sfx', n, 3.2, (k, mix) => { const r = playSfx(k, mix, n, T0, {}); d = r.dur; });
+}
+const crowdItem = (id, dur, fn) => add('crowd', id, dur, (k, mix) => { const c = createCrowd(k, mix.crowdIn, null); fn(c, k, mix); });
+for (const l of [0.1, 0.3, 0.6, 1]) crowdItem('bed ' + l, 4, (c) => { c.build(0); c.setLevel(l, 0, 0); });
+crowdItem('bed ramp 0.1→1→0.1', 8, (c) => { c.build(0); c.setLevel(0.1, 0, 0); c.setLevel(1, 2, 0.3); c.setLevel(0.1, 5, 1.2); });
+for (const s of [0.3, 0.6, 1]) crowdItem('cheer ' + s, 5, (c) => { c.cheer(s, T0); });
+crowdItem('bed .5 + cheer 1', 6, (c) => { c.build(0); c.setLevel(0.5, 0, 0); c.cheer(1, 1); });
+for (const s of [0.5, 1]) crowdItem('groan ' + s, 3.5, (c) => { c.groan(s, T0); });
+const chantItem = (kind, pat) => crowdItem('chant ' + kind, 4.6, (c) => { for (let i = 0; i < 16; i++) { const t = T0 + i * (60 / 112 / 2), ch = pat[i % 8], r = Math.min(1, 0.4 + i / 20); if (ch === 'S') c.stomp(t, r, 4); else if (ch === 'C') c.clap(t, r, 7); } });
+chantItem('stomp', 'S.S.SSC.'); chantItem('clap', 'C.C.CCC.');
+crowdItem('events (whoo, shout, whistle, clap)', 3, (c) => { c.whoo(T0, 1, 0); c.shout(0.9, 1, 0); c.whistle(1.6, 1, 0); for (let i = 0; i < 3; i++) c.clap(2.3 + i * 0.16, 0.2, 1, 0); });
+add('crowd', 'fire bed', 4, (k, mix) => { const f = buildFire(k, mix.sfx, 0); f.out.gain.setValueAtTime(0, 0); f.out.gain.setTargetAtTime(0.42, 0.05, 0.12); });
+for (const n of SONG_NAMES) {
+  const s = SONGS[n], len = s.bars * 4 * 60 / s.bpm;
+  add('music', n, len + 1.2, (k, mix) => { const p = createSongPlayer(k, mix.musicIn, n); p.start(T0, 0.01); p.stopAt = T0 + len - 0.01; p.schedule(T0 + len); });
+}
+for (const key of Object.keys(LINES)) LINES[key].forEach((ln, i) => {
+  add('voice', key + (LINES[key].length > 1 ? '#' + i : '') + ' “' + ln.text + '”', 0, null);
+  const it = items[items.length - 1];
+  it.line = ln;
+  it.build = (k, mix) => { const vin = Q.get('dry') ? mix.voice : buildVoiceChain(k, mix); const s = k.ctx.createBufferSource(); s.buffer = it.buf; s.connect(vin); s.start(T0); };
+});
+// worst case: everything at once
+add('mix', 'big moment: game music + crowd .8 + dunkBig + cheer 1 + voice', 6, (k, mix) => {
+  const p = createSongPlayer(k, mix.musicIn, 'game'); p.start(0, 0.01); p.schedule(6);
+  const c = createCrowd(k, mix.crowdIn, null); c.build(0); c.setLevel(0.8, 0, 0);
+  playSfx(k, mix, 'dunkBig', 1.5, { x: 8 }); c.cheer(1, 1.55);
+  const vin = buildVoiceChain(k, mix); const s = k.ctx.createBufferSource(); s.buffer = lineToBuffer(LINES.dunkBig[0]); s.connect(vin); s.start(1.9);
+  mix.musicDuck.gain.setTargetAtTime(0.5, 1.9, 0.04); mix.musicDuck.gain.setTargetAtTime(1, 3.2, 0.25);
+});
+add('mix', 'play: game music + crowd .45 + dribbles + squeaks + swish', 6, (k, mix) => {
+  const p = createSongPlayer(k, mix.musicIn, 'game'); p.start(0, 0.01); p.schedule(6);
+  const c = createCrowd(k, mix.crowdIn, null); c.build(0); c.setLevel(0.45, 0, 0);
+  for (let i = 0; i < 9; i++) playSfx(k, mix, 'dribble', 0.5 + i * 0.36, { x: -4 + i });
+  playSfx(k, mix, 'squeak', 1.2, {}); playSfx(k, mix, 'squeak', 2.6, { x: 3 }); playSfx(k, mix, 'jump', 3.7, {}); playSfx(k, mix, 'swish', 4.6, { x: 11 }); c.cheer(0.5, 4.7);
+});
+add('mix', 'title music alone', 6, (k, mix) => { const p = createSongPlayer(k, mix.musicIn, 'title'); p.start(0, 0.01); p.schedule(6); });
+
+// ---------------------------------------------------------------- analysis
+function fft(re, im) {
+  const n = re.length;
+  for (let i = 1, j = 0; i < n; i++) { let bit = n >> 1; for (; j & bit; bit >>= 1) j ^= bit; j ^= bit; if (i < j) { let t = re[i]; re[i] = re[j]; re[j] = t; t = im[i]; im[i] = im[j]; im[j] = t; } }
+  for (let len = 2; len <= n; len <<= 1) {
+    const ang = -2 * Math.PI / len, wr = Math.cos(ang), wi = Math.sin(ang);
+    for (let i = 0; i < n; i += len) {
+      let cr = 1, ci = 0;
+      for (let j = 0; j < len / 2; j++) {
+        const a = i + j, b = a + len / 2;
+        const xr = re[b] * cr - im[b] * ci, xi = re[b] * ci + im[b] * cr;
+        re[b] = re[a] - xr; im[b] = im[a] - xi; re[a] += xr; im[a] += xi;
+        const t = cr * wr - ci * wi; ci = cr * wi + ci * wr; cr = t;
+      }
+    }
+  }
+}
+const NF = 2048, HANN = new Float32Array(NF); for (let i = 0; i < NF; i++) HANN[i] = 0.5 - 0.5 * Math.cos(2 * Math.PI * i / (NF - 1));
+function spectrumAt(x, c, re, im) { // power spectrum centred at sample c
+  for (let i = 0; i < NF; i++) { const j = c - NF / 2 + i; re[i] = (j >= 0 && j < x.length ? x[j] : 0) * HANN[i]; im[i] = 0; }
+  fft(re, im);
+}
+const db = (v) => (v > 1e-9 ? 20 * Math.log10(v) : -180);
+function analyse(ch) {
+  const [L, R, PL, PR] = ch, n = L.length;
+  let peak = 0, pre = 0;
+  const mono = new Float32Array(n);
+  for (let i = 0; i < n; i++) { const a = Math.max(Math.abs(L[i]), Math.abs(R[i])); if (a > peak) peak = a; const b = Math.max(Math.abs(PL[i]), Math.abs(PR[i])); if (b > pre) pre = b; mono[i] = (L[i] + R[i]) * 0.5; }
+  const th = Math.max(1e-4, peak * 0.01);
+  let a = 0, b = n - 1;
+  while (a < n && Math.max(Math.abs(L[a]), Math.abs(R[a])) < th) a++;
+  while (b > a && Math.max(Math.abs(L[b]), Math.abs(R[b])) < th) b--;
+  let sum = 0; for (let i = a; i <= b; i++) sum += (L[i] * L[i] + R[i] * R[i]) * 0.5;
+  const rms = Math.sqrt(sum / Math.max(1, b - a + 1));
+  // loudest 50 ms window (how hard does it hit?)
+  const w = Math.floor(SR * 0.05); let best = 0, acc = 0;
+  for (let i = 0; i < n; i++) { acc += mono[i] * mono[i]; if (i >= w) acc -= mono[i - w] * mono[i - w]; if (acc > best) best = acc; }
+  // long-term spectrum
+  const re = new Float32Array(NF), im = new Float32Array(NF), ps = new Float64Array(NF / 2);
+  let frames = 0;
+  for (let c = a; c <= b; c += NF / 2) { spectrumAt(mono, c, re, im); for (let i = 0; i < NF / 2; i++) ps[i] += re[i] * re[i] + im[i] * im[i]; frames++; }
+  let num = 0, den = 0, lo = 0, mid = 0, hi = 0, pk = 0, pkf = 0;
+  for (let i = 1; i < NF / 2; i++) { const f = i * SR / NF, p = ps[i]; num += f * p; den += p; if (f < 200) lo += p; else if (f < 2000) mid += p; else hi += p; if (p > pk) { pk = p; pkf = f; } }
+  const edge = Math.floor(SR * 0.002);
+  let s0 = 0, s1 = 0; for (let i = 0; i < edge; i++) { s0 = Math.max(s0, Math.abs(mono[i])); s1 = Math.max(s1, Math.abs(mono[n - 1 - i])); }
+  // biggest sample-to-sample jump relative to peak (clicks)
+  let jump = 0; for (let i = 1; i < n; i++) { const d = Math.abs(mono[i] - mono[i - 1]); if (d > jump) jump = d; }
+  const r = {
+    duration: +((b - a + 1) / SR).toFixed(3), start: +(a / SR).toFixed(3), peak: +peak.toFixed(4), peakDb: +db(peak).toFixed(1), prePeak: +pre.toFixed(3),
+    rms: +rms.toFixed(4), rmsDb: +db(rms).toFixed(1), hitDb: +db(Math.sqrt(best / w)).toFixed(1),
+    centroid: Math.round(den ? num / den : 0), peakHz: Math.round(pkf),
+    lowPct: Math.round(100 * lo / (den || 1)), midPct: Math.round(100 * mid / (den || 1)), highPct: Math.round(100 * hi / (den || 1)),
+    silent: peak < 0.003, clipping: peak >= 0.985, hot: pre > 1.6, startAbs: +s0.toFixed(4), tailAbs: +s1.toFixed(4), maxJump: +jump.toFixed(3),
+    cutOff: s1 > Math.max(0.004, peak * 0.03),
+  };
+  return { r, mono, a, b };
+}
+
+function heat(v) { // 0..1 -> rgb
+  const s = [[0, 0, 4], [40, 11, 84], [101, 21, 110], [159, 42, 99], [212, 72, 66], [245, 125, 21], [250, 193, 39], [252, 255, 164]];
+  const x = Math.max(0, Math.min(0.9999, v)) * (s.length - 1), i = Math.floor(x), f = x - i;
+  return [s[i][0] + (s[i + 1][0] - s[i][0]) * f, s[i][1] + (s[i + 1][1] - s[i][1]) * f, s[i][2] + (s[i + 1][2] - s[i][2]) * f];
+}
+function drawTile(it, an, W, H) {
+  const cv = document.createElement('canvas'); cv.width = W; cv.height = H; $('tiles').appendChild(cv);
+  const g = cv.getContext('2d');
+  const { mono, r } = an, n = mono.length, hW = Math.round(H * 0.3), hS = H - hW;
+  // view window: whole render for long sounds, active part (+margins) for short ones
+  const v0 = 0, v1 = Math.min(n, Math.max(Math.floor(SR * 0.25), an.b + Math.floor(SR * 0.08)));
+  g.fillStyle = '#05070c'; g.fillRect(0, 0, W, H);
+  g.strokeStyle = '#243'; g.beginPath(); g.moveTo(0, hW / 2); g.lineTo(W, hW / 2); g.stroke();
+  g.fillStyle = '#5fe0a0';
+  for (let x = 0; x < W; x++) {
+    const i0 = v0 + Math.floor((v1 - v0) * x / W), i1 = v0 + Math.floor((v1 - v0) * (x + 1) / W);
+    let mn = 1, mx = -1; for (let i = i0; i < Math.max(i1, i0 + 1); i++) { const s = mono[i]; if (s < mn) mn = s; if (s > mx) mx = s; }
+    g.fillRect(x, hW / 2 - mx * hW / 2, 1, Math.max(1, (mx - mn) * hW / 2));
+  }
+  const img = g.createImageData(W, hS), re = new Float32Array(NF), im = new Float32Array(NF);
+  const fLo = 40, fHi = 18000, lr = Math.log(fHi / fLo), LIN = +(Q.get('lin') || 0);
+  for (let x = 0; x < W; x++) {
+    const c = v0 + Math.floor((v1 - v0) * (x + 0.5) / W);
+    spectrumAt(mono, c, re, im);
+    for (let y = 0; y < hS; y++) {
+      const f = LIN ? LIN * (1 - y / hS) : fLo * Math.exp(lr * (1 - y / hS)), bin = f * NF / SR, i = Math.min(NF / 2 - 2, Math.floor(bin)), fr = bin - i;
+      const p = (re[i] * re[i] + im[i] * im[i]) * (1 - fr) + (re[i + 1] * re[i + 1] + im[i + 1] * im[i + 1]) * fr;
+      const d = 10 * Math.log10(p / (NF * NF / 16) + 1e-12); // ~0 dB for a full-scale sine
+      const col = heat((d + 84) / 84), o = (y * W + x) * 4;
+      img.data[o] = col[0]; img.data[o + 1] = col[1]; img.data[o + 2] = col[2]; img.data[o + 3] = 255;
+    }
+  }
+  g.putImageData(img, 0, hW);
+  // frequency grid
+  g.font = '9px monospace'; g.fillStyle = 'rgba(255,255,255,0.45)';
+  for (const f of LIN ? [500, 1000, 1500, 2000, 2500, 3000, 4000] : [100, 1000, 10000]) { const y = hW + hS * (LIN ? 1 - f / LIN : 1 - Math.log(f / fLo) / lr); g.fillRect(0, y, 6, 1); g.fillText(f >= 1000 ? f / 1000 + 'k' : f, 8, y + 3); }
+  const bad = r.silent || r.clipping || r.cutOff;
+  g.font = 'bold 11px monospace'; g.fillStyle = bad ? '#ff5050' : '#fff';
+  g.fillText(it.id.slice(0, Math.floor(W / 7)), 3, 11);
+  g.font = '10px monospace'; g.fillStyle = '#ffd27f';
+  g.fillText(`${r.duration}s pk${r.peakDb} pre${r.prePeak} rms${r.rmsDb} hit${r.hitDb}`, 3, 22);
+  g.fillText(`cen${r.centroid} pkHz${r.peakHz} L${r.lowPct} M${r.midPct} H${r.highPct}${r.silent ? ' SILENT' : ''}${r.clipping ? ' CLIP' : ''}${r.cutOff ? ' CUT' : ''}${r.hot ? ' HOT' : ''}`, 3, 33);
+  g.fillStyle = 'rgba(255,255,255,0.5)'; g.fillText(((v1 - v0) / SR).toFixed(2) + 's', W - 36, hW - 2);
+}
+
+const rendered = {};
+function wavBase64(id) {
+  const ch = rendered[id]; if (!ch) return null;
+  const n = ch[0].length, buf = new ArrayBuffer(44 + n * 4), dv = new DataView(buf);
+  const ws = (o, s) => { for (let i = 0; i < s.length; i++) dv.setUint8(o + i, s.charCodeAt(i)); };
+  ws(0, 'RIFF'); dv.setUint32(4, 36 + n * 4, true); ws(8, 'WAVEfmt '); dv.setUint32(16, 16, true); dv.setUint16(20, 1, true); dv.setUint16(22, 2, true);
+  dv.setUint32(24, SR, true); dv.setUint32(28, SR * 4, true); dv.setUint16(32, 4, true); dv.setUint16(34, 16, true); ws(36, 'data'); dv.setUint32(40, n * 4, true);
+  for (let i = 0; i < n; i++) { dv.setInt16(44 + i * 4, Math.max(-1, Math.min(1, ch[0][i])) * 32767, true); dv.setInt16(46 + i * 4, Math.max(-1, Math.min(1, ch[1][i])) * 32767, true); }
+  const u8 = new Uint8Array(buf); let s = ''; for (let i = 0; i < u8.length; i += 0x8000) s += String.fromCharCode.apply(null, u8.subarray(i, i + 0x8000));
+  return btoa(s);
+}
+window.__wav = wavBase64;
+// all tiles composed into one PNG (data URL) — for headless runs where page screenshots are unavailable
+window.__tilesPNG = (maxW = 1920) => {
+  const cs = [...document.querySelectorAll('#tiles canvas')]; if (!cs.length) return null;
+  const cols = Math.max(1, Math.floor(maxW / (cs[0].width + 2))), rows = Math.ceil(cs.length / cols);
+  const out = document.createElement('canvas'); out.width = cols * (cs[0].width + 2); out.height = rows * (cs[0].height + 2);
+  const g = out.getContext('2d'); g.fillStyle = '#000'; g.fillRect(0, 0, out.width, out.height);
+  cs.forEach((c, i) => g.drawImage(c, (i % cols) * (c.width + 2), Math.floor(i / cols) * (c.height + 2)));
+  return out.toDataURL('image/png');
+};
+window.__dbg = { lineToBuffer, LINES, renderOffline, analyse, makeKit, buildMix, playSfx, items };
+window.__items = items.map((i) => i.id);
+
+async function selfTest() {
+  document.body.classList.add('selftest');
+  const group = Q.get('group') || 'all', only = Q.get('only'), cols = +(Q.get('cols') || 6), tileH = +(Q.get('th') || 172);
+  const from = +(Q.get('from') || 0), count = +(Q.get('count') || 1000), draw = Q.get('draw') !== '0', keep = Q.get('keep') === '1';
+  const report = { done: false, group, items: {}, problems: [], order: [] };
+  window.__audioReport = report;
+  let list = items.filter((i) => group === 'all' || i.group === group);
+  if (only) { const want = only.split(','); list = items.filter((i) => want.some((w) => i.id === w || i.id.startsWith(w + '#') || i.id.startsWith(w + ' '))); }
+  list = list.slice(from, from + count);
+  const W = Math.floor((window.innerWidth - 4) / cols) - 2;
+  const t0 = performance.now();
+  for (const it of list) {
+    try {
+      let dur = it.dur;
+      if (it.line) { const tb = performance.now(); it.buf = lineToBuffer(it.line); it.renderMs = +(performance.now() - tb).toFixed(1); dur = it.buf.duration + 1.0; }
+      const ch = await renderOffline(dur, it.build);
+      const an = analyse(ch);
+      an.r.group = it.group; if (it.renderMs) an.r.renderMs = it.renderMs;
+      report.items[it.id] = an.r; report.order.push(it.id);
+      if (an.r.silent) report.problems.push(it.id + ': SILENT');
+      if (an.r.clipping) report.problems.push(it.id + ': CLIPPING');
+      if (an.r.cutOff) report.problems.push(it.id + ': tail cut off (not decayed at end of render)');
+      if (an.r.startAbs > 0.02) report.problems.push(it.id + ': starts with a step ' + an.r.startAbs);
+      if (keep || only) rendered[it.id] = ch;
+      if (draw) drawTile(it, an, W, tileH);
+    } catch (e) { report.problems.push(it.id + ': ERROR ' + (e && e.message)); console.error('selftest', it.id, e); }
+  }
+  report.ms = Math.round(performance.now() - t0);
+  report.done = true;
+}
+if (Q.get('selftest')) selfTest();
+</script>
+</body>
+</html>

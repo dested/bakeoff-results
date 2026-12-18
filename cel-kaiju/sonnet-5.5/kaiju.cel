@@ -1,0 +1,1099 @@
+asset graumok "Graumok, the Walking Kiln" complexity=10
+
+// A furnace wearing a mountain: it walks on its fists, a fire burns behind a cage of its own ribs,
+// and someone has tried, and failed, to chain it and to kill it.
+// seeds 1..4: from hotter (ember), colder (rime), deeper (abyss), older (elder)
+let hideC = byseed(#4c3342, #56779a, #2a2a5c, #74705a)
+let bellyC = byseed(#8a5650, #a9c4d8, #54488a, #a39a78)
+let plateC = byseed(#2b1f30, #cfe8f6, #171436, #4a4638)
+let boneC = byseed(#ecd7ac, #f1f8fc, #b7bfe6, #d9c48c)
+let glowC = byseed(#ff6a14, #35d4ff, #ff3fc4, #8cf23c)
+let hotC = byseed(#ffd238, #d6fbff, #ffb8ee, #e9ff94)
+let cavC = byseed(#8c2416, #12608f, #7a1668, #35661c)
+let ironC = byseed(#6d6470, #7d8fa3, #565a7c, #6e5a48)
+let dustC = byseed(#d6bd9c, #dcebf2, #a4a0c8, #c4bc9c)
+
+// rig: the torso pivots at the hips, so rearing leaves legs and tail planted
+bone ground at=(0, 0, 0) to=(0, .5, 0)
+bone root at=(0, 4.2, -2) to=(0, 0, -1.2)
+bone torso on=root at=(0, .2, .8) to=(0, 1.4, 3.4)
+bone neck on=torso at=(0, 1.7, 4) to=(0, .4, 1.4)
+bone head on=neck at=(0, .4, 1.4) to=(0, 0, 1.8)
+bone jaw on=head at=(0, -.55, .35) to=(0, -.45, 2.25)
+bone armL on=torso at=(2.7, 1.6, 2.9) to=(1.2, -2.4, -.35)
+bone armR on=torso at=(-2.7, 1.6, 2.9) to=(-1.2, -2.4, -.35)
+bone foreL on=armL at=(1.2, -2.4, -.35) to=(.2, -2, 1.05)
+bone foreR on=armR at=(-1.2, -2.4, -.35) to=(-.2, -2, 1.05)
+bone handL on=foreL at=(.2, -2, 1.05) to=(.05, -1.1, 1.2)
+bone handR on=foreR at=(-.2, -2, 1.05) to=(-.05, -1.1, 1.2)
+bone thighL on=root at=(1.8, -.2, -.2) to=(.75, -1.45, .95)
+bone thighR on=root at=(-1.8, -.2, -.2) to=(-.75, -1.45, .95)
+bone shinL on=thighL at=(.75, -1.45, .95) to=(.05, -1.6, -1.05)
+bone shinR on=thighR at=(-.75, -1.45, .95) to=(-.05, -1.6, -1.05)
+bone footL on=shinL at=(.05, -1.6, -1.05) to=(.05, -.65, 1.3)
+bone footR on=shinR at=(-.05, -1.6, -1.05) to=(-.05, -.65, 1.3)
+bone tail1 on=root at=(0, -.1, -1.4) to=(0, -1, -2)
+bone tail2 on=tail1 at=(0, -1, -2) to=(0, -1.05, -1.9)
+bone tail3 on=tail2 at=(0, -1.05, -1.9) to=(0, -.7, -1.8)
+bone tail4 on=tail3 at=(0, -.7, -1.8) to=(.1, -.25, -1.6)
+bone tail5 on=tail4 at=(.1, -.25, -1.6) to=(.25, 0, -1.3)
+
+// the hide: one heavy body from throat to tail
+ball pelvis on=root at=(0, -.2, -.2) skin=hide r=(2.1, 1.85, 2) color=hideC k=.5 segs=17 rings=10 under=bellyC surface=rock surfscale=2.2 
+ball belly on=torso at=(0, .1, .75) skin=hide r=(2.4, 2, 2.3) color=hideC k=.7 segs=17 rings=10 under=bellyC surface=rock surfscale=2.2 
+ball chest on=torso at=(0, 1.05, 2.65) skin=hide r=(3, 2.5, 2.25) color=hideC k=.8 segs=19 rings=11 under=bellyC surface=rock surfscale=2.2 
+ball hump on=torso at=(0, 2.35, 1.55) skin=hide r=(2.55, 1.95, 2.35) color=hideC k=.8 segs=18 rings=10 surface=rock surfscale=2.2 
+ball withers on=torso at=(2.15, 2.05, 2.35) skin=hide r=(1.35, 1.35, 1.5) color=hideC k=.6 segs=13 rings=8 surface=rock surfscale=2.2 mirror 
+ball neckA on=neck at=(0, .05, .5) skin=hide r=(1.55, 1.45, 1.25) color=hideC k=.55 segs=13 rings=8 under=bellyC surface=rock surfscale=2.2 
+ball neckB on=neck at=(0, .3, 1.3) skin=hide r=(1.2, 1.1, 1) color=hideC k=.45 segs=10 rings=7 under=bellyC surface=rock surfscale=2.2 
+ball rump on=root at=(1.5, -.3, -.4) skin=hide r=(1.05, 1.3, 1.35) color=hideC k=.45 segs=13 rings=8 surface=rock surfscale=2.2 mirror 
+ball tailm1 on=tail1 at=(0, -.5, -1) skin=hide r=(1.78, 1.58, 1.82) color=hideC k=.7 segs=13 rings=8 under=bellyC surface=rock surfscale=2.2 rot=(-26.565, 0, 0) 
+ball tailm2 on=tail2 at=(0, -.525, -.95) skin=hide r=(1.34, 1.2, 1.66) color=hideC k=.55 segs=13 rings=8 under=bellyC surface=rock surfscale=2.2 rot=(-28.926, 0, 0) 
+ball tailm3 on=tail3 at=(0, -.35, -.9) skin=hide r=(1.03, .93, 1.48) color=hideC k=.45 segs=13 rings=8 under=bellyC surface=rock surfscale=2.2 rot=(-21.251, 0, 0) 
+ball tailm4 on=tail4 at=(.05, -.125, -.8) skin=hide r=(.79, .72, 1.28) color=hideC k=.34 segs=13 rings=8 under=bellyC surface=rock surfscale=2.2 rot=(-8.881, 0, 0) 
+ball tailm5 on=tail5 at=(.125, 0, -.65) skin=hide r=(.6, .55, 1) color=hideC k=.26 segs=10 rings=7 under=bellyC surface=rock surfscale=2.2 
+ball furnace on=torso at=(0, -.25, 4.95) skin=hide r=(1.55, 1.35, 1.25) color=cavC k=.25 segs=16 rings=10 surface=rock surfscale=2.2 carve 
+
+// skull and the underbite jaw
+ball cranium on=head at=(0, .12, .75) skin=skull r=(1.32, 1.05, 1.3) color=hideC k=.4 segs=13 rings=8 
+ball muzzle on=head at=(0, -.23, 1.82) skin=skull r=(.95, .55, 1.05) color=hideC k=.26 segs=10 rings=7 
+ball cheek on=head at=(.82, -.18, 1.05) skin=skull r=(.66, .6, .85) color=hideC k=.25 segs=10 rings=7 mirror 
+ball jawm on=jaw at=(0, -.53, 1) skin=jawsk r=(1.14, .48, 1.4) color=hideC k=.23 segs=13 rings=8 under=bellyC 
+ball chin on=jaw at=(0, -.53, 2) skin=jawsk r=(.92, .46, .68) color=hideC k=.2 segs=10 rings=7 under=bellyC 
+ball hinge on=jaw at=(.9, -.27, .3) skin=jawsk r=(.5, .58, .72) color=hideC k=.2 segs=10 rings=7 mirror 
+
+// forelimbs: it walks on its fists
+ball delt on=armL at=(.35, -.25, 0) skin=armsk r=(1.35, 1.4, 1.35) color=hideC k=.4 segs=13 rings=8 surface=rock surfscale=2.2 
+ball deltR on=armR at=(-.35, -.25, 0) skin=armsk r=(1.35, 1.4, 1.35) color=hideC k=.4 segs=13 rings=8 surface=rock surfscale=2.2 
+ball bicep on=armL at=(.85, -1.35, -.25) skin=armsk r=(.95, 1.3, .98) color=hideC k=.35 segs=13 rings=8 surface=rock surfscale=2.2 
+ball bicepR on=armR at=(-.85, -1.35, -.25) skin=armsk r=(.95, 1.3, .98) color=hideC k=.35 segs=13 rings=8 surface=rock surfscale=2.2 
+ball elbow on=foreL at=(0, -.05, -.05) skin=armsk r=(.85, .85, .85) color=hideC k=.35 segs=10 rings=7 surface=rock surfscale=2.2 
+ball elbowR on=foreR at=(0, -.05, -.05) skin=armsk r=(.85, .85, .85) color=hideC k=.35 segs=10 rings=7 surface=rock surfscale=2.2 
+ball forearm on=foreL at=(.18, -.9, .5) skin=armsk r=(1.22, 1.32, 1.22) color=hideC k=.4 segs=13 rings=8 under=bellyC surface=rock surfscale=2.2 
+ball forearmR on=foreR at=(-.18, -.9, .5) skin=armsk r=(1.22, 1.32, 1.22) color=hideC k=.4 segs=13 rings=8 under=bellyC surface=rock surfscale=2.2 
+ball wrist on=handL at=(0, 0, .02) skin=armsk r=(.76, .76, .76) color=hideC k=.3 segs=10 rings=7 surface=rock surfscale=2.2 
+ball wristR on=handR at=(0, 0, .02) skin=armsk r=(.76, .76, .76) color=hideC k=.3 segs=10 rings=7 surface=rock surfscale=2.2 
+ball fist on=handL at=(.08, -.62, .5) skin=armsk r=(1.22, .95, 1.15) color=hideC k=.3 segs=14 rings=8 surface=rock surfscale=2.2 
+ball fistR on=handR at=(-.08, -.62, .5) skin=armsk r=(1.22, .95, 1.15) color=hideC k=.3 segs=14 rings=8 surface=rock surfscale=2.2 
+ball knuck0 on=handL at=(-.74, -1.1, 1.27) skin=armsk r=(.34, .46, .5) color=hideC k=.12 segs=8 rings=6 surface=rock surfscale=2.2 
+ball knuck0R on=handR at=(.74, -1.1, 1.27) skin=armsk r=(.34, .46, .5) color=hideC k=.12 segs=8 rings=6 surface=rock surfscale=2.2 
+ball knuck1 on=handL at=(-.2, -1.1, 1.388) skin=armsk r=(.34, .46, .5) color=hideC k=.12 segs=8 rings=6 surface=rock surfscale=2.2 
+ball knuck1R on=handR at=(.2, -1.1, 1.388) skin=armsk r=(.34, .46, .5) color=hideC k=.12 segs=8 rings=6 surface=rock surfscale=2.2 
+ball knuck2 on=handL at=(.36, -1.1, 1.388) skin=armsk r=(.34, .46, .5) color=hideC k=.12 segs=8 rings=6 surface=rock surfscale=2.2 
+ball knuck2R on=handR at=(-.36, -1.1, 1.388) skin=armsk r=(.34, .46, .5) color=hideC k=.12 segs=8 rings=6 surface=rock surfscale=2.2 
+ball knuck3 on=handL at=(.9, -1.1, 1.27) skin=armsk r=(.34, .46, .5) color=hideC k=.12 segs=8 rings=6 surface=rock surfscale=2.2 
+ball knuck3R on=handR at=(-.9, -1.1, 1.27) skin=armsk r=(.34, .46, .5) color=hideC k=.12 segs=8 rings=6 surface=rock surfscale=2.2 
+
+// hind legs
+ball ham on=thighL at=(.4, -.6, .35) skin=legsk r=(1.15, 1.5, 1.35) color=hideC k=.4 segs=13 rings=8 surface=rock surfscale=2.2 
+ball hamR on=thighR at=(-.4, -.6, .35) skin=legsk r=(1.15, 1.5, 1.35) color=hideC k=.4 segs=13 rings=8 surface=rock surfscale=2.2 
+ball knee on=shinL at=(0, -.1, -.05) skin=legsk r=(.76, .76, .76) color=hideC k=.35 segs=10 rings=7 surface=rock surfscale=2.2 
+ball kneeR on=shinR at=(0, -.1, -.05) skin=legsk r=(.76, .76, .76) color=hideC k=.35 segs=10 rings=7 surface=rock surfscale=2.2 
+ball calf on=shinL at=(.05, -.8, -.6) skin=legsk r=(.8, 1.05, .85) color=hideC k=.35 segs=10 rings=7 surface=rock surfscale=2.2 
+ball calfR on=shinR at=(-.05, -.8, -.6) skin=legsk r=(.8, 1.05, .85) color=hideC k=.35 segs=10 rings=7 surface=rock surfscale=2.2 
+ball ankle on=footL at=(0, 0, 0) skin=legsk r=(.66, .66, .66) color=hideC k=.3 segs=8 rings=5 surface=rock surfscale=2.2 
+ball ankleR on=footR at=(0, 0, 0) skin=legsk r=(.66, .66, .66) color=hideC k=.3 segs=8 rings=5 surface=rock surfscale=2.2 
+ball pad on=footL at=(.05, -.4, .45) skin=legsk r=(1.05, .56, 1.25) color=hideC k=.28 segs=14 rings=8 surface=rock surfscale=2.2 
+ball padR on=footR at=(-.05, -.4, .45) skin=legsk r=(1.05, .56, 1.25) color=hideC k=.28 segs=14 rings=8 surface=rock surfscale=2.2 
+ball toe0 on=footL at=(-.61, -.59, 1.322) skin=legsk r=(.34, .36, .55) color=hideC k=.12 segs=8 rings=6 surface=rock surfscale=2.2 
+ball toe0R on=footR at=(.61, -.59, 1.322) skin=legsk r=(.34, .36, .55) color=hideC k=.12 segs=8 rings=6 surface=rock surfscale=2.2 
+ball toe1 on=footL at=(.05, -.59, 1.52) skin=legsk r=(.34, .36, .55) color=hideC k=.12 segs=8 rings=6 surface=rock surfscale=2.2 
+ball toe1R on=footR at=(-.05, -.59, 1.52) skin=legsk r=(.34, .36, .55) color=hideC k=.12 segs=8 rings=6 surface=rock surfscale=2.2 
+ball toe2 on=footL at=(.71, -.59, 1.322) skin=legsk r=(.34, .36, .55) color=hideC k=.12 segs=8 rings=6 surface=rock surfscale=2.2 
+ball toe2R on=footR at=(-.71, -.59, 1.322) skin=legsk r=(.34, .36, .55) color=hideC k=.12 segs=8 rings=6 surface=rock surfscale=2.2 
+
+// the face: bone mask, burning eyes under a V of brow, tusks on an underbite
+ball brow_plate on=head at=(0, .84, 1.25) r=(1.02, .46, .9) rot=(22, 0, 0) color=boneC segs=14 rings=8 surface=rock surfscale=.8
+ball nasal on=head at=(0, .16, 2.18) r=(.72, .34, .9) rot=(19, 0, 0) color=boneC segs=14 rings=8
+ball cheekbone on=head at=(1.06, -.04, 1.72) r=(.36, .3, .66) rot=(4, 24, 14) color=boneC mirror segs=10 rings=7
+ball muzzle_lip on=head at=(0, -.51, 2.22) r=(.92, .2, .68) color=boneC segs=13 rings=5
+tube brow on=head at=(1.62, 1.2, 1.1) pts=[0,0,0 -.56,-.34,.92 -1.48,-.72,1.62] r=(.26, .17) smooth color=plateC mirror sides=8
+tube brow_ridge on=head at=(1.55, 1.52, .75) pts=[0,0,0 -.6,-.22,.8 -1.25,-.56,1.35] r=(.19, .08) smooth color=boneC mirror sides=5
+ball socket on=head at=(.76, .38, 1.9) r=(.55, .4, .38) rot=(0, 20, 20) color=inkDark mirror segs=12 rings=8
+ball eye on=head at=(.8, .4, 2.2) r=(.39, .23, .22) rot=(0, 20, 23) color=hotC ink=glow mirror joint segs=12 rings=8
+ball pupil on=head at=(.845, .4, 2.415) r=(.06, .18, .05) rot=(0, 20, 6) color=inkDark ink=none mirror joint segs=8 rings=5
+ball eye2 on=head at=(1.34, .36, 1.58) r=(.22, .14, .15) rot=(0, 52, 22) color=glowC ink=glow mirror joint segs=8 rings=6
+ball eye3 on=head at=(1.34, .54, 1.02) r=(.16, .11, .12) rot=(0, 78, 18) color=glowC ink=glow mirror joint segs=8 rings=5
+ball nostril on=head at=(.34, .05, 2.96) r=(.18, .11, .12) rot=(0, 20, -25) color=inkDark mirror segs=8 rings=5
+tube scar on=head at=(-.8, .86, 2.38) pts=[.38,.56,-.78 .06,.26,-.22 0,0,0 -.2,-.28,.05 -.18,-.62,.1 -.4,-.91,-.08] r=(.085, .045) color=glowC ink=glow sides=4
+cone nosehorn on=head at=(0, .34, 2.66) rot=(39.579, 0, 0) h=.62 r=.25 color=boneC bend=-40 segs=8 rings=5
+cone crown0 on=head at=(0, 1.05, 1.35) rot=(14.036, 0, 0) h=1 r=.26 color=boneC bend=-30 depth=1.5 segs=6 rings=4
+cone crown1 on=head at=(0, 1.16, .65) rot=(14.036, 180, 0) h=1.25 r=.3 color=boneC bend=-30 depth=1.5 segs=6 rings=4
+cone crown2 on=head at=(0, .95, -.05) rot=(36.87, 180, 0) h=1 r=.28 color=boneC bend=-30 depth=1.5 segs=6 rings=4
+cone frill0 on=head at=(1.2, .05, .55) rot=(82.512, 118.811, 0) h=1.25 r=.27 color=plateC bend=-20 mirror segs=6 rings=4
+cone frill1 on=head at=(1.25, -.35, .75) rot=(97.789, 114.228, 0) h=1 r=.24 color=plateC bend=-20 mirror segs=6 rings=4
+cone frill2 on=head at=(1.15, -.55, 1.15) rot=(113.317, 106.699, 0) h=.7 r=.2 color=plateC bend=-20 mirror segs=6 rings=4
+cone fang0 on=head at=(.14, -.48, 2.8) rot=(176.474, 13.134, 0) h=.38 r=.1 color=boneC mirror segs=6 rings=2
+cone fang1 on=head at=(.42, -.48, 2.74) rot=(175.811, 34.992, 0) h=.98 r=.12 color=boneC mirror segs=6 rings=2
+cone fang2 on=head at=(.68, -.48, 2.54) rot=(174.818, 48.576, 0) h=.36 r=.1 color=boneC mirror segs=6 rings=2
+cone fang3 on=head at=(.82, -.48, 2.26) rot=(174.198, 53.807, 0) h=.66 r=.12 color=boneC mirror segs=6 rings=2
+cone fang4 on=head at=(.86, -.48, 1.94) rot=(174.014, 55.098, 0) h=.3 r=.1 color=boneC mirror segs=6 rings=2
+cone fang5 on=head at=(.86, -.48, 1.64) rot=(174.014, 55.098, 0) h=.4 r=.1 color=boneC mirror segs=6 rings=2
+cone tooth0 on=jaw at=(.16, -.33, 2.59) rot=(4.703, 13.496, 0) h=.5 r=.12 color=boneC mirror segs=6 rings=2
+cone tooth1 on=jaw at=(.46, -.33, 2.51) rot=(5.551, 34.606, 0) h=.32 r=.12 color=boneC mirror segs=6 rings=2
+cone tooth2 on=jaw at=(.76, -.33, 2.31) rot=(6.917, 48.743, 0) h=.62 r=.12 color=boneC mirror segs=6 rings=2
+cone tooth3 on=jaw at=(.99, -.33, 1.95) rot=(8.151, 56.044, 0) h=.34 r=.12 color=boneC mirror segs=6 rings=2
+cone tooth4 on=jaw at=(1.06, -.33, 1.5) rot=(8.546, 57.833, 0) h=.48 r=.12 color=boneC mirror segs=6 rings=2
+cone tooth5 on=jaw at=(1.08, -.33, 1.1) rot=(8.66, 58.314, 0) h=.26 r=.12 color=boneC mirror segs=6 rings=2
+tube tusk on=jaw at=(.92, -.53, 1.85) pts=[0,0,0 .68,-.02,.55 1.13,.53,.75 1.18,1.33,.45] r=(.3, .035) smooth color=boneC mirror sides=6
+torus tusk_band on=jaw at=(1.55, -.55, 2.36) R=.27 r=.075 rot=(78, 55, 0) color=ironC mirror segs=12 sides=5
+cone beardspike0 on=jaw at=(0, -.83, 2.3) rot=(165.964, 0, 0) h=.75 r=.17 color=plateC bend=-20 segs=6 rings=3
+cone beardspike1 on=jaw at=(.45, -.83, 2.15) rot=(164.139, 28.369, 0) h=.6 r=.17 color=plateC bend=-20 segs=6 rings=3 mirror
+cone beardspike2 on=jaw at=(.85, -.83, 1.75) rot=(160.348, 45.567, 0) h=.55 r=.17 color=plateC bend=-20 segs=6 rings=3 mirror
+cone beardspike3 on=jaw at=(0, -.83, 1.65) rot=(165.964, 0, 0) h=.55 r=.17 color=plateC bend=-20 segs=6 rings=3
+cone beardspike4 on=jaw at=(.55, -.83, 1.3) rot=(163.325, 33.425, 0) h=.5 r=.17 color=plateC bend=-20 segs=6 rings=3 mirror
+ball gullet on=head at=(0, -.48, 1.35) r=(.72, .18, .95) color=cavC segs=12 rings=6
+ball tongue on=jaw at=(0, -.09, 1.25) r=(.55, .14, 1.0) color=glowC ink=glow segs=12 rings=6
+ball throatfire on=jaw at=(0, .05, .35) r=(.62, .4, .5) color=hotC ink=glow joint segs=10 rings=7
+
+// the two great horns: out, up and forward, ringed like old timber
+tube hornL on=head at=(1, .65, .65) pts=[0,0,0 1.55,.2,-.3 2.75,1.1,.05 3,2.4,.95 2.35,3.3,2.2] r=(.62, .04) smooth color=boneC sides=8 
+torus hringL0 on=head at=(1.458, .678, .537) R=.556 r=.1 rot=(86.929, 104.098, 0) color=plateC segs=10 sides=4 
+torus hringL1 on=head at=(2.305, .776, .365) R=.488 r=.092 rot=(77.198, 96.596, 0) color=ironC segs=10 sides=4 
+torus hringL2 on=head at=(3.101, 1.14, .417) R=.409 r=.084 rot=(57.234, 77.252, 0) color=plateC segs=10 sides=4 
+torus hringL3 on=head at=(3.75, 1.75, .7) R=.323 r=.076 rot=(40.844, 49.38, 0) color=ironC segs=10 sides=4 
+cone tineL on=head at=(3.9, 1.7, .7) rot=(92.702, 70.71, 0) h=1.15 r=.22 color=boneC bend=-45 segs=7 rings=5 
+tube hornR on=head at=(-1, .65, .65) pts=[0,0,0 -1.55,.2,-.3 -2.75,1.1,.05 -3,2.4,.95 -2.35,3.3,2.2] r=(.62, .04) smooth color=boneC sides=8 if=byseed(1,1,1,0)
+torus hringR0 on=head at=(-1.458, .678, .537) R=.556 r=.1 rot=(86.929, -104.098, 0) color=plateC segs=10 sides=4 if=byseed(1,1,1,0)
+torus hringR1 on=head at=(-2.305, .776, .365) R=.488 r=.092 rot=(77.198, -96.596, 0) color=ironC segs=10 sides=4 if=byseed(1,1,1,0)
+torus hringR2 on=head at=(-3.101, 1.14, .417) R=.409 r=.084 rot=(57.234, -77.252, 0) color=plateC segs=10 sides=4 if=byseed(1,1,1,0)
+torus hringR3 on=head at=(-3.75, 1.75, .7) R=.323 r=.076 rot=(40.844, -49.38, 0) color=ironC segs=10 sides=4 if=byseed(1,1,1,0)
+cone tineR on=head at=(-3.9, 1.7, .7) rot=(92.702, -70.71, 0) h=1.15 r=.22 color=boneC bend=-45 segs=7 rings=5 if=byseed(1,1,1,0)
+tube stump on=head at=(-1, .65, .65) pts=[0,0,0 -1.55,.2,-.3 -2.2,.7,-.15] r=(.62, .42) smooth color=boneC sides=8 surface=rock if=byseed(0,0,0,1)
+cone splinter0 on=head at=(-3.32, 1.5, .5) rot=(36.87, -90, 0) h=.7 r=.19 color=boneC segs=5 rings=2 if=byseed(0,0,0,1)
+cone splinter1 on=head at=(-3.07, 1.35, .75) rot=(39.094, -67.38, 0) h=.45 r=.19 color=boneC segs=5 rings=2 if=byseed(0,0,0,1)
+cone splinter2 on=head at=(-3.12, 1.25, .28) rot=(38.619, -110.136, 0) h=.55 r=.19 color=boneC segs=5 rings=2 if=byseed(0,0,0,1)
+
+// the furnace: a core that breathes behind a cage of ribs that opens when it roars
+ball core on=torso at=(0, -.25, 4.25) r=(1.12, 1.0, .68) color=glowC ink=glow joint segs=14 rings=9
+ball heart on=torso at=(0, -.2, 4.82) r=(.56, .56, .34) color=hotC ink=glow joint segs=12 rings=8
+ball clot0 on=torso at=(-.95, .2, 4.15) r=.28 color=glowC ink=glow joint segs=8 rings=6
+ball clot1 on=torso at=(.98, .05, 4.15) r=.25 color=hotC ink=glow joint segs=8 rings=6
+ball clot2 on=torso at=(-.7, -.9, 4.15) r=.26 color=glowC ink=glow joint segs=8 rings=6
+ball clot3 on=torso at=(.62, -.95, 4.15) r=.3 color=hotC ink=glow joint segs=8 rings=6
+ball clot4 on=torso at=(0, .7, 4.15) r=.24 color=glowC ink=glow joint segs=8 rings=6
+tube rib0 on=torso at=(1.73, 1.02, 4.095) pts=[0,0,0 -.61,-.18,1.155 -1.18,-.32,1.512 -1.63,-.5,1.246] r=(.17, .075) smooth color=boneC mirror joint sides=5
+tube rib1 on=torso at=(1.83, .37, 3.905) pts=[0,0,0 -.71,-.18,.952 -1.28,-.32,1.123 -1.73,-.5,.875] r=(.21, .075) smooth color=boneC mirror joint sides=5
+tube rib2 on=torso at=(1.83, -.3, 3.535) pts=[0,0,0 -.71,-.18,.932 -1.28,-.32,1.068 -1.73,-.5,.767] r=(.21, .075) smooth color=boneC mirror joint sides=5
+tube rib3 on=torso at=(1.73, -.96, 2.566) pts=[0,0,0 -.61,-.18,.94 -1.18,-.32,1.119 -1.63,-.5,.523] r=(.17, .075) smooth color=boneC mirror joint sides=5
+cone rim0 on=torso at=(.445, 1.218, 5.743) rot=(58.349, 9.507, 0) h=.55 r=.2 color=plateC segs=6 rings=2
+cone rim1 on=torso at=(1.216, .825, 4.722) rot=(67.41, 24.586, 0) h=.73 r=.2 color=ironC segs=6 rings=2
+cone rim2 on=torso at=(1.661, .143, 4.156) rot=(81.917, 32.006, 0) h=.91 r=.2 color=plateC segs=6 rings=2
+cone rim3 on=torso at=(1.661, -.643, 3.56) rot=(98.083, 32.006, 0) h=.55 r=.2 color=ironC segs=6 rings=2
+cone rim4 on=torso at=(1.216, -1.325, 2.334) rot=(112.59, 24.586, 0) h=.73 r=.2 color=plateC segs=6 rings=2
+cone rim5 on=torso at=(.445, -1.718, 1.553) rot=(121.651, 9.507, 0) h=.91 r=.2 color=ironC segs=6 rings=2
+cone rim6 on=torso at=(-.445, -1.718, 1.553) rot=(121.651, -9.507, 0) h=.55 r=.2 color=plateC segs=6 rings=2
+cone rim7 on=torso at=(-1.216, -1.325, 2.334) rot=(112.59, -24.586, 0) h=.73 r=.2 color=ironC segs=6 rings=2
+cone rim8 on=torso at=(-1.661, -.643, 3.56) rot=(98.083, -32.006, 0) h=.91 r=.2 color=plateC segs=6 rings=2
+cone rim9 on=torso at=(-1.661, .143, 4.156) rot=(81.917, -32.006, 0) h=.55 r=.2 color=ironC segs=6 rings=2
+cone rim10 on=torso at=(-1.216, .825, 4.722) rot=(67.41, -24.586, 0) h=.73 r=.2 color=plateC segs=6 rings=2
+cone rim11 on=torso at=(-.445, 1.218, 5.743) rot=(58.349, -9.507, 0) h=.91 r=.2 color=ironC segs=6 rings=2
+
+// belly and throat scutes, lit from the seams
+tube scute0 on=torso at=(0, -1.111, 3.75) pts=[-1.532,.414,0 -.819,.11,0 0,0,0 .819,.11,0 1.532,.414,0] r=(.24, .24) color=bellyC sides=6
+tube scute1 on=torso at=(0, -1.441, 2.95) pts=[-2.145,.8,0 -1.168,.216,0 0,0,0 1.168,.216,0 2.145,.8,0] r=(.24, .24) color=bellyC sides=6
+tube seam1 on=torso at=(0, -1.345, 3.38) pts=[-1.695,.465,0 -.807,.098,0 0,0,0 .807,.098,0 1.695,.465,0] r=(.085, .085) color=glowC ink=glow joint sides=4
+tube scute2 on=torso at=(0, -1.65, 2.1) pts=[-2.236,1.06,0 -1.3,.308,0 0,0,0 1.3,.308,0 2.236,1.06,0] r=(.24, .24) color=bellyC sides=6
+tube seam2 on=torso at=(0, -1.6, 2.53) pts=[-1.9,.641,0 -.937,.144,0 0,0,0 .937,.144,0 1.9,.641,0] r=(.085, .085) color=glowC ink=glow joint sides=4
+tube scute3 on=torso at=(0, -1.832, 1.25) pts=[-2.267,1.323,0 -1.421,.398,0 0,0,0 1.421,.398,0 2.267,1.323,0] r=(.24, .24) color=bellyC sides=6
+tube seam3 on=torso at=(0, -1.795, 1.68) pts=[-2.001,.847,0 -1.041,.197,0 0,0,0 1.041,.197,0 2.001,.847,0] r=(.085, .085) color=glowC ink=glow joint sides=4
+tube scute4 on=torso at=(0, -1.991, .4) pts=[-2.178,1.332,0 -1.397,.428,0 0,0,0 1.397,.428,0 2.178,1.332,0] r=(.24, .24) color=bellyC sides=6
+tube seam4 on=torso at=(0, -1.957, .83) pts=[-1.961,.86,0 -1.04,.207,0 0,0,0 1.04,.207,0 1.961,.86,0] r=(.085, .085) color=glowC ink=glow joint sides=4
+tube scute5 on=root at=(0, -1.971, .35) pts=[-2.271,1.139,0 -1.365,.381,0 0,0,0 1.365,.381,0 2.271,1.139,0] r=(.24, .24) color=bellyC sides=6
+tube seam5 on=root at=(0, -1.933, .78) pts=[-1.891,.802,0 -.997,.213,0 0,0,0 .997,.213,0 1.891,.802,0] r=(.085, .085) color=glowC ink=glow joint sides=4
+tube scute6 on=root at=(0, -2.009, -.5) pts=[-2.302,.911,0 -1.31,.306,0 0,0,0 1.31,.306,0 2.302,.911,0] r=(.24, .24) color=bellyC sides=6
+tube seam6 on=root at=(0, -2.076, -.07) pts=[-1.989,.616,0 -.976,.207,0 0,0,0 .976,.207,0 1.989,.616,0] r=(.085, .085) color=glowC ink=glow joint sides=4
+tube scute7 on=root at=(0, -1.948, -1.35) pts=[-1.942,.899,0 -1.142,.347,0 0,0,0 1.142,.347,0 1.942,.899,0] r=(.24, .24) color=bellyC sides=6
+tube seam7 on=root at=(0, -1.997, -.92) pts=[-1.797,.506,0 -.875,.184,0 0,0,0 .875,.184,0 1.797,.506,0] r=(.085, .085) color=glowC ink=glow joint sides=4
+tube gorget0 on=neck at=(0, -2.009, .55) pts=[-1.692,1.268,0 -1.094,.352,0 0,0,0 1.094,.352,0 1.692,1.268,0] r=(.19, .19) color=plateC sides=6
+tube gorget1 on=neck at=(0, -1.401, 1) pts=[-1.35,.891,0 -.826,.249,0 0,0,0 .826,.249,0 1.35,.891,0] r=(.19, .19) color=plateC sides=6
+tube gorget2 on=neck at=(0, -1.002, 1.45) pts=[-1.122,.645,0 -.653,.174,0 0,0,0 .653,.174,0 1.122,.645,0] r=(.19, .19) color=plateC sides=6
+tube gorget3 on=neck at=(0, -.631, 1.9) pts=[-.85,.458,0 -.484,.12,0 0,0,0 .484,.12,0 .85,.458,0] r=(.19, .19) color=plateC sides=6
+
+// the sail: scimitar blades with a vein of fire in each
+slab sail0 on=neck at=(-.045, 1.451, .8) surface=rock rot=(0, 90, -6) pts=[-.39,-.275 -.31,.375 -.14,.86 .17,1.25 .725,1.56 .49,1.11 .38,.69 .51,.475 .37,.35 .46,-.275] t=.306 color=plateC 
+slab sail0v on=neck at=(-.045, 1.451, .8) rot=(0, 90, -6) pts=[-.1,-.15 -.1,.4 .04,.8 .31,1.125 .18,.75 .12,.4 .15,-.15] t=.396 color=glowC ink=glow joint 
+slab sail1 on=torso at=(0, 3.291, 3.95) surface=rock rot=(0, 90, -8) pts=[-.562,-.396 -.446,.54 -.202,1.238 .245,1.8 1.044,2.246 .706,1.598 .547,.994 .734,.684 .533,.504 .662,-.396] t=.36 color=plateC 
+slab sail1v on=torso at=(0, 3.291, 3.95) rot=(0, 90, -8) pts=[-.144,-.216 -.144,.576 .058,1.152 .446,1.62 .259,1.08 .173,.576 .216,-.216] t=.45 color=glowC ink=glow joint 
+slab sail2 on=torso at=(.045, 3.927, 2.95) surface=rock rot=(0, 90, -6) pts=[-.819,-.578 -.651,.788 -.294,1.806 .357,2.625 1.522,3.276 1.029,2.331 .798,1.449 1.071,.997 .777,.735 .966,-.578] t=.36 color=plateC 
+slab sail2v on=torso at=(.045, 3.927, 2.95) rot=(0, 90, -6) pts=[-.21,-.315 -.21,.84 .084,1.68 .651,2.363 .378,1.575 .252,.84 .315,-.315] t=.45 color=glowC ink=glow joint 
+slab sail3 on=torso at=(-.045, 4.239, 1.8) surface=rock rot=(0, 90, 0) pts=[-.983,-.693 -.781,.945 -.353,2.167 .428,3.15 1.827,3.931 1.235,2.797 .958,1.739 1.285,1.197 .932,.882 1.159,-.693] t=.36 color=plateC 
+slab sail3v on=torso at=(-.045, 4.239, 1.8) rot=(0, 90, 0) pts=[-.252,-.378 -.252,1.008 .101,2.016 .781,2.835 .454,1.89 .302,1.008 .378,-.378] t=.45 color=glowC ink=glow joint 
+slab sail4 on=torso at=(0, 4.065, .55) surface=rock rot=(0, 90, 6) pts=[-.92,-.649 -.732,.885 -.33,2.03 .401,2.95 1.711,3.682 1.156,2.62 .897,1.628 1.204,1.121 .873,.826 1.086,-.649] t=.36 color=plateC 
+slab sail4v on=torso at=(0, 4.065, .55) rot=(0, 90, 6) pts=[-.236,-.354 -.236,.944 .094,1.888 .732,2.655 .425,1.77 .283,.944 .354,-.354] t=.45 color=glowC ink=glow joint 
+slab sail5 on=root at=(.045, 3.186, .15) surface=rock rot=(0, 90, 14) pts=[-.796,-.561 -.632,.765 -.286,1.754 .347,2.55 1.479,3.182 1,2.264 .775,1.408 1.04,.969 .755,.714 .938,-.561] t=.36 color=plateC 
+slab sail5v on=root at=(.045, 3.186, .15) rot=(0, 90, 14) pts=[-.204,-.306 -.204,.816 .082,1.632 .632,2.295 .367,1.53 .245,.816 .306,-.306] t=.45 color=glowC ink=glow joint 
+slab sail6 on=root at=(-.045, 1.452, -1) surface=rock rot=(0, 90, 4) pts=[-.624,-.44 -.496,.6 -.224,1.376 .272,2 1.16,2.496 .784,1.776 .608,1.104 .816,.76 .592,.56 .736,-.44] t=.36 color=plateC 
+slab sail6v on=root at=(-.045, 1.452, -1) rot=(0, 90, 4) pts=[-.16,-.24 -.16,.64 .064,1.28 .496,1.8 .288,1.2 .192,.64 .24,-.24] t=.45 color=glowC ink=glow joint 
+slab sail7 on=tail1 at=(0, 1.108, -.85) surface=rock rot=(0, 90, -6) pts=[-.53,-.374 -.422,.51 -.19,1.17 .231,1.7 .986,2.122 .666,1.51 .517,.938 .694,.646 .503,.476 .626,-.374] t=.36 color=plateC 
+slab sail7v on=tail1 at=(0, 1.108, -.85) rot=(0, 90, -6) pts=[-.136,-.204 -.136,.544 .054,1.088 .422,1.53 .245,1.02 .163,.544 .204,-.204] t=.45 color=glowC ink=glow joint 
+slab sail8 on=tail2 at=(.045, 1.418, -.3) surface=rock rot=(0, 90, -8) pts=[-.452,-.319 -.36,.435 -.162,.998 .197,1.45 .841,1.81 .568,1.288 .441,.8 .592,.551 .429,.406 .534,-.319] t=.335 color=plateC 
+slab sail8v on=tail2 at=(.045, 1.418, -.3) rot=(0, 90, -8) pts=[-.116,-.174 -.116,.464 .046,.928 .36,1.305 .209,.87 .139,.464 .174,-.174] t=.425 color=glowC ink=glow joint 
+slab sail9 on=tail2 at=(-.045, .518, -1.45) surface=rock rot=(0, 90, -8) pts=[-.39,-.275 -.31,.375 -.14,.86 .17,1.25 .725,1.56 .49,1.11 .38,.69 .51,.475 .37,.35 .46,-.275] t=.306 color=plateC 
+slab sail9v on=tail2 at=(-.045, .518, -1.45) rot=(0, 90, -8) pts=[-.1,-.15 -.1,.4 .04,.8 .31,1.125 .18,.75 .12,.4 .15,-.15] t=.396 color=glowC ink=glow joint 
+slab sail10 on=tail3 at=(0, .593, -.85) surface=rock rot=(0, 90, -6) pts=[-.328,-.231 -.26,.315 -.118,.722 .143,1.05 .609,1.31 .412,.932 .319,.58 .428,.399 .311,.294 .386,-.231] t=.277 color=plateC 
+slab sail10v on=tail3 at=(0, .593, -.85) rot=(0, 90, -6) pts=[-.084,-.126 -.084,.336 .034,.672 .26,.945 .151,.63 .101,.336 .126,-.126] t=.367 color=glowC ink=glow joint 
+slab sail11 on=tail4 at=(.045, .586, -.5) surface=rock rot=(0, 90, -4) pts=[-.265,-.187 -.211,.255 -.095,.585 .116,.85 .493,1.061 .333,.755 .258,.469 .347,.323 .252,.238 .313,-.187] t=.26 color=plateC 
+slab sail11v on=tail4 at=(.045, .586, -.5) rot=(0, 90, -4) pts=[-.068,-.102 -.068,.272 .027,.544 .211,.765 .122,.51 .082,.272 .102,-.102] t=.35 color=glowC ink=glow joint 
+slab flank0 on=torso at=(.95, 3.783, 2.2) surface=rock rot=(-6, 22, -2) pts=[-1.115,-.786 -.887,1.073 -.4,2.46 .486,3.575 2.073,4.462 1.401,3.175 1.087,1.973 1.459,1.358 1.058,1.001 1.316,-.786] t=.42 color=plateC mirror 
+slab flank0v on=torso at=(.95, 3.783, 2.2) rot=(-6, 22, -2) pts=[-.286,-.429 -.286,1.144 .114,2.288 .887,3.217 .515,2.145 .343,1.144 .429,-.429] t=.51 color=glowC ink=glow joint mirror 
+slab flank1 on=torso at=(2.15, 3.251, 2.1) surface=rock rot=(-6, 34, -27) pts=[-1.014,-.715 -.806,.975 -.364,2.236 .442,3.25 1.885,4.056 1.274,2.886 .988,1.794 1.326,1.235 .962,.91 1.196,-.715] t=.42 color=plateC mirror 
+slab flank1v on=torso at=(2.15, 3.251, 2.1) rot=(-6, 34, -27) pts=[-.26,-.39 -.26,1.04 .104,2.08 .806,2.925 .468,1.95 .312,1.04 .39,-.39] t=.51 color=glowC ink=glow joint mirror 
+slab flank2 on=torso at=(1.7, 2.727, 0) surface=rock rot=(34, 90, 0) pts=[-.515,-.363 -.409,.495 -.185,1.135 .224,1.65 .957,2.059 .647,1.465 .502,.911 .673,.627 .488,.462 .607,-.363] t=.36 color=plateC mirror 
+slab flank2v on=torso at=(1.7, 2.727, 0) rot=(34, 90, 0) pts=[-.132,-.198 -.132,.528 .053,1.056 .409,1.485 .238,.99 .158,.528 .198,-.198] t=.45 color=glowC ink=glow joint mirror 
+slab flank3 on=root at=(1.35, .984, -.5) surface=rock rot=(34, 90, 0) pts=[-.429,-.303 -.341,.413 -.154,.946 .187,1.375 .797,1.716 .539,1.221 .418,.759 .561,.522 .407,.385 .506,-.303] t=.324 color=plateC mirror 
+slab flank3v on=root at=(1.35, .984, -.5) rot=(34, 90, 0) pts=[-.11,-.165 -.11,.44 .044,.88 .341,1.238 .198,.825 .132,.44 .165,-.165] t=.414 color=glowC ink=glow joint mirror 
+slab flank4 on=tail1 at=(.95, .593, -.9) surface=rock rot=(34, 90, 0) pts=[-.312,-.22 -.248,.3 -.112,.688 .136,1 .58,1.248 .392,.888 .304,.552 .408,.38 .296,.28 .368,-.22] t=.27 color=plateC mirror 
+slab web0 on=torso at=(0, 3.977, 2.95) rot=(0, 90, 0) pts=[0,-.3 .35,1.7 .8,1.2 1.15,1.95 1.15,1.712 1.15,.012] t=.12 color=cavC if=byseed(0,0,1,0)
+slab web1 on=torso at=(0, 4.289, 1.8) rot=(0, 90, 0) pts=[0,-.3 .35,1.7 .8,1.2 1.15,1.95 1.25,1.226 1.25,-.474] t=.12 color=cavC if=byseed(0,0,1,0)
+slab web2 on=root at=(0, 4.315, 1.35) rot=(0, 90, 0) pts=[0,-.3 .35,1.7 .8,1.2 1.15,1.95 1.2,.321 1.2,-1.379] t=.12 color=cavC if=byseed(0,0,1,0)
+slab web3 on=root at=(0, 3.236, .15) rot=(0, 90, 0) pts=[0,-.3 .35,1.7 .8,1.2 1.15,1.95 1.15,-.334 1.15,-2.034] t=.12 color=cavC if=byseed(0,0,1,0)
+
+// two kiln chimneys rise from the shoulders
+cyl vent on=torso at=(2.056, 2.856, 1.447) rot=(27.3, 125.538, 0) h=2.2 r=.78 r2=.52 color=plateC mirror round=.08 noise=.07 segs=9 rings=3 surface=rock surfscale=1.6
+torus vent_lip on=torso at=(2.877, 4.811, .86) R=.52 r=.17 rot=(27.3, 125.538, 0) color=ironC mirror segs=12 sides=6
+torus vent_band on=torso at=(2.486, 3.878, 1.14) R=.66 r=.11 rot=(27.3, 125.538, 0) color=ironC mirror segs=11 sides=4
+cyl vent_fire on=torso at=(2.833, 4.704, .892) rot=(27.3, 125.538, 0) h=.24 r=.44 color=glowC ink=glow mirror joint segs=10
+ball vent_heart on=torso at=(2.93, 4.935, .823) r=(.24, .16, .24) rot=(27.3, 125.538, 0) color=hotC ink=glow mirror joint segs=8 rings=6
+cone vtooth0 on=torso at=(3.201, 4.449, .669) rot=(56.078, 123.357, 0) h=.5 r=.16 color=plateC mirror segs=5 rings=2
+tube vseam0 on=torso at=(2.851, 2.934, .944) pts=[0,0,0 .08,.682,-.24 .292,1.216,-.227] r=(.09, .05) color=glowC ink=glow mirror sides=4
+cone vtooth1 on=torso at=(2.686, 4.592, .427) rot=(45.838, 164.142, 0) h=.75 r=.16 color=plateC mirror segs=5 rings=2
+cone vtooth2 on=torso at=(2.358, 4.854, .838) rot=(18.46, -157.728, 0) h=.5 r=.16 color=plateC mirror segs=5 rings=2
+tube vseam2 on=torso at=(1.501, 3.582, 1.215) pts=[0,0,0 .389,.614,-.036 .68,1.03,-.305] r=(.09, .05) color=glowC ink=glow mirror sides=4
+cone vtooth3 on=torso at=(2.671, 4.871, 1.336) rot=(15.079, 44.31, 0) h=.75 r=.16 color=plateC mirror segs=5 rings=2
+cone vtooth4 on=torso at=(3.192, 4.621, 1.231) rot=(43.595, 82.897, 0) h=.5 r=.16 color=plateC mirror segs=5 rings=2
+tube vseam4 on=torso at=(2.836, 3.21, 1.843) pts=[0,0,0 .236,.576,-.377 .296,1.137,-.485] r=(.09, .05) color=glowC ink=glow mirror sides=4
+
+// armour: pauldrons, forearm shields, knee caps
+ball pauldron on=armL at=(.8, .45, -.05) r=(1.3, .7, 1.4) rot=(0, 0, -34) color=plateC noise=.05 segs=12 rings=7 surface=rock
+ball pauldronR on=armR at=(-.8, .45, -.05) r=(1.3, .7, 1.4) rot=(0, 0, 34) color=plateC noise=.05 segs=12 rings=7 surface=rock
+ball pauldron2 on=armL at=(1.35, -.25, -.1) r=(.75, .5, 1.05) rot=(0, 0, -52) color=ironC segs=12 rings=7
+ball pauldron2R on=armR at=(-1.35, -.25, -.1) r=(.75, .5, 1.05) rot=(0, 0, 52) color=ironC segs=12 rings=7
+cone pspike0 on=armL at=(1.15, .95, .4) rot=(34.785, 59.744, 0) h=1.5 r=.36 color=boneC bend=-28 segs=7 rings=4
+cone pspike0R on=armR at=(-1.15, .95, .4) rot=(34.785, -59.744, 0) h=1.5 r=.36 color=boneC bend=-28 segs=7 rings=4
+cone pspike1 on=armL at=(1.5, .75, -.45) rot=(48.756, 99.462, 0) h=1.9 r=.42 color=boneC bend=-28 segs=7 rings=4
+cone pspike1R on=armR at=(-1.5, .75, -.45) rot=(48.756, -99.462, 0) h=1.9 r=.42 color=boneC bend=-28 segs=7 rings=4
+cone pspike2 on=armL at=(.8, .9, -1) rot=(40.31, 146.31, 0) h=1.35 r=.34 color=boneC bend=-28 segs=7 rings=4
+cone pspike2R on=armR at=(-.8, .9, -1) rot=(40.31, -146.31, 0) h=1.35 r=.34 color=boneC bend=-28 segs=7 rings=4
+cone pspike3 on=armL at=(1.85, .05, .1) rot=(76.113, 81.469, 0) h=1 r=.28 color=boneC bend=-28 segs=7 rings=4
+cone pspike3R on=armR at=(-1.85, .05, .1) rot=(76.113, -81.469, 0) h=1 r=.28 color=boneC bend=-28 segs=7 rings=4
+box shield0 on=foreL at=(1.029, -.505, .247) size=(.368, .592, 1.024) round=.1 bev=1 rot=(-30, 0, -6) color=plateC surface=metal
+box shield0R on=foreR at=(-1.029, -.505, .247) size=(.368, .592, 1.024) round=.1 bev=1 rot=(-30, 0, 6) color=plateC surface=metal
+cone shieldspike0 on=foreL at=(1.2, -.25, -.15) rot=(73.645, 123.024, 0) h=.8 r=.192 color=boneC bend=-25 segs=7 rings=4
+cone shieldspike0R on=foreR at=(-1.2, -.25, -.15) rot=(73.645, -123.024, 0) h=.8 r=.192 color=boneC bend=-25 segs=7 rings=4
+box shield1 on=foreL at=(1.261, -1.169, .634) size=(.46, .74, 1.28) round=.1 bev=1 rot=(-30, 0, -6) color=ironC surface=metal
+box shield1R on=foreR at=(-1.261, -1.169, .634) size=(.46, .74, 1.28) round=.1 bev=1 rot=(-30, 0, 6) color=ironC surface=metal
+cone shieldspike1 on=foreL at=(1.439, -.85, .2) rot=(73.645, 123.024, 0) h=1 r=.24 color=boneC bend=-25 segs=7 rings=4
+cone shieldspike1R on=foreR at=(-1.439, -.85, .2) rot=(73.645, -123.024, 0) h=1 r=.24 color=boneC bend=-25 segs=7 rings=4
+box shield2 on=foreL at=(1.168, -1.721, .956) size=(.391, .629, 1.088) round=.1 bev=1 rot=(-30, 0, -6) color=plateC surface=metal
+box shield2R on=foreR at=(-1.168, -1.721, .956) size=(.391, .629, 1.088) round=.1 bev=1 rot=(-30, 0, 6) color=plateC surface=metal
+cone shieldspike2 on=foreL at=(1.341, -1.45, .55) rot=(73.645, 123.024, 0) h=.85 r=.204 color=boneC bend=-25 segs=7 rings=4
+cone shieldspike2R on=foreR at=(-1.341, -1.45, .55) rot=(73.645, -123.024, 0) h=.85 r=.204 color=boneC bend=-25 segs=7 rings=4
+cone elbowspike0 on=foreL at=(-.05, .25, -.65) rot=(63.882, 168.69, 0) h=1.7 r=.33 color=boneC bend=25 segs=7 rings=4
+cone elbowspike0R on=foreR at=(.05, .25, -.65) rot=(63.882, -168.69, 0) h=1.7 r=.33 color=boneC bend=25 segs=7 rings=4
+cone elbowspike1 on=foreL at=(0, -.35, -.75) rot=(92.702, 160.71, 0) h=1.15 r=.33 color=boneC bend=25 segs=7 rings=4
+cone elbowspike1R on=foreR at=(0, -.35, -.75) rot=(92.702, -160.71, 0) h=1.15 r=.33 color=boneC bend=25 segs=7 rings=4
+ball kneecap on=shinL at=(.2, .05, .6) r=(.55, .62, .3) rot=(-12, 12, 0) color=plateC segs=10 rings=7
+ball kneecapR on=shinR at=(-.2, .05, .6) r=(.55, .62, .3) rot=(-12, -12, 0) color=plateC segs=10 rings=7
+cone kneespike on=shinL at=(.3, .15, .75) rot=(71.245, 14.036, 0) h=.95 r=.24 color=boneC bend=-20 segs=7 rings=4
+cone kneespikeR on=shinR at=(-.3, .15, .75) rot=(71.245, -14.036, 0) h=.95 r=.24 color=boneC bend=-20 segs=7 rings=4
+cone heelspur on=footL at=(.05, .05, -.45) rot=(84.318, 174.289, 0) h=1 r=.26 color=boneC bend=25 segs=7 rings=4
+cone heelspurR on=footR at=(-.05, .05, -.45) rot=(84.318, -174.289, 0) h=1 r=.26 color=boneC bend=25 segs=7 rings=4
+// claws
+cone claw0 on=handL at=(-.74, -1.05, 1.61) rot=(99.047, -5.62, 0) h=.88 r=.22 color=boneC bend=50 segs=7 rings=5
+cone claw0R on=handR at=(.74, -1.05, 1.61) rot=(99.047, 5.62, 0) h=.88 r=.22 color=boneC bend=50 segs=7 rings=5
+ball kplate0 on=handL at=(-.74, -.64, 1.35) r=(.23, .17, .34) rot=(34, 0, 0) color=plateC segs=8 rings=5
+ball kplate0R on=handR at=(.74, -.64, 1.35) r=(.23, .17, .34) rot=(34, 0, 0) color=plateC segs=8 rings=5
+cone claw1 on=handL at=(-.2, -1.05, 1.728) rot=(99.085, -1.924, 0) h=.88 r=.22 color=boneC bend=50 segs=7 rings=5
+cone claw1R on=handR at=(.2, -1.05, 1.728) rot=(99.085, 1.924, 0) h=.88 r=.22 color=boneC bend=50 segs=7 rings=5
+ball kplate1 on=handL at=(-.2, -.64, 1.468) r=(.23, .17, .34) rot=(34, 0, 0) color=plateC segs=8 rings=5
+ball kplate1R on=handR at=(.2, -.64, 1.468) r=(.23, .17, .34) rot=(34, 0, 0) color=plateC segs=8 rings=5
+cone claw2 on=handL at=(.36, -1.05, 1.728) rot=(99.085, 1.924, 0) h=.88 r=.22 color=boneC bend=50 segs=7 rings=5
+cone claw2R on=handR at=(-.36, -1.05, 1.728) rot=(99.085, -1.924, 0) h=.88 r=.22 color=boneC bend=50 segs=7 rings=5
+ball kplate2 on=handL at=(.36, -.64, 1.468) r=(.23, .17, .34) rot=(34, 0, 0) color=plateC segs=8 rings=5
+ball kplate2R on=handR at=(-.36, -.64, 1.468) r=(.23, .17, .34) rot=(34, 0, 0) color=plateC segs=8 rings=5
+cone claw3 on=handL at=(.9, -1.05, 1.61) rot=(99.047, 5.62, 0) h=.88 r=.22 color=boneC bend=50 segs=7 rings=5
+cone claw3R on=handR at=(-.9, -1.05, 1.61) rot=(99.047, -5.62, 0) h=.88 r=.22 color=boneC bend=50 segs=7 rings=5
+ball kplate3 on=handL at=(.9, -.64, 1.35) r=(.23, .17, .34) rot=(34, 0, 0) color=plateC segs=8 rings=5
+ball kplate3R on=handR at=(-.9, -.64, 1.35) r=(.23, .17, .34) rot=(34, 0, 0) color=plateC segs=8 rings=5
+cone thumbclaw on=handL at=(-.95, -.8, .7) rot=(101.031, -46.975, 0) h=.9 r=.23 color=boneC bend=40 segs=7 rings=5
+cone thumbclawR on=handR at=(.95, -.8, .7) rot=(101.031, 46.975, 0) h=.9 r=.23 color=boneC bend=40 segs=7 rings=5
+cone toeclaw0 on=footL at=(-.61, -.47, 1.682) rot=(97.931, -5.654, 0) h=.78 r=.21 color=boneC bend=45 segs=7 rings=5
+cone toeclaw0R on=footR at=(.61, -.47, 1.682) rot=(97.931, 5.654, 0) h=.78 r=.21 color=boneC bend=45 segs=7 rings=5
+cone toeclaw1 on=footL at=(.05, -.47, 1.88) rot=(97.97, 0, 0) h=.78 r=.21 color=boneC bend=45 segs=7 rings=5
+cone toeclaw1R on=footR at=(-.05, -.47, 1.88) rot=(97.97, 0, 0) h=.78 r=.21 color=boneC bend=45 segs=7 rings=5
+cone toeclaw2 on=footL at=(.71, -.47, 1.682) rot=(97.931, 5.654, 0) h=.78 r=.21 color=boneC bend=45 segs=7 rings=5
+cone toeclaw2R on=footR at=(-.71, -.47, 1.682) rot=(97.931, -5.654, 0) h=.78 r=.21 color=boneC bend=45 segs=7 rings=5
+
+// the tail ends in a mace
+ball club on=tail5 at=(.32, .02, -1.75) r=(.92, .86, 1.0) color=plateC noise=.08 segs=12 rings=8 surface=rock
+torus clubring on=tail5 at=(.18, 0, -.85) R=.55 r=.16 rot=(84, -6, 0) color=ironC segs=14 sides=6
+cone mace0 on=tail5 at=(.997, .088, -1.75) rot=(84.289, 90, 0) h=1.15 r=.26 color=boneC segs=6 rings=3
+cone mace1 on=tail5 at=(-.357, .088, -1.75) rot=(84.289, -90, 0) h=1.15 r=.26 color=boneC segs=6 rings=3
+cone mace2 on=tail5 at=(.32, .7, -1.75) rot=(0, 0, 0) h=1.15 r=.26 color=boneC segs=6 rings=3
+cone mace3 on=tail5 at=(.32, .121, -2.422) rot=(81.469, 180, 0) h=1.15 r=.26 color=boneC segs=6 rings=3
+cone mace4 on=tail5 at=(.777, .477, -1.537) rot=(47.818, 64.983, 0) h=.85 r=.26 color=boneC segs=6 rings=3
+cone mace5 on=tail5 at=(-.137, .477, -1.537) rot=(47.818, -64.983, 0) h=.85 r=.26 color=boneC segs=6 rings=3
+cone mace6 on=tail5 at=(.747, .447, -2.063) rot=(51.117, 126.254, 0) h=.85 r=.26 color=boneC segs=6 rings=3
+cone mace7 on=tail5 at=(-.107, .447, -2.063) rot=(51.117, -126.254, 0) h=.85 r=.26 color=boneC segs=6 rings=3
+cone mace8 on=tail5 at=(.847, -.211, -2.112) rot=(109.825, 124.509, 0) h=.85 r=.26 color=boneC segs=6 rings=3
+cone mace9 on=tail5 at=(-.207, -.211, -2.112) rot=(109.825, -124.509, 0) h=.85 r=.26 color=boneC segs=6 rings=3
+cone mace10 on=tail5 at=(.661, .206, -2.308) rot=(74.123, 148.57, 0) h=.85 r=.26 color=boneC segs=6 rings=3
+cone mace11 on=tail5 at=(-.021, .206, -2.308) rot=(74.123, -148.57, 0) h=.85 r=.26 color=boneC segs=6 rings=3
+ball clubglow on=tail5 at=(.32, .12, -1.8) r=(.95, .16, .2) color=glowC ink=glow joint segs=8 rings=5
+
+// cracks in the hide where the fire shows through
+tube crack0 on=torso at=(1.039, 1.854, 5.827) pts=[-.399,-.534,.097 -.059,-.387,-.094 0,0,0 .196,.244,-.321 .099,.674,-.473] r=(.12, .066) sides=4 color=glowC ink=glow joint mirror
+tube crack1 on=torso at=(1.211, 1.677, 5.517) pts=[-.172,.177,.31 0,0,0 .144,.177,-.261] r=(.08, .044) sides=4 color=glowC ink=glow joint mirror
+tube crack2 on=torso at=(2.293, .943, 4.118) pts=[-.717,-.306,.439 -.251,-.323,.154 0,0,0 .397,.051,-.397 .597,.458,-.516] r=(.12, .066) sides=4 color=glowC ink=glow joint mirror
+tube crack3 on=torso at=(2.449, .7, 3.933) pts=[-.156,.242,.185 0,0,0 .242,.053,-.286] r=(.08, .044) sides=4 color=glowC ink=glow joint mirror
+tube crack4 on=torso at=(2.504, -.34, 2.807) pts=[-.653,-.065,1.059 -.487,-.215,.706 -.087,.064,.481 0,0,0 .245,.358,-.157 .237,.438,-.557] r=(.12, .066) sides=4 color=glowC ink=glow joint mirror
+tube crack5 on=torso at=(2.256, -.609, 2.817) pts=[.248,.268,-.009 0,0,0 -.078,-.101,-.378] r=(.08, .044) sides=4 color=glowC ink=glow joint mirror
+tube crack6 on=torso at=(1.762, -1.231, 1.208) pts=[-.338,-.112,.741 -.322,-.196,.246 0,0,0 .076,.017,-.516 .311,.308,-.845] r=(.12, .066) sides=4 color=glowC ink=glow joint mirror
+tube crack7 on=torso at=(1.388, -1.499, 1.234) pts=[.374,.268,-.026 0,0,0 -.141,-.127,-.328] r=(.08, .044) sides=4 color=glowC ink=glow joint mirror
+tube crack8 on=torso at=(.779, -1.328, 3.132) pts=[-.33,.308,.758 -.334,.092,.4 0,0,0 -.205,-.158,-.411] r=(.12, .066) sides=4 color=glowC ink=glow joint mirror
+tube crack9 on=torso at=(.356, -1.375, 3.211) pts=[.424,.047,-.079 0,0,0 -.164,-.125,-.366] r=(.08, .044) sides=4 color=glowC ink=glow joint mirror
+tube crack10 on=torso at=(2.23, .784, .287) pts=[.257,.033,.753 .156,-.173,.424 0,0,0 -.01,-.276,-.367 -.195,-.053,-.826] r=(.1, .055) sides=4 color=glowC ink=glow joint mirror
+tube crack11 on=torso at=(2.325, .257, -.583) pts=[-.019,-.633,.655 .075,-.434,.212 0,0,0 -.053,.181,-.512] r=(.1, .055) sides=4 color=glowC ink=glow joint mirror
+tube crack12 on=torso at=(2.703, 1.598, .932) pts=[.567,.15,.61 .316,-.096,.367 0,0,0 -.262,-.359,-.119 -.487,-.327,-.445] r=(.1, .055) sides=4 color=glowC ink=glow joint mirror
+tube crack13 on=torso at=(2.257, 3.373, 1.311) pts=[.653,-.337,.374 .322,-.279,-.014 0,0,0 -.325,.162,-.383] r=(.1, .055) sides=4 color=glowC ink=glow joint mirror
+tube crack14 on=root at=(2.028, .005, -1.576) pts=[.21,.471,.602 .307,.071,.423 0,0,0 -.123,-.444,-.259 -.221,-.566,-.649] r=(.1, .055) sides=4 color=glowC ink=glow joint mirror
+tube crack15 on=root at=(1.522, .875, -1.239) pts=[.192,.218,.694 .325,-.025,.245 0,0,0 .086,-.279,-.306] r=(.1, .055) sides=4 color=glowC ink=glow joint mirror
+tube crack16 on=neck at=(1.284, -.15, 1.314) pts=[.27,.407,-.553 .096,.385,-.125 0,0,0 -.22,.046,.393] r=(.1, .055) sides=4 color=glowC ink=glow joint mirror
+tube crack17 on=neck at=(1.199, 1.215, .082) pts=[.051,-.325,.721 .221,-.349,.278 0,0,0 .259,.146,-.349] r=(.1, .055) sides=4 color=glowC ink=glow joint mirror
+tube crack18 on=tail1 at=(1.617, -.313, -1.722) pts=[.127,.213,.72 .155,-.088,.47 0,0,0 -.147,-.385,-.305 -.359,-.41,-.697] r=(.1, .055) sides=4 color=glowC ink=glow joint mirror
+tube crack19 on=tail2 at=(1.246, -.568, -1.559) pts=[.06,.395,.658 .094,.004,.379 0,0,0 -.106,-.327,-.22] r=(.1, .055) sides=4 color=glowC ink=glow joint mirror
+tube crack20 on=tail3 at=(.925, -.37, -1.545) pts=[.071,.319,.644 .102,.027,.391 0,0,0 -.083,-.369,-.23] r=(.1, .055) sides=4 color=glowC ink=glow joint mirror
+tube crack21 on=tail4 at=(.718, -.006, -1.514) pts=[.068,.182,.713 .105,-.168,.356 0,0,0 .075,-.268,-.344] r=(.1, .055) sides=4 color=glowC ink=glow joint mirror
+tube crack22 on=armL at=(1.747, -1.891, .269) pts=[-.133,.591,.091 -.262,.283,.205 0,0,0 .115,-.25,.28] r=(.1, .055) sides=4 color=glowC ink=glow joint
+tube crack22R on=armR at=(-1.747, -1.891, .269) pts=[.133,.591,.091 .262,.283,.205 0,0,0 -.115,-.25,.28] r=(.1, .055) sides=4 color=glowC ink=glow joint
+tube crack23 on=foreL at=(.589, -1.491, 1.632) pts=[-.001,.591,.034 -.194,.301,.055 0,0,0 .044,-.203,.191] r=(.11, .061) sides=4 color=glowC ink=glow joint
+tube crack23R on=foreR at=(-.589, -1.491, 1.632) pts=[.001,.591,.034 .194,.301,.055 0,0,0 -.044,-.203,.191] r=(.11, .061) sides=4 color=glowC ink=glow joint
+tube crack24 on=handL at=(.448, .113, 1.173) pts=[.363,-.026,-.283 0,0,0 .048,-.239,.248] r=(.085, .047) sides=4 color=glowC ink=glow joint
+tube crack24R on=handR at=(-.448, .113, 1.173) pts=[-.363,-.026,-.283 0,0,0 -.048,-.239,.248] r=(.085, .047) sides=4 color=glowC ink=glow joint
+tube crack25 on=thighL at=(1.525, -.946, .562) pts=[-.06,.658,.265 -.058,.327,.335 0,0,0 -.003,-.43,.004 .007,-.727,-.248] r=(.11, .061) sides=4 color=glowC ink=glow joint
+tube crack25R on=thighR at=(-1.525, -.946, .562) pts=[.06,.658,.265 .058,.327,.335 0,0,0 .003,-.43,.004 -.007,-.727,-.248] r=(.11, .061) sides=4 color=glowC ink=glow joint
+tube crack26 on=shinL at=(.65, -1.004, -.038) pts=[.175,.254,-.292 0,0,0 -.015,-.433,-.154] r=(.09, .05) sides=4 color=glowC ink=glow joint
+tube crack26R on=shinR at=(-.65, -1.004, -.038) pts=[-.175,.254,-.292 0,0,0 .015,-.433,-.154] r=(.09, .05) sides=4 color=glowC ink=glow joint
+tube crack27 on=head at=(1.129, .499, .227) pts=[.142,-.145,.23 0,0,0 -.181,.307,.146] r=(.075, .041) sides=4 color=glowC ink=glow joint mirror
+tube crack28 on=head at=(1.186, .17, .149) pts=[.085,.184,.308 0,0,0 -.208,.147,-.26] r=(.075, .041) sides=4 color=glowC ink=glow joint mirror
+
+// knobs of stone and horn set into the hide
+cone knob0 on=torso at=(3.049, 2.596, 3.093) rot=(58.866, 84.62, 0) h=.497 r=.213 color=plateC bend=-18 segs=6 rings=2 mirror
+cone knob1 on=torso at=(2.714, 3.155, 2.51) rot=(34.378, 121.456, 0) h=.633 r=.219 color=plateC bend=-18 segs=6 rings=2 mirror
+cone knob2 on=torso at=(2.717, 1.962, 3.6) rot=(85.192, 58.918, 0) h=.559 r=.293 color=ironC bend=-18 segs=6 rings=2 mirror
+cone knob3 on=torso at=(2.535, .887, 3.687) rot=(101.242, 74.532, 0) h=.78 r=.213 color=plateC bend=-18 segs=6 rings=2 mirror
+cone knob4 on=torso at=(1.5, 3.013, 3.533) rot=(27.587, 48.692, 0) h=.515 r=.282 color=plateC bend=-18 segs=6 rings=2 mirror
+cone knob5 on=torso at=(2.82, .753, 3.082) rot=(109.664, 96.674, 0) h=.643 r=.262 color=ironC bend=-18 segs=6 rings=2 mirror
+cone knob6 on=torso at=(1.32, 3.871, 1.842) rot=(31.067, 125.504, 0) h=.927 r=.232 color=boneC bend=-18 segs=6 rings=2 mirror
+cone knob7 on=torso at=(1.91, 3.458, 1.29) rot=(48.384, 133.454, 0) h=.626 r=.26 color=plateC bend=-18 segs=6 rings=2 mirror
+cone knob8 on=torso at=(.954, 3.968, .958) rot=(37.884, 154.431, 0) h=.617 r=.226 color=boneC bend=-18 segs=6 rings=2 mirror
+cone knob9 on=torso at=(2.104, 2.72, .597) rot=(76.638, 139.682, 0) h=.768 r=.314 color=plateC bend=-18 segs=6 rings=2 mirror
+ball knob10 on=torso at=(3.171, 2.276, 1.519) r=(.243, .121, .291) rot=(79.513, 122.024, 0) color=plateC segs=6 rings=4 mirror
+ball knob11 on=torso at=(2.015, 1.718, .337) r=(.351, .176, .421) rot=(95.228, 124.785, 0) color=hideC segs=6 rings=4 mirror
+ball knob12 on=torso at=(2.365, .247, .872) r=(.259, .129, .311) rot=(90.053, 98.682, 0) color=ironC segs=6 rings=4 mirror
+ball knob13 on=torso at=(2.234, -.441, 1.256) r=(.282, .141, .338) rot=(114.971, 90.436, 0) color=plateC segs=6 rings=4 mirror
+ball knob14 on=torso at=(2.23, -.141, .086) r=(.304, .152, .365) rot=(92.959, 91.213, 0) color=hideC segs=6 rings=4 mirror
+ball knob15 on=torso at=(1.74, -1.16, .885) r=(.297, .148, .356) rot=(136.497, 85.11, 0) color=ironC segs=6 rings=4 mirror
+cone knob16 on=root at=(1.62, 1.03, -.462) rot=(42.86, 142.618, 0) h=.612 r=.203 color=plateC bend=-18 segs=6 rings=2 mirror
+cone knob17 on=root at=(1.772, .654, -1.068) rot=(55.416, 151.568, 0) h=.628 r=.27 color=ironC bend=-18 segs=6 rings=2 mirror
+cone knob18 on=root at=(2.083, -.288, -1.381) rot=(89.258, 143.698, 0) h=.625 r=.215 color=plateC bend=-18 segs=6 rings=2 mirror
+cone knob19 on=root at=(1.137, 1.075, -.885) rot=(48.136, 153.716, 0) h=.534 r=.264 color=ironC bend=-18 segs=6 rings=2 mirror
+cone knob20 on=root at=(2.177, -.931, -.871) rot=(113.063, 132.204, 0) h=.537 r=.277 color=plateC bend=-18 segs=6 rings=2 mirror
+cone knob21 on=tail1 at=(1.227, .592, -.562) rot=(51.413, 134.32, 0) h=.75 r=.27 color=boneC bend=-18 segs=6 rings=2 mirror
+ball knob22 on=tail1 at=(1.81, -.447, -.436) r=(.23, .115, .276) rot=(96.379, 111.91, 0) color=plateC segs=6 rings=4 mirror
+cone knob23 on=tail1 at=(1.3, .143, -1.623) rot=(65.814, 138.131, 0) h=.75 r=.27 color=plateC bend=-18 segs=6 rings=2 mirror
+ball knob24 on=tail1 at=(1.575, -.948, -1.522) r=(.23, .115, .276) rot=(106.168, 106.75, 0) color=plateC segs=6 rings=4 mirror
+cone knob25 on=tail2 at=(.991, .462, -.488) rot=(69.821, 140.846, 0) h=.622 r=.224 color=boneC bend=-18 segs=6 rings=2 mirror
+ball knob26 on=tail2 at=(1.242, -.392, -.441) r=(.191, .095, .229) rot=(95.764, 85.682, 0) color=plateC segs=6 rings=4 mirror
+cone knob27 on=tail2 at=(.972, -.122, -1.52) rot=(67.392, 138.293, 0) h=.622 r=.224 color=plateC bend=-18 segs=6 rings=2 mirror
+ball knob28 on=tail2 at=(1.172, -.941, -1.451) r=(.191, .095, .229) rot=(105.429, 103.672, 0) color=plateC segs=6 rings=4 mirror
+cone knob29 on=tail3 at=(.731, .352, -.464) rot=(63.927, 134.418, 0) h=.495 r=.178 color=boneC bend=-18 segs=6 rings=2 mirror
+cone knob30 on=tail3 at=(.722, -.033, -1.429) rot=(64.706, 137.494, 0) h=.495 r=.178 color=plateC bend=-18 segs=6 rings=2 mirror
+cone knob31 on=tail4 at=(.591, .333, -.423) rot=(55.311, 124.2, 0) h=.367 r=.132 color=boneC bend=-18 segs=6 rings=2 mirror
+cone knob32 on=tail4 at=(.597, .169, -1.269) rot=(61.145, 133.561, 0) h=.367 r=.132 color=plateC bend=-18 segs=6 rings=2 mirror
+cone knob33 on=neck at=(1.09, .88, .836) rot=(52.061, 107.731, 0) h=.654 r=.218 color=boneC bend=-18 segs=6 rings=2 mirror
+cone knob34 on=neck at=(1.385, .594, .456) rot=(59.312, 95.789, 0) h=.643 r=.258 color=plateC bend=-18 segs=6 rings=2 mirror
+cone knob35 on=neck at=(1.411, -.069, .865) rot=(92.713, 85.191, 0) h=.479 r=.179 color=boneC bend=-18 segs=6 rings=2 mirror
+cone knob36 on=neck at=(.718, 1.204, .986) rot=(34.565, 119.661, 0) h=.455 r=.172 color=plateC bend=-18 segs=6 rings=2 mirror
+ball knob37 on=thighL at=(1.398, -.156, .609) r=(.268, .134, .322) rot=(75.987, 79.528, 0) color=plateC segs=6 rings=4
+ball knob37R on=thighR at=(-1.398, -.156, .609) r=(.268, .134, .322) rot=(75.987, -79.528, 0) color=plateC segs=6 rings=4
+ball knob38 on=thighL at=(1.458, -.516, .047) r=(.212, .106, .255) rot=(87.426, 101.55, 0) color=ironC segs=6 rings=4
+ball knob38R on=thighR at=(-1.458, -.516, .047) r=(.212, .106, .255) rot=(87.426, -101.55, 0) color=ironC segs=6 rings=4
+ball knob39 on=thighL at=(1.426, -.9, .634) r=(.281, .141, .337) rot=(93.318, 82.05, 0) color=plateC segs=6 rings=4
+ball knob39R on=thighR at=(-1.426, -.9, .634) r=(.281, .141, .337) rot=(93.318, -82.05, 0) color=plateC segs=6 rings=4
+ball knob40 on=thighL at=(1.179, .109, -.293) r=(.21, .105, .251) rot=(65.765, 120.542, 0) color=ironC segs=6 rings=4
+ball knob40R on=thighR at=(-1.179, .109, -.293) r=(.21, .105, .251) rot=(65.765, -120.542, 0) color=ironC segs=6 rings=4
+ball knob41 on=thighL at=(1.28, -.731, 1.098) r=(.237, .119, .284) rot=(88.337, 59.477, 0) color=plateC segs=6 rings=4
+ball knob41R on=thighR at=(-1.28, -.731, 1.098) r=(.237, .119, .284) rot=(88.337, -59.477, 0) color=plateC segs=6 rings=4
+ball knob42 on=armL at=(1.714, -1.188, -.471) r=(.187, .093, .224) rot=(84.6, 103.461, 0) color=plateC segs=6 rings=4
+ball knob42R on=armR at=(-1.714, -1.188, -.471) r=(.187, .093, .224) rot=(84.6, -103.461, 0) color=plateC segs=6 rings=4
+ball knob43 on=armL at=(1.442, -1.484, -.934) r=(.209, .104, .25) rot=(91.319, 137.842, 0) color=ironC segs=6 rings=4
+ball knob43R on=armR at=(-1.442, -1.484, -.934) r=(.209, .104, .25) rot=(91.319, -137.842, 0) color=ironC segs=6 rings=4
+ball knob44 on=armL at=(1.298, -1.099, .613) r=(.226, .113, .271) rot=(101.946, 40.71, 0) color=plateC segs=6 rings=4
+ball knob44R on=armR at=(-1.298, -1.099, .613) r=(.226, .113, .271) rot=(101.946, -40.71, 0) color=plateC segs=6 rings=4
+
+// someone tried to chain it, once
+torus shackle on=foreL at=(.185, -1.65, .86) R=.9 r=.21 rot=(28.122, -169.216, 0) color=ironC gloss segs=16 sides=6
+torus shackleR on=foreR at=(-.185, -1.65, .86) R=.9 r=.21 rot=(28.122, 169.216, 0) color=ironC gloss segs=16 sides=6
+torus shackle2 on=foreL at=(.155, -1.35, .69) R=.99 r=.1 rot=(28.122, -169.216, 0) color=ironC segs=16 sides=4
+torus shackle2R on=foreR at=(-.155, -1.35, .69) R=.99 r=.1 rot=(28.122, 169.216, 0) color=ironC segs=16 sides=4
+cone stud0 on=foreL at=(-.79, -1.748, .86) rot=(95.711, -90, 0) h=.34 r=.14 color=boneC segs=5 rings=1
+cone stud0R on=foreR at=(.79, -1.748, .86) rot=(95.711, 90, 0) h=.34 r=.14 color=boneC segs=5 rings=1
+cone stud1 on=foreL at=(-.473, -2.038, .246) rot=(113.337, -133.046, 0) h=.34 r=.14 color=boneC segs=5 rings=1
+cone stud1R on=foreR at=(.473, -2.038, .246) rot=(113.337, 133.046, 0) h=.34 r=.14 color=boneC segs=5 rings=1
+cone stud2 on=foreL at=(.23, -2.102, -.009) rot=(117.434, 177.024, 0) h=.34 r=.14 color=boneC segs=5 rings=1
+cone stud2R on=foreR at=(-.23, -2.102, -.009) rot=(117.434, -177.024, 0) h=.34 r=.14 color=boneC segs=5 rings=1
+cone stud3 on=foreL at=(.906, -1.9, .246) rot=(104.799, 130.409, 0) h=.34 r=.14 color=boneC segs=5 rings=1
+cone stud3R on=foreR at=(-.906, -1.9, .246) rot=(104.799, -130.409, 0) h=.34 r=.14 color=boneC segs=5 rings=1
+cone stud4 on=foreL at=(1.16, -1.552, .86) rot=(84.289, 90, 0) h=.34 r=.14 color=boneC segs=5 rings=1
+cone stud4R on=foreR at=(-1.16, -1.552, .86) rot=(84.289, -90, 0) h=.34 r=.14 color=boneC segs=5 rings=1
+cone stud5 on=foreL at=(.843, -1.262, 1.474) rot=(66.663, 46.954, 0) h=.34 r=.14 color=boneC segs=5 rings=1
+cone stud5R on=foreR at=(-.843, -1.262, 1.474) rot=(66.663, -46.954, 0) h=.34 r=.14 color=boneC segs=5 rings=1
+cone stud6 on=foreL at=(.14, -1.198, 1.729) rot=(62.566, -2.976, 0) h=.34 r=.14 color=boneC segs=5 rings=1
+cone stud6R on=foreR at=(-.14, -1.198, 1.729) rot=(62.566, 2.976, 0) h=.34 r=.14 color=boneC segs=5 rings=1
+cone stud7 on=foreL at=(-.536, -1.4, 1.474) rot=(75.201, -49.591, 0) h=.34 r=.14 color=boneC segs=5 rings=1
+cone stud7R on=foreR at=(.536, -1.4, 1.474) rot=(75.201, 49.591, 0) h=.34 r=.14 color=boneC segs=5 rings=1
+torus linkL0 on=handL at=(1.043, .118, -.011) R=.3 r=.095 rot=(50.84, 74.745, 0) scale=(1, 1, 1.25) color=ironC gloss segs=9 sides=4 
+torus linkL0R on=handR at=(-1.043, .118, -.011) R=.3 r=.095 rot=(50.84, -74.745, 0) scale=(1, 1, 1.25) color=ironC gloss segs=9 sides=4 
+torus linkL1 on=handL at=(1.323, -.249, .065) R=.3 r=.095 rot=(52.496, 74.789, 90) scale=(1, 1, 1.25) color=ironC gloss segs=9 sides=4 
+torus linkL1R on=handR at=(-1.323, -.249, .065) R=.3 r=.095 rot=(52.496, -74.789, -90) scale=(1, 1, 1.25) color=ironC gloss segs=9 sides=4 
+torus linkL2 on=handL at=(1.526, -.658, .119) R=.3 r=.095 rot=(73.134, 75.964, 0) scale=(1, 1, 1.25) color=ironC gloss segs=9 sides=4 
+torus linkL2R on=handR at=(-1.526, -.658, .119) R=.3 r=.095 rot=(73.134, -75.964, 0) scale=(1, 1, 1.25) color=ironC gloss segs=9 sides=4 
+torus linkL3 on=handL at=(1.652, -.981, .015) R=.3 r=.095 rot=(36.177, 153.696, 90) scale=(1, 1, 1.25) color=ironC gloss segs=9 sides=4 
+torus linkL3R on=handR at=(-1.652, -.981, .015) R=.3 r=.095 rot=(36.177, -153.696, -90) scale=(1, 1, 1.25) color=ironC gloss segs=9 sides=4 
+torus linkL4 on=handL at=(1.766, -1.08, -.334) R=.3 r=.095 rot=(0, 166.504, 0) scale=(1, 1, 1.25) color=ironC gloss segs=9 sides=4 
+torus linkL4R on=handR at=(-1.766, -1.08, -.334) R=.3 r=.095 rot=(0, -166.504, 0) scale=(1, 1, 1.25) color=ironC gloss segs=9 sides=4 
+torus linkL5 on=handL at=(1.876, -1.08, -.79) R=.3 r=.095 rot=(0, 166.504, 90) scale=(1, 1, 1.25) color=ironC gloss segs=9 sides=4 
+torus linkL5R on=handR at=(-1.876, -1.08, -.79) R=.3 r=.095 rot=(0, -166.504, -90) scale=(1, 1, 1.25) color=ironC gloss segs=9 sides=4 
+torus linkL6 on=handL at=(1.873, -1.08, -1.24) R=.3 r=.095 rot=(0, -165.342, 0) scale=(1, 1, 1.25) color=ironC gloss segs=9 sides=4 
+torus linkL6R on=handR at=(-1.873, -1.08, -1.24) R=.3 r=.095 rot=(0, 165.342, 0) scale=(1, 1, 1.25) color=ironC gloss segs=9 sides=4 
+torus linkL7 on=handL at=(1.732, -1.08, -1.68) R=.3 r=.095 rot=(0, -159.444, 90) scale=(1, 1, 1.25) color=ironC gloss segs=9 sides=4 
+torus linkL7R on=handR at=(-1.732, -1.08, -1.68) R=.3 r=.095 rot=(0, 159.444, -90) scale=(1, 1, 1.25) color=ironC gloss segs=9 sides=4 
+// spears and arrows left in it by those who tried
+rod spearA on=torso at=(1.991, 3.098, 3.044) to=(.671, 2.611, .926) r=.075 color=oak sides=5 bands=[.82:cherry .9:oak] 
+slab spearAf on=torso at=(2.555, 5.297, 3.823) rot=(0, -14.949, 0) pts=[0,.3 0,-.3 1.25,-.55 .8,-.12 1.3,.12] t=.1 color=cherry 
+rod spearB on=torso at=(-2.749, 2.332, 1.273) to=(-1.161, 1.591, -1.62) r=.075 color=oak sides=5 bands=[.82:cherry .9:oak] 
+slab spearBf on=torso at=(-3.705, 3.642, -.061) rot=(0, -237.3, 0) pts=[0,.3 0,-.3 1.25,-.55 .8,-.12 1.3,.12] t=.1 color=cherry 
+rod spearC on=root at=(-1.875, .71, .092) to=(-1.265, 1.735, .105) r=.075 color=oak sides=5 bands=[.82:cherry .9:oak] 
+slab spearCf0 on=root at=(-3.081, 2.365, .192) rot=(36.181, -85.275, 0) pts=[-.2,-.25 0,.05 .2,-.25 .2,.15 0,.45 -.2,.15] t=.06 color=white yaw=0 
+slab spearCf1 on=root at=(-3.081, 2.365, .192) rot=(36.181, -85.275, 0) pts=[-.2,-.25 0,.05 .2,-.25 .2,.15 0,.45 -.2,.15] t=.06 color=white yaw=90 
+rod spearD on=torso at=(-1.135, 3.807, 1.228) to=(-.502, 1.831, -.444) r=.075 color=oak sides=5 bands=[.82:cherry .9:oak] 
+slab spearDf0 on=torso at=(-1.611, 5.545, .807) rot=(20.093, -131.461, 0) pts=[-.2,-.25 0,.05 .2,-.25 .2,.15 0,.45 -.2,.15] t=.06 color=white yaw=0 
+slab spearDf1 on=torso at=(-1.611, 5.545, .807) rot=(20.093, -131.461, 0) pts=[-.2,-.25 0,.05 .2,-.25 .2,.15 0,.45 -.2,.15] t=.06 color=white yaw=90 
+rod spearE on=tail1 at=(1.221, .256, -1.306) to=(1.077, 1.487, -.225) r=.075 color=oak sides=5 bands=[.82:cherry .9:oak] 
+slab spearEf0 on=tail1 at=(2.24, 1.663, -1.519) rot=(36.496, 101.79, 0) pts=[-.2,-.25 0,.05 .2,-.25 .2,.15 0,.45 -.2,.15] t=.06 color=white yaw=0 
+slab spearEf1 on=tail1 at=(2.24, 1.663, -1.519) rot=(36.496, 101.79, 0) pts=[-.2,-.25 0,.05 .2,-.25 .2,.15 0,.45 -.2,.15] t=.06 color=white yaw=90 
+rod spearF on=torso at=(-2.442, 2.438, 3.557) to=(-.487, 1.74, .969) r=.075 color=oak sides=5 bands=[.82:cherry .9:oak] if=byseed(0,0,0,1)
+slab spearFf0 on=torso at=(-2.905, 4.093, 4.479) rot=(31.922, -26.671, 0) pts=[-.2,-.25 0,.05 .2,-.25 .2,.15 0,.45 -.2,.15] t=.06 color=white yaw=0 if=byseed(0,0,0,1)
+slab spearFf1 on=torso at=(-2.905, 4.093, 4.479) rot=(31.922, -26.671, 0) pts=[-.2,-.25 0,.05 .2,-.25 .2,.15 0,.45 -.2,.15] t=.06 color=white yaw=90 if=byseed(0,0,0,1)
+rod spearG on=root at=(1.461, 1.186, .263) to=(1.275, 1.83, -1.014) r=.075 color=oak sides=5 bands=[.82:cherry .9:oak] if=byseed(0,0,0,1)
+slab spearGf on=root at=(2.502, 2.68, -.565) rot=(0, 49.824, 0) pts=[0,.3 0,-.3 1.25,-.55 .8,-.12 1.3,.12] t=.1 color=cherry if=byseed(0,0,0,1)
+
+rod arrow0 on=torso at=(-2.19, 1.515, 3.937) to=(-.373, .541, 1.292) r=.06 color=oak sides=4
+slab fletch0 on=torso at=(-2.532, 2.011, 5.123) rot=(68.094, -16.119, 0) pts=[-.19,-.3 0,-.08 .19,-.3 .19,.12 0,.34 -.19,.12] t=.07 color=white
+rod arrow1 on=torso at=(-2.449, 2.176, 3.674) to=(-.462, .524, .976) r=.06 color=oak sides=4
+slab fletch1 on=torso at=(-2.864, 2.647, 4.552) rot=(64.115, -25.309, 0) pts=[-.19,-.3 0,-.08 .19,-.3 .19,.12 0,.34 -.19,.12] t=.07 color=white
+rod arrow2 on=neck at=(1.289, .369, .751) to=(.981, .563, .4) r=.06 color=oak sides=4
+slab fletch2 on=neck at=(2.172, .876, 1.111) rot=(62.018, 67.817, 0) pts=[-.19,-.3 0,-.08 .19,-.3 .19,.12 0,.34 -.19,.12] t=.07 color=white
+rod arrow3 on=root at=(2.288, .155, -.131) to=(.87, .841, .475) r=.06 color=oak sides=4
+slab fletch3 on=root at=(3.078, .918, .3) rot=(49.7, 61.38, 0) pts=[-.19,-.3 0,-.08 .19,-.3 .19,.12 0,.34 -.19,.12] t=.07 color=white
+
+// colder: icicles and crystal clusters
+cone ice0 on=jaw at=(.3, -.85, 2.05) rot=(180, 0, 0) h=1 r=.14 color=plateC gloss segs=5 rings=1 if=byseed(0,1,0,0) mirror
+cone ice1 on=jaw at=(.75, -.8, 1.35) rot=(180, 0, 0) h=.75 r=.13 color=plateC gloss segs=5 rings=1 if=byseed(0,1,0,0) mirror
+cone ice2 on=jaw at=(1.1, -.6, .75) rot=(180, 0, 0) h=.9 r=.14 color=plateC gloss segs=5 rings=1 if=byseed(0,1,0,0) mirror
+cone ice3 on=foreL at=(.8, -1.6, .95) rot=(180, 0, 0) h=1.1 r=.2 color=plateC gloss segs=5 rings=1 if=byseed(0,1,0,0)
+cone ice3R on=foreR at=(-.8, -1.6, .95) rot=(180, 0, 0) h=1.1 r=.2 color=plateC gloss segs=5 rings=1 if=byseed(0,1,0,0)
+cone ice4 on=foreL at=(.3, -1.85, -.2) rot=(180, 0, 0) h=.9 r=.17 color=plateC gloss segs=5 rings=1 if=byseed(0,1,0,0)
+cone ice4R on=foreR at=(-.3, -1.85, -.2) rot=(180, 0, 0) h=.9 r=.17 color=plateC gloss segs=5 rings=1 if=byseed(0,1,0,0)
+cone ice5 on=armL at=(1.9, -.7, 0) rot=(180, 0, 0) h=1.6 r=.24 color=plateC gloss segs=5 rings=1 if=byseed(0,1,0,0)
+cone ice5R on=armR at=(-1.9, -.7, 0) rot=(180, 0, 0) h=1.6 r=.24 color=plateC gloss segs=5 rings=1 if=byseed(0,1,0,0)
+cone ice6 on=armL at=(1.7, -.55, .7) rot=(180, 0, 0) h=1.1 r=.18 color=plateC gloss segs=5 rings=1 if=byseed(0,1,0,0)
+cone ice6R on=armR at=(-1.7, -.55, .7) rot=(180, 0, 0) h=1.1 r=.18 color=plateC gloss segs=5 rings=1 if=byseed(0,1,0,0)
+cone ice7 on=armL at=(1.7, -.65, -.8) rot=(180, 0, 0) h=1.2 r=.2 color=plateC gloss segs=5 rings=1 if=byseed(0,1,0,0)
+cone ice7R on=armR at=(-1.7, -.65, -.8) rot=(180, 0, 0) h=1.2 r=.2 color=plateC gloss segs=5 rings=1 if=byseed(0,1,0,0)
+cone ice8 on=head at=(3.55, 1.7, .75) rot=(180, 0, 0) h=1.2 r=.15 color=plateC gloss segs=5 rings=1 if=byseed(0,1,0,0) mirror
+cone ice9 on=head at=(2.75, .75, .4) rot=(180, 0, 0) h=.9 r=.15 color=plateC gloss segs=5 rings=1 if=byseed(0,1,0,0) mirror
+cone ice10 on=torso at=(1.9, -1.4, 2.1) rot=(180, 0, 0) h=1 r=.2 color=plateC gloss segs=5 rings=1 if=byseed(0,1,0,0) mirror
+cone ice11 on=torso at=(1.95, -1.3, 1) rot=(180, 0, 0) h=.8 r=.18 color=plateC gloss segs=5 rings=1 if=byseed(0,1,0,0) mirror
+cone ice12 on=root at=(1.6, -1.35, -.9) rot=(180, 0, 0) h=1 r=.2 color=plateC gloss segs=5 rings=1 if=byseed(0,1,0,0) mirror
+cone ice13 on=tail1 at=(1.1, -1.4, -1.2) rot=(180, 0, 0) h=1.2 r=.2 color=plateC gloss segs=5 rings=1 if=byseed(0,1,0,0) mirror
+cone ice14 on=tail2 at=(.75, -1.2, -1) rot=(180, 0, 0) h=.8 r=.16 color=plateC gloss segs=5 rings=1 if=byseed(0,1,0,0) mirror
+cyl shard0_0 on=torso at=(1.509, 3.455, .991) rot=(38.595, 153.31, 0) h=1.9 r=.34 r2=.03 color=plateC gloss segs=6 rings=1 mirror if=byseed(0,1,0,0)
+cyl shard0_1 on=torso at=(1.561, 3.421, .957) rot=(28.583, 164.051, 0) h=1.45 r=.28 r2=.03 color=hotC gloss segs=6 rings=1 mirror if=byseed(0,1,0,0)
+cyl shard0_2 on=torso at=(1.511, 3.418, .926) rot=(27.416, 143.29, 0) h=1 r=.22 r2=.03 color=plateC gloss segs=6 rings=1 mirror if=byseed(0,1,0,0)
+cyl shard1_0 on=root at=(.952, 1.08, -.51) rot=(36.994, 137.307, 0) h=1.9 r=.34 r2=.03 color=plateC gloss segs=6 rings=1 mirror if=byseed(0,1,0,0)
+cyl shard1_1 on=root at=(1.087, 1.093, -.438) rot=(40.413, 178.117, 0) h=1.45 r=.28 r2=.03 color=hotC gloss segs=6 rings=1 mirror if=byseed(0,1,0,0)
+cyl shard1_2 on=root at=(.93, 1.093, -.508) rot=(40.446, 133.719, 0) h=1 r=.22 r2=.03 color=plateC gloss segs=6 rings=1 mirror if=byseed(0,1,0,0)
+cyl shard2_0 on=armL at=(.961, .585, -.159) rot=(31.909, 137.147, 0) h=1.9 r=.34 r2=.03 color=plateC gloss segs=6 rings=1 if=byseed(0,1,0,0)
+cyl shard2_0R on=armR at=(-.961, .585, -.159) rot=(31.909, -137.147, 0) h=1.9 r=.34 r2=.03 color=plateC gloss segs=6 rings=1 if=byseed(0,1,0,0)
+cyl shard2_1 on=armL at=(.866, .618, -.235) rot=(40.805, 105.087, 0) h=1.45 r=.28 r2=.03 color=hotC gloss segs=6 rings=1 if=byseed(0,1,0,0)
+cyl shard2_1R on=armR at=(-.866, .618, -.235) rot=(40.805, -105.087, 0) h=1.45 r=.28 r2=.03 color=hotC gloss segs=6 rings=1 if=byseed(0,1,0,0)
+cyl shard2_2 on=armL at=(.861, .621, -.238) rot=(41.712, 104.193, 0) h=1 r=.22 r2=.03 color=plateC gloss segs=6 rings=1 if=byseed(0,1,0,0)
+cyl shard2_2R on=armR at=(-.861, .621, -.238) rot=(41.712, -104.193, 0) h=1 r=.22 r2=.03 color=plateC gloss segs=6 rings=1 if=byseed(0,1,0,0)
+
+// deeper: an angler lure, barbels and rows of cold lamps
+tube lure on=head at=(0, 1.2, .35) pts=[0,0,0 0,1.9,.35 0,2.6,1.85 0,2,3.15 0,1.05,3.5] r=(.22, .09) smooth color=hideC sides=7 joint if=byseed(0,0,1,0)
+ball lamp on=lure at=(0, .75, 3.53) r=(.42, .5, .42) color=hotC ink=glow if=byseed(0,0,1,0) joint segs=12 rings=8
+ball lampcap on=lure at=(0, 1.2, 3.49) r=(.3, .22, .3) color=plateC if=byseed(0,0,1,0) segs=8 rings=5
+tube lampfil0 on=lure at=(.22, .45, 3.73) pts=[0,0,0 .22,-.35,.22 .308,-.65,.04] r=(.08, .03) smooth color=glowC ink=glow sides=4 if=byseed(0,0,1,0)
+tube lampfil1 on=lure at=(-.24, .45, 3.69) pts=[0,0,0 -.24,-.35,.18 -.336,-.65,.016] r=(.08, .03) smooth color=glowC ink=glow sides=4 if=byseed(0,0,1,0)
+tube lampfil2 on=lure at=(0, .45, 3.23) pts=[0,0,0 0,-.35,-.28 0,-.65,-.26] r=(.08, .03) smooth color=glowC ink=glow sides=4 if=byseed(0,0,1,0)
+tube barbel0 on=jaw at=(.9, -.75, 2.2) pts=[0,0,0 .56,-.65,.35 .63,-1.3,.7 1.12,-1.7,.55] r=(.2, .05) smooth color=bellyC mirror joint sides=6 if=byseed(0,0,1,0)
+ball barbeltip0 on=barbel0 at=(1.12, -1.7, .55) r=.15 color=glowC ink=glow segs=8 rings=5 if=byseed(0,0,1,0)
+tube barbel1 on=jaw at=(1.2, -.75, 1.45) pts=[0,0,0 .88,-.65,.35 .99,-1.3,.7 1.76,-2.3,.55] r=(.2, .05) smooth color=bellyC mirror joint sides=6 if=byseed(0,0,1,0)
+ball barbeltip1 on=barbel1 at=(1.76, -2.3, .55) r=.15 color=glowC ink=glow segs=8 rings=5 if=byseed(0,0,1,0)
+tube barbel2 on=jaw at=(1.35, -.75, .6) pts=[0,0,0 1.04,-.65,.35 1.17,-1.3,.7 2.08,-1.6,.55] r=(.2, .05) smooth color=bellyC mirror joint sides=6 if=byseed(0,0,1,0)
+ball barbeltip2 on=barbel2 at=(2.08, -1.6, .55) r=.15 color=glowC ink=glow segs=8 rings=5 if=byseed(0,0,1,0)
+ball photo0 on=torso at=(2.119, -.818, .3) r=.19 color=hotC ink=glow mirror segs=8 rings=5 if=byseed(0,0,1,0)
+ball photo1 on=torso at=(2.123, -.818, 1) r=.19 color=hotC ink=glow mirror segs=8 rings=5 if=byseed(0,0,1,0)
+ball photo2 on=torso at=(2.079, -.812, 1.7) r=.19 color=hotC ink=glow mirror segs=8 rings=5 if=byseed(0,0,1,0)
+ball photo3 on=torso at=(2.052, -.808, 2.4) r=.19 color=hotC ink=glow mirror segs=8 rings=5 if=byseed(0,0,1,0)
+ball photo4 on=root at=(2.373, -.837, -.9) r=.19 color=hotC ink=glow mirror segs=8 rings=5 if=byseed(0,0,1,0)
+ball photo5 on=root at=(2.427, -.843, -.1) r=.19 color=hotC ink=glow mirror segs=8 rings=5 if=byseed(0,0,1,0)
+ball photo6 on=tail1 at=(1.669, -.883, -1.5) r=.19 color=hotC ink=glow mirror segs=8 rings=5 if=byseed(0,0,1,0)
+ball photo7 on=tail2 at=(1.338, -.6, -1) r=.19 color=hotC ink=glow mirror segs=8 rings=5 if=byseed(0,0,1,0)
+ball photo8 on=tail3 at=(1.027, -.4, -1) r=.19 color=hotC ink=glow mirror segs=8 rings=5 if=byseed(0,0,1,0)
+
+// older: moss, a small forest on its shoulders, a beard of roots
+puff mossy0 on=torso at=(.928, 3.928, 2.187) r=(1.19, .425, 1.062) rot=(21.625, 54.604, 0) color=moss noise=.16 segs=8 rings=5 if=byseed(0,0,0,1)
+puff mossy1 on=torso at=(-1.484, 3.723, 1.413) r=(1.4, .5, 1.25) rot=(31.281, -96.269, 0) color=moss noise=.16 segs=8 rings=5 if=byseed(0,0,0,1)
+puff mossy2 on=torso at=(-1.688, 2.992, 3.493) r=(1.05, .375, .938) rot=(44.776, -19.43, 0) color=moss noise=.16 segs=8 rings=5 if=byseed(0,0,0,1)
+puff mossy3 on=root at=(1.161, 1.416, -.039) r=(1.19, .425, 1.062) rot=(45.136, 129.546, 0) color=moss noise=.16 segs=8 rings=5 if=byseed(0,0,0,1)
+puff mossy4 on=root at=(-1.426, .983, -.807) r=(.98, .35, .875) rot=(31.887, -133.318, 0) color=moss noise=.16 segs=8 rings=5 if=byseed(0,0,0,1)
+puff mossy5 on=tail1 at=(-.782, .834, -.981) r=(.91, .325, .812) rot=(27.508, -110.395, 0) color=moss noise=.16 segs=8 rings=5 if=byseed(0,0,0,1)
+puff mossy6 on=head at=(-.538, .951, .459) r=(.7, .25, .625) rot=(24.355, -119.206, 0) color=moss noise=.16 segs=8 rings=5 if=byseed(0,0,0,1)
+puff mossy7 on=tail2 at=(.628, .495, -1.016) r=(.7, .25, .625) rot=(37.066, 128.485, 0) color=moss noise=.16 segs=8 rings=5 if=byseed(0,0,0,1)
+tube trunk0 on=torso at=(-2.118, 3.113, 1.146) pts=[0,0,0 -.9,1.515,.1 -.95,3,-.024] r=(.2, .07) color=barkB sides=5 if=byseed(0,0,0,1)
+puff leaves0_0 on=torso at=(-3.068, 6.263, 1.122) r=(.98, .706, .98) color=leafB surface=foliage segs=7 rings=5 if=byseed(0,0,0,1)
+puff leaves0_1 on=torso at=(-2.408, 5.893, 1.422) r=(.68, .49, .68) color=pineA surface=foliage segs=7 rings=5 if=byseed(0,0,0,1)
+puff leaves0_2 on=torso at=(-3.688, 6.013, .802) r=(.66, .475, .66) color=pineA surface=foliage segs=7 rings=5 if=byseed(0,0,0,1)
+tube trunk1 on=torso at=(2.073, 3.168, 1.193) pts=[0,0,0 .9,1.335,.1 .95,2.6,-.02] r=(.2, .07) color=barkB sides=5 if=byseed(0,0,0,1)
+puff leaves1_0 on=torso at=(3.023, 5.918, 1.173) r=(.98, .706, .98) color=leafB surface=foliage segs=7 rings=5 if=byseed(0,0,0,1)
+puff leaves1_1 on=torso at=(3.683, 5.548, 1.473) r=(.68, .49, .68) color=pineA surface=foliage segs=7 rings=5 if=byseed(0,0,0,1)
+puff leaves1_2 on=torso at=(2.403, 5.668, .853) r=(.66, .475, .66) color=pineA surface=foliage segs=7 rings=5 if=byseed(0,0,0,1)
+tube trunk2 on=root at=(-1.183, 1.021, -.638) pts=[0,0,0 -.63,1.065,.1 -.665,2,-.04] r=(.2, .07) color=barkB sides=5 if=byseed(0,0,0,1)
+puff leaves2_0 on=root at=(-1.848, 3.171, -.678) r=(.98, .706, .98) color=leafB surface=foliage segs=7 rings=5 if=byseed(0,0,0,1)
+puff leaves2_1 on=root at=(-1.188, 2.801, -.378) r=(.68, .49, .68) color=pineA surface=foliage segs=7 rings=5 if=byseed(0,0,0,1)
+puff leaves2_2 on=root at=(-2.468, 2.921, -.998) r=(.66, .475, .66) color=pineA surface=foliage segs=7 rings=5 if=byseed(0,0,0,1)
+tube beardroot0 on=jaw at=(.72, -.8, 2.2) pts=[0,0,0 .324,-.605,.25 .54,-1.1,.1] r=(.15, .03) color=barkC sides=5 if=byseed(0,0,0,1) mirror
+tube beardroot1 on=jaw at=(.95, -.8, 1.8) pts=[0,0,0 .427,-.44,.25 .712,-.8,.1] r=(.15, .03) color=barkC sides=5 if=byseed(0,0,0,1) mirror
+tube beardroot2 on=jaw at=(1.15, -.8, 1.3) pts=[0,0,0 .517,-.825,.25 .862,-1.5,.1] r=(.15, .03) color=barkC sides=5 if=byseed(0,0,0,1) mirror
+tube beardroot3 on=jaw at=(1.25, -.8, .7) pts=[0,0,0 .562,-.495,.25 .938,-.9,.1] r=(.15, .03) color=barkC sides=5 if=byseed(0,0,0,1) mirror
+tube beardroot4 on=jaw at=(.4, -.8, 2.4) pts=[0,0,0 .18,-.33,.25 .3,-.6,.1] r=(.15, .03) color=barkC sides=5 if=byseed(0,0,0,1) mirror
+
+// dust where each step lands (hidden until a state wants it)
+bone dustFL on=ground at=(4.2, .2, 4) to=(0, .5, 0)
+puff dustFLp0 on=dustFL at=(1.658, .221, .631) r=(.461, .304, .392) color=dustC ink=none surface=rock surfscale=1.3 noise=.3 segs=6 rings=4
+puff dustFLp1 on=dustFL at=(.222, .284, 1.608) r=(.64, .422, .544) color=dustC ink=none surface=rock surfscale=1.3 noise=.3 segs=6 rings=4
+puff dustFLp2 on=dustFL at=(-1.436, .221, .977) r=(.461, .304, .392) color=dustC ink=none surface=rock surfscale=1.3 noise=.3 segs=6 rings=4
+puff dustFLp3 on=dustFL at=(-1.658, .284, -.631) r=(.64, .422, .544) color=dustC ink=none surface=rock surfscale=1.3 noise=.3 segs=6 rings=4
+puff dustFLp4 on=dustFL at=(-.222, .221, -1.608) r=(.461, .304, .392) color=dustC ink=none surface=rock surfscale=1.3 noise=.3 segs=6 rings=4
+puff dustFLp5 on=dustFL at=(1.436, .284, -.977) r=(.64, .422, .544) color=dustC ink=none surface=rock surfscale=1.3 noise=.3 segs=6 rings=4
+bone dustFR on=ground at=(-4.2, .2, 4) to=(0, .5, 0)
+puff dustFRp0 on=dustFR at=(1.658, .221, .631) r=(.461, .304, .392) color=dustC ink=none surface=rock surfscale=1.3 noise=.3 segs=6 rings=4
+puff dustFRp1 on=dustFR at=(.222, .284, 1.608) r=(.64, .422, .544) color=dustC ink=none surface=rock surfscale=1.3 noise=.3 segs=6 rings=4
+puff dustFRp2 on=dustFR at=(-1.436, .221, .977) r=(.461, .304, .392) color=dustC ink=none surface=rock surfscale=1.3 noise=.3 segs=6 rings=4
+puff dustFRp3 on=dustFR at=(-1.658, .284, -.631) r=(.64, .422, .544) color=dustC ink=none surface=rock surfscale=1.3 noise=.3 segs=6 rings=4
+puff dustFRp4 on=dustFR at=(-.222, .221, -1.608) r=(.461, .304, .392) color=dustC ink=none surface=rock surfscale=1.3 noise=.3 segs=6 rings=4
+puff dustFRp5 on=dustFR at=(1.436, .284, -.977) r=(.64, .422, .544) color=dustC ink=none surface=rock surfscale=1.3 noise=.3 segs=6 rings=4
+bone dustHL on=ground at=(2.7, .2, -.9) to=(0, .5, 0)
+puff dustHLp0 on=dustHL at=(1.382, .196, .526) r=(.389, .257, .33) color=dustC ink=none surface=rock surfscale=1.3 noise=.3 segs=6 rings=4
+puff dustHLp1 on=dustHL at=(-.129, .249, 1.345) r=(.54, .356, .459) color=dustC ink=none surface=rock surfscale=1.3 noise=.3 segs=6 rings=4
+puff dustHLp2 on=dustHL at=(-1.461, .196, .306) r=(.389, .257, .33) color=dustC ink=none surface=rock surfscale=1.3 noise=.3 segs=6 rings=4
+puff dustHLp3 on=dustHL at=(-.774, .249, -1.156) r=(.54, .356, .459) color=dustC ink=none surface=rock surfscale=1.3 noise=.3 segs=6 rings=4
+puff dustHLp4 on=dustHL at=(.982, .196, -1.02) r=(.389, .257, .33) color=dustC ink=none surface=rock surfscale=1.3 noise=.3 segs=6 rings=4
+bone dustHR on=ground at=(-2.7, .2, -.9) to=(0, .5, 0)
+puff dustHRp0 on=dustHR at=(1.382, .196, .526) r=(.389, .257, .33) color=dustC ink=none surface=rock surfscale=1.3 noise=.3 segs=6 rings=4
+puff dustHRp1 on=dustHR at=(-.129, .249, 1.345) r=(.54, .356, .459) color=dustC ink=none surface=rock surfscale=1.3 noise=.3 segs=6 rings=4
+puff dustHRp2 on=dustHR at=(-1.461, .196, .306) r=(.389, .257, .33) color=dustC ink=none surface=rock surfscale=1.3 noise=.3 segs=6 rings=4
+puff dustHRp3 on=dustHR at=(-.774, .249, -1.156) r=(.54, .356, .459) color=dustC ink=none surface=rock surfscale=1.3 noise=.3 segs=6 rings=4
+puff dustHRp4 on=dustHR at=(.982, .196, -1.02) r=(.389, .257, .33) color=dustC ink=none surface=rock surfscale=1.3 noise=.3 segs=6 rings=4
+// the break: light bursting out of the furnace and the chimneys
+bone burst on=torso at=(0, -.25, 4.9) to=(0, .5, 0)
+cone ray0 on=burst at=(1.587, .844, .805) rot=(64.352, 64.561, 0) h=3.04 r=.5 color=hotC ink=glow depth=.45 segs=5 rings=1
+cone ray1 on=burst at=(1.786, .205, .805) rot=(83.967, 67.084, 0) h=2.4 r=.34 color=glowC ink=glow depth=.45 segs=5 rings=1
+cone ray2 on=burst at=(1.737, -.463, .805) rot=(103.722, 66.509, 0) h=3.8 r=.5 color=hotC ink=glow depth=.45 segs=5 rings=1
+cone ray3 on=burst at=(1.448, -1.066, .805) rot=(123.138, 62.455, 0) h=2.4 r=.34 color=glowC ink=glow depth=.45 segs=5 rings=1
+cone ray4 on=burst at=(.958, -1.522, .805) rot=(141.291, 51.742, 0) h=2.984 r=.5 color=hotC ink=glow depth=.45 segs=5 rings=1
+cone ray5 on=burst at=(.335, -1.766, .805) rot=(154.941, 23.902, 0) h=2.3 r=.34 color=glowC ink=glow depth=.45 segs=5 rings=1
+cone ray6 on=burst at=(-.335, -1.766, .805) rot=(154.941, -23.902, 0) h=2.3 r=.5 color=hotC ink=glow depth=.45 segs=5 rings=1
+cone ray7 on=burst at=(-.958, -1.522, .805) rot=(141.291, -51.742, 0) h=2.4 r=.34 color=glowC ink=glow depth=.45 segs=5 rings=1
+cone ray8 on=burst at=(-1.448, -1.066, .805) rot=(123.138, -62.455, 0) h=3.8 r=.5 color=hotC ink=glow depth=.45 segs=5 rings=1
+cone ray9 on=burst at=(-1.737, -.463, .805) rot=(103.722, -66.509, 0) h=2.4 r=.34 color=glowC ink=glow depth=.45 segs=5 rings=1
+cone ray10 on=burst at=(-1.786, .205, .805) rot=(83.967, -67.084, 0) h=3.8 r=.5 color=hotC ink=glow depth=.45 segs=5 rings=1
+cone ray11 on=burst at=(-1.587, .844, .805) rot=(64.352, -64.561, 0) h=1.92 r=.34 color=glowC ink=glow depth=.45 segs=5 rings=1
+bone erupt on=torso at=(2.877, 4.811, .86) mirror to=(0, .5, 0)
+cone jetfire0 on=erupt at=(0, 0, 0) rot=(41.712, 104.193, 0) h=3 r=.42 color=glowC ink=glow segs=6 rings=2
+cone jetfire1 on=erupt at=(.25, 0, .15) rot=(51.7, 88.979, 0) h=2.1 r=.26 color=hotC ink=glow segs=6 rings=2
+cone jetfire2 on=erupt at=(-.22, 0, -.18) rot=(35.759, 134.855, 0) h=2.3 r=.28 color=hotC ink=glow segs=6 rings=2
+// the slam: a ring of broken ground
+bone quake on=ground at=(0, 0, 3.6) to=(0, .5, 0)
+torus ripple on=quake at=(0, .27, 0) R=5.6 r=.22 color=dustC ink=none segs=28 sides=4
+box rubble0 on=quake at=(1.13, .22, 5.575) size=(.793, .521, .733) round=.06 bev=1 yaw=90 tilt=21 color=ironC
+box rubble1 on=quake at=(3.424, .22, 4.516) size=(.562, .524, .422) round=.06 bev=1 yaw=16 tilt=-25 color=ironC
+box rubble2 on=quake at=(4.833, .22, 2.475) size=(.696, .478, .465) round=.06 bev=1 yaw=10 tilt=17 color=ironC
+box rubble3 on=quake at=(5.752, .22, .14) size=(.748, .685, .513) round=.06 bev=1 yaw=31 tilt=19 color=ironC
+box rubble4 on=quake at=(5.033, .22, -2.274) size=(.584, .429, .578) round=.06 bev=1 yaw=33 tilt=-2 color=ironC
+box rubble5 on=quake at=(3.728, .22, -4.448) size=(.789, .624, .498) round=.06 bev=1 yaw=39 tilt=-12 color=ironC
+box rubble6 on=quake at=(1.367, .22, -5.379) size=(.4, .541, .59) round=.06 bev=1 yaw=64 tilt=16 color=ironC
+box rubble7 on=quake at=(-1.09, .22, -5.375) size=(.602, .352, .506) round=.06 bev=1 yaw=11 tilt=-16 color=ironC
+box rubble8 on=quake at=(-3.364, .22, -4.436) size=(.417, .361, .522) round=.06 bev=1 yaw=29 tilt=-20 color=ironC
+box rubble9 on=quake at=(-5.026, .22, -2.573) size=(.612, .725, .663) round=.06 bev=1 yaw=76 tilt=-1 color=ironC
+box rubble10 on=quake at=(-5.719, .22, -.14) size=(.688, .597, .514) round=.06 bev=1 yaw=79 tilt=16 color=ironC
+box rubble11 on=quake at=(-4.976, .22, 2.249) size=(.73, .708, .605) round=.06 bev=1 yaw=54 tilt=21 color=ironC
+box rubble12 on=quake at=(-3.658, .22, 4.364) size=(.602, .805, .701) round=.06 bev=1 yaw=72 tilt=-24 color=ironC
+box rubble13 on=quake at=(-1.415, .22, 5.57) size=(.634, .796, .673) round=.06 bev=1 yaw=88 tilt=16 color=ironC
+
+// smoke (frost on the cold one), embers, molten drool; the hidden mouth bone holds the roar's breath
+bone breath on=head at=(0, -.55, 2.35) to=(0, .5, 0)
+anim breath s keys=[0:-1 1:-1] hz=1
+fx jet on=jaw at=(-.98, -.3, 1.9) dir=(-.1, -1, .1) n=8 size=.13 grow=.45 speed=.25 spread=2 hz=1 gravity=6 color=byseed(#ffb020, #bff4ff, #ff6fd4, #b8ff50) color2=byseed(#ff5a10, #35d4ff, #d020a0, #5fc020) ink=glow
+fx smoke on=vent_heart at=(0, .2, 0) n=9 size=.3 grow=2.7 speed=1.7 spread=9 hz=.45 color=byseed(#4b3742, #d4eefb, #3f2f68, #6f7058) color2=byseed(#c2aeb4, #ffffff, #b4a0dc, #dcdcc4) ink=none
+fx sparkle on=core at=(0, 4.6, -2.4) n=8 size=.14 spread=3.4 hz=.7 color=byseed(#ffd238, #ffffff, #ff8ade, #d8ff6a) color2=byseed(#ff6a14, #7fe6ff, #b04bff, #5fd83a) ink=glow
+
+// the head is carried a size up
+anim head s keys=[0:.13 1:.13] hz=1
+// hidden until a state calls them (the slam ring also waits inside the belly, so not even a speck shows)
+anim quake py keys=[0:4.5 1:4.5] hz=1
+anim quake pz keys=[0:-4 1:-4] hz=1
+anim dustFL s keys=[0:-1 1:-1] hz=1
+anim dustFR s keys=[0:-1 1:-1] hz=1
+anim dustHL s keys=[0:-1 1:-1] hz=1
+anim dustHR s keys=[0:-1 1:-1] hz=1
+anim burst s keys=[0:-1 1:-1] hz=1
+anim erupt s keys=[0:-1 1:-1] hz=1
+anim quake s keys=[0:-1 1:-1] hz=1
+
+// idle: it breathes, and the light breathes with it
+anim idle: torso s keys=[0:0 .42:.036 .52:.036 1:0] hz=.227
+anim idle: torso rx keys=[0:0 .42:-1.8 .52:-1.8 1:0] hz=.227
+anim idle: root py keys=[0:0 .42:.13 .52:.13 1:0] hz=.227
+anim idle: neck rx keys=[0:-1.5 .42:3 .52:3 1:-1.5] hz=.227 phase=.08
+anim idle: head ry keys=[0:0 .2:0 .34:11 .55:11 .68:-9 .86:-9 1:0] hz=.114
+anim idle: head rz keys=[0:0 .34:-4 .68:4 1:0] hz=.114
+anim idle: jaw rx keys=[0:1 .42:10 .52:10 1:1] hz=.227 phase=.1
+anim idle: armL rz keys=[0:0 .42:1.4 .52:1.4 1:0] hz=.227
+anim idle: armR rz keys=[0:0 .42:-1.4 .52:-1.4 1:0] hz=.227
+anim idle: foreL rz keys=[0:0 .42:-1.4 .52:-1.4 1:0] hz=.227
+anim idle: foreR rz keys=[0:0 .42:1.4 .52:1.4 1:0] hz=.227
+anim idle: core s keys=[0:-.12 .42:.18 .52:.18 1:-.12] hz=.227
+anim idle: heart s keys=[0:-.16 .42:.26 .52:.26 1:-.16] hz=.227 phase=.05
+anim idle: throatfire s keys=[0:-.15 .42:.25 .52:.25 1:-.15] hz=.227 phase=.1
+anim idle: clot0 s keys=[0:-.25 .42:.35 .52:.35 1:-.25] hz=.227
+anim idle: clot1 s keys=[0:-.25 .42:.35 .52:.35 1:-.25] hz=.227 phase=.04
+anim idle: clot2 s keys=[0:-.25 .42:.35 .52:.35 1:-.25] hz=.227 phase=.08
+anim idle: clot3 s keys=[0:-.25 .42:.35 .52:.35 1:-.25] hz=.227 phase=.12
+anim idle: clot4 s keys=[0:-.25 .42:.35 .52:.35 1:-.25] hz=.227 phase=.16
+anim idle: rib0 ry keys=[0:0 .42:6 .52:6 1:0] hz=.227
+anim idle: rib1 ry keys=[0:0 .42:6 .52:6 1:0] hz=.227 phase=.03
+anim idle: rib2 ry keys=[0:0 .42:6 .52:6 1:0] hz=.227 phase=.06
+anim idle: rib3 ry keys=[0:0 .42:6 .52:6 1:0] hz=.227 phase=.09
+anim idle: crack0 s sin amp=.055 hz=.227
+anim idle: crack1 s sin amp=.055 hz=.227 phase=.05
+anim idle: crack2 s sin amp=.055 hz=.227 phase=.1
+anim idle: crack3 s sin amp=.055 hz=.227 phase=.15
+anim idle: crack4 s sin amp=.055 hz=.227 phase=.2
+anim idle: crack5 s sin amp=.055 hz=.227
+anim idle: crack6 s sin amp=.055 hz=.227 phase=.05
+anim idle: crack7 s sin amp=.055 hz=.227 phase=.1
+anim idle: crack8 s sin amp=.055 hz=.227 phase=.15
+anim idle: crack9 s sin amp=.055 hz=.227 phase=.2
+anim idle: crack10 s sin amp=.055 hz=.227
+anim idle: crack11 s sin amp=.055 hz=.227 phase=.05
+anim idle: crack12 s sin amp=.055 hz=.227 phase=.1
+anim idle: crack13 s sin amp=.055 hz=.227 phase=.15
+anim idle: crack14 s sin amp=.055 hz=.227 phase=.2
+anim idle: crack15 s sin amp=.055 hz=.227
+anim idle: crack16 s sin amp=.055 hz=.227 phase=.05
+anim idle: crack17 s sin amp=.055 hz=.227 phase=.1
+anim idle: crack18 s sin amp=.055 hz=.227 phase=.15
+anim idle: crack19 s sin amp=.055 hz=.227 phase=.2
+anim idle: crack20 s sin amp=.055 hz=.227
+anim idle: crack21 s sin amp=.055 hz=.227 phase=.05
+anim idle: crack22 s sin amp=.055 hz=.227 phase=.1
+anim idle: crack22R s sin amp=.055 hz=.227 phase=.15
+anim idle: crack23 s sin amp=.055 hz=.227 phase=.2
+anim idle: crack23R s sin amp=.055 hz=.227
+anim idle: crack24 s sin amp=.055 hz=.227 phase=.05
+anim idle: crack24R s sin amp=.055 hz=.227 phase=.1
+anim idle: crack25 s sin amp=.055 hz=.227 phase=.15
+anim idle: crack25R s sin amp=.055 hz=.227 phase=.2
+anim idle: crack26 s sin amp=.055 hz=.227
+anim idle: crack26R s sin amp=.055 hz=.227 phase=.05
+anim idle: crack27 s sin amp=.055 hz=.227 phase=.1
+anim idle: crack28 s sin amp=.055 hz=.227 phase=.15
+anim idle: seam1 s sin amp=.05 hz=.227
+anim idle: seam2 s sin amp=.05 hz=.227
+anim idle: seam3 s sin amp=.05 hz=.227
+anim idle: seam4 s sin amp=.05 hz=.227
+anim idle: seam5 s sin amp=.05 hz=.227
+anim idle: seam6 s sin amp=.05 hz=.227
+anim idle: seam7 s sin amp=.05 hz=.227
+anim idle: vent_fire s keys=[0:-.1 .42:.15 .52:.15 1:-.1] hz=.227
+anim idle: vent_heart s keys=[0:-.3 .42:.4 .52:.4 1:-.3] hz=.227
+anim idle: clubglow s keys=[0:-.04 .42:.08 .52:.08 1:-.04] hz=.227 phase=.3
+anim idle: tail1 ry sin amp=3.5 hz=.114
+anim idle: tail2 ry sin amp=4.7 hz=.114 phase=.11
+anim idle: tail3 ry sin amp=5.9 hz=.114 phase=.22
+anim idle: tail4 ry sin amp=7.1 hz=.114 phase=.33
+anim idle: tail5 ry sin amp=8.3 hz=.114 phase=.44
+anim idle: sail0v s keys=[0:-.04 .42:.06 .52:.06 1:-.04] hz=.227
+anim idle: sail1v s keys=[0:-.04 .42:.06 .52:.06 1:-.04] hz=.227 phase=.975
+anim idle: sail2v s keys=[0:-.04 .42:.06 .52:.06 1:-.04] hz=.227 phase=.95
+anim idle: sail3v s keys=[0:-.04 .42:.06 .52:.06 1:-.04] hz=.227 phase=.925
+anim idle: sail4v s keys=[0:-.04 .42:.06 .52:.06 1:-.04] hz=.227 phase=.9
+anim idle: sail5v s keys=[0:-.04 .42:.06 .52:.06 1:-.04] hz=.227 phase=.875
+anim idle: sail6v s keys=[0:-.04 .42:.06 .52:.06 1:-.04] hz=.227 phase=.85
+anim idle: sail7v s keys=[0:-.04 .42:.06 .52:.06 1:-.04] hz=.227 phase=.825
+anim idle: sail8v s keys=[0:-.04 .42:.06 .52:.06 1:-.04] hz=.227 phase=.8
+anim idle: sail9v s keys=[0:-.04 .42:.06 .52:.06 1:-.04] hz=.227 phase=.775
+anim idle: sail10v s keys=[0:-.04 .42:.06 .52:.06 1:-.04] hz=.227 phase=.75
+anim idle: sail11v s keys=[0:-.04 .42:.06 .52:.06 1:-.04] hz=.227 phase=.725
+anim idle: flank0v s keys=[0:-.04 .42:.06 .52:.06 1:-.04] hz=.227 phase=.7
+anim idle: flank1v s keys=[0:-.04 .42:.06 .52:.06 1:-.04] hz=.227 phase=.675
+anim idle: flank2v s keys=[0:-.04 .42:.06 .52:.06 1:-.04] hz=.227 phase=.65
+anim idle: flank3v s keys=[0:-.04 .42:.06 .52:.06 1:-.04] hz=.227 phase=.625
+anim idle: neck rx keys=[0:0 .66:0 .74:9 .88:10 .97:0 1:0] hz=.076
+anim idle: neck py keys=[0:0 .66:0 .75:-.28 .88:-.3 .97:0 1:0] hz=.076
+anim idle: head rx keys=[0:0 .66:0 .74:-7 .88:-8 .97:0 1:0] hz=.076
+anim idle: jaw rx keys=[0:0 .7:0 .76:17 .8:13 .84:17 .9:8 .96:0 1:0] hz=.076
+anim idle: throatfire s keys=[0:0 .7:0 .78:.4 .9:.2 .97:0 1:0] hz=.076
+anim idle: eye s keys=[0:0 .8:0 .83:-.7 .86:0 1:0] hz=.182
+
+// walk: slow and enormous; hind left, fore left, hind right, fore right, each one lands
+anim walk: root py keys=[0:-.46 .16:-.14 .55:.1 .82:.08 1:-.46] hz=1.2
+anim walk: torso rz keys=[0:0 .25:-5 .5:0 .75:5 1:0] hz=.3
+anim walk: torso ry keys=[0:-3 .25:0 .5:3 .75:0 1:-3] hz=.3
+anim walk: torso rx keys=[0:0 .15:3.2 .6:-1.2 1:0] hz=1.2
+anim walk: neck rx keys=[0:0 .2:6 .65:-6 1:0] hz=.6 phase=.5
+anim walk: neck py keys=[0:.22 1:.22] hz=.3
+anim walk: head ry keys=[0:4 .5:-4 1:4] hz=.3
+anim walk: jaw rx keys=[0:8 .2:12 .6:4 1:8] hz=.6 phase=.5
+anim walk: armL rx keys=[0:-19 .74:18 .87:-2 1:-19] hz=.3 phase=.75
+anim walk: armR rx keys=[0:-19 .74:18 .87:-2 1:-19] hz=.3 phase=1.25
+anim walk: armL rz keys=[0:0 .74:0 .87:7 1:0] hz=.3 phase=.75
+anim walk: armR rz keys=[0:0 .74:0 .87:-7 1:0] hz=.3 phase=1.25
+anim walk: foreL rx keys=[0:0 .74:0 .87:14 1:0] hz=.3 phase=.75
+anim walk: foreR rx keys=[0:0 .74:0 .87:14 1:0] hz=.3 phase=1.25
+anim walk: handL rx keys=[0:19 .74:-18 .87:34 1:19] hz=.3 phase=.75
+anim walk: handR rx keys=[0:19 .74:-18 .87:34 1:19] hz=.3 phase=1.25
+anim walk: thighL rx keys=[0:-20 .74:19 .87:-7 1:-20] hz=.3
+anim walk: thighR rx keys=[0:-20 .74:19 .87:-7 1:-20] hz=.3 phase=.5
+anim walk: shinL rx keys=[0:0 .74:0 .87:30 1:0] hz=.3
+anim walk: shinR rx keys=[0:0 .74:0 .87:30 1:0] hz=.3 phase=.5
+anim walk: footL rx keys=[0:20 .74:-19 .87:-24 1:20] hz=.3
+anim walk: footR rx keys=[0:20 .74:-19 .87:-24 1:20] hz=.3 phase=.5
+anim walk: dustHL s keys=[0:.6 .07:1.25 .17:1.55 .3:1.4 .43:0 .98:0 1:.6] hz=.3
+anim walk: dustHL py keys=[0:0 .1:.3 .43:-.6 .98:0 1:0] hz=.3
+anim walk: dustFL s keys=[0:.6 .07:1.25 .17:1.55 .3:1.4 .43:0 .98:0 1:.6] hz=.3 phase=.75
+anim walk: dustFL py keys=[0:0 .1:.3 .43:-.6 .98:0 1:0] hz=.3 phase=.75
+anim walk: dustHR s keys=[0:.6 .07:1.25 .17:1.55 .3:1.4 .43:0 .98:0 1:.6] hz=.3 phase=.5
+anim walk: dustHR py keys=[0:0 .1:.3 .43:-.6 .98:0 1:0] hz=.3 phase=.5
+anim walk: dustFR s keys=[0:.6 .07:1.25 .17:1.55 .3:1.4 .43:0 .98:0 1:.6] hz=.3 phase=.25
+anim walk: dustFR py keys=[0:0 .1:.3 .43:-.6 .98:0 1:0] hz=.3 phase=.25
+anim walk: tail1 ry sin amp=5 hz=.3 phase=.25
+anim walk: tail2 ry sin amp=6.3 hz=.3 phase=.35
+anim walk: tail3 ry sin amp=7.6 hz=.3 phase=.45
+anim walk: tail4 ry sin amp=8.9 hz=.3 phase=.55
+anim walk: tail5 ry sin amp=10.2 hz=.3 phase=.65
+anim walk: core s keys=[0:.12 .3:-.08 1:.12] hz=1.2
+anim walk: heart s keys=[0:.18 .3:-.1 1:.18] hz=1.2
+anim walk: throatfire s keys=[0:.1 .5:-.15 1:.1] hz=.6
+anim walk: rib0 ry keys=[0:7 .3:0 1:7] hz=1.2
+anim walk: rib1 ry keys=[0:7 .3:0 1:7] hz=1.2 phase=.04
+anim walk: rib2 ry keys=[0:7 .3:0 1:7] hz=1.2 phase=.08
+anim walk: rib3 ry keys=[0:7 .3:0 1:7] hz=1.2 phase=.12
+anim walk: crack0 s keys=[0:.09 .3:-.02 1:.09] hz=1.2
+anim walk: crack1 s keys=[0:.09 .3:-.02 1:.09] hz=1.2 phase=.04
+anim walk: crack2 s keys=[0:.09 .3:-.02 1:.09] hz=1.2 phase=.08
+anim walk: crack3 s keys=[0:.09 .3:-.02 1:.09] hz=1.2 phase=.12
+anim walk: crack4 s keys=[0:.09 .3:-.02 1:.09] hz=1.2
+anim walk: crack5 s keys=[0:.09 .3:-.02 1:.09] hz=1.2 phase=.04
+anim walk: crack6 s keys=[0:.09 .3:-.02 1:.09] hz=1.2 phase=.08
+anim walk: crack7 s keys=[0:.09 .3:-.02 1:.09] hz=1.2 phase=.12
+anim walk: crack8 s keys=[0:.09 .3:-.02 1:.09] hz=1.2
+anim walk: crack9 s keys=[0:.09 .3:-.02 1:.09] hz=1.2 phase=.04
+anim walk: crack10 s keys=[0:.09 .3:-.02 1:.09] hz=1.2 phase=.08
+anim walk: crack11 s keys=[0:.09 .3:-.02 1:.09] hz=1.2 phase=.12
+anim walk: crack12 s keys=[0:.09 .3:-.02 1:.09] hz=1.2
+anim walk: crack13 s keys=[0:.09 .3:-.02 1:.09] hz=1.2 phase=.04
+anim walk: crack14 s keys=[0:.09 .3:-.02 1:.09] hz=1.2 phase=.08
+anim walk: crack15 s keys=[0:.09 .3:-.02 1:.09] hz=1.2 phase=.12
+anim walk: crack16 s keys=[0:.09 .3:-.02 1:.09] hz=1.2
+anim walk: crack17 s keys=[0:.09 .3:-.02 1:.09] hz=1.2 phase=.04
+anim walk: crack18 s keys=[0:.09 .3:-.02 1:.09] hz=1.2 phase=.08
+anim walk: crack19 s keys=[0:.09 .3:-.02 1:.09] hz=1.2 phase=.12
+anim walk: crack20 s keys=[0:.09 .3:-.02 1:.09] hz=1.2
+anim walk: crack21 s keys=[0:.09 .3:-.02 1:.09] hz=1.2 phase=.04
+anim walk: crack22 s keys=[0:.09 .3:-.02 1:.09] hz=1.2 phase=.08
+anim walk: crack22R s keys=[0:.09 .3:-.02 1:.09] hz=1.2 phase=.12
+anim walk: crack23 s keys=[0:.09 .3:-.02 1:.09] hz=1.2
+anim walk: crack23R s keys=[0:.09 .3:-.02 1:.09] hz=1.2 phase=.04
+anim walk: crack24 s keys=[0:.09 .3:-.02 1:.09] hz=1.2 phase=.08
+anim walk: crack24R s keys=[0:.09 .3:-.02 1:.09] hz=1.2 phase=.12
+anim walk: crack25 s keys=[0:.09 .3:-.02 1:.09] hz=1.2
+anim walk: crack25R s keys=[0:.09 .3:-.02 1:.09] hz=1.2 phase=.04
+anim walk: crack26 s keys=[0:.09 .3:-.02 1:.09] hz=1.2 phase=.08
+anim walk: crack26R s keys=[0:.09 .3:-.02 1:.09] hz=1.2 phase=.12
+anim walk: crack27 s keys=[0:.09 .3:-.02 1:.09] hz=1.2
+anim walk: crack28 s keys=[0:.09 .3:-.02 1:.09] hz=1.2 phase=.04
+
+// roar: it gathers itself, rears, the light builds behind the ribs and breaks, then it slams down
+anim roar: torso rx keys=[0:0 .12:9 .34:-37 .45:-42 .49:-35 .54:-46 .76:-42 .85:7 .89:-2 .93:2 1:0] hz=.19
+anim roar: root py keys=[0:0 .12:-.35 .34:-.1 .54:-.25 .76:-.12 .85:-.4 .91:-.12 1:0] hz=.19
+anim roar: neck rx keys=[0:0 .12:14 .34:14 .45:10 .52:30 .76:28 .85:-8 1:0] hz=.19
+anim roar: neck pz keys=[0:0 .34:.3 .54:.7 .76:.6 .85:0 1:0] hz=.19
+anim roar: head rx keys=[0:0 .12:6 .34:0 .45:-4 .52:9 .76:8 .85:-5 1:0] hz=.19
+anim roar: head rz keys=[0:0 .5:0 .54:6 .58:-6 .62:5 .66:-5 .7:3 .76:0 1:0] hz=.19
+anim roar: head ry keys=[0:0 .52:0 .6:12 .7:-10 .78:0 1:0] hz=.19
+anim roar: jaw rx keys=[0:0 .12:-2 .34:10 .46:6 .51:44 .55:36 .6:43 .65:37 .7:42 .78:34 .86:2 1:0] hz=.19
+anim roar: armL rx keys=[0:0 .12:4 .34:6 .45:24 .53:8 .76:12 .85:0 1:0] hz=.19
+anim roar: armR rx keys=[0:0 .12:4 .34:6 .45:24 .53:8 .76:12 .85:0 1:0] hz=.19
+anim roar: armL rz keys=[0:0 .3:12 .45:10 .53:34 .76:30 .85:0 1:0] hz=.19
+anim roar: armR rz keys=[0:0 .3:-12 .45:-10 .53:-34 .76:-30 .85:0 1:0] hz=.19
+anim roar: foreL rx keys=[0:0 .34:-28 .45:-46 .53:-26 .76:-26 .85:0 1:0] hz=.19
+anim roar: foreR rx keys=[0:0 .34:-28 .45:-46 .53:-26 .76:-26 .85:0 1:0] hz=.19
+anim roar: foreL rz keys=[0:0 .34:-4 .53:-8 .76:-8 .85:0 1:0] hz=.19
+anim roar: foreR rz keys=[0:0 .34:4 .53:8 .76:8 .85:0 1:0] hz=.19
+anim roar: handL rx keys=[0:0 .34:28 .45:40 .53:-16 .76:-12 .85:-4 1:0] hz=.19
+anim roar: handR rx keys=[0:0 .34:28 .45:40 .53:-16 .76:-12 .85:-4 1:0] hz=.19
+anim roar: thighL rx keys=[0:0 .12:-7 .34:2 .76:2 .85:-7 1:0] hz=.19
+anim roar: thighR rx keys=[0:0 .12:-7 .34:2 .76:2 .85:-7 1:0] hz=.19
+anim roar: shinL rx keys=[0:0 .12:14 .34:-2 .76:-2 .85:14 1:0] hz=.19
+anim roar: shinR rx keys=[0:0 .12:14 .34:-2 .76:-2 .85:14 1:0] hz=.19
+anim roar: footL rx keys=[0:0 .12:-7 .34:0 .76:0 .85:-7 1:0] hz=.19
+anim roar: footR rx keys=[0:0 .12:-7 .34:0 .76:0 .85:-7 1:0] hz=.19
+anim roar: tail1 rx keys=[0:0 .12:-2 .34:-2 .54:3 .76:2 .86:-2 1:0] hz=.19
+anim roar: tail3 ry keys=[0:0 .3:0 .5:16 .62:-16 .74:12 .86:0 1:0] hz=.19
+anim roar: tail4 ry keys=[0:0 .34:0 .54:20 .66:-20 .78:14 .9:0 1:0] hz=.19
+anim roar: tail4 rx keys=[0:0 .3:0 .52:14 .7:14 .85:-4 1:0] hz=.19
+anim roar: tail5 rx keys=[0:0 .3:0 .52:12 .7:12 .85:-4 1:0] hz=.19
+anim roar: core s keys=[0:-.12 .12:-.25 .3:.14 .33:-.02 .37:.24 .395:.08 .425:.34 .445:.18 .47:.46 .485:.22 .52:.72 .58:.42 .64:.6 .7:.4 .78:.32 .9:-.05 1:-.12] hz=.19
+anim roar: heart s keys=[0:-.228 .12:-.475 .3:.266 .33:-.038 .37:.456 .395:.152 .425:.646 .445:.342 .47:.874 .485:.418 .52:1.368 .58:.798 .64:1.14 .7:.76 .78:.608 .9:-.095 1:-.228] hz=.19
+anim roar: throatfire s keys=[0:-.084 .12:-.175 .3:.098 .33:-.014 .37:.168 .395:.056 .425:.238 .445:.126 .47:.322 .485:.154 .52:.504 .58:.294 .64:.42 .7:.28 .78:.224 .9:-.035 1:-.084] hz=.19
+anim roar: clot0 s keys=[0:-.168 .12:-.35 .3:.196 .33:-.028 .37:.336 .395:.112 .425:.476 .445:.252 .47:.644 .485:.308 .52:1.008 .58:.588 .64:.84 .7:.56 .78:.448 .9:-.07 1:-.168] hz=.19
+anim roar: clot1 s keys=[0:-.168 .12:-.35 .3:.196 .33:-.028 .37:.336 .395:.112 .425:.476 .445:.252 .47:.644 .485:.308 .52:1.008 .58:.588 .64:.84 .7:.56 .78:.448 .9:-.07 1:-.168] hz=.19 phase=.008
+anim roar: clot2 s keys=[0:-.168 .12:-.35 .3:.196 .33:-.028 .37:.336 .395:.112 .425:.476 .445:.252 .47:.644 .485:.308 .52:1.008 .58:.588 .64:.84 .7:.56 .78:.448 .9:-.07 1:-.168] hz=.19 phase=.016
+anim roar: clot3 s keys=[0:-.168 .12:-.35 .3:.196 .33:-.028 .37:.336 .395:.112 .425:.476 .445:.252 .47:.644 .485:.308 .52:1.008 .58:.588 .64:.84 .7:.56 .78:.448 .9:-.07 1:-.168] hz=.19 phase=.024
+anim roar: clot4 s keys=[0:-.168 .12:-.35 .3:.196 .33:-.028 .37:.336 .395:.112 .425:.476 .445:.252 .47:.644 .485:.308 .52:1.008 .58:.588 .64:.84 .7:.56 .78:.448 .9:-.07 1:-.168] hz=.19 phase=.032
+anim roar: rib0 ry keys=[0:0 .12:-3 .34:24 .46:30 .51:46 .56:37 .62:43 .76:34 .86:0 1:0] hz=.19
+anim roar: rib0 rz keys=[0:0 .46:0 .51:-10.5 .76:-9 .86:0 1:0] hz=.19
+anim roar: rib1 ry keys=[0:0 .12:-3 .34:24 .46:30 .51:46 .56:37 .62:43 .76:34 .86:0 1:0] hz=.19 phase=.006
+anim roar: rib1 rz keys=[0:0 .46:0 .51:-3.5 .76:-3 .86:0 1:0] hz=.19
+anim roar: rib2 ry keys=[0:0 .12:-3 .34:24 .46:30 .51:46 .56:37 .62:43 .76:34 .86:0 1:0] hz=.19 phase=.012
+anim roar: rib2 rz keys=[0:0 .46:0 .51:3.5 .76:3 .86:0 1:0] hz=.19
+anim roar: rib3 ry keys=[0:0 .12:-3 .34:24 .46:30 .51:46 .56:37 .62:43 .76:34 .86:0 1:0] hz=.19 phase=.018
+anim roar: rib3 rz keys=[0:0 .46:0 .51:10.5 .76:9 .86:0 1:0] hz=.19
+anim roar: crack0 s keys=[0:0 .3:.08 .34:.02 .39:.13 .41:.05 .45:.2 .47:.08 .5:.1 .53:.32 .6:.16 .66:.26 .78:.12 .9:0 1:0] hz=.19
+anim roar: crack1 s keys=[0:0 .3:.08 .34:.02 .39:.13 .41:.05 .45:.2 .47:.08 .5:.1 .53:.32 .6:.16 .66:.26 .78:.12 .9:0 1:0] hz=.19 phase=.006
+anim roar: crack2 s keys=[0:0 .3:.08 .34:.02 .39:.13 .41:.05 .45:.2 .47:.08 .5:.1 .53:.32 .6:.16 .66:.26 .78:.12 .9:0 1:0] hz=.19 phase=.012
+anim roar: crack3 s keys=[0:0 .3:.08 .34:.02 .39:.13 .41:.05 .45:.2 .47:.08 .5:.1 .53:.32 .6:.16 .66:.26 .78:.12 .9:0 1:0] hz=.19 phase=.018
+anim roar: crack4 s keys=[0:0 .3:.08 .34:.02 .39:.13 .41:.05 .45:.2 .47:.08 .5:.1 .53:.32 .6:.16 .66:.26 .78:.12 .9:0 1:0] hz=.19 phase=.024
+anim roar: crack5 s keys=[0:0 .3:.08 .34:.02 .39:.13 .41:.05 .45:.2 .47:.08 .5:.1 .53:.32 .6:.16 .66:.26 .78:.12 .9:0 1:0] hz=.19 phase=.03
+anim roar: crack6 s keys=[0:0 .3:.08 .34:.02 .39:.13 .41:.05 .45:.2 .47:.08 .5:.1 .53:.32 .6:.16 .66:.26 .78:.12 .9:0 1:0] hz=.19
+anim roar: crack7 s keys=[0:0 .3:.08 .34:.02 .39:.13 .41:.05 .45:.2 .47:.08 .5:.1 .53:.32 .6:.16 .66:.26 .78:.12 .9:0 1:0] hz=.19 phase=.006
+anim roar: crack8 s keys=[0:0 .3:.08 .34:.02 .39:.13 .41:.05 .45:.2 .47:.08 .5:.1 .53:.32 .6:.16 .66:.26 .78:.12 .9:0 1:0] hz=.19 phase=.012
+anim roar: crack9 s keys=[0:0 .3:.08 .34:.02 .39:.13 .41:.05 .45:.2 .47:.08 .5:.1 .53:.32 .6:.16 .66:.26 .78:.12 .9:0 1:0] hz=.19 phase=.018
+anim roar: crack10 s keys=[0:0 .3:.08 .34:.02 .39:.13 .41:.05 .45:.2 .47:.08 .5:.1 .53:.32 .6:.16 .66:.26 .78:.12 .9:0 1:0] hz=.19 phase=.024
+anim roar: crack11 s keys=[0:0 .3:.08 .34:.02 .39:.13 .41:.05 .45:.2 .47:.08 .5:.1 .53:.32 .6:.16 .66:.26 .78:.12 .9:0 1:0] hz=.19 phase=.03
+anim roar: crack12 s keys=[0:0 .3:.08 .34:.02 .39:.13 .41:.05 .45:.2 .47:.08 .5:.1 .53:.32 .6:.16 .66:.26 .78:.12 .9:0 1:0] hz=.19
+anim roar: crack13 s keys=[0:0 .3:.08 .34:.02 .39:.13 .41:.05 .45:.2 .47:.08 .5:.1 .53:.32 .6:.16 .66:.26 .78:.12 .9:0 1:0] hz=.19 phase=.006
+anim roar: crack14 s keys=[0:0 .3:.08 .34:.02 .39:.13 .41:.05 .45:.2 .47:.08 .5:.1 .53:.32 .6:.16 .66:.26 .78:.12 .9:0 1:0] hz=.19 phase=.012
+anim roar: crack15 s keys=[0:0 .3:.08 .34:.02 .39:.13 .41:.05 .45:.2 .47:.08 .5:.1 .53:.32 .6:.16 .66:.26 .78:.12 .9:0 1:0] hz=.19 phase=.018
+anim roar: crack16 s keys=[0:0 .3:.08 .34:.02 .39:.13 .41:.05 .45:.2 .47:.08 .5:.1 .53:.32 .6:.16 .66:.26 .78:.12 .9:0 1:0] hz=.19 phase=.024
+anim roar: crack17 s keys=[0:0 .3:.08 .34:.02 .39:.13 .41:.05 .45:.2 .47:.08 .5:.1 .53:.32 .6:.16 .66:.26 .78:.12 .9:0 1:0] hz=.19 phase=.03
+anim roar: crack18 s keys=[0:0 .3:.08 .34:.02 .39:.13 .41:.05 .45:.2 .47:.08 .5:.1 .53:.32 .6:.16 .66:.26 .78:.12 .9:0 1:0] hz=.19
+anim roar: crack19 s keys=[0:0 .3:.08 .34:.02 .39:.13 .41:.05 .45:.2 .47:.08 .5:.1 .53:.32 .6:.16 .66:.26 .78:.12 .9:0 1:0] hz=.19 phase=.006
+anim roar: crack20 s keys=[0:0 .3:.08 .34:.02 .39:.13 .41:.05 .45:.2 .47:.08 .5:.1 .53:.32 .6:.16 .66:.26 .78:.12 .9:0 1:0] hz=.19 phase=.012
+anim roar: crack21 s keys=[0:0 .3:.08 .34:.02 .39:.13 .41:.05 .45:.2 .47:.08 .5:.1 .53:.32 .6:.16 .66:.26 .78:.12 .9:0 1:0] hz=.19 phase=.018
+anim roar: crack22 s keys=[0:0 .3:.08 .34:.02 .39:.13 .41:.05 .45:.2 .47:.08 .5:.1 .53:.32 .6:.16 .66:.26 .78:.12 .9:0 1:0] hz=.19 phase=.024
+anim roar: crack22R s keys=[0:0 .3:.08 .34:.02 .39:.13 .41:.05 .45:.2 .47:.08 .5:.1 .53:.32 .6:.16 .66:.26 .78:.12 .9:0 1:0] hz=.19 phase=.03
+anim roar: crack23 s keys=[0:0 .3:.08 .34:.02 .39:.13 .41:.05 .45:.2 .47:.08 .5:.1 .53:.32 .6:.16 .66:.26 .78:.12 .9:0 1:0] hz=.19
+anim roar: crack23R s keys=[0:0 .3:.08 .34:.02 .39:.13 .41:.05 .45:.2 .47:.08 .5:.1 .53:.32 .6:.16 .66:.26 .78:.12 .9:0 1:0] hz=.19 phase=.006
+anim roar: crack24 s keys=[0:0 .3:.08 .34:.02 .39:.13 .41:.05 .45:.2 .47:.08 .5:.1 .53:.32 .6:.16 .66:.26 .78:.12 .9:0 1:0] hz=.19 phase=.012
+anim roar: crack24R s keys=[0:0 .3:.08 .34:.02 .39:.13 .41:.05 .45:.2 .47:.08 .5:.1 .53:.32 .6:.16 .66:.26 .78:.12 .9:0 1:0] hz=.19 phase=.018
+anim roar: crack25 s keys=[0:0 .3:.08 .34:.02 .39:.13 .41:.05 .45:.2 .47:.08 .5:.1 .53:.32 .6:.16 .66:.26 .78:.12 .9:0 1:0] hz=.19 phase=.024
+anim roar: crack25R s keys=[0:0 .3:.08 .34:.02 .39:.13 .41:.05 .45:.2 .47:.08 .5:.1 .53:.32 .6:.16 .66:.26 .78:.12 .9:0 1:0] hz=.19 phase=.03
+anim roar: crack26 s keys=[0:0 .3:.08 .34:.02 .39:.13 .41:.05 .45:.2 .47:.08 .5:.1 .53:.32 .6:.16 .66:.26 .78:.12 .9:0 1:0] hz=.19
+anim roar: crack26R s keys=[0:0 .3:.08 .34:.02 .39:.13 .41:.05 .45:.2 .47:.08 .5:.1 .53:.32 .6:.16 .66:.26 .78:.12 .9:0 1:0] hz=.19 phase=.006
+anim roar: crack27 s keys=[0:0 .3:.08 .34:.02 .39:.13 .41:.05 .45:.2 .47:.08 .5:.1 .53:.32 .6:.16 .66:.26 .78:.12 .9:0 1:0] hz=.19 phase=.012
+anim roar: crack28 s keys=[0:0 .3:.08 .34:.02 .39:.13 .41:.05 .45:.2 .47:.08 .5:.1 .53:.32 .6:.16 .66:.26 .78:.12 .9:0 1:0] hz=.19 phase=.018
+anim roar: seam1 s keys=[0:0 .45:.12 .53:.18 .78:.1 .9:0 1:0] hz=.19
+anim roar: seam2 s keys=[0:0 .45:.12 .53:.18 .78:.1 .9:0 1:0] hz=.19
+anim roar: seam3 s keys=[0:0 .45:.12 .53:.18 .78:.1 .9:0 1:0] hz=.19
+anim roar: seam4 s keys=[0:0 .45:.12 .53:.18 .78:.1 .9:0 1:0] hz=.19
+anim roar: seam5 s keys=[0:0 .45:.12 .53:.18 .78:.1 .9:0 1:0] hz=.19
+anim roar: seam6 s keys=[0:0 .45:.12 .53:.18 .78:.1 .9:0 1:0] hz=.19
+anim roar: seam7 s keys=[0:0 .45:.12 .53:.18 .78:.1 .9:0 1:0] hz=.19
+anim roar: torso rz keys=[0:0 .36:0 .38:1.1 .4:-1.2 .42:1.5 .44:-1.7 .46:2 .48:-2 .5:0 1:0] hz=.19
+anim roar: head px keys=[0:0 .38:0 .4:.08 .42:-.09 .44:.11 .46:-.12 .48:.12 .5:0 1:0] hz=.19
+anim roar: eye s keys=[0:0 .34:.2 .5:.45 .76:.35 .9:0 1:0] hz=.19
+anim roar: eye2 s keys=[0:0 .34:.2 .5:.55 .76:.4 .9:0 1:0] hz=.19
+anim roar: eye3 s keys=[0:0 .34:.2 .5:.55 .76:.4 .9:0 1:0] hz=.19
+anim roar: vent_fire s keys=[0:0 .3:.2 .5:.6 .76:.35 .9:0 1:0] hz=.19
+anim roar: vent_heart s keys=[0:0 .34:.3 .5:1.6 .76:1 .9:0 1:0] hz=.19
+anim roar: clubglow s keys=[0:0 .45:.2 .52:.45 .76:.25 .9:0 1:0] hz=.19
+anim roar: burst s keys=[0:0 .485:0 .5:.65 .53:1.12 .58:.92 .62:1.04 .68:.7 .73:0 1:0] hz=.19
+anim roar: burst rz keys=[0:0 .485:-7 .73:7 .74:0 1:0] hz=.19
+anim roar: burst rx keys=[0:24 1:24] hz=.19
+anim roar: burst pz keys=[0:-.15 1:-.15] hz=.19
+anim roar: erupt s keys=[0:0 .49:0 .52:1.15 .56:.8 .6:1.05 .64:.75 .68:.95 .75:.4 .79:0 1:0] hz=.19
+anim roar: quake s keys=[0:0 .845:0 .855:.6 .9:.98 .95:1.12 .965:0 1:0] hz=.19
+anim roar: quake py keys=[0:0 .83:0 .845:-4.5 .855:-4.5 .88:-4.05 .93:-4.5 .964:-5.25 .978:0 1:0] hz=.19
+anim roar: quake pz keys=[0:0 .83:0 .845:4 .964:4 .978:0 1:0] hz=.19
+anim roar: dustFL s keys=[0:0 .845:0 .86:.9 .92:1.6 .985:1.9 .99:0 1:0] hz=.19
+anim roar: dustFR s keys=[0:0 .845:0 .86:.9 .92:1.6 .985:1.9 .99:0 1:0] hz=.19
+
+anim roar: breath s keys=[0:0 .495:0 .55:1 .73:1 .8:0 1:0] hz=.19
+fx roar: jet on=breath dir=(0, .62, 1) n=21 size=.32 grow=2 speed=10 spread=13 hz=2.1 gravity=-2 color=byseed(#ffd238, #ffffff, #ffb8ee, #e9ff94) color2=byseed(#ff5a10, #35d4ff, #ff3fc4, #6fd82a) ink=glow
+
+anim roar: sail0v s keys=[0:0 .3:.03 .44:.14 .49:.08 .54:.42 .62:.26 .68:.34 .78:.18 .9:0 1:0] hz=.19
+anim roar: sail1v s keys=[0:0 .3:.03 .44:.14 .49:.08 .54:.42 .62:.26 .68:.34 .78:.18 .9:0 1:0] hz=.19 phase=.997
+anim roar: sail2v s keys=[0:0 .3:.03 .44:.14 .49:.08 .54:.42 .62:.26 .68:.34 .78:.18 .9:0 1:0] hz=.19 phase=.994
+anim roar: sail3v s keys=[0:0 .3:.03 .44:.14 .49:.08 .54:.42 .62:.26 .68:.34 .78:.18 .9:0 1:0] hz=.19 phase=.991
+anim roar: sail4v s keys=[0:0 .3:.03 .44:.14 .49:.08 .54:.42 .62:.26 .68:.34 .78:.18 .9:0 1:0] hz=.19 phase=.988
+anim roar: sail5v s keys=[0:0 .3:.03 .44:.14 .49:.08 .54:.42 .62:.26 .68:.34 .78:.18 .9:0 1:0] hz=.19 phase=.985
+anim roar: sail6v s keys=[0:0 .3:.03 .44:.14 .49:.08 .54:.42 .62:.26 .68:.34 .78:.18 .9:0 1:0] hz=.19 phase=.982
+anim roar: sail7v s keys=[0:0 .3:.03 .44:.14 .49:.08 .54:.42 .62:.26 .68:.34 .78:.18 .9:0 1:0] hz=.19 phase=.979
+anim roar: sail8v s keys=[0:0 .3:.03 .44:.14 .49:.08 .54:.42 .62:.26 .68:.34 .78:.18 .9:0 1:0] hz=.19 phase=.976
+anim roar: sail9v s keys=[0:0 .3:.03 .44:.14 .49:.08 .54:.42 .62:.26 .68:.34 .78:.18 .9:0 1:0] hz=.19 phase=.973
+anim roar: sail10v s keys=[0:0 .3:.03 .44:.14 .49:.08 .54:.42 .62:.26 .68:.34 .78:.18 .9:0 1:0] hz=.19 phase=.97
+anim roar: sail11v s keys=[0:0 .3:.03 .44:.14 .49:.08 .54:.42 .62:.26 .68:.34 .78:.18 .9:0 1:0] hz=.19 phase=.967
+anim roar: flank0v s keys=[0:0 .3:.03 .44:.14 .49:.08 .54:.42 .62:.26 .68:.34 .78:.18 .9:0 1:0] hz=.19 phase=.964
+anim roar: flank1v s keys=[0:0 .3:.03 .44:.14 .49:.08 .54:.42 .62:.26 .68:.34 .78:.18 .9:0 1:0] hz=.19 phase=.961
+anim roar: flank2v s keys=[0:0 .3:.03 .44:.14 .49:.08 .54:.42 .62:.26 .68:.34 .78:.18 .9:0 1:0] hz=.19 phase=.958
+anim roar: flank3v s keys=[0:0 .3:.03 .44:.14 .49:.08 .54:.42 .62:.26 .68:.34 .78:.18 .9:0 1:0] hz=.19 phase=.955
+// charge: head down, horns first, the whole weight of it coming
+anim charge: torso rx keys=[0:12 .3:7 .62:15 1:12] hz=.95
+anim charge: root py keys=[0:-.45 .22:-.15 .45:.35 .68:-.05 .85:-.5 1:-.45] hz=.95
+anim charge: root pz keys=[0:-.35 .45:.15 .8:.55 1:-.35] hz=.95
+anim charge: root rx keys=[0:2 .35:-4 .7:3 1:2] hz=.95
+anim charge: neck rx keys=[0:17 .45:12 .85:21 1:17] hz=.95
+anim charge: neck py keys=[0:-.35 1:-.35] hz=1
+anim charge: head rx keys=[0:-13 .45:-10 .85:-16 1:-13] hz=.95
+anim charge: jaw rx keys=[0:24 .45:34 .85:20 1:24] hz=.95
+anim charge: armL rx keys=[0:-34 .22:-8 .48:24 .72:-8 1:-34] hz=.95
+anim charge: armR rx keys=[0:-34 .22:-8 .48:24 .72:-8 1:-34] hz=.95 phase=.09
+anim charge: armL rz keys=[0:6 .22:2 .72:10 1:6] hz=.95
+anim charge: armR rz keys=[0:-6 .22:-2 .72:-10 1:-6] hz=.95 phase=.09
+anim charge: foreL rx keys=[0:-4 .22:0 .48:6 .72:30 1:-4] hz=.95
+anim charge: foreR rx keys=[0:-4 .22:0 .48:6 .72:30 1:-4] hz=.95 phase=.09
+anim charge: handL rx keys=[0:24 .22:2 .48:-18 .72:30 1:24] hz=.95
+anim charge: handR rx keys=[0:24 .22:2 .48:-18 .72:30 1:24] hz=.95 phase=.09
+anim charge: thighL rx keys=[0:20 .25:-16 .5:-30 .75:8 1:20] hz=.95
+anim charge: thighR rx keys=[0:20 .25:-16 .5:-30 .75:8 1:20] hz=.95 phase=.09
+anim charge: shinL rx keys=[0:6 .25:34 .5:10 .75:-4 1:6] hz=.95
+anim charge: shinR rx keys=[0:6 .25:34 .5:10 .75:-4 1:6] hz=.95 phase=.09
+anim charge: footL rx keys=[0:-20 .25:-14 .5:16 .75:-4 1:-20] hz=.95
+anim charge: footR rx keys=[0:-20 .25:-14 .5:16 .75:-4 1:-20] hz=.95 phase=.09
+anim charge: tail1 rx keys=[0:10 .45:15 1:10] hz=.95
+anim charge: tail1 ry sin amp=4 hz=.475
+anim charge: tail2 rx keys=[0:4 .45:7 1:4] hz=.95 phase=.09
+anim charge: tail2 ry sin amp=5.5 hz=.475 phase=.12
+anim charge: tail3 rx keys=[0:2 .45:4 1:2] hz=.95 phase=.18
+anim charge: tail3 ry sin amp=7 hz=.475 phase=.24
+anim charge: tail4 rx keys=[0:-2 .45:1 1:-2] hz=.95 phase=.27
+anim charge: tail4 ry sin amp=8.5 hz=.475 phase=.36
+anim charge: tail5 rx keys=[0:-3 .45:0 1:-3] hz=.95 phase=.36
+anim charge: tail5 ry sin amp=10 hz=.475 phase=.48
+anim charge: dustFL s keys=[0:.5 .2:1 .5:1.3 .72:1.05 .8:0 .95:0 1:.5] hz=.95
+anim charge: dustFL pz keys=[0:-.8 .8:-5 .95:-.8 1:-.8] hz=.95
+anim charge: dustFL py keys=[0:0 .6:.5 .8:.2 .95:0 1:0] hz=.95
+anim charge: dustFL px keys=[0:.34 .8:1.7 .95:.34 1:.34] hz=.95
+anim charge: dustFR s keys=[0:.5 .2:1 .5:1.3 .72:1.05 .8:0 .95:0 1:.5] hz=.95 phase=.09
+anim charge: dustFR pz keys=[0:-.8 .8:-5 .95:-.8 1:-.8] hz=.95 phase=.09
+anim charge: dustFR py keys=[0:0 .6:.5 .8:.2 .95:0 1:0] hz=.95 phase=.09
+anim charge: dustFR px keys=[0:-.34 .8:-1.7 .95:-.34 1:-.34] hz=.95 phase=.09
+anim charge: dustHL s keys=[0:.5 .2:1 .5:1.3 .72:1.05 .8:0 .95:0 1:.5] hz=.95 phase=.5
+anim charge: dustHL pz keys=[0:-.8 .8:-5 .95:-.8 1:-.8] hz=.95 phase=.5
+anim charge: dustHL py keys=[0:0 .6:.5 .8:.2 .95:0 1:0] hz=.95 phase=.5
+anim charge: dustHL px keys=[0:.34 .8:1.7 .95:.34 1:.34] hz=.95 phase=.5
+anim charge: dustHR s keys=[0:.5 .2:1 .5:1.3 .72:1.05 .8:0 .95:0 1:.5] hz=.95 phase=.59
+anim charge: dustHR pz keys=[0:-.8 .8:-5 .95:-.8 1:-.8] hz=.95 phase=.59
+anim charge: dustHR py keys=[0:0 .6:.5 .8:.2 .95:0 1:0] hz=.95 phase=.59
+anim charge: dustHR px keys=[0:-.34 .8:-1.7 .95:-.34 1:-.34] hz=.95 phase=.59
+anim charge: core s keys=[0:.35 .5:.12 1:.35] hz=1.9
+anim charge: heart s keys=[0:.5 .5:.15 1:.5] hz=1.9
+anim charge: throatfire s keys=[0:.35 .5:.1 1:.35] hz=1.9
+anim charge: clot0 s keys=[0:.5 .5:.1 1:.5] hz=1.9
+anim charge: clot1 s keys=[0:.5 .5:.1 1:.5] hz=1.9 phase=.07
+anim charge: clot2 s keys=[0:.5 .5:.1 1:.5] hz=1.9 phase=.14
+anim charge: clot3 s keys=[0:.5 .5:.1 1:.5] hz=1.9 phase=.21
+anim charge: clot4 s keys=[0:.5 .5:.1 1:.5] hz=1.9 phase=.28
+anim charge: rib0 ry keys=[0:26 .5:18 1:26] hz=1.9
+anim charge: rib1 ry keys=[0:26 .5:18 1:26] hz=1.9 phase=.04
+anim charge: rib2 ry keys=[0:26 .5:18 1:26] hz=1.9 phase=.08
+anim charge: rib3 ry keys=[0:26 .5:18 1:26] hz=1.9 phase=.12
+anim charge: crack0 s keys=[0:.18 .5:.06 1:.18] hz=1.9
+anim charge: crack1 s keys=[0:.18 .5:.06 1:.18] hz=1.9 phase=.08
+anim charge: crack2 s keys=[0:.18 .5:.06 1:.18] hz=1.9 phase=.16
+anim charge: crack3 s keys=[0:.18 .5:.06 1:.18] hz=1.9 phase=.24
+anim charge: crack4 s keys=[0:.18 .5:.06 1:.18] hz=1.9
+anim charge: crack5 s keys=[0:.18 .5:.06 1:.18] hz=1.9 phase=.08
+anim charge: crack6 s keys=[0:.18 .5:.06 1:.18] hz=1.9 phase=.16
+anim charge: crack7 s keys=[0:.18 .5:.06 1:.18] hz=1.9 phase=.24
+anim charge: crack8 s keys=[0:.18 .5:.06 1:.18] hz=1.9
+anim charge: crack9 s keys=[0:.18 .5:.06 1:.18] hz=1.9 phase=.08
+anim charge: crack10 s keys=[0:.18 .5:.06 1:.18] hz=1.9 phase=.16
+anim charge: crack11 s keys=[0:.18 .5:.06 1:.18] hz=1.9 phase=.24
+anim charge: crack12 s keys=[0:.18 .5:.06 1:.18] hz=1.9
+anim charge: crack13 s keys=[0:.18 .5:.06 1:.18] hz=1.9 phase=.08
+anim charge: crack14 s keys=[0:.18 .5:.06 1:.18] hz=1.9 phase=.16
+anim charge: crack15 s keys=[0:.18 .5:.06 1:.18] hz=1.9 phase=.24
+anim charge: crack16 s keys=[0:.18 .5:.06 1:.18] hz=1.9
+anim charge: crack17 s keys=[0:.18 .5:.06 1:.18] hz=1.9 phase=.08
+anim charge: crack18 s keys=[0:.18 .5:.06 1:.18] hz=1.9 phase=.16
+anim charge: crack19 s keys=[0:.18 .5:.06 1:.18] hz=1.9 phase=.24
+anim charge: crack20 s keys=[0:.18 .5:.06 1:.18] hz=1.9
+anim charge: crack21 s keys=[0:.18 .5:.06 1:.18] hz=1.9 phase=.08
+anim charge: crack22 s keys=[0:.18 .5:.06 1:.18] hz=1.9 phase=.16
+anim charge: crack22R s keys=[0:.18 .5:.06 1:.18] hz=1.9 phase=.24
+anim charge: crack23 s keys=[0:.18 .5:.06 1:.18] hz=1.9
+anim charge: crack23R s keys=[0:.18 .5:.06 1:.18] hz=1.9 phase=.08
+anim charge: crack24 s keys=[0:.18 .5:.06 1:.18] hz=1.9 phase=.16
+anim charge: crack24R s keys=[0:.18 .5:.06 1:.18] hz=1.9 phase=.24
+anim charge: crack25 s keys=[0:.18 .5:.06 1:.18] hz=1.9
+anim charge: crack25R s keys=[0:.18 .5:.06 1:.18] hz=1.9 phase=.08
+anim charge: crack26 s keys=[0:.18 .5:.06 1:.18] hz=1.9 phase=.16
+anim charge: crack26R s keys=[0:.18 .5:.06 1:.18] hz=1.9 phase=.24
+anim charge: crack27 s keys=[0:.18 .5:.06 1:.18] hz=1.9
+anim charge: crack28 s keys=[0:.18 .5:.06 1:.18] hz=1.9 phase=.08
+anim charge: eye s keys=[0:.3 1:.3] hz=1
+anim charge: sail0v s keys=[0:.2 .5:.06 1:.2] hz=1.9
+anim charge: sail1v s keys=[0:.2 .5:.06 1:.2] hz=1.9 phase=.93
+anim charge: sail2v s keys=[0:.2 .5:.06 1:.2] hz=1.9 phase=.86
+anim charge: sail3v s keys=[0:.2 .5:.06 1:.2] hz=1.9 phase=.79
+anim charge: sail4v s keys=[0:.2 .5:.06 1:.2] hz=1.9 phase=.72
+anim charge: sail5v s keys=[0:.2 .5:.06 1:.2] hz=1.9 phase=.65
+anim charge: sail6v s keys=[0:.2 .5:.06 1:.2] hz=1.9 phase=.58
+anim charge: sail7v s keys=[0:.2 .5:.06 1:.2] hz=1.9 phase=.51
+anim charge: sail8v s keys=[0:.2 .5:.06 1:.2] hz=1.9 phase=.44
+anim charge: sail9v s keys=[0:.2 .5:.06 1:.2] hz=1.9 phase=.37
+anim charge: sail10v s keys=[0:.2 .5:.06 1:.2] hz=1.9 phase=.3
+anim charge: sail11v s keys=[0:.2 .5:.06 1:.2] hz=1.9 phase=.23
+anim charge: flank0v s keys=[0:.2 .5:.06 1:.2] hz=1.9 phase=.16
+anim charge: flank1v s keys=[0:.2 .5:.06 1:.2] hz=1.9 phase=.09
+anim charge: flank2v s keys=[0:.2 .5:.06 1:.2] hz=1.9 phase=.02
+anim charge: flank3v s keys=[0:.2 .5:.06 1:.2] hz=1.9 phase=.95
+anim charge: vent_heart s keys=[0:.9 .5:.4 1:.9] hz=1.9
+fx charge: splash on=vent_heart at=(0, .2, 0) n=8 size=.23 speed=4 spread=26 hz=1.3 gravity=3 color=byseed(#ffd238, #ffffff, #ff8ade, #d8ff6a) color2=byseed(#ff6a14, #7fe6ff, #b04bff, #5fd83a) ink=glow
+
+// planted: fists and feet stay on the floor while the weight moves over them
+anim idle: armL py keys=[0:0 .125:-.037 .25:-.11 .375:-.167 .5:-.173 .625:-.151 .75:-.091 .875:-.029 1:0] hz=.227
+anim idle: thighL py keys=[0:0 .125:-.028 .25:-.083 .375:-.126 .5:-.13 .625:-.114 .75:-.069 .875:-.022 1:0] hz=.227
+anim idle: armR py keys=[0:0 .125:-.037 .25:-.11 .375:-.167 .5:-.173 .625:-.151 .75:-.091 .875:-.029 1:0] hz=.227
+anim idle: thighR py keys=[0:0 .125:-.028 .25:-.083 .375:-.126 .5:-.13 .625:-.114 .75:-.069 .875:-.022 1:0] hz=.227
+anim walk: armL py keys=[0:.645 .042:1.222 .083:1.596 .125:1.554 .167:1.328 .208:.67 .25:.342 .292:.281 .333:.015 .375:-.337 .417:-.398 .458:-.318 .5:.292 .542:.233 .583:.007 .625:-.313 .667:-.399 .708:-.389 .75:.148 .792:-.002 .833:-.121 .875:-.272 .917:-.218 .958:-.112 1:.645] hz=.3
+anim walk: thighL py keys=[0:.31 .042:-.004 .083:-.088 .125:-.194 .167:-.17 .208:-.122 .25:.434 .292:.131 .333:.04 .375:-.089 .417:-.102 .458:-.101 .5:.403 .542:.051 .583:-.082 .625:-.243 .667:-.271 .708:-.266 .75:.365 .792:.342 .833:.304 .875:.149 .917:.25 .958:.177 1:.31] hz=.3
+anim walk: armR py keys=[0:.292 .042:.233 .083:.007 .125:-.313 .167:-.399 .208:-.389 .25:.148 .292:-.002 .333:-.121 .375:-.272 .417:-.218 .458:-.112 .5:.645 .542:1.222 .583:1.596 .625:1.554 .667:1.328 .708:.67 .75:.342 .792:.281 .833:.015 .875:-.337 .917:-.398 .958:-.318 1:.292] hz=.3
+anim walk: thighR py keys=[0:.403 .042:.051 .083:-.082 .125:-.243 .167:-.271 .208:-.266 .25:.365 .292:.342 .333:.304 .375:.149 .417:.25 .458:.177 .5:.31 .542:-.004 .583:-.088 .625:-.194 .667:-.17 .708:-.122 .75:.434 .792:.131 .833:.04 .875:-.089 .917:-.102 .958:-.101 1:.403] hz=.3
+anim roar: armL py keys=[0:0 .025:.094 .05:.303 .075:.524 .1:.668 .125:.649 .15:.359 .175:-.013 .2:-.079 .225:0 .25:0 .275:0 .3:0 .325:0 .35:0 .375:0 .4:0 .425:0 .45:0 .475:0 .5:0 .525:0 .55:0 .575:0 .6:0 .625:0 .65:0 .675:0 .7:0 .725:0 .75:0 .775:0 .8:0 .825:-.006 .85:.824 .875:.348 .9:.054 .925:.225 .95:.17 .975:.059 1:0] hz=.19
+anim roar: thighL py keys=[0:0 .025:.012 .05:.037 .075:.062 .1:.079 .125:.084 .15:.087 .175:.095 .2:.104 .225:.113 .25:.121 .275:.127 .3:.13 .325:.132 .35:.133 .375:.144 .4:.165 .425:.191 .45:.218 .475:.245 .5:.267 .525:.28 .55:.281 .575:.273 .6:.259 .625:.239 .65:.217 .675:.195 .7:.176 .725:.161 .75:.153 .775:.153 .8:.151 .825:.141 .85:.134 .875:.049 .9:-.052 .925:-.017 .95:.005 .975:.004 1:0] hz=.19
+anim roar: armR py keys=[0:0 .025:.094 .05:.303 .075:.524 .1:.668 .125:.649 .15:.359 .175:-.013 .2:-.079 .225:0 .25:0 .275:0 .3:0 .325:0 .35:0 .375:0 .4:0 .425:0 .45:0 .475:0 .5:0 .525:0 .55:0 .575:0 .6:0 .625:0 .65:0 .675:0 .7:0 .725:0 .75:0 .775:0 .8:0 .825:-.006 .85:.824 .875:.348 .9:.054 .925:.225 .95:.17 .975:.059 1:0] hz=.19
+anim roar: thighR py keys=[0:0 .025:.012 .05:.037 .075:.062 .1:.079 .125:.084 .15:.087 .175:.095 .2:.104 .225:.113 .25:.121 .275:.127 .3:.13 .325:.132 .35:.133 .375:.144 .4:.165 .425:.191 .45:.218 .475:.245 .5:.267 .525:.28 .55:.281 .575:.273 .6:.259 .625:.239 .65:.217 .675:.195 .7:.176 .725:.161 .75:.153 .775:.153 .8:.151 .825:.141 .85:.134 .875:.049 .9:-.052 .925:-.017 .95:.005 .975:.004 1:0] hz=.19
+anim charge: armL py keys=[0:.456 .05:.505 .1:.561 .15:.527 .2:.402 .25:.244 .3:.114 .35:-.029 .4:-.227 .45:-.391 .5:-.143 .55:.614 .6:1.415 .65:2.029 .7:2.334 .75:2.538 .8:2.696 .85:2.496 .9:1.869 .95:1.081 1:.456] hz=.95
+anim charge: thighL py keys=[0:.013 .05:.289 .1:.46 .15:.5 .2:.461 .25:.422 .3:.32 .35:.127 .4:-.163 .45:-.481 .5:-.729 .55:-.508 .6:-.206 .65:.007 .7:.075 .75:.221 .8:.378 .85:.378 .9:.233 .95:.083 1:.013] hz=.95
+anim charge: armR py keys=[0:.865 .05:1.027 .1:.925 .15:.674 .2:.478 .25:.324 .3:.04 .35:-.286 .4:-.381 .45:.14 .5:.845 .55:1.55 .6:2.089 .65:2.35 .7:2.438 .75:2.399 .8:2.063 .85:1.395 .9:.669 .95:.6 1:.865] hz=.95
+anim charge: thighR py keys=[0:.526 .05:.647 .1:.606 .15:.504 .2:.457 .25:.42 .3:.179 .35:-.24 .4:-.697 .45:-.741 .5:-.502 .55:-.228 .6:-.043 .65:.041 .7:.047 .75:.11 .8:.17 .85:.131 .9:.046 .95:.273 1:.526] hz=.95

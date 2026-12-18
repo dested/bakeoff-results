@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover">
+<title>Physarum</title>
+<link rel="icon" href="data:,">
+<style>
+  html, body { margin: 0; height: 100%; background: #04050a; overflow: hidden; }
+  body { font-family: ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif; color: #cfd6e6; }
+  canvas#c { position: fixed; inset: 0; width: 100vw; height: 100vh; display: block; touch-action: none; cursor: none; }
+  #ui {
+    position: fixed; left: 50%; bottom: max(14px, env(safe-area-inset-bottom)); transform: translateX(-50%);
+    display: flex; gap: 6px; align-items: center; padding: 6px 8px; border-radius: 999px;
+    background: rgba(8, 10, 18, 0.42); backdrop-filter: blur(10px); -webkit-backdrop-filter: blur(10px);
+    border: 1px solid rgba(255,255,255,0.07);
+    transition: opacity .6s ease, transform .6s ease; opacity: 0.85; user-select: none; -webkit-user-select: none;
+  }
+  #ui.idle { opacity: 0.0; transform: translateX(-50%) translateY(8px); }
+  #ui.hidden { display: none; }
+  #ui button {
+    appearance: none; border: 0; background: transparent; color: #cfd6e6; width: 40px; height: 40px; border-radius: 999px;
+    display: grid; place-items: center; cursor: pointer; padding: 0; position: relative; touch-action: manipulation;
+  }
+  #ui button:hover { background: rgba(255,255,255,0.08); }
+  #ui button.on { background: rgba(255,255,255,0.16); box-shadow: inset 0 0 0 1px rgba(255,255,255,0.25); }
+  #ui button svg { width: 22px; height: 22px; stroke: currentColor; fill: none; stroke-width: 1.7; stroke-linecap: round; stroke-linejoin: round; }
+  #ui .dot { width: 16px; height: 16px; border-radius: 50%; box-shadow: 0 0 12px currentColor; background: currentColor; }
+  #ui .sep { width: 1px; height: 24px; background: rgba(255,255,255,0.12); margin: 0 2px; }
+  #ui button[data-tip]:hover::after {
+    content: attr(data-tip); position: absolute; bottom: 48px; left: 50%; transform: translateX(-50%);
+    white-space: nowrap; font-size: 12px; letter-spacing: .02em; padding: 4px 8px; border-radius: 6px;
+    background: rgba(8,10,18,0.8); color: #e6ebf5; pointer-events: none;
+  }
+  #hint {
+    position: fixed; left: 50%; top: 22px; transform: translateX(-50%); font-size: 13px; letter-spacing: .04em;
+    color: rgba(220,228,245,0.75); text-shadow: 0 1px 8px rgba(0,0,0,0.8); pointer-events: none;
+    transition: opacity 1.2s ease; opacity: 0; white-space: nowrap;
+  }
+  #hint.show { opacity: 1; }
+  #err { position: fixed; inset: 0; display: none; place-items: center; text-align: center; padding: 24px; font-size: 16px; line-height: 1.5; }
+</style>
+</head>
+<body>
+<canvas id="c"></canvas>
+<div id="hint">drag to feed · 1–3 change tool · tap a colour to seed a colony</div>
+<div id="ui">
+  <button data-tool="feed" data-tip="Feed (1)" class="on"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="2.2"/><circle cx="6" cy="8" r="1.4"/><circle cx="17.5" cy="7" r="1.6"/><circle cx="8" cy="17" r="1.5"/><circle cx="17" cy="16.5" r="1.3"/></svg></button>
+  <button data-tool="cut" data-tip="Cut (2)"><svg viewBox="0 0 24 24"><path d="M4 20 L20 4"/><path d="M14 4 L20 4 L20 10"/></svg></button>
+  <button data-tool="swirl" data-tip="Swirl (3)"><svg viewBox="0 0 24 24"><path d="M12 12 m0 0 a2 2 0 1 1 2 2 a4 4 0 1 1 -4 -4 a6 6 0 1 1 6 6 a8 8 0 0 1 -8 -8"/></svg></button>
+  <div class="sep"></div>
+  <button data-seed="0" data-tip="Seed amber (4)"><span class="dot" style="color:#ffae3d"></span></button>
+  <button data-seed="1" data-tip="Seed cyan (5)"><span class="dot" style="color:#35d8ff"></span></button>
+  <button data-seed="2" data-tip="Seed rose (6)"><span class="dot" style="color:#ff4f8e"></span></button>
+  <button data-seed="3" data-tip="Seed lime hunter (7)"><span class="dot" style="color:#b6ff5a"></span></button>
+  <div class="sep"></div>
+  <button data-act="sound" data-tip="Sound (M)"><svg viewBox="0 0 24 24"><path d="M4 9h4l5-4v14l-5-4H4z"/><path d="M16 9a4 4 0 0 1 0 6"/><path d="M18.5 6.5a7.5 7.5 0 0 1 0 11"/></svg></button>
+  <button data-act="reset" data-tip="New world (R)"><svg viewBox="0 0 24 24"><path d="M20 12a8 8 0 1 1-2.3-5.6"/><path d="M20 4v5h-5"/></svg></button>
+</div>
+<div id="err"></div>
+<script type="module" src="main.js"></script>
+</body>
+</html>

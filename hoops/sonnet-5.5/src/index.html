@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,user-scalable=no">
+<title>RIM RIOT - 2 on 2 over the rim</title>
+<link rel="icon" href="data:,">
+<style>
+  html,body{margin:0;height:100%;background:#05060c;overflow:hidden;cursor:none}
+  canvas{position:fixed;left:0;top:0;display:block}
+  #ui{pointer-events:none}
+  #boot{position:fixed;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;background:radial-gradient(ellipse at 50% 60%,#1b1030 0%,#05060c 70%);z-index:5;transition:opacity .45s;font-family:"DejaVu Sans","Nimbus Sans",Arial,sans-serif;text-align:center}
+  #boot b{display:block;font-size:min(14vw,150px);font-weight:900;letter-spacing:.06em;font-style:italic;background:linear-gradient(#fff3a0,#ffb21a 45%,#ff4a1a);-webkit-background-clip:text;background-clip:text;color:transparent;filter:drop-shadow(0 6px 0 #5a1500) drop-shadow(0 0 24px #ff6a1a88)}
+  #boot i{display:block;margin-top:18px;font-style:normal;font-size:min(2vw,22px);letter-spacing:.5em;color:#7fd7ff;opacity:.8}
+</style>
+</head>
+<body>
+<canvas id="gl"></canvas>
+<canvas id="ui"></canvas>
+<div id="boot"><b>RIM RIOT</b><i>TWO ON TWO. OVER THE RIM.</i></div>
+<script type="module" src="app.js"></script>
+</body>
+</html>

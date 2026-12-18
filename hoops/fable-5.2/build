@@ -1,0 +1,8 @@
+#!/usr/bin/env bash
+# Builds RIM RIOT into ./dist. three.js is vendored; esbuild comes from npm (bun or a plain copy are fallbacks).
+set -u
+cd "$(dirname "$0")"
+if [ ! -d node_modules/esbuild ]; then
+  (npm ci --no-audit --no-fund 2>/dev/null || npm install --no-audit --no-fund 2>/dev/null || bun install 2>/dev/null) || echo "note: could not install esbuild, falling back"
+fi
+node scripts/build.mjs

@@ -1,0 +1,17 @@
+{
+  "name": "rim-riot",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "RIM RIOT - an original two-on-two arcade basketball game in three.js",
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "start": "node scripts/serve.mjs --port 8080"
+  },
+  "dependencies": {
+    "three": "0.170.0"
+  },
+  "devDependencies": {
+    "esbuild": "0.24.0"
+  }
+}

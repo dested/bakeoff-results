@@ -1,0 +1,273 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>RIM RIOT — rig test</title>
+<style>
+  html, body { margin: 0; height: 100%; background: #14161c; overflow: hidden; font: 12px/1.3 system-ui, sans-serif; color: #dfe6f0; }
+  canvas { display: block; }
+  .lab { position: fixed; padding: 2px 6px; background: rgba(0,0,0,.55); border-radius: 3px; pointer-events: none; white-space: nowrap; }
+  #help { position: fixed; left: 8px; bottom: 6px; opacity: .7; max-width: 96vw; }
+</style>
+</head>
+<body>
+<div id="help"></div>
+<script type="importmap">{"imports":{"three":"../vendor/three/three.module.js","three/addons/":"../vendor/three/addons/"}}</script>
+<script type="module">
+// Rig test page. URL parameters:
+//   ?lineup=1                              all 12 players in idle (add &anim=..&t=.. to pose them all)
+//   ?player=vantoro&anim=dunk&variant=2&t=0.6&cam=side        one frozen frame
+//   ?strip=dunk&variant=6&n=8[&t0=0&t1=1.6]                   contact sheet of n time samples
+//   ?play=1&anim=move&speed=6&ball=1                          real-time loop (add &slow=0.25)
+//   common: cam=side|bcast|front|back|34|top|low, hand=1|-1, ball=0|1, speed=m/s, dir=deg (move direction vs facing),
+//           def=1 (defending), turbo=1, fire=0..1, slamT, hangT, dur, pre=1 (0.4 s of running before the anim), zoom
+import * as THREE from 'three';
+import { createPlayerRig } from '../src/render/player.js';
+import { TEAMS } from '../src/sim/teams.js';
+import { COURT } from '../src/sim/constants.js';
+
+const q = new URLSearchParams(location.search);
+const num = (k, d) => (q.has(k) ? parseFloat(q.get(k)) : d);
+const str = (k, d) => (q.has(k) ? q.get(k) : d);
+
+const renderer = new THREE.WebGLRenderer({ antialias: true });
+renderer.setPixelRatio(1); renderer.setSize(innerWidth, innerHeight);
+renderer.toneMapping = THREE.ACESFilmicToneMapping; renderer.toneMappingExposure = 1.0;
+renderer.outputColorSpace = THREE.SRGBColorSpace;
+renderer.shadowMap.enabled = true; renderer.shadowMap.type = THREE.PCFSoftShadowMap;
+document.body.appendChild(renderer.domElement);
+const scene = new THREE.Scene(); scene.background = new THREE.Color('#1a1d26');
+
+const floor = new THREE.Mesh(new THREE.PlaneGeometry(80, 40), new THREE.MeshStandardMaterial({ color: '#b98850', roughness: 0.55 }));
+floor.rotation.x = -Math.PI / 2; floor.receiveShadow = true; scene.add(floor);
+const grid = new THREE.GridHelper(80, 80, 0x6b4a22, 0x8f6a3a); grid.position.y = 0.002; grid.material.transparent = true; grid.material.opacity = 0.35; scene.add(grid);
+scene.add(new THREE.HemisphereLight(0xdfe8ff, 0x5a4630, 0.9));
+const key = new THREE.DirectionalLight(0xfff2e0, 3.0); key.position.set(4, 14, 9); key.castShadow = true;
+key.shadow.mapSize.set(4096, 4096); const sc = key.shadow.camera; sc.left = -14; sc.right = 14; sc.top = 10; sc.bottom = -10; sc.near = 1; sc.far = 40; key.shadow.bias = -0.0004; key.shadow.normalBias = 0.02;
+scene.add(key); scene.add(key.target);
+const rimL = new THREE.DirectionalLight(0x7fb0ff, 1.4); rimL.position.set(-6, 6, -10); scene.add(rimL);
+
+const RIM = new THREE.Vector3(COURT.rimX, COURT.rimY, 0);
+const hoop = new THREE.Mesh(new THREE.TorusGeometry(COURT.rimR, COURT.rimTube, 8, 32), new THREE.MeshStandardMaterial({ color: '#ff6a1a', roughness: 0.4, emissive: '#501800' }));
+hoop.rotation.x = Math.PI / 2; hoop.position.copy(RIM); hoop.castShadow = true; scene.add(hoop);
+const board = new THREE.Mesh(new THREE.BoxGeometry(0.04, COURT.boardH, COURT.boardW), new THREE.MeshStandardMaterial({ color: '#cfe6ff', transparent: true, opacity: 0.35 }));
+board.position.set(COURT.boardX + 0.02, COURT.boardBottom + COURT.boardH / 2, 0); scene.add(board);
+const ball = new THREE.Mesh(new THREE.SphereGeometry(COURT.ballR, 24, 16), new THREE.MeshStandardMaterial({ color: '#e8742a', roughness: 0.6 }));
+ball.castShadow = true; scene.add(ball);
+
+const all = []; for (const t of TEAMS) for (const p of t.players) all.push({ def: p, team: t });
+const find = (id) => all.find((e) => e.def.id === id) || all[2];
+
+const camera = new THREE.PerspectiveCamera(30, innerWidth / innerHeight, 0.1, 200);
+const camName = str('cam', 'side'), zoom = num('zoom', 1);
+function placeCam(cx, cy, cz, span) {
+  const d = span / zoom; const c = camera;
+  if (camName === 'bcast') { c.position.set(cx, cy + 5.5 * d / 9, cz + d * 1.25); }
+  else if (camName === 'front') { c.position.set(cx + d, cy + 0.3, cz); }
+  else if (camName === 'back') { c.position.set(cx - d, cy + 0.6, cz); }
+  else if (camName === '34') { c.position.set(cx + d * 0.72, cy + 0.9, cz + d * 0.72); }
+  else if (camName === 'top') { c.position.set(cx, cy + d, cz + 0.01); }
+  else if (camName === 'low') { c.position.set(cx + d * 0.5, 0.35, cz + d * 0.8); }
+  else if (camName === 'under') { c.position.set(cx + d * 0.25, 0.5, cz + d * 0.5); }
+  else { c.position.set(cx, cy + 0.25, cz + d); }
+  c.lookAt(cx, cy, cz);
+}
+
+// ---------------------------------------------------------------- view synthesis (what the sim will send)
+const G = 9.8;
+const DUNK_K = num('k', 0.95);      // root y at slamT = rimY - DUNK_K * height
+const DUNK_BACK = num('back', 0.22); // root xz at slamT = rim - forward * DUNK_BACK * height
+function makeView(o, t) {
+  const H = o.H, hand = o.hand;
+  const v = { x: 0, y: 0, z: 0, facing: 0, vx: 0, vz: 0, anim: o.anim, t, dur: o.dur || 0, variant: o.variant, hasBall: !!o.ball, hand,
+    turbo: !!o.turbo, relT: -1, slamT: 0, hangT: 0, target: null, fire: o.fire > 0, defending: !!o.def, speed01: 0 };
+  const jump = (t0, t1, h) => (t > t0 && t < t1 ? h * (1 - ((t - (t0 + t1) / 2) / ((t1 - t0) / 2)) ** 2) : 0);
+  if (t < 0) { // pre-roll: running in with the ball
+    v.anim = 'move'; v.t = t + 1; v.vx = o.preSpeed; v.x = o.x0 + o.preSpeed * t; v.hasBall = o.anim !== 'oop' && o.anim !== 'jump' && o.anim !== 'steal' && o.anim !== 'shove' && o.anim !== 'fall' && o.anim !== 'stumble' && o.anim !== 'celebrate';
+    v.speed01 = 0.8; return v;
+  }
+  switch (o.anim) {
+    case 'move': {
+      const a = (o.dir || 0) * Math.PI / 180; v.vx = o.speed * Math.cos(a); v.vz = o.speed * Math.sin(a);
+      v.x = o.x0 + v.vx * t; v.z = v.vz * t; v.speed01 = o.speed / 7; break;
+    }
+    case 'shoot': v.x = RIM.x - 5; v.y = jump(0.10, 0.78, 0.57); v.target = RIM; v.relT = t >= 0.42 ? t - 0.42 : -1; v.hasBall = v.relT < 0; v.dur = 0.85; break;
+    case 'layup': v.x = RIM.x - 2.0 + 1.5 * Math.min(1, t / 0.75); v.y = jump(0.04, 0.75, 0.75); v.target = RIM; v.relT = t >= 0.40 ? t - 0.40 : -1; v.hasBall = v.relT < 0; v.dur = 0.75; break;
+    case 'dunk': case 'oop': {
+      const slamT = o.slamT, hangT = o.hangT, u = Math.min(1, t / slamT), post = t - slamT;
+      const xs = RIM.x - DUNK_BACK * H, ys = RIM.y - DUNK_K * H, x0 = xs - 2.6 * Math.min(1.3, slamT / 0.8);
+      v.x = x0 + (xs - x0) * (u * (1.6 - 0.6 * u)); v.y = ys * (1 - (1 - u) ** 2);
+      if (post > hangT) v.y = Math.max(0, ys - 0.5 * G * (post - hangT) ** 2);
+      v.slamT = slamT; v.hangT = hangT; v.target = RIM;
+      v.hasBall = o.anim === 'oop' ? (t >= o.catchU * slamT && t < slamT) : t < slamT; break;
+    }
+    case 'pass': v.dur = 0.3; v.relT = t >= 0.10 ? t - 0.10 : -1; v.hasBall = v.relT < 0; v.target = { x: 5, y: 1.2, z: o.variant === 2 ? -3 * hand : 2 }; break;
+    case 'jump': v.y = jump(0.03, 0.68, 0.62); v.dur = 0.7; if (o.tgt) v.target = { x: 0.45, y: 3.0, z: 0 }; break;
+    case 'fall': v.dur = o.dur || 1.25; break;
+    case 'steal': v.dur = 0.3; break;
+    case 'shove': v.dur = 0.38; break;
+    case 'stumble': v.dur = 0.45; break;
+    default: break;
+  }
+  if (o.anim !== 'move') v.x += o.x0 && !v.target ? o.x0 : 0;
+  return v;
+}
+function opts(over = {}) {
+  const e = find(over.player || str('player', 'vantoro'));
+  return Object.assign({ H: e.def.height, anim: str('anim', 'move'), variant: num('variant', 0) | 0, hand: num('hand', 1) >= 0 ? 1 : -1,
+    ball: num('ball', 0), speed: num('speed', 0), dir: num('dir', 0), def: num('def', 0), turbo: num('turbo', 0), fire: num('fire', 0),
+    slamT: num('slamT', 0.8), hangT: num('hangT', 0.55), dur: num('dur', 0), catchU: num('catchU', 0.6), tgt: num('tgt', 0),
+    pre: num('pre', 0), preSpeed: 5.5, x0: 0 }, over);
+}
+// reproduce the pose at time t by stepping the rig from the start (so blend state, gait phase and squash are right)
+function poseAt(rig, o, t) {
+  rig.snap();
+  const dt = 1 / 120; let tt = o.pre ? -0.4 : 0; let v = null;
+  if (o.anim === 'move' && !o.pre) { for (; tt < t - 1e-6; tt += dt) rig.update(v = makeView(o, tt), dt); }
+  else for (; tt < t - 1e-6; tt += dt) rig.update(v = makeView(o, tt), dt);
+  rig.update(v = makeView(o, t), 0);
+  return v;
+}
+function setBall(rig, v) { ball.visible = !!v.hasBall; if (v.hasBall) ball.position.copy(rig.ballPos); }
+
+const labels = [];
+function label(text, x, y) { const d = document.createElement('div'); d.className = 'lab'; d.textContent = text; d.style.left = x + 'px'; d.style.top = y + 'px'; document.body.appendChild(d); labels.push(d); }
+
+const W = innerWidth, Hh = innerHeight;
+if (q.has('lineup')) {
+  const rigs = all.map((e, i) => { const r = createPlayerRig(e.def, e.team); scene.add(r.group); return r; });
+  const sp = num('gap', 1.22), o0 = opts({ anim: str('anim', 'move') });
+  hoop.visible = board.visible = false; ball.visible = false;
+  const face = str('face', 'z');
+  rigs.forEach((r, i) => {
+    const o = Object.assign({}, o0, { H: r.height });
+    const v = poseAt(r, o, num('t', 0.4));
+    v.x = (i - 5.5) * sp; v.z = 0; v.facing = face === 'z' ? Math.PI / 2 : face === 'x' ? 0 : face === 'back' ? -Math.PI / 2 : 0.9; v.vx = v.vz = 0; if (v.target) v.target = null;
+    r.snap(); r.update(v, 0); if (o.fire) r.setFire(o.fire);
+    const p = r.headPos.clone(); p.y += 0.12; camera.aspect = W / Hh; camera.updateProjectionMatrix();
+    r._lab = p;
+  });
+  camera.fov = 30; camera.aspect = W / Hh; camera.updateProjectionMatrix();
+  if (camName === 'bcast') { camera.fov = 12; camera.updateProjectionMatrix(); camera.position.set(0, 8.5, 24); camera.lookAt(0, 1.1, 0); }
+  else if (camName === 'back') { camera.position.set(num('cx', 0), 1.5, -16.5 / zoom); camera.lookAt(num('cx', 0), 1.2, 0); }
+  else if (camName === '34') { camera.position.set(num('cx', 0) + 9 / zoom, 2.2, 14 / zoom); camera.lookAt(num('cx', 0), 1.2, 0); }
+  else { camera.position.set(num('cx', 0), num('cy', 1.2) + 0.3, 16.5 / zoom); camera.lookAt(num('cx', 0), num('cy', 1.2), 0); }
+  key.target.position.set(0, 0, 0);
+  renderer.render(scene, camera);
+  rigs.forEach((r, i) => { const p = r._lab.project(camera); label(`${all[i].def.short} ${all[i].def.height}m ×${all[i].def.build} (${r.draws} draws)`, (p.x * 0.5 + 0.5) * W - 60, (1 - (p.y * 0.5 + 0.5)) * Hh - 22); });
+  window.__rigs = rigs;
+} else if (q.has('multi')) {
+  // ?multi=pass:0,pass:1,jump:2&n=6  -> one row per anim:variant, n time samples each
+  const rowsS = q.get('multi').split(','), n = num('n', 6) | 0, e = find(str('player', 'vantoro'));
+  const rig = createPlayerRig(e.def, e.team); scene.add(rig.group);
+  const tw = W / n, th = Hh / rowsS.length;
+  renderer.setScissorTest(true); renderer.autoClear = false;
+  camera.aspect = tw / th; camera.fov = num('fov', 30); camera.updateProjectionMatrix();
+  rowsS.forEach((spec, ri) => {
+    const parts = spec.split(';'), [an, vr] = parts[0].split(':'), ov = { anim: an, variant: (vr | 0) };
+    for (const kv of parts.slice(1)) { const [k, val] = kv.split('='); ov[k] = isNaN(+val) ? val : +val; }
+    const o = opts(ov);
+    const isD = an === 'dunk' || an === 'oop';
+    const T1 = isD ? o.slamT + o.hangT + 0.45 : ({ shoot: 0.85, layup: 0.8, pass: 0.3, steal: 0.3, shove: 0.38, jump: 0.75, fall: o.dur || 1.25, stumble: 0.45, celebrate: 1.6, hold: 1, move: 0.8 }[an] || 1);
+    const t0 = num('t0', 0), t1 = num('t1', T1);
+    for (let i = 0; i < n; i++) {
+      const t = n > 1 ? t0 + (t1 - t0) * i / (n - 1) : t0, v = poseAt(rig, o, t);
+      setBall(rig, v);
+      placeCam(v.x + (isD ? 0.25 : 0), isD ? Math.max(1.5, v.y + 1.25) : 1.1 + v.y * 0.6, v.z, num('span', isD ? 9 : 6.2));
+      key.target.position.set(v.x, 0, 0); key.position.set(v.x + 4, 14, 9); key.target.updateMatrixWorld();
+      const cx = i * tw, cyp = Hh - (ri + 1) * th;
+      renderer.setViewport(cx, cyp, tw, th); renderer.setScissor(cx, cyp, tw, th); renderer.clear(); renderer.render(scene, camera);
+      label(`${an} v${vr | 0} t=${t.toFixed(2)}`, cx + 4, ri * th + 4);
+    }
+  });
+  window.__rig = rig;
+} else if (q.has('strip')) {
+  const o = opts({ anim: q.get('strip') }), e = find(str('player', 'vantoro'));
+  const rig = createPlayerRig(e.def, e.team); scene.add(rig.group); if (o.fire) rig.setFire(o.fire);
+  const n = num('n', 8) | 0, cols = num('cols', Math.min(n, n > 5 ? Math.ceil(n / 2) : n)) | 0, rows = Math.ceil(n / cols);
+  const isD = o.anim === 'dunk' || o.anim === 'oop';
+  const defT1 = isD ? o.slamT + o.hangT + 0.45 : ({ shoot: 0.85, layup: 0.8, pass: 0.3, steal: 0.3, shove: 0.38, jump: 0.75, fall: o.dur || 1.25, stumble: 0.45, celebrate: 1.6, hold: 1, move: 0.8 }[o.anim] || 1);
+  const t0 = num('t0', 0), t1 = num('t1', defT1), tw = W / cols, th = Hh / rows;
+  renderer.setScissorTest(true); renderer.autoClear = false;
+  camera.aspect = tw / th; camera.fov = num('fov', 30); camera.updateProjectionMatrix();
+  const span = num('span', isD ? 9 : 7.5);
+  for (let i = 0; i < n; i++) {
+    const t = n > 1 ? t0 + (t1 - t0) * i / (n - 1) : t0, v = poseAt(rig, o, t);
+    setBall(rig, v);
+    const cy = isD ? Math.max(1.5, v.y + 1.25) : 1.15 + v.y * 0.6;
+    placeCam(v.x + (isD ? 0.25 : 0), cy, v.z, span); key.target.position.set(v.x, 0, 0); key.position.set(v.x + 4, 14, 9); key.target.updateMatrixWorld();
+    const cx = (i % cols) * tw, cyp = Hh - (Math.floor(i / cols) + 1) * th;
+    renderer.setViewport(cx, cyp, tw, th); renderer.setScissor(cx, cyp, tw, th); renderer.clear(); renderer.render(scene, camera);
+    label(`${o.anim}${o.variant ? ' v' + o.variant : ''} t=${t.toFixed(2)}${isD ? ' u=' + (t / o.slamT).toFixed(2) : ''}`, cx + 6, Hh - cyp - th + 6);
+  }
+  window.__rig = rig;
+} else {
+  const o = opts(), e = find(str('player', 'vantoro'));
+  const rig = createPlayerRig(e.def, e.team); scene.add(rig.group); if (o.fire) rig.setFire(o.fire);
+  window.__rig = rig; window.__o = o;
+  const isD = o.anim === 'dunk' || o.anim === 'oop';
+  camera.aspect = W / Hh; camera.fov = num('fov', 30); camera.updateProjectionMatrix();
+  const frame = (v) => {
+    setBall(rig, v);
+    placeCam(v.x + (isD ? 0.25 : 0), isD ? Math.max(1.5, v.y + 1.25) : 1.15 + v.y * 0.6, v.z, num('span', isD ? 9 : 7));
+    key.target.position.set(v.x, 0, 0); key.position.set(v.x + 4, 14, 9);
+    renderer.render(scene, camera);
+  };
+  if (q.has('play')) {
+    const slow = num('slow', 1), loop = num('loop', isD ? o.slamT + o.hangT + 0.8 : o.anim === 'move' ? 1e9 : (o.dur || 1.4));
+    let t = o.pre ? -0.4 : 0, last = performance.now();
+    const tick = (now) => {
+      const dt = Math.min(0.05, (now - last) / 1000) * slow; last = now; t += dt;
+      if (t > loop) { t = o.pre ? -0.4 : 0; }
+      const v = makeView(o, t); if (o.anim === 'move') v.x = ((v.x + 6) % 12) - 6;
+      rig.update(v, dt); frame(v); requestAnimationFrame(tick);
+    };
+    requestAnimationFrame(tick);
+  } else {
+    const v = poseAt(rig, o, num('t', 0)); frame(v); window.__v = v;
+  }
+  // numeric probes for the report: __probe() from the screenshot tool's --eval
+  window.__probe = (anim, variant, t, extra) => {
+    const oo = opts(Object.assign({ anim, variant }, extra || {})); const v = poseAt(rig, oo, t);
+    const hand = oo.hand > 0 ? rig.handR : rig.handL;
+    const r = (x) => Math.round(x * 1000) / 1000;
+    return { root: [r(v.x), r(v.y), r(v.z)], ball: [r(rig.ballPos.x - v.x), r(rig.ballPos.y - v.y), r(rig.ballPos.z - v.z)],
+      ballToRim: v.target ? r(rig.ballPos.distanceTo(v.target)) : null, hand: [r(hand.x - v.x), r(hand.y - v.y), r(hand.z - v.z)],
+      handL: [r(rig.handL.x - v.x), r(rig.handL.y - v.y), r(rig.handL.z - v.z)], handR: [r(rig.handR.x - v.x), r(rig.handR.y - v.y), r(rig.handR.z - v.z)],
+      head: [r(rig.headPos.x - v.x), r(rig.headPos.y - v.y), r(rig.headPos.z - v.z)], hasBall: v.hasBall };
+  };
+}
+if (q.has('selftest')) {
+  const out = { errors: [], n: 0, dunk: {}, reach: {} };
+  const anims = { move: [0], shoot: [0], layup: [0], dunk: [0, 1, 2, 3, 4, 5, 6, 7, 9], oop: [0], pass: [0, 1, 2, 3, 7], steal: [0], shove: [0], jump: [0, 1, 2, 5], fall: [0, 1], stumble: [0], celebrate: [0, 1, 2, 3, 4, 6], hold: [0], bogus: [0] };
+  window.__selftest = 'running';
+  (async () => {
+  for (const e of all.filter((_, i) => q.get('selftest') === 'all' || i % 4 === 1 || i === 6)) {
+    await new Promise((r) => setTimeout(r, 30));
+    const rig = createPlayerRig(e.def, e.team);
+    out.reach[e.def.id] = Object.fromEntries(Object.entries(rig.reach).map(([k, v]) => [k, +(v / e.def.height).toFixed(3)]));
+    for (const an in anims) for (const vr of anims[an]) for (const hand of [1, -1]) for (const ballOn of [0, 1]) {
+      const o = opts({ player: e.def.id, anim: an, variant: vr, hand, ball: ballOn, speed: an === 'move' ? 5 : 0, H: e.def.height });
+      rig.snap();
+      try {
+        for (let t = 0; t < 1.9; t += 1 / 30) {
+          const v = makeView(o, t); rig.update(v, 1 / 30); out.n++;
+          let ok = isFinite(rig.ballPos.x + rig.ballPos.y + rig.ballPos.z + rig.headPos.y + rig.chestPos.y);
+          for (const k in rig.bones) { const qq = rig.bones[k].quaternion; if (!isFinite(qq.x + qq.y + qq.z + qq.w)) ok = false; }
+          if (!ok) { out.errors.push(`NaN ${e.def.id} ${an} v${vr} t=${t.toFixed(2)}`); break; }
+        }
+        if (an === 'dunk' && vr < 8 && hand === 1 && ballOn) {
+          const v = poseAt(rig, o, o.slamT);
+          const hd = Math.min(rig.handR.distanceTo(RIM), rig.handL.distanceTo(RIM));
+          (out.dunk[e.def.id] = out.dunk[e.def.id] || []).push([+(rig.ballPos.distanceTo(RIM)).toFixed(3), +hd.toFixed(3)]);
+        }
+      } catch (err) { out.errors.push(`THROW ${e.def.id} ${an} v${vr}: ${String(err.stack || err).slice(0, 300)}`); }
+    }
+  }
+  window.__selftest = out; document.title = 'selftest done';
+  })();
+}
+document.getElementById('help').textContent = 'rig.html — ?lineup=1 | ?player=&anim=&variant=&t=&cam= | ?strip=anim&variant=&n= | ?play=1  ' + location.search;
+</script>
+</body>
+</html>

@@ -64,6 +64,7 @@ A living slime mold you can play with, a million agents strong
 | Model | Checks passed | Cost | Time | Code |
 | --- | --- | --- | --- | --- |
 | GPT-6.3 Astra, xhigh | 6 of 6 | $12.92 | 47 min | [astra-6.3](slime/astra-6.3) (1 left out) |
+| Opus 5.5, xhigh | 6 of 6 | $5.65 | 39 min | [opus-5.5](slime/opus-5.5) |
 | Gemini 4 Neon, xhigh | 5 of 6 | $2.27 | 1 h 0 min | [neon-4](slime/neon-4) |
 | Qwen4 35B | 5 of 6 | $0.14 | 1 h 0 min | [qwen4-35b](slime/qwen4-35b) |
 
@@ -203,9 +204,11 @@ Two on two, over the rim: arcade basketball with huge dunks
 
 | Model | Checks passed | Cost | Time | Code |
 | --- | --- | --- | --- | --- |
+| Fable 5.2, xhigh | 5 of 5 | $102.35 | 1 h 59 min | [fable-5.2](hoops/fable-5.2) |
 | Gemini 4 Neon, xhigh | 5 of 5 | $5.76 | 36 min | [neon-4](hoops/neon-4) |
 | GPT-6.3 Astra, xhigh | 5 of 5 | $8.54 | 35 min | [astra-6.3](hoops/astra-6.3) |
 | Opus 5.5, xhigh | 5 of 5 | $103.45 | 3 h 22 min | [opus-5.5](hoops/opus-5.5) |
+| Sonnet 5.5, xhigh | 5 of 5 | $108.88 | 4 h 17 min | [sonnet-5.5](hoops/sonnet-5.5) |
 | Qwen4 35B | 0 of 2 | $0.004 | 2 min | [qwen4-35b](hoops/qwen4-35b) |
 
 ## Business
@@ -362,6 +365,7 @@ A giant monster with weight to it, in a 3D language the model has never seen
 | GPT-6.3 Astra, xhigh | 5 of 5 | $13.77 | 41 min | [astra-6.3](cel-kaiju/astra-6.3) |
 | Opus 5.5, xhigh | 5 of 5 | $5.68 | 38 min | [opus-5.5](cel-kaiju/opus-5.5) |
 | Qwen4 35B | 5 of 5 | $0.077 | 33 min | [qwen4-35b](cel-kaiju/qwen4-35b) |
+| Sonnet 5.5, xhigh | 5 of 5 | $8.45 | 48 min | [sonnet-5.5](cel-kaiju/sonnet-5.5) |
 
 ### River otter
 

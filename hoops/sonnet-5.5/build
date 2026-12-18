@@ -1,0 +1,15 @@
+#!/usr/bin/env bash
+# Builds everything from a clean checkout: installs the (two) dependencies, bundles the game into dist/.
+# If the package registry or the bundler is unavailable it falls back to a no-bundle build using the vendored three.js.
+set -u
+cd "$(dirname "$0")"
+if [ ! -d node_modules/three ] || [ ! -x node_modules/.bin/esbuild ]; then
+  npm install --no-audit --no-fund --loglevel=error || echo "npm install failed"
+fi
+ok=0
+if [ -x node_modules/.bin/esbuild ] && node tools/build.mjs; then ok=1; fi
+if [ "$ok" -ne 1 ]; then
+  echo "bundling unavailable - using the no-bundle fallback build"
+  node tools/build-nobundle.mjs || exit 1
+fi
+test -f dist/index.html

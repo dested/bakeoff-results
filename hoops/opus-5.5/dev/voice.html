@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Announcer voice</title>
+<link rel="icon" href="data:,">
+<style>
+  :root { color-scheme: dark; }
+  body { margin: 0; padding: 16px; background: #111318; color: #e8e8ea; font: 14px/1.4 system-ui, sans-serif; }
+  h1 { font-size: 20px; margin: 0 0 8px; letter-spacing: 0.04em; }
+  .bar { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; margin: 8px 0 12px; }
+  button { background: #262a33; color: #fff; border: 1px solid #3a404c; border-radius: 6px; padding: 6px 10px; cursor: pointer; font: inherit; }
+  button:hover { background: #333946; }
+  button.ready { border-color: #2f7d4f; }
+  button.playing { background: #f5a300; color: #111; }
+  button.big { background: #c43b1c; border-color: #e0582f; font-weight: 600; }
+  #grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(230px, 1fr)); gap: 6px; }
+  #grid button { text-align: left; }
+  #grid button small { display: block; color: #9aa0ab; font-size: 11px; }
+  #grid button.playing small { color: #332; }
+  #status { color: #9aa0ab; font-variant-numeric: tabular-nums; }
+  progress { width: 220px; }
+  canvas { width: 100%; height: 120px; background: #0a0b0e; border-radius: 6px; display: block; margin: 8px 0; }
+  label { color: #c8ccd4; }
+  h2 { font-size: 13px; text-transform: uppercase; color: #9aa0ab; margin: 14px 0 6px; letter-spacing: 0.08em; }
+</style>
+</head>
+<body>
+<h1>RIMSHAKERS announcer</h1>
+<div class="bar">
+  <button id="prerender" class="big">Prerender all</button>
+  <progress id="prog" max="1" value="0"></progress>
+  <span id="status">idle</span>
+</div>
+<div class="bar">
+  <button id="playall">Play all</button>
+  <button id="stop">Stop</button>
+  <button id="matchup">Matchup (team vs team)</button>
+  <button id="prio">Priority test</button>
+  <button id="rnd">Random dunk</button>
+  <label>Reverb <input id="rev" type="range" min="0" max="0.6" step="0.01" value="0.12"></label>
+  <label>Volume <input id="vol" type="range" min="0" max="1.5" step="0.01" value="1"></label>
+</div>
+<canvas id="scope" width="1200" height="120"></canvas>
+<div id="grid"></div>
+<script type="module" src="./voice.ts"></script>
+</body>
+</html>

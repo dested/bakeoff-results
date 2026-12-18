@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>RIMSHAKERS — 2 on 2 Overdrive</title>
+<link rel="icon" href="data:,">
+<style>
+  html, body { margin: 0; background: #05060a; height: 100%; overflow: hidden; }
+  #splash { position: fixed; inset: 0; z-index: 50; display: flex; flex-direction: column; align-items: center; justify-content: center;
+    background: radial-gradient(ellipse at center, #2a1405 0%, #05060a 70%); transition: opacity .6s; }
+  #splash .t { font: italic 900 120px Impact, "Haettenschweiler", "Arial Black", "DejaVu Sans Condensed", sans-serif; letter-spacing: 4px;
+    background: linear-gradient(180deg, #fffbe0 0%, #ffe14a 30%, #ff9a00 58%, #ff2a00 100%); -webkit-background-clip: text; background-clip: text; color: transparent;
+    -webkit-text-stroke: 3px #1a0700; transform: rotate(-4deg); }
+  #splash .s { margin-top: 14px; font: italic 700 20px "Segoe UI", Roboto, "DejaVu Sans", sans-serif; letter-spacing: 10px; color: #ffcf40; }
+  #splash.gone { opacity: 0; pointer-events: none; }
+</style>
+</head>
+<body>
+<div id="splash"><div class="t">RIMSHAKERS</div><div class="s">2 ON 2 · OVERDRIVE BASKETBALL LEAGUE</div></div>
+<div id="app"></div>
+<script type="module" src="/src/main.ts"></script>
+</body>
+</html>

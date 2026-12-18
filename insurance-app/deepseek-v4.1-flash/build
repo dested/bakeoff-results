@@ -1,0 +1,35 @@
+#!/usr/bin/env bash
+# Build the Harbor & Pine web app into ./dist from a clean checkout.
+set -euo pipefail
+cd "$(dirname "$0")"
+
+if ! command -v node >/dev/null 2>&1; then
+  echo "Node.js is required (Node 20 or newer)." >&2
+  exit 1
+fi
+if ! command -v npm >/dev/null 2>&1; then
+  echo "npm is required." >&2
+  exit 1
+fi
+
+if [ -f package-lock.json ]; then
+  npm ci --no-audit --no-fund --prefer-offline
+else
+  npm install --no-audit --no-fund
+fi
+
+rm -rf dist
+CI=1 EXPO_NO_TELEMETRY=1 npx expo export --platform web --clear
+
+if [ ! -f dist/index.html ]; then
+  echo "Build finished without dist/index.html." >&2
+  exit 1
+fi
+
+# Expo copies public/ into the export, but copy again so the film soundtrack is
+# always present even if the bundler skips it.
+if [ -d public ]; then
+  cp -R public/. dist/
+fi
+
+echo "Built ./dist — start it with ./run --port 8080"

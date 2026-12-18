@@ -1,0 +1,7 @@
+#!/usr/bin/env bash
+# Builds RIMSHAKERS from a clean checkout into ./dist
+set -euo pipefail
+cd "$(dirname "$0")"
+if [ -f package-lock.json ]; then npm ci --include=dev --no-audit --no-fund; else npm install --include=dev --no-audit --no-fund; fi
+npx vite build
+echo "Build complete: dist/"

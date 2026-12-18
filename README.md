@@ -49,6 +49,7 @@ Paint one unforgettable scene with nothing but maths
 | --- | --- | --- | --- | --- |
 | Gemini 4 Neon, xhigh | 4 of 4 | $5.94 | 40 min | [neon-4](shader-scene/neon-4) |
 | GPT-6.3 Astra, xhigh | 4 of 4 | $6.77 | 31 min | [astra-6.3](shader-scene/astra-6.3) |
+| Kimi K3.1 Pro | 4 of 4 | $0.93 | 29 min | [kimi-k3.1-pro](shader-scene/kimi-k3.1-pro) |
 | Qwen4 35B | 4 of 4 | $0.092 | 35 min | [qwen4-35b](shader-scene/qwen4-35b) |
 
 ### Slime
@@ -198,6 +199,7 @@ Two on two, over the rim: arcade basketball with huge dunks
 | --- | --- | --- | --- | --- |
 | Gemini 4 Neon, xhigh | 5 of 5 | $5.76 | 36 min | [neon-4](hoops/neon-4) |
 | GPT-6.3 Astra, xhigh | 5 of 5 | $8.54 | 35 min | [astra-6.3](hoops/astra-6.3) |
+| Opus 5.5, xhigh | 5 of 5 | $103.45 | 3 h 22 min | [opus-5.5](hoops/opus-5.5) |
 | Qwen4 35B | 0 of 2 | $0.004 | 2 min | [qwen4-35b](hoops/qwen4-35b) |
 
 ## Business
@@ -284,6 +286,7 @@ An insurance app for a bad day: a crash, no signal and shaking hands
 
 | Model | Checks passed | Cost | Time | Code |
 | --- | --- | --- | --- | --- |
+| DeepSeek V4.1 Flash | 7 of 7 | $0.52 | 50 min | [deepseek-v4.1-flash](insurance-app/deepseek-v4.1-flash) |
 | Fable 5.2, xhigh | 7 of 7 | $190.39 | 3 h 4 min | [fable-5.2](insurance-app/fable-5.2) |
 | Gemini 4 Neon, xhigh | 7 of 7 | $6.14 | 35 min | [neon-4](insurance-app/neon-4) |
 | GPT-6.3 Astra, xhigh | 7 of 7 | $11.79 | 38 min | [astra-6.3](insurance-app/astra-6.3) |

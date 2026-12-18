@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover">
+<meta name="theme-color" content="#ffd6ec">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<title>Puff's Bubble Party</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='30' fill='%23ff9fd6'/%3E%3Cpath d='M32 12 Q34 28 50 32 Q34 36 32 52 Q30 36 14 32 Q30 28 32 12 Z' fill='%23fff6c2'/%3E%3Ccircle cx='32' cy='32' r='5' fill='%23fff'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="src/style.css">
+</head>
+<body>
+<div id="stage" aria-label="Puff's Bubble Party">
+  <div id="scene-wrap">
+    <div id="scene-a" class="scene-layer"></div>
+    <div id="scene-b" class="scene-layer"></div>
+  </div>
+  <canvas id="fx"></canvas>
+  <div id="puff-layer">
+    <div id="friend-0" class="puff friend" data-expr="idle"></div>
+    <div id="friend-1" class="puff friend" data-expr="idle"></div>
+    <div id="puff" class="puff" data-expr="idle"></div>
+    <div id="bed" class="bed"></div>
+  </div>
+  <canvas id="overlay-fx"></canvas>
+  <div id="ui-layer">
+    <div id="wishbar"></div>
+    <button id="portal" class="ui-el" aria-label="Choose a magic land"></button>
+    <div id="newland" class="ui-el"></div>
+    <div id="atlas" class="ui-el">
+      <div id="atlas-inner"></div>
+    </div>
+    <div id="hint" class="hint"></div>
+  </div>
+  <div id="fade"></div>
+  <div id="parent-gate" class="ui-el"></div>
+  <div id="parent-panel" role="dialog" aria-modal="true" aria-label="For grown-ups"></div>
+</div>
+<script type="module" src="src/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,16 @@
+import { chromium } from 'playwright-core';
+const exe = process.env.HOME + '/.cache/ms-playwright/chromium-1255/chrome-linux64/chrome';
+const browser = await chromium.launch({ executablePath: exe, headless: true, env: { ...process.env, DISPLAY: ':61' }, args: ['--no-sandbox','--ignore-gpu-blocklist','--use-angle=vulkan','--enable-features=Vulkan'] });
+const page = await browser.newPage({ viewport: { width: 640, height: 360 }, deviceScaleFactor: 1 });
+await page.goto('http://127.0.0.1:8123/?film=1&quality=high', { waitUntil: 'load' });
+await page.waitForTimeout(3000);
+const i1 = await page.evaluate(() => ({ intro: window.__marble.renderer.intro, cam: window.__marble.renderer.camera.position.toArray(), frames: window.__marble.frames, bounces: window.__marble.bounces, clock: window.__marble.renderer.clock }));
+console.log('t1', JSON.stringify(i1));
+await page.evaluate(() => { window.__marble.renderer.intro = 0; });
+await page.waitForTimeout(2000);
+const i2 = await page.evaluate(() => ({ intro: window.__marble.renderer.intro, cam: window.__marble.renderer.camera.position.toArray(), frames: window.__marble.frames, bounces: window.__marble.bounces, clock: window.__marble.renderer.clock }));
+console.log('t2', JSON.stringify(i2));
+await page.evaluate(() => { document.getElementById('top-shade').style.display='none'; document.getElementById('vignette').style.display='none'; });
+await page.waitForTimeout(800);
+await page.screenshot({ path: '/tmp/skytest_late.png' });
+await browser.close();

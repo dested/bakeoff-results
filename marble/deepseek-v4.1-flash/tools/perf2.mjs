@@ -1,0 +1,22 @@
+import { chromium } from 'playwright-core';
+const exe = process.env.HOME + '/.cache/ms-playwright/chromium-1255/chrome-linux64/chrome';
+const mode = process.argv[2] || 'llvm';
+const browser = await chromium.launch({ executablePath: exe, headless: true, env: { ...process.env, DISPLAY: ':61' }, args: ['--no-sandbox', ...(mode === 'llvm' ? ['--ignore-gpu-blocklist','--use-angle=vulkan','--enable-features=Vulkan'] : ['--enable-unsafe-swiftshader'])] });
+const page = await browser.newPage({ viewport: { width: 1280, height: 720 }, deviceScaleFactor: 1 });
+page.on('pageerror', (e) => console.log('ERR', e.message));
+await page.goto('http://127.0.0.1:8123/?film=1', { waitUntil: 'load' });
+await page.waitForTimeout(1500);
+const read = () => page.evaluate(() => ({ t: Math.round(performance.now()), frames: __marble.frames, calls: __marble.renderInfo.calls, sim: __marble.simTime }));
+async function rate(label, ms=3000) { const a = await read(); await page.waitForTimeout(ms); const b = await read(); console.log(label, 'fps=', ((b.frames-a.frames)/((b.t-a.t)/1000)).toFixed(1), 'calls=', b.calls); }
+await rate('default');
+await page.evaluate(() => { const r = __marble.renderer; r.pixelRatio = () => 0.45; r.resize(); });
+await rate('pr0.45');
+await page.evaluate(() => { const r = __marble.renderer; r.water.visible = false; });
+await rate('no water');
+await page.evaluate(() => { const r = __marble.renderer; r.sky.visible = false; });
+await rate('no sky');
+await page.evaluate(() => { const r = __marble.renderer; r.scene.traverse(o => { if (o.isSprite) o.visible = false; }); });
+await rate('no sprites');
+await page.evaluate(() => { const r = __marble.renderer; r.scene.traverse(o => { if (o.isMesh && o !== r.sky && o !== r.water && o !== r.marble.mesh) o.visible = false; }); });
+await rate('only marble + water');
+await browser.close();

@@ -1,0 +1,17 @@
+import { chromium } from 'playwright-core';
+const exe = process.env.HOME + '/.cache/ms-playwright/chromium-1255/chrome-linux64/chrome';
+const mode = process.argv[2] || 'llvm';
+const url = process.argv[3] || 'http://127.0.0.1:8123/?film=1';
+const browser = await chromium.launch({ executablePath: exe, headless: true, env: { ...process.env, DISPLAY: ':61' }, args: ['--no-sandbox', ...(mode === 'llvm' ? ['--ignore-gpu-blocklist','--use-angle=vulkan','--enable-features=Vulkan'] : ['--enable-unsafe-swiftshader'])] });
+const page = await browser.newPage({ viewport: { width: 1280, height: 720 }, deviceScaleFactor: 1 });
+page.on('pageerror', (e) => console.log('ERR', e.message));
+const t0 = Date.now();
+await page.goto(url, { waitUntil: 'load' });
+console.log('load', Date.now() - t0, 'ms');
+const read = () => page.evaluate(() => ({ t: Math.round(performance.now()), frames: __marble.frames, simTime: __marble.simTime, bounces: __marble.bounces, fps: __marble.fps, q: __marble.quality, info: __marble.renderInfo, state: __marble.state }));
+console.log(JSON.stringify(await read()));
+await page.waitForTimeout(2000);
+console.log(JSON.stringify(await read()));
+await page.waitForTimeout(3000);
+console.log(JSON.stringify(await read()));
+await browser.close();

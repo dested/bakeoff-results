@@ -1,0 +1,10 @@
+<!doctype html><html><head><meta charset="utf-8"><link rel="stylesheet" href="../src/style.css">
+<style>body{background:radial-gradient(circle at 50% 35%,#a9e6ff,#ffd9ec 55%,#c5f2d6)} .wrap{position:relative;width:1180px;height:820px}</style></head>
+<body><div class="wrap" id="w"></div>
+<script type="module">
+import { puffSVG } from '../src/puff.js';
+const items = [
+ ['p1','main','meadow','idle',1,40,20,440],['p2','main','lagoon','happy',1,500,20,440],['p3','main','disco','idle',0,40,400,380],['p4','main','castle','sleep',0,450,400,380],['p5','peach','sky','wink',0,840,40,300],['p6','mint','meadow','toot',1,860,420,280],['p7','main','meadow','ooh',0,420,620,190]
+];
+document.getElementById('w').innerHTML = items.map(([id,pal,land,expr,blink,x,y,s])=>`<div class="puff" id="${id}" style="left:${x}px;top:${y}px;width:${s}px;height:${s}px" data-land="${land}" data-expr="${expr}" data-blink="${blink}">${puffSVG(id,pal)}</div>`).join('');
+</script></body></html>

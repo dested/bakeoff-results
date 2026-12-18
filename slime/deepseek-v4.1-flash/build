@@ -1,0 +1,19 @@
+#!/usr/bin/env bash
+set -euo pipefail
+cd "$(dirname "$0")"
+
+rm -rf dist
+mkdir -p dist
+cp src/index.html src/style.css dist/
+
+if command -v bun >/dev/null 2>&1; then
+  bun build src/main.js --outfile dist/app.js --target browser --format iife
+else
+  echo "bun is required to build" >&2
+  exit 1
+fi
+
+test -s dist/index.html
+test -s dist/app.js
+test -s dist/style.css
+echo "built dist/ ($(du -sh dist | cut -f1))"

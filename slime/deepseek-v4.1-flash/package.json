@@ -1,0 +1,11 @@
+{
+  "name": "lumen-slime",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "A living, playable multi-species Physarum simulation on the GPU",
+  "scripts": {
+    "build": "./build",
+    "start": "./run --port 8080"
+  }
+}

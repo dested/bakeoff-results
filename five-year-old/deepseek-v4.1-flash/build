@@ -1,0 +1,12 @@
+#!/usr/bin/env bash
+set -euo pipefail
+cd "$(dirname "$0")"
+rm -rf dist
+mkdir -p dist
+cp -r index.html src assets dist/ 2>/dev/null || true
+node -e "
+const fs=require('fs');
+const p='dist/index.html';
+if(!fs.existsSync(p)){console.error('missing index.html');process.exit(1)}
+console.log('built dist/ ('+(fs.readdirSync('dist/src').length)+' source files)');
+"

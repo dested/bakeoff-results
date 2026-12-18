@@ -72,6 +72,7 @@ A living slime mold you can play with, a million agents strong
 | Fable 5.2, xhigh | 6 of 6 | $8.70 | 37 min | [fable-5.2](slime/fable-5.2) |
 | GPT-6.3 Astra, xhigh | 6 of 6 | $12.92 | 47 min | [astra-6.3](slime/astra-6.3) (1 left out) |
 | Opus 5.5, xhigh | 6 of 6 | $5.65 | 39 min | [opus-5.5](slime/opus-5.5) |
+| DeepSeek V4.1 Flash | 5 of 6 | $0.14 | 1 h 0 min | [deepseek-v4.1-flash](slime/deepseek-v4.1-flash) |
 | Gemini 4 Neon, xhigh | 5 of 6 | $2.27 | 1 h 0 min | [neon-4](slime/neon-4) |
 | Qwen4 35B | 5 of 6 | $0.14 | 1 h 0 min | [qwen4-35b](slime/qwen4-35b) |
 | Sonnet 5.5, xhigh | 5 of 6 | $4.18 | 54 min | [sonnet-5.5](slime/sonnet-5.5) |
@@ -109,6 +110,7 @@ Roll a marble through a world that never ends
 
 | Model | Checks passed | Cost | Time | Code |
 | --- | --- | --- | --- | --- |
+| DeepSeek V4.1 Flash | 5 of 5 | $0.39 | 50 min | [deepseek-v4.1-flash](marble/deepseek-v4.1-flash) |
 | Fable 5.2, xhigh | 5 of 5 | $53.50 | 2 h 21 min | [fable-5.2](marble/fable-5.2) |
 | Gemini 4 Neon, xhigh | 5 of 5 | $6.19 | 41 min | [neon-4](marble/neon-4) |
 | GPT-6.3 Astra, xhigh | 5 of 5 | $8.65 | 32 min | [astra-6.3](marble/astra-6.3) |
@@ -124,6 +126,7 @@ A game for a five-year-old who can't read yet
 
 | Model | Checks passed | Cost | Time | Code |
 | --- | --- | --- | --- | --- |
+| DeepSeek V4.1 Flash | 6 of 6 | $0.35 | 32 min | [deepseek-v4.1-flash](five-year-old/deepseek-v4.1-flash) |
 | Fable 5.2, xhigh | 6 of 6 | $55.95 | 2 h 13 min | [fable-5.2](five-year-old/fable-5.2) |
 | Gemini 4 Neon, xhigh | 6 of 6 | $5.12 | 30 min | [neon-4](five-year-old/neon-4) |
 | GPT-6.3 Astra, xhigh | 6 of 6 | $10.17 | 40 min | [astra-6.3](five-year-old/astra-6.3) |

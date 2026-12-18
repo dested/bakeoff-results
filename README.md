@@ -12,6 +12,7 @@ Two minutes of music, computed from nothing
 
 | Model | Checks passed | Cost | Time | Code |
 | --- | --- | --- | --- | --- |
+| DeepSeek V4.1 Flash | 6 of 6 | $0.25 | 23 min | [deepseek-v4.1-flash](js-song/deepseek-v4.1-flash) (1 left out) |
 | Fable 5.2, xhigh | 6 of 6 | $6.37 | 22 min | [fable-5.2](js-song/fable-5.2) (1 left out) |
 | Gemini 4 Neon, xhigh | 6 of 6 | $4.09 | 27 min | [neon-4](js-song/neon-4) (1 left out) |
 | GPT-6.3 Astra, xhigh | 6 of 6 | $5.55 | 30 min | [astra-6.3](js-song/astra-6.3) (1 left out) |
@@ -371,6 +372,7 @@ Model a creature in Blender and make it walk
 | GPT-6.3 Astra, xhigh | 4 of 4 | $8.62 | 40 min | [astra-6.3](blender-creature/astra-6.3) (1 left out) |
 | Opus 5.5, xhigh | 4 of 4 | $16.34 | 1 h 50 min | [opus-5.5](blender-creature/opus-5.5) |
 | Qwen4 35B | 4 of 4 | $0.13 | 57 min | [qwen4-35b](blender-creature/qwen4-35b) |
+| Sonnet 5.5, xhigh | 4 of 4 | $11.72 | 1 h 55 min | [sonnet-5.5](blender-creature/sonnet-5.5) (1 left out) |
 
 ### Kaiju
 
@@ -380,6 +382,7 @@ A giant monster with weight to it, in a 3D language the model has never seen
 
 | Model | Checks passed | Cost | Time | Code |
 | --- | --- | --- | --- | --- |
+| DeepSeek V4.1 Flash | 5 of 5 | $0.20 | 14 min | [deepseek-v4.1-flash](cel-kaiju/deepseek-v4.1-flash) |
 | Fable 5.2, xhigh | 5 of 5 | $12.13 | 33 min | [fable-5.2](cel-kaiju/fable-5.2) |
 | Gemini 4 Neon, xhigh | 5 of 5 | $4.63 | 26 min | [neon-4](cel-kaiju/neon-4) |
 | GPT-6.3 Astra, xhigh | 5 of 5 | $13.77 | 41 min | [astra-6.3](cel-kaiju/astra-6.3) |

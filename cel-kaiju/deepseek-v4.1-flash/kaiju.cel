@@ -1,0 +1,291 @@
+asset kaiju "Cinderhorn Behemoth" complexity=10
+
+// ---- genes: four ages of the same monster ------------------------------
+let way = byseed(0, 1, 2, 3)
+let hideC  = sel(way, #3a2022, #3e5870, #1f2c4d, #4a4a35)
+let bellyC = sel(way, #96432b, #c7dced, #3f6089, #97906a)
+let plateC = sel(way, #9d6a4d, #8fb5cf, #c96a7a, #a98b45)
+let darkC  = sel(way, #1b1014, #172738, #0e1430, #231f19)
+let glowC  = sel(way, #ffd447, #a8f3ff, #62ffd4, #ffe07a)
+let PH = byseed(1.0, .94, 1.06, .98)
+
+// ---- body masses: low heavy rump, barrel chest, shoulder hump -----------
+ball hips at=(0, 4.064, -2.6) r=(2.85, 2.3, 2.6) color=hideC under=bellyC segs=22 rings=13 joint
+ball torso on=hips at=(0, .55, 2.2) r=(3.4, 2.9, 3.9) color=hideC under=bellyC segs=24 rings=14 joint
+ball hump on=torso at=(0, 1.55, 1.0) r=(2.8, 1.95, 2.55) color=hideC segs=22 rings=13
+ball neck on=torso at=(0, .95, 3.35) r=(2.3, 1.9, 2.0) color=hideC under=bellyC segs=18 rings=11
+
+// ---- furnace heart: big glowing core caged in a rock ring and dark ribs -
+ball core on=torso at=(0, -.5, 3.45) r=(1.6, 1.8, 1.45) color=glowC ink=glow segs=20 rings=12 joint
+torus frame on=torso at=(0, -.5, 3.72) rot=(-90, 0, 0) R=1.98 r=.44 color=plateC surface=rock segs=24 sides=8
+tube rib x4 on=torso at=(0, -.5, 4.25) row=(.78, 0, 0) pts=[0,-1.82,-.5 0,-1.0,.05 0,0,.7 0,1.0,.05 0,1.82,-.5] r=.17 smooth sides=6 color=darkC
+ball rivetT on=torso at=(0, 1.48, 3.96) r=.22 color=darkC segs=8 rings=5
+ball rivetB on=torso at=(0, -2.48, 3.96) r=.22 color=darkC segs=8 rings=5
+ball rivetU on=torso at=(1.4, .9, 3.96) mirror r=.22 color=darkC segs=8 rings=5
+ball rivetL on=torso at=(1.4, -1.9, 3.96) mirror r=.22 color=darkC segs=8 rings=5
+ball rivetS on=torso at=(1.86, -.5, 3.96) mirror r=.2 color=darkC segs=8 rings=5
+ball rivetM on=torso at=(.95, .48, 4.02) mirror r=.18 color=darkC segs=8 rings=5
+ball rivetX on=torso at=(1.62, .64, 3.95) mirror r=.18 color=darkC segs=7 rings=4
+ball rivetY on=torso at=(1.62, -1.64, 3.95) mirror r=.18 color=darkC segs=7 rings=4
+// ---- glowing seams and hide fissures ------------------------------------
+ball fissA on=torso surf=(54, 26) lift=-.05 mirror r=(.2,.15,.95) color=glowC ink=glow segs=8 rings=5
+ball fissB on=torso surf=(82, 12) lift=-.05 mirror r=(.19,.14,.82) color=glowC ink=glow segs=8 rings=5
+ball fissC on=torso surf=(68, -12) lift=-.05 mirror r=(.18,.13,.75) color=glowC ink=glow segs=8 rings=5
+ball fissD on=hips surf=(66, 26) lift=-.05 mirror r=(.19,.14,.82) color=glowC ink=glow segs=8 rings=5
+ball fissE on=hips surf=(90, 4) lift=-.05 mirror r=(.18,.13,.72) color=glowC ink=glow segs=8 rings=5
+ball fissF on=hips surf=(116, -6) lift=-.05 mirror r=(.16,.12,.68) color=glowC ink=glow segs=8 rings=5
+
+// ---- head: huge anvil skull, heavy brow, underbite jaw ------------------
+ball head on=torso at=(0, 2.3, 4.75) r=(2.85, 2.2, 2.5) color=hideC under=bellyC segs=26 rings=15 joint
+ball brow on=head at=(1.15, 1.05, 1.85) rot=(0, 0, 18) mirror r=(1.15,.36,.68) color=plateC surface=rock segs=12 rings=7
+ball throat on=head at=(0, -1.55, 1.0) r=(1.1,.32,.72) color=glowC ink=glow segs=14 rings=7
+ball jawPivot on=head at=(0, -1.0, -.9) r=.32 color=hideC joint
+ball jaw on=jawPivot at=(0, -.55, 1.35) r=(2.3, 1.05, 2.15) color=hideC under=bellyC segs=22 rings=13
+
+// two faces: bright fanged grin, and a scowl shown in roar and charge
+face faceLook on=head eyes=round mouth=fang size=.25 spacing=27 eyeY=10 mouthY=-27 mouthW=.55 iris=glowC skin=bellyC brows=darkC detail=.55 joint
+face faceFury on=head eyes=round mouth=fang lid=.62 size=.25 spacing=27 eyeY=10 mouthY=-27 mouthW=.55 iris=glowC skin=bellyC brows=darkC detail=.55 joint
+
+// tusks, fangs and teeth
+cone tusk on=jaw at=(1.5, -.15, 1.25) rot=(25, 0, -28) mirror h=1.75 r=.44 depth=.9 color=light(plateC, .32) bands=[.82:darkC] segs=8
+cone tusk2 on=jaw at=(1.95, .1, .65) rot=(12, 0, -52) mirror h=1.1 r=.32 depth=.85 color=light(plateC, .3) bands=[.82:darkC] segs=7
+cone tooth x7 on=jaw at=(0, .62, 1.65) row=(.46, 0, 0) rot=(8, 0, 0) h=.65 r=.19 color=light(plateC, .3) segs=5
+cone toothB x5 on=jaw at=(0, .7, 1.0) row=(.62, 0, 0) rot=(4, 0, 0) h=.52 r=.17 color=light(plateC, .3) segs=5
+cone toothSide x3 on=jaw at=(1.2, .6, 1.4) row=(0, .1, -.45) rot=(10, 0, -10) h=.5 r=.16 color=light(plateC, .3) mirror segs=5
+limb fangUp on=head at=(1.5, -.75, 1.85) rot=(-15, 0, 0) mirror len=.95 r=(.3,.05) color=light(plateC, .32) bands=[.72:darkC] segs=7
+
+// nostrils, great horns, crown and cheek spikes
+ball nostril on=head surf=(15, 14) lift=-.03 mirror r=(.32,.2,.3) color=darkC segs=8 rings=5
+tube horn on=head at=(1.75, .5, .45) mirror pts=[0,0,0 .98,.2,.34 1.72,.83,.7 1.98,1.72,.9 1.72,2.53,.7 1.2,3.05,.28] r=(.92,.07) smooth sides=7 color=plateC
+torus hornRing on=head at=(2.25, .57, .55) mirror rot=(10, 0, -80) R=.8 r=.22 color=darkC segs=16 sides=6
+cone crown x3 on=head at=(1.35, 1.55, -.25) row=(0, -.06, -.5) rot=(-25, 0, -24) h=(1.2-.24*i) r=(.38-.07*i) color=plateC bands=[.7:darkC] mirror segs=6
+cone browHorn on=head at=(0, 1.7, .85) rot=(38, 0, 0) h=1.2 r=.55 depth=.85 color=plateC bands=[.78:darkC] segs=8
+cone cheek x2 on=head at=(2.4, -.25, .25) row=(0, 0, -.55) rot=(-8, 0, -72) h=(1.05-.33*i) r=(.36-.08*i) color=plateC bands=[.7:darkC] mirror segs=6
+ball headScuteA on=head surf=(58, 44) lift=-.07 mirror r=(.32,.24,.4) color=plateC surface=rock segs=7 rings=4
+ball headScuteB on=head surf=(88, 30) lift=-.07 mirror r=(.32,.24,.4) color=plateC surface=rock segs=7 rings=4
+ball headScuteC on=head surf=(112, 12) lift=-.07 mirror r=(.3,.22,.38) color=plateC surface=rock segs=7 rings=4
+ball headScuteD on=head surf=(70, 18) lift=-.07 mirror r=(.28,.22,.36) color=plateC surface=rock segs=7 rings=4
+ball jawScuteA on=jaw surf=(80, 22) lift=-.07 mirror r=(.3,.22,.38) color=plateC surface=rock segs=7 rings=4
+ball jawScuteB on=jaw surf=(104, 0) lift=-.07 mirror r=(.28,.22,.36) color=plateC surface=rock segs=7 rings=4
+ball earGlow on=head surf=(84, 2) lift=-.04 mirror r=(.2,.14,.36) color=glowC ink=glow segs=7 rings=4
+cone browlet on=head at=(1.95, 1.15, .95) rot=(-8, 0, -38) mirror h=.6 r=.22 color=plateC bands=[.7:darkC] segs=5
+cone cheekB on=head at=(2.5, .35, -.35) row=(0, 0, -.5) rot=(-4, 0, -78) h=(.62-.14*i) r=(.24-.04*i) color=plateC bands=[.7:darkC] mirror segs=5
+ball headScuteE on=head surf=(42, 52) lift=-.07 r=(.3,.22,.38) color=plateC surface=rock mirror segs=7 rings=4
+ball headScuteF on=head surf=(100, 44) lift=-.07 r=(.3,.22,.38) color=plateC surface=rock mirror segs=7 rings=4
+ball headScuteG on=head surf=(138, 28) lift=-.07 r=(.28,.22,.36) color=plateC surface=rock mirror segs=7 rings=4
+ball jawScuteC on=jaw surf=(58, -8) lift=-.07 r=(.28,.22,.36) color=plateC surface=rock mirror segs=7 rings=4
+ball jawScuteD on=jaw surf=(122, -12) lift=-.07 r=(.26,.2,.34) color=plateC surface=rock mirror segs=7 rings=4
+// ---- forelimbs: knuckle-walking towers with rock pauldrons -------------
+ball arm on=torso at=(2.85, .35, 1.35) mirror r=(1.6, 1.45, 1.6) color=hideC segs=18 rings=11 joint
+limb upperArm on=arm at=(0, -.1, 0) rot=(-18, 0, 4) len=2.05 r=(1.08,.9) color=hideC segs=12
+limb elbow on=upperArm at=end rot=(-10, 0, 0) len=2.02 r=(.95,.85) color=hideC segs=12 joint
+ball fist on=elbow at=end r=(1.2, 1.0, 1.3) color=hideC under=bellyC segs=16 rings=10
+cone knuckle x3 on=fist at=(0, -.22, 1.05) row=(.78, 0, 0) rot=(120, 0, 0) h=1.0 r=.36 color=plateC bands=[.55:darkC] segs=6
+cone kSpike x3 on=fist at=(0, .55, .82) row=(.62, 0, 0) rot=(40, 0, 0) h=.58 r=.22 color=plateC bands=[.6:darkC] segs=5
+cone elbowSpike on=elbow at=(0, -.25, -.55) rot=(-100, 0, 0) h=1.05 r=.38 color=plateC bands=[.62:darkC] segs=6
+torus armBand on=upperArm at=(0, -1.1, 0) R=1.05 r=.24 color=plateC surface=rock segs=16 sides=6
+torus cuff on=elbow at=(0, -.55, 0) R=.98 r=.24 color=plateC surface=rock segs=16 sides=6
+torus wristRing on=elbow at=(0, -1.65, 0) R=.86 r=.2 color=darkC segs=16 sides=6
+ball pauldron on=arm at=(0, .5, -.05) r=(1.85, 1.35, 1.85) color=plateC surface=rock segs=18 rings=11
+cone pspike x3 on=arm at=(.6, 1.45, -.55) row=(0, 0, .55) rot=(-12, 0, -26) h=(1.25-.2*i) r=(.44-.06*i) color=plateC bands=[.68:darkC] segs=6
+cone pspike2 x2 on=arm at=(1.05, 1.15, .35) row=(0, 0, .5) rot=(15, 0, -48) h=(.75-.15*i) r=(.28-.05*i) color=plateC bands=[.68:darkC] segs=5
+ball armScuteA on=arm surf=(50, 40) lift=-.08 r=(.36,.26,.44) color=plateC surface=rock segs=7 rings=4
+ball armScuteB on=arm surf=(95, 28) lift=-.08 r=(.36,.26,.44) color=plateC surface=rock segs=7 rings=4
+ball armScuteC on=arm surf=(135, 35) lift=-.08 r=(.34,.26,.42) color=plateC surface=rock segs=7 rings=4
+ball armScuteD on=arm surf=(25, 35) lift=-.08 r=(.34,.25,.42) color=plateC surface=rock segs=7 rings=4
+ball armScuteE on=arm surf=(75, 50) lift=-.08 r=(.34,.25,.42) color=plateC surface=rock segs=7 rings=4
+ball armScuteF on=arm surf=(112, 48) lift=-.08 r=(.34,.25,.42) color=plateC surface=rock segs=7 rings=4
+ball upperScuteA on=upperArm at=(.85, -.7, .15) r=(.26,.42,.3) color=plateC surface=rock segs=7 rings=4
+ball upperScuteB on=upperArm at=(.7, -1.5, -.35) r=(.24,.38,.28) color=plateC surface=rock segs=7 rings=4
+ball foreScuteA on=elbow at=(.74, -1.1, -.25) r=(.24,.4,.28) color=plateC surface=rock segs=7 rings=4
+ball foreScuteB on=elbow at=(.6, -.9, .55) r=(.22,.36,.26) color=plateC surface=rock segs=7 rings=4
+ball fistScuteA on=fist at=(.3, .62, .35) r=(.3,.24,.34) color=plateC surface=rock segs=7 rings=4
+ball fistScuteB on=fist at=(-.35, .5, -.55) r=(.28,.22,.32) color=plateC surface=rock segs=7 rings=4
+ball upperScuteC on=upperArm at=(-.3, -1.2, .7) r=(.24,.36,.26) color=plateC surface=rock segs=7 rings=4
+ball foreScuteC on=elbow at=(.1, -1.4, .62) r=(.22,.34,.24) color=plateC surface=rock segs=7 rings=4
+ball fistScuteC on=fist at=(.65, .15, .95) r=(.26,.2,.3) color=plateC surface=rock segs=7 rings=4
+cone kSpike2 on=fist at=(0, .15, 1.15) rot=(65, 0, 0) h=.45 r=.2 color=plateC bands=[.6:darkC] segs=5
+ball armVent on=elbow at=(.78, -.55, .15) r=(.28,.62,.18) color=glowC ink=glow segs=8 rings=5
+ball armVent2 on=upperArm at=(.88, -.55, .1) r=(.24,.5,.16) color=glowC ink=glow segs=8 rings=5
+
+// ---- hind legs: short pillars with heavy clawed feet -------------------
+ball thigh on=hips at=(2.15, -.2, -.4) mirror r=(1.6, 1.5, 1.55) color=hideC segs=18 rings=11 joint
+limb leg on=thigh at=(0, -.1, 0) rot=(-8, 0, 6) len=1.78 r=(1.12,.86) color=hideC segs=12
+limb shin on=leg at=end rot=(-8, 0, -4) len=1.38 r=(.86,.64) color=hideC segs=10 joint
+ball foot on=shin at=end r=(1.22,.58,1.45) color=hideC under=bellyC segs=16 rings=10
+cone toe x3 on=foot at=(0, -.05, 1.05) row=(.66, 0, 0) rot=(116, 0, 0) h=.85 r=.3 color=plateC bands=[.55:darkC] segs=6
+cone heel on=foot at=(0, .15, -1.05) rot=(-100, 0, 0) h=.7 r=.27 color=plateC bands=[.6:darkC] segs=5
+cone kneeSpike on=shin at=(0, .1, .58) rot=(55, 0, 0) h=.85 r=.34 color=plateC bands=[.62:darkC] segs=6
+torus kneeRing on=shin at=(0, -.25, 0) R=.86 r=.22 color=plateC surface=rock segs=16 sides=6
+ball tScuteA on=thigh surf=(56, 30) lift=-.08 r=(.38,.27,.48) color=plateC surface=rock segs=7 rings=4
+ball tScuteB on=thigh surf=(84, 4) lift=-.08 r=(.38,.27,.48) color=plateC surface=rock segs=7 rings=4
+ball tScuteC on=thigh surf=(66, -20) lift=-.08 r=(.36,.26,.44) color=plateC surface=rock segs=7 rings=4
+ball tScuteD on=thigh surf=(130, 10) lift=-.08 r=(.34,.25,.42) color=plateC surface=rock segs=7 rings=4
+ball tScuteE on=thigh surf=(155, -15) lift=-.08 r=(.32,.24,.4) color=plateC surface=rock segs=7 rings=4
+ball tScuteF on=thigh surf=(104, 26) lift=-.08 r=(.34,.25,.42) color=plateC surface=rock segs=7 rings=4
+ball tScuteG on=thigh surf=(42, -20) lift=-.08 r=(.34,.25,.42) color=plateC surface=rock segs=7 rings=4
+ball sScuteC on=shin at=(.5, -1.0, -.3) r=(.2,.32,.24) color=plateC surface=rock segs=7 rings=4
+ball footScuteA on=foot at=(.78, .32, .35) r=(.28,.24,.34) color=plateC surface=rock segs=7 rings=4
+ball footScuteB on=foot at=(-.55, .38, -.35) r=(.26,.22,.32) color=plateC surface=rock segs=7 rings=4
+ball toePlate x2 on=foot at=(.35, .46, 1.0) row=(.68, 0, 0) r=(.2,.16,.26) color=plateC surface=rock segs=6 rings=4
+cone dewclaw on=foot at=(-.85, .05, .55) rot=(105, 0, 55) h=.5 r=.2 color=plateC bands=[.58:darkC] segs=5
+ball sScuteA on=shin at=(.55, -.55, .35) r=(.22,.34,.26) color=plateC surface=rock segs=7 rings=4
+ball sScuteB on=shin at=(-.2, -.8, -.5) r=(.2,.32,.24) color=plateC surface=rock segs=7 rings=4
+ball legVent on=thigh surf=(112, 16) lift=-.05 r=(.14,.12,.52) color=glowC ink=glow segs=8 rings=5
+
+// ---- heavy curling tail with spiked club --------------------------------
+limb tail1 on=hips at=(0, -.64, -2.1) rot=(52, -20, 0) len=2.4 r=(1.55,1.3) color=hideC segs=12 joint
+limb tail2 on=tail1 at=end rot=(20, 0, 34) len=2.0 r=(1.3,1.08) color=hideC segs=12 joint
+limb tail3 on=tail2 at=end rot=(6, 0, 28) len=1.9 r=(1.08,.88) color=hideC segs=10 joint
+limb tail4 on=tail3 at=end rot=(2, 0, 20) len=1.8 r=(.88,.68) color=hideC segs=10 joint
+limb tail5 on=tail4 at=end rot=(-16, 0, 12) len=1.6 r=(.68,.48) color=hideC segs=10 joint
+torus tailRing1 on=tail1 at=(0, -1.15, 0) R=1.42 r=.24 color=plateC surface=rock segs=16 sides=6
+torus tailRing2 on=tail2 at=(0, -1.0, 0) R=1.1 r=.19 color=plateC surface=rock segs=16 sides=6
+torus tailRing3 on=tail3 at=(0, -.9, 0) R=.86 r=.16 color=plateC surface=rock segs=16 sides=6
+torus tailRing4 on=tail4 at=(0, -.8, 0) R=.76 r=.18 color=plateC surface=rock segs=16 sides=6
+torus tailRing5 on=tail5 at=(0, -.6, 0) R=.56 r=.16 color=darkC segs=16 sides=6
+cone tailSpike1 x2 on=tail1 at=(0, -.75, -.55) row=(0, -.75, -.08) rot=(-90, 0, 0) h=(1.25-.12*i) r=(.42-.04*i) color=plateC bands=[.65:darkC] segs=6
+cone tailSpike2 x2 on=tail2 at=(0, -.65, -.45) row=(0, -.7, -.06) rot=(-90, 0, 0) h=(1.05-.12*i) r=(.36-.04*i) color=plateC bands=[.65:darkC] segs=6
+cone tailSpike3 x2 on=tail3 at=(0, -.55, -.4) row=(0, -.65, -.05) rot=(-90, 0, 0) h=(.9-.1*i) r=(.32-.04*i) color=plateC bands=[.65:darkC] segs=6
+cone tailSpike4 on=tail4 at=(0, -.5, -.35) rot=(-90, 0, 0) h=.72 r=.28 color=plateC bands=[.65:darkC] segs=6
+cone tailSpike5 on=tail5 at=(0, -.45, -.3) rot=(-90, 0, 0) h=.55 r=.23 color=plateC bands=[.65:darkC] segs=5
+cone tailSide1 x2 on=tail1 at=(1.0, -.6, 0) row=(0, -.85, 0) rot=(0, 0, -72) h=(1.0-.15*i) r=(.36-.05*i) color=plateC bands=[.65:darkC] mirror segs=6
+cone tailSide2 x2 on=tail2 at=(.85, -.55, 0) row=(0, -.8, 0) rot=(0, 0, -72) h=(.85-.13*i) r=(.32-.04*i) color=plateC bands=[.65:darkC] mirror segs=6
+cone tailSide3 on=tail3 at=(.7, -.6, 0) rot=(0, 0, -72) h=.7 r=.27 color=plateC bands=[.65:darkC] mirror segs=6
+cone tailSide4 on=tail4 at=(.55, -.55, 0) rot=(0, 0, -72) h=.55 r=.22 color=plateC bands=[.65:darkC] mirror segs=5
+cone tailSide5 on=tail5 at=(.42, -.45, 0) rot=(0, 0, -72) h=.42 r=.18 color=plateC bands=[.65:darkC] mirror segs=5
+ball tailScute1 x2 on=tail1 at=(.95, -.45, -.55) row=(0, -.75, -.05) r=(.32,.34,.36) color=plateC surface=rock mirror segs=7 rings=4
+ball tailScute2 x2 on=tail2 at=(.78, -.4, -.45) row=(0, -.65, -.04) r=(.28,.3,.32) color=plateC surface=rock mirror segs=7 rings=4
+ball tailScute3 x2 on=tail3 at=(.62, -.4, -.38) row=(0, -.6, -.04) r=(.25,.27,.28) color=plateC surface=rock mirror segs=7 rings=4
+ball tailScute4 x2 on=tail4 at=(.48, -.35, -.3) row=(0, -.55, -.03) r=(.22,.24,.25) color=plateC surface=rock mirror segs=7 rings=4
+ball tailScute5 on=tail5 at=(.34, -.3, -.24) r=(.2,.22,.22) color=plateC surface=rock mirror segs=7 rings=4
+ball tailRidge1 x3 on=tail1 at=(0, -.4, -1.12) row=(0, -.8, -.06) r=(.3,.34,.24) color=plateC surface=rock segs=7 rings=4
+ball tailRidge2 x2 on=tail2 at=(0, -.35, -.96) row=(0, -.7, -.05) r=(.26,.3,.22) color=plateC surface=rock segs=7 rings=4
+ball tailRidge3 x2 on=tail3 at=(0, -.35, -.8) row=(0, -.65, -.04) r=(.23,.27,.2) color=plateC surface=rock segs=7 rings=4
+ball tailRidge4 x2 on=tail4 at=(0, -.3, -.64) row=(0, -.6, -.03) r=(.2,.24,.18) color=plateC surface=rock segs=7 rings=4
+ball tailRidge5 on=tail5 at=(0, -.3, -.46) r=(.18,.2,.16) color=plateC surface=rock segs=7 rings=4
+cone tailSpikeB1 x2 on=tail1 at=(.5, -.4, -.5) row=(0, -.8, -.05) rot=(-90, 0, 0) h=(.75-.1*i) r=(.24-.03*i) color=plateC bands=[.65:darkC] mirror segs=5
+cone tailSpikeB2 x2 on=tail2 at=(.42, -.4, -.4) row=(0, -.7, -.05) rot=(-90, 0, 0) h=(.62-.1*i) r=(.2-.03*i) color=plateC bands=[.65:darkC] mirror segs=5
+cone tailSpikeB3 on=tail3 at=(.34, -.45, -.35) rot=(-90, 0, 0) h=.5 r=.18 color=plateC bands=[.65:darkC] mirror segs=5
+cone tailSpikeB4 on=tail4 at=(.28, -.4, -.3) rot=(-90, 0, 0) h=.42 r=.16 color=plateC bands=[.65:darkC] mirror segs=5
+ball clubStudA on=tail5 at=(.85, -1.9, -.15) r=(.28,.32,.26) color=plateC surface=rock segs=7 rings=4
+ball clubStudB on=tail5 at=(-.7, -1.6, -.4) r=(.26,.3,.24) color=plateC surface=rock segs=7 rings=4
+ball clubStudC on=tail5 at=(.2, -1.5, -.95) r=(.26,.28,.24) color=plateC surface=rock segs=7 rings=4
+ball clubStudD on=tail5 at=(-.3, -1.9, -.35) r=(.24,.28,.22) color=plateC surface=rock segs=7 rings=4
+ball club on=tail5 at=end r=(1.18, 1.08, 1.18) color=plateC surface=rock segs=18 rings=11
+cone clubTip on=tail5 at=(0, -2.05, 0) rot=(180, 0, 0) h=1.35 r=.46 color=plateC bands=[.6:darkC] segs=8
+cone clubSpikeP on=tail5 at=(.9, -1.4, 0) rot=(0, 0, -90) h=1.1 r=.4 color=plateC bands=[.62:darkC] segs=7
+cone clubSpikeN on=tail5 at=(-.9, -1.4, 0) rot=(0, 0, 90) h=1.1 r=.4 color=plateC bands=[.62:darkC] segs=7
+cone clubSpikeU on=tail5 at=(0, -1.4, -.9) rot=(-90, 0, 0) h=1.2 r=.42 color=plateC bands=[.62:darkC] segs=7
+cone clubDiagA on=tail5 at=(.62, -1.4, -.62) rot=(-90, 0, -45) h=.85 r=.32 color=plateC bands=[.62:darkC] segs=6
+cone clubDiagB on=tail5 at=(-.62, -1.4, -.62) rot=(-90, 0, 45) h=.85 r=.32 color=plateC bands=[.62:darkC] segs=6
+
+// ---- dorsal crown: jagged glowing-rimmed plates -------------------------
+slab neckPlate on=torso at=(0, 2.45, 2.9) rot=(0, 90, -4) scale=.6*PH t=.5 round=.16 color=plateC edge=glowC surface=rock pts=[-.95,0 .95,0 .8,.6 1.05,.95 .55,1.0 .35,2.1 .15,1.85 -.05,3.05 -.3,2.1 -.55,1.05 -.95,.5]
+slab plate1 on=torso at=(0, 2.95, 2.2) rot=(0, 90, -8) scale=.86*PH t=.5 round=.16 color=plateC edge=glowC surface=rock pts=[-.95,0 .95,0 .8,.6 1.05,.95 .55,1.0 .35,2.1 .15,1.85 -.05,3.05 -.3,2.1 -.55,1.05 -.95,.5]
+slab plate2 on=torso at=(0, 3.1, 1.4) rot=(0, 90, -11) scale=1.4*PH t=.5 round=.16 color=plateC edge=glowC surface=rock pts=[-.95,0 .95,0 .8,.6 1.05,.95 .55,1.0 .35,2.1 .15,1.85 -.05,3.05 -.3,2.1 -.55,1.05 -.95,.5]
+slab plate3 on=torso at=(0, 3.0, .55) rot=(0, 90, -15) scale=1.2*PH t=.5 round=.16 color=plateC edge=glowC surface=rock pts=[-.95,0 .95,0 .8,.6 1.05,.95 .55,1.0 .35,2.1 .15,1.85 -.05,3.05 -.3,2.1 -.55,1.05 -.95,.5]
+slab plate4 on=torso at=(0, 2.7, -.3) rot=(0, 90, -20) scale=.96*PH t=.5 round=.16 color=plateC edge=glowC surface=rock pts=[-.95,0 .95,0 .8,.6 1.05,.95 .55,1.0 .35,2.1 .15,1.85 -.05,3.05 -.3,2.1 -.55,1.05 -.95,.5]
+slab plate5 on=torso at=(0, 2.35, -1.1) rot=(0, 90, -25) scale=.78*PH t=.5 round=.16 color=plateC edge=glowC surface=rock pts=[-.95,0 .95,0 .8,.6 1.05,.95 .55,1.0 .35,2.1 .15,1.85 -.05,3.05 -.3,2.1 -.55,1.05 -.95,.5]
+slab rumpPlate on=hips at=(0, 1.65, -1.2) rot=(0, 90, -28) scale=.62*PH t=.5 round=.16 color=plateC edge=glowC surface=rock pts=[-.95,0 .95,0 .8,.6 1.05,.95 .55,1.0 .35,2.1 .15,1.85 -.05,3.05 -.3,2.1 -.55,1.05 -.95,.5]
+slab sidePlate x4 on=torso at=(1.5, 2.75, 1.65) row=(.1, -.22, -.8) rot=(0, 90, -14) scale=((.58-.05*i)*PH) t=.42 round=.13 color=plateC edge=glowC surface=rock mirror pts=[-.7,0 .7,0 .6,.6 .82,.95 .4,1.0 .25,2.0 .08,1.75 -.1,2.4 -.3,1.6 -.44,.9 -.7,.45]
+slab rumpSide x2 on=hips at=(1.35, 1.55, -.85) row=(.12, -.2, -.75) rot=(0, 90, -28) scale=((.5-.08*i)*PH) t=.42 round=.13 color=plateC edge=glowC surface=rock mirror pts=[-.7,0 .7,0 .6,.6 .82,.95 .4,1.0 .25,2.0 .08,1.75 -.1,2.4 -.3,1.6 -.44,.9 -.7,.45]
+
+// ---- ridges and armor scutes ---------------------------------------------
+cone backspike x4 on=torso at=(2.05, 2.45, 1.0) row=(.12, -.14, -.75) rot=(-28, 0, -42) h=(1.05-.13*i) r=(.35-.04*i) color=plateC bands=[.68:darkC] mirror segs=6
+cone ruff x4 on=torso at=(1.25, 2.5, 2.95) row=(.14, .06, -.32) rot=(-35, 0, -30) h=(1.0-.14*i) r=(.34-.04*i) color=plateC bands=[.7:darkC] mirror segs=6
+cone ruff2 x3 on=torso at=(1.45, 2.35, 2.5) row=(.12, .1, -.35) rot=(-30, 0, -36) h=(.8-.14*i) r=(.28-.04*i) color=plateC bands=[.7:darkC] mirror segs=5
+cone neckSpike x2 on=torso at=(2.0, 1.7, 2.9) row=(.05, -.25, -.45) rot=(-30, 0, -55) h=(.7-.1*i) r=(.26-.04*i) color=plateC bands=[.7:darkC] mirror segs=5
+ball flankA on=torso surf=(52, 28) lift=-.08 r=(.34,.24,.44) color=plateC surface=rock mirror segs=7 rings=4
+ball flankB on=torso surf=(70, 20) lift=-.08 r=(.34,.24,.44) color=plateC surface=rock mirror segs=7 rings=4
+ball flankC on=torso surf=(88, 12) lift=-.08 r=(.34,.24,.44) color=plateC surface=rock mirror segs=7 rings=4
+ball flankD on=torso surf=(74, -4) lift=-.08 r=(.34,.24,.46) color=plateC surface=rock mirror segs=7 rings=4
+ball flankE on=torso surf=(94, -12) lift=-.08 r=(.34,.24,.46) color=plateC surface=rock mirror segs=7 rings=4
+ball flankF on=torso surf=(58, -8) lift=-.08 r=(.34,.24,.46) color=plateC surface=rock mirror segs=7 rings=4
+ball flankG on=torso surf=(112, 20) lift=-.08 r=(.34,.24,.44) color=plateC surface=rock mirror segs=7 rings=4
+ball flankH on=torso surf=(38, 12) lift=-.08 r=(.34,.24,.42) color=plateC surface=rock mirror segs=7 rings=4
+ball flankI on=torso surf=(104, 2) lift=-.08 r=(.34,.24,.44) color=plateC surface=rock mirror segs=7 rings=4
+ball flankJ on=torso surf=(48, -20) lift=-.08 r=(.34,.24,.46) color=plateC surface=rock mirror segs=7 rings=4
+ball flankK on=torso surf=(110, 34) lift=-.08 r=(.32,.24,.42) color=plateC surface=rock mirror segs=7 rings=4
+ball backScuteA on=torso surf=(140, 28) lift=-.08 r=(.32,.24,.42) color=plateC surface=rock mirror segs=6 rings=4
+ball backScuteB on=torso surf=(162, 10) lift=-.08 r=(.3,.22,.4) color=plateC surface=rock mirror segs=6 rings=4
+ball hipScuteA on=hips surf=(64, 28) lift=-.08 r=(.36,.26,.46) color=plateC surface=rock mirror segs=7 rings=4
+ball hipScuteB on=hips surf=(84, 6) lift=-.08 r=(.36,.26,.46) color=plateC surface=rock mirror segs=7 rings=4
+ball hipScuteC on=hips surf=(102, -16) lift=-.08 r=(.34,.25,.44) color=plateC surface=rock mirror segs=7 rings=4
+ball hipScuteD on=hips surf=(120, 4) lift=-.08 r=(.32,.24,.42) color=plateC surface=rock mirror segs=7 rings=4
+ball hipScuteE on=hips surf=(80, 24) lift=-.08 r=(.34,.25,.44) color=plateC surface=rock mirror segs=7 rings=4
+ball hipScuteF on=hips surf=(112, -12) lift=-.08 r=(.32,.24,.42) color=plateC surface=rock mirror segs=7 rings=4
+cone hipSpike x2 on=hips at=(2.2, 1.0, -.4) row=(.1, -.2, -.5) rot=(-15, 0, -60) h=(.6-.12*i) r=(.24-.04*i) color=plateC bands=[.7:darkC] mirror segs=5
+// ---- fx: drifting embers, roaring blast, charging steam -----------------
+fx sparkle on=torso at=(0, 2.1, .4) n=12 size=.26 speed=.3 spread=2.3 gravity=-.5 hz=.35 color=glowC color2=light(glowC, .25)
+fx roar: jet on=head at=(0, -.6, 2.6) dir=(0, -.1, 1) n=30 size=.3 speed=12 spread=24 hz=2.8 color=glowC color2=shade(glowC, .75)
+fx roar: sparkle on=core at=(0, 0, .8) n=18 size=.26 spread=1.9 speed=.4 gravity=-.4 hz=1.4 color=glowC color2=glowC
+
+// ---- animation: base ----------------------------------------------------
+anim faceFury s keys=[0:-1 1:-1]
+
+// ---- animation: idle ----------------------------------------------------
+anim idle: torso breathe amp=.025 hz=.22
+anim idle: core s sin amp=.08 hz=.35
+anim idle: hips py sin amp=.06 hz=.22
+anim idle: head rx sin amp=3 hz=.18
+anim idle: head rz sin amp=2 hz=.11
+anim idle: jawPivot rx sin amp=4 hz=.22
+anim idle: arm rz sin amp=2 hz=.22
+anim idle: tail1 ry sin amp=4 hz=.16
+anim idle: tail2 ry sin amp=6 hz=.16 phase=.15
+anim idle: tail3 ry sin amp=7 hz=.16 phase=.3
+anim idle: tail4 ry sin amp=8 hz=.16 phase=.45
+anim idle: tail5 ry sin amp=9 hz=.16 phase=.6
+
+// ---- animation: walk ----------------------------------------------------
+anim walk: hips py bounce amp=.22 hz=.42
+anim walk: torso rx sin amp=4 hz=.42
+anim walk: torso rz sin amp=6 hz=.21
+anim walk: head rx sin amp=4 hz=.21
+anim walk: thigh gait amp=30 hz=.42
+anim walk: shin gait amp=-22 hz=.42 phase=.1
+anim walk: arm gait amp=22 hz=.42 phase=.5
+anim walk: elbow rx sin amp=10 hz=.42 phase=.55
+anim walk: tail1 ry sin amp=12 hz=.21
+anim walk: tail2 ry sin amp=14 hz=.21 phase=.12
+anim walk: tail3 ry sin amp=16 hz=.21 phase=.24
+anim walk: tail4 ry sin amp=18 hz=.21 phase=.36
+anim walk: tail5 ry sin amp=20 hz=.21 phase=.48
+
+// ---- animation: roar ----------------------------------------------------
+anim roar: torso rx keys=[0:0 .14:-17 .78:-17 .96:0 1:0] hz=.8
+anim roar: torso py keys=[0:0 .14:.4 .78:.4 .96:0 1:0] hz=.8
+anim roar: head rx keys=[0:0 .14:7 .78:7 .96:0 1:0] hz=.8
+anim roar: jawPivot rx keys=[0:0 .12:32 .72:32 .9:0 1:0] hz=.8
+anim roar: arm rx keys=[0:0 .14:-22 .78:-22 .96:0 1:0] hz=.8
+anim roar: arm rz keys=[0:0 .14:46 .78:46 .96:0 1:0] hz=.8
+anim roar: elbow rx keys=[0:0 .14:-35 .78:-35 .96:0 1:0] hz=.8
+anim roar: core s keys=[0:0 .16:.15 .42:.55 .6:.85 .7:-.1 .84:-.04 .95:0 1:0] hz=.8
+anim roar: tail1 rx keys=[0:0 .18:12 .78:12 .96:0 1:0] hz=.8
+anim roar: tail2 rx keys=[0:0 .2:10 .78:10 .96:0 1:0] hz=.8
+anim roar: faceLook s keys=[0:-1 1:-1]
+anim roar: faceFury s keys=[0:1 1:1]
+
+// ---- animation: charge --------------------------------------------------
+anim charge: torso rx keys=[0:14 1:14] hz=1
+anim charge: torso py keys=[0:-.32 1:-.32] hz=1
+anim charge: torso rz sin amp=1.3 hz=7
+anim charge: head rx keys=[0:8 1:8] hz=1
+anim charge: head rz sin amp=1.3 hz=7
+anim charge: jawPivot rx keys=[0:10 1:10] hz=1
+anim charge: arm rx keys=[0:8 1:8] hz=1
+anim charge: arm rz keys=[0:14 1:14] hz=1
+anim charge: elbow rx keys=[0:10 1:10] hz=1
+anim charge: thigh gait amp=24 hz=.8
+anim charge: shin gait amp=-18 hz=.8 phase=.12
+anim charge: core s keys=[0:.45 1:.45] hz=1
+anim charge: core s sin amp=.07 hz=4
+anim charge: tail1 rx keys=[0:10 1:10] hz=1
+anim charge: tail2 rx keys=[0:8 1:8] hz=1
+anim charge: tail3 rx keys=[0:4 1:4] hz=1
+anim charge: tail1 ry sin amp=5 hz=.8
+anim charge: tail2 ry sin amp=7 hz=.8 phase=.15
+anim charge: tail3 ry sin amp=8 hz=.8 phase=.3
+anim charge: faceLook s keys=[0:-1 1:-1]
+anim charge: faceFury s keys=[0:1 1:1]

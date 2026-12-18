@@ -1,0 +1,6 @@
+#!/usr/bin/env bash
+# Builds creature.blend, creature.glb, still.png and walk.mp4 from nothing but this folder.
+# Needs: blender 5.2 and ffmpeg on PATH, and ideally a CUDA GPU (falls back to CPU, far slower).
+set -euo pipefail
+cd "$(dirname "$(readlink -f "$0")")"
+exec "${BLENDER:-blender}" --background --factory-startup -t 8 --python-exit-code 1 --python make.py -- "$@"

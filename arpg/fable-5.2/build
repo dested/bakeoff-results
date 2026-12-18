@@ -1,0 +1,14 @@
+#!/usr/bin/env bash
+# Builds Lasthearth from a clean checkout: installs the three npm packages it needs and bundles client, server and bots into dist/.
+# A prebuilt dist/ is committed as well, so ./run still works if the registry cannot be reached.
+set -u
+cd "$(dirname "$0")"
+if [ ! -d node_modules/esbuild ] || [ ! -d node_modules/three ] || [ ! -d node_modules/ws ]; then
+  npm ci --no-audit --no-fund 2>&1 | tail -3 || npm install --no-audit --no-fund 2>&1 | tail -3
+fi
+if node build.mjs; then
+  echo "build ok"
+else
+  if [ -f dist/server.cjs ] && [ -f dist/game.js ]; then echo "build failed; using the prebuilt dist/" >&2; else echo "build failed" >&2; exit 1; fi
+fi
+chmod +x run bots 2>/dev/null || true

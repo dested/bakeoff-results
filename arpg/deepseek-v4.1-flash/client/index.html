@@ -1,0 +1,135 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0b0d13">
+  <title>Brimholt — The Last Lantern</title>
+  <link rel="icon" href="/favicon.ico">
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+  <canvas id="game" aria-label="Brimholt game view"></canvas>
+  <div id="boot" class="boot"><div class="boot-flame"></div><div class="boot-text">Kindling the lantern…</div></div>
+
+  <!-- ============================== TITLE ============================== -->
+  <div id="title" class="screen hidden">
+    <div class="title-inner">
+      <div class="title-kicker">A Cooperative Action RPG</div>
+      <h1 class="logo"><span class="logo-a">BRIM</span><span class="logo-b">HOLT</span></h1>
+      <div class="logo-rule"><span></span><i>✦</i><span></span></div>
+      <div class="logo-sub">The Last Lantern</div>
+      <p class="title-tag">The lanterns of the vale are guttering, and the root beneath the world is waking. Take up steel, flame or shadow, and stand with the last hearth.</p>
+      <div class="title-actions">
+        <button id="btn-continue" class="btn btn-gold hidden">Continue Journey</button>
+        <button id="btn-new" class="btn btn-gold">Begin a New Journey</button>
+        <button id="btn-howto" class="btn btn-ghost">How to Play</button>
+      </div>
+      <div id="title-save" class="title-save hidden"></div>
+    </div>
+    <div class="title-foot">
+      <span id="title-online" class="title-online">Connecting to the vale…</span>
+      <button id="btn-sound" class="btn-mini">Sound: On</button>
+    </div>
+  </div>
+
+  <!-- ============================== CREATE ============================== -->
+  <div id="create" class="screen hidden">
+    <div class="create-wrap">
+      <div class="create-head">
+        <div class="title-kicker">A new wayfarer</div>
+        <h2 class="create-title">Choose Your Calling</h2>
+      </div>
+      <div id="class-cards" class="class-cards"></div>
+      <div class="create-row">
+        <label class="create-label" for="char-name">Name</label>
+        <input id="char-name" class="input" maxlength="14" placeholder="e.g. Aldric" autocomplete="off" spellcheck="false">
+        <button id="btn-create-go" class="btn btn-gold">Enter the Vale</button>
+        <button id="btn-create-back" class="btn btn-ghost">Back</button>
+      </div>
+      <div id="create-error" class="form-error"></div>
+    </div>
+  </div>
+
+  <!-- ============================== HUD ============================== -->
+  <div id="hud" class="hidden">
+    <div id="hud-top-left">
+      <div class="unit-frame">
+        <img id="unit-emblem" class="unit-emblem" alt="">
+        <div class="unit-main">
+          <div class="unit-row">
+            <span id="unit-name" class="unit-name">Wayfarer</span>
+            <span id="unit-lv" class="unit-lv">Lv 1</span>
+            <span id="unit-cls" class="unit-cls">Warden</span>
+          </div>
+          <div class="bar hp"><div id="bar-hp" class="bar-fill"></div><span id="txt-hp" class="bar-text">0 / 0</span></div>
+          <div class="bar res"><div id="bar-res" class="bar-fill"></div><span id="txt-res" class="bar-text">0 / 0</span></div>
+          <div class="bar xp"><div id="bar-xp" class="bar-fill"></div><span id="txt-xp" class="bar-text">0%</span></div>
+        </div>
+      </div>
+      <div id="buffs" class="buff-row"></div>
+      <div id="party-hud" class="party-hud"></div>
+    </div>
+
+    <div id="hud-top-center">
+      <div id="zone-banner" class="zone-banner"><div id="zone-name" class="zone-name"></div><div id="zone-sub" class="zone-sub"></div></div>
+      <div id="boss-bar" class="boss-bar hidden">
+        <div class="boss-head"><span id="boss-name" class="boss-name">The Gloamroot</span><span id="boss-phase" class="boss-phase">Phase I</span></div>
+        <div class="boss-track"><div id="boss-fill" class="boss-fill"></div><span id="boss-text" class="boss-text"></span></div>
+        <div id="boss-note" class="boss-note"></div>
+      </div>
+      <button id="pending-talent" class="pending-talent hidden"></button>
+    </div>
+
+    <div id="hud-top-right">
+      <div class="minimap-wrap">
+        <canvas id="minimap" width="156" height="156"></canvas>
+        <div class="minimap-label"><span id="mini-zone">Lanternrest</span><span id="mini-online"></span></div>
+      </div>
+      <div id="online-widget" class="online-widget"></div>
+    </div>
+
+    <div id="hud-bottom-left">
+      <div id="chat-log" class="chat-log"></div>
+      <div id="chat-hint" class="chat-hint hidden">Enter to chat · /help for commands</div>
+      <input id="chat-input" class="chat-input hidden" maxlength="180" autocomplete="off" spellcheck="false" placeholder="Say something… (/help for commands)">
+    </div>
+
+    <div id="hud-bottom-center">
+      <div id="hint-bar" class="hint-bar">WASD move · Click or 1–6 cast · Q elixir · F pick up · E interact · C character · B satchel · P social · Enter chat</div>
+      <div id="action-bar" class="action-bar"></div>
+    </div>
+
+    <div id="interact-prompt" class="interact-prompt hidden"></div>
+    <div id="cast-label" class="cast-label"></div>
+    <div id="toasts" class="toasts"></div>
+    <div id="death-overlay" class="death-overlay hidden">
+      <div class="death-title">The Lantern Gutter</div>
+      <div id="death-sub" class="death-sub">Your flame has been snuffed out.</div>
+      <div id="death-timer" class="death-timer"></div>
+      <button id="btn-respawn" class="btn btn-gold">Rise Again</button>
+    </div>
+    <div id="disconnect-overlay" class="disconnect-overlay hidden">
+      <div class="disc-box">
+        <div class="spinner"></div>
+        <div id="disc-text">Reconnecting to the vale…</div>
+        <button id="btn-reload" class="btn btn-gold">Return to Title</button>
+      </div>
+    </div>
+    <div id="film-overlay" class="film-overlay hidden">
+      <div class="letterbox top"></div>
+      <div class="letterbox bottom"></div>
+      <div id="film-caption" class="film-caption"></div>
+      <div id="film-title" class="film-title"></div>
+      <div id="film-hint" class="film-hint">Brimholt · The Last Lantern — click for sound · Esc to skip the film</div>
+    </div>
+  </div>
+
+  <!-- ============================== PANELS ============================== -->
+  <div id="panel-scrim" class="panel-scrim hidden"></div>
+  <div id="panel-host" class="panel-host"></div>
+  <div id="tooltip" class="tooltip hidden"></div>
+
+  <script type="module" src="/client.js"></script>
+</body>
+</html>

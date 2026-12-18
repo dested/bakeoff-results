@@ -1,0 +1,9 @@
+#!/bin/sh
+# Nothing to compile: the shader is compiled by the browser. Just check it is all here.
+set -e
+cd "$(dirname "$0")"
+for f in scene.glsl index.html main.js audio.js run; do
+  test -s "$f" || { echo "missing $f" >&2; exit 1; }
+done
+command -v python3 >/dev/null || { echo "python3 is required" >&2; exit 1; }
+echo "ok: nothing to build"

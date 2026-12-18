@@ -1,0 +1,29 @@
+#!/usr/bin/env python3
+"""./run --port <n> : serve the scene at http://127.0.0.1:<n>/"""
+import argparse, functools, http.server, os
+
+p = argparse.ArgumentParser()
+p.add_argument("--port", type=int, default=8000)
+args = p.parse_args()
+
+class Handler(http.server.SimpleHTTPRequestHandler):
+    extensions_map = {
+        ".html": "text/html; charset=utf-8",
+        ".js": "text/javascript; charset=utf-8",
+        ".glsl": "text/plain; charset=utf-8",
+        "": "application/octet-stream",
+    }
+    def end_headers(self):
+        self.send_header("Cache-Control", "no-store")
+        super().end_headers()
+    def log_message(self, *a):
+        pass
+
+root = os.path.dirname(os.path.abspath(__file__))
+http.server.ThreadingHTTPServer.allow_reuse_address = True
+with http.server.ThreadingHTTPServer(("127.0.0.1", args.port), functools.partial(Handler, directory=root)) as s:
+    print(f"http://127.0.0.1:{args.port}/   (film: ?film=1)", flush=True)
+    try:
+        s.serve_forever()
+    except KeyboardInterrupt:
+        pass

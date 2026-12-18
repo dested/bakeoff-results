@@ -1,0 +1,6 @@
+#!/usr/bin/env bash
+# ./bots --port <n> --count <n> --seconds <n>   plays through the real WebSocket interface and prints
+# one line of JSON: { joined, kills, loot, deaths, errors }
+DIR="$(cd "$(dirname "$0")" && pwd)"
+if [ -f "$DIR/dist/bots.cjs" ]; then exec node "$DIR/dist/bots.cjs" "$@"; fi
+exec node "$DIR/bots.mjs" "$@"

@@ -1,0 +1,5 @@
+#!/usr/bin/env bash
+# ./run --port <n> [--data <dir>]   serves the game at http://127.0.0.1:<n>/ until stopped.
+cd "$(dirname "$0")"
+if [ ! -f dist/server.cjs ] || [ ! -f dist/game.js ]; then ./build || exit 1; fi
+exec node dist/server.cjs "$@"

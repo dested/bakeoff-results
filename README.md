@@ -15,6 +15,7 @@ Two minutes of music, computed from nothing
 | Gemini 4 Neon, xhigh | 6 of 6 | $4.09 | 27 min | [neon-4](js-song/neon-4) (1 left out) |
 | GPT-6.3 Astra, xhigh | 6 of 6 | $5.55 | 30 min | [astra-6.3](js-song/astra-6.3) (1 left out) |
 | Opus 5.5, xhigh | 6 of 6 | $2.52 | 14 min | [opus-5.5](js-song/opus-5.5) (1 left out) |
+| Sonnet 5.5, xhigh | 6 of 6 | $3.34 | 31 min | [sonnet-5.5](js-song/sonnet-5.5) (1 left out) |
 | Qwen4 35B | 5 of 6 | $0.13 | 41 min | [qwen4-35b](js-song/qwen4-35b) (1 left out) |
 
 ### Ants carrying
@@ -56,6 +57,7 @@ Paint one unforgettable scene with nothing but maths
 | Kimi K3.1 Pro | 4 of 4 | $0.93 | 29 min | [kimi-k3.1-pro](shader-scene/kimi-k3.1-pro) |
 | Opus 5.5, xhigh | 4 of 4 | $5.99 | 26 min | [opus-5.5](shader-scene/opus-5.5) |
 | Qwen4 35B | 4 of 4 | $0.092 | 35 min | [qwen4-35b](shader-scene/qwen4-35b) |
+| Sonnet 5.5, xhigh | 4 of 4 | $4.89 | 47 min | [sonnet-5.5](shader-scene/sonnet-5.5) |
 
 ### Slime
 
@@ -134,6 +136,8 @@ An online 3D action game for four, with a lantern-lit town, monsters and loot
 
 | Model | Checks passed | Cost | Time | Code |
 | --- | --- | --- | --- | --- |
+| DeepSeek V4.1 Flash | 6 of 6 | $1.09 | 2 h 4 min | [deepseek-v4.1-flash](arpg/deepseek-v4.1-flash) |
+| Fable 5.2, xhigh | 6 of 6 | $97.54 | 1 h 46 min | [fable-5.2](arpg/fable-5.2) |
 | Gemini 4 Neon, xhigh | 6 of 6 | $8.62 | 44 min | [neon-4](arpg/neon-4) |
 | GPT-6.3 Astra, xhigh | 6 of 6 | $15.29 | 48 min | [astra-6.3](arpg/astra-6.3) |
 | Opus 5.5, xhigh | 6 of 6 | $126.51 | 3 h 50 min | [opus-5.5](arpg/opus-5.5) |
@@ -365,6 +369,7 @@ A giant monster with weight to it, in a 3D language the model has never seen
 
 | Model | Checks passed | Cost | Time | Code |
 | --- | --- | --- | --- | --- |
+| Fable 5.2, xhigh | 5 of 5 | $12.13 | 33 min | [fable-5.2](cel-kaiju/fable-5.2) |
 | Gemini 4 Neon, xhigh | 5 of 5 | $4.63 | 26 min | [neon-4](cel-kaiju/neon-4) |
 | GPT-6.3 Astra, xhigh | 5 of 5 | $13.77 | 41 min | [astra-6.3](cel-kaiju/astra-6.3) |
 | Opus 5.5, xhigh | 5 of 5 | $5.68 | 38 min | [opus-5.5](cel-kaiju/opus-5.5) |

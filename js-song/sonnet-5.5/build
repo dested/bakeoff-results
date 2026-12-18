@@ -1,0 +1,5 @@
+#!/bin/sh
+# Computes song.wav from nothing. Needs only Node (no packages, no data files).
+set -e
+cd "$(dirname "$0")"
+exec node src/main.js

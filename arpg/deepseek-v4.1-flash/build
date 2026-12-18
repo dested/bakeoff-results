@@ -1,0 +1,9 @@
+#!/usr/bin/env bash
+set -euo pipefail
+DIR="$(cd "$(dirname "$0")" && pwd)"
+cd "$DIR"
+mkdir -p dist
+bun build client/src/main.js --outfile dist/client.js --target browser --minify --sourcemap=external 2>/dev/null || bun build client/src/main.js --outfile dist/client.js --target browser
+cp client/style.css dist/style.css
+cp client/index.html dist/index.html
+echo "Built Brimholt client -> dist/"

@@ -14,6 +14,7 @@ Two minutes of music, computed from nothing
 | --- | --- | --- | --- | --- |
 | Gemini 4 Neon, xhigh | 6 of 6 | $4.09 | 27 min | [neon-4](js-song/neon-4) (1 left out) |
 | GPT-6.3 Astra, xhigh | 6 of 6 | $5.55 | 30 min | [astra-6.3](js-song/astra-6.3) (1 left out) |
+| Opus 5.5, xhigh | 6 of 6 | $2.52 | 14 min | [opus-5.5](js-song/opus-5.5) (1 left out) |
 | Qwen4 35B | 5 of 6 | $0.13 | 41 min | [qwen4-35b](js-song/qwen4-35b) (1 left out) |
 
 ### Ants carrying
@@ -53,6 +54,7 @@ Paint one unforgettable scene with nothing but maths
 | GLM-5.4 | 4 of 4 | $1.12 | 24 min | [glm-5.4](shader-scene/glm-5.4) |
 | GPT-6.3 Astra, xhigh | 4 of 4 | $6.77 | 31 min | [astra-6.3](shader-scene/astra-6.3) |
 | Kimi K3.1 Pro | 4 of 4 | $0.93 | 29 min | [kimi-k3.1-pro](shader-scene/kimi-k3.1-pro) |
+| Opus 5.5, xhigh | 4 of 4 | $5.99 | 26 min | [opus-5.5](shader-scene/opus-5.5) |
 | Qwen4 35B | 4 of 4 | $0.092 | 35 min | [qwen4-35b](shader-scene/qwen4-35b) |
 
 ### Slime
@@ -67,6 +69,7 @@ A living slime mold you can play with, a million agents strong
 | Opus 5.5, xhigh | 6 of 6 | $5.65 | 39 min | [opus-5.5](slime/opus-5.5) |
 | Gemini 4 Neon, xhigh | 5 of 6 | $2.27 | 1 h 0 min | [neon-4](slime/neon-4) |
 | Qwen4 35B | 5 of 6 | $0.14 | 1 h 0 min | [qwen4-35b](slime/qwen4-35b) |
+| Sonnet 5.5, xhigh | 5 of 6 | $4.18 | 54 min | [sonnet-5.5](slime/sonnet-5.5) |
 
 ### Water maze
 
@@ -135,6 +138,7 @@ An online 3D action game for four, with a lantern-lit town, monsters and loot
 | GPT-6.3 Astra, xhigh | 6 of 6 | $15.29 | 48 min | [astra-6.3](arpg/astra-6.3) |
 | Opus 5.5, xhigh | 6 of 6 | $126.51 | 3 h 50 min | [opus-5.5](arpg/opus-5.5) |
 | Qwen4 35B | 6 of 6 | $0.41 | 1 h 43 min | [qwen4-35b](arpg/qwen4-35b) |
+| Sonnet 5.5, xhigh | 6 of 6 | $74.74 | 4 h 12 min | [sonnet-5.5](arpg/sonnet-5.5) |
 
 ### Pinball
 

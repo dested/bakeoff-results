@@ -1,0 +1,11 @@
+#!/usr/bin/env bash
+# Nothing to compile: the scene is one GLSL fragment shader plus a small static page.
+# This just checks that the pieces are present and the server can start.
+set -euo pipefail
+cd "$(dirname "$0")"
+for f in index.html main.js scene.glsl serve.py run; do
+  [[ -f "$f" ]] || { echo "missing $f" >&2; exit 1; }
+done
+chmod +x run
+command -v python3 >/dev/null || { echo "python3 is required" >&2; exit 1; }
+echo "build ok"

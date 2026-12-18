@@ -1,0 +1,5 @@
+#!/usr/bin/env bash
+# Serves the finished game:  ./run --port <n>
+cd "$(dirname "$(readlink -f "$0")")"
+if [ ! -d dist ] || [ ! -d node_modules/ws ]; then echo "run ./build first" >&2; exit 1; fi
+exec node server/main.mjs "$@"

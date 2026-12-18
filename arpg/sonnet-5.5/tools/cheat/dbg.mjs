@@ -1,0 +1,14 @@
+import { Client, sleep, randName, report, summary } from './lib.mjs';
+const c = await new Client(randName('Dg')).connect();
+await c.snap(1);
+const gold0 = c.gold, lvl0 = c.ch.level;
+c.send({ k: 'dbg', op: 'gold', n: 100000 });
+c.send({ k: 'dbg', op: 'level', n: 30 });
+c.send({ k: 'dbg', op: 'god' });
+c.send({ k: 'dbg', op: 'tp', x: 10, y: 10 });
+await sleep(300);
+report('dbg message rejected without CANDLEWICK_DEBUG (no gold change)', c.gold === gold0, `gold0=${gold0} goldNow=${c.gold}`);
+report('dbg message rejected without CANDLEWICK_DEBUG (no level change)', c.ch.level === lvl0, `lvl0=${lvl0} lvlNow=${c.ch.level}`);
+report('dbg message rejected without CANDLEWICK_DEBUG (no teleport)', Math.abs(c.x - 160) < 50, `x=${c.x}`);
+c.close();
+summary();

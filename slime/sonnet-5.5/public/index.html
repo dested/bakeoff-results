@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover">
+<title>Mycelia</title>
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><circle cx='16' cy='16' r='10' fill='%23ffa62b'/><circle cx='21' cy='11' r='5' fill='%2300d6d6'/></svg>">
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  html, body { width: 100%; height: 100%; overflow: hidden; background: #02030a; overscroll-behavior: none; }
+  body { font: 12px/1.4 ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif; color: #cfd6ea; user-select: none; -webkit-user-select: none; }
+  #dish { position: fixed; inset: 0; width: 100%; height: 100%; touch-action: none; cursor: crosshair; display: block; }
+  #ui { position: fixed; left: 50%; bottom: calc(14px + env(safe-area-inset-bottom)); transform: translateX(-50%);
+        display: flex; gap: 4px; padding: 5px; border-radius: 30px; background: rgba(8, 11, 24, .74);
+        border: 1px solid rgba(150, 170, 230, .14);
+        transition: opacity .8s; white-space: nowrap; }
+  #ui.idle { opacity: .2; }
+  #ui:hover { opacity: 1; }
+  #ui[hidden] { display: none; }
+  button { all: unset; cursor: pointer; width: 44px; height: 40px; border-radius: 22px; display: flex; flex-direction: column;
+           align-items: center; justify-content: center; gap: 1px; color: #9aa4c4; transition: background .2s, color .2s; }
+  button:hover { color: #fff; }
+  button:focus-visible { outline: 1px solid #9db0ff; }
+  button.on { background: rgba(150, 170, 255, .18); color: #fff; }
+  button svg { width: 17px; height: 17px; fill: none; stroke: currentColor; stroke-width: 1.6; stroke-linecap: round; stroke-linejoin: round; }
+  button span { font-size: 9px; letter-spacing: .04em; }
+  .sep { width: 1px; margin: 9px 3px; background: rgba(150, 170, 230, .18); }
+  #mute.off { color: #555d7a; }
+  #mute.off svg .wave { display: none; }
+  #hint { position: fixed; left: 50%; top: 22px; transform: translateX(-50%); padding: 7px 15px; border-radius: 20px;
+          background: rgba(8, 11, 24, .6); letter-spacing: .05em; pointer-events: none; transition: opacity 1.2s; white-space: nowrap; max-width: 94vw; overflow: hidden; }
+  #hint.gone { opacity: 0; }
+  body.film #ui { opacity: .42; }
+  body.film #hint, body.film #mute, body.film #full, body.film .sep { display: none; }
+  #error { position: fixed; inset: 0; display: flex; align-items: center; justify-content: center; text-align: center; padding: 30px; font-size: 16px; }
+  #error[hidden] { display: none; }
+  @media (max-width: 420px) { button { width: 39px; } .sep, #full { display: none; } }
+</style>
+</head>
+<body>
+<canvas id="dish" aria-label="A living slime mold. Drag to interact."></canvas>
+<div id="hint">drag to feed &nbsp;·&nbsp; right-drag to cut &nbsp;·&nbsp; 1–5 for tools</div>
+<nav id="ui" aria-label="Tools">
+  <button data-tool="0" title="Feed (1)"><svg viewBox="0 0 20 20"><circle cx="7" cy="12" r="3.2"/><circle cx="13.5" cy="7" r="2.4"/><circle cx="14.5" cy="14.5" r="1.4"/></svg><span>feed</span></button>
+  <button data-tool="1" title="Cut (2, or right-drag)"><svg viewBox="0 0 20 20"><path d="M3 17 17 3M12 3h5v5"/></svg><span>cut</span></button>
+  <button data-tool="2" title="Seed a colony (3)"><svg viewBox="0 0 20 20"><circle cx="10" cy="10" r="2.2"/><path d="M10 2v3M10 15v3M2 10h3M15 10h3M4.5 4.5l2 2M13.5 13.5l2 2M15.5 4.5l-2 2M6.500 13.500l-2 2"/></svg><span>seed</span></button>
+  <button data-tool="3" title="Stir (4)"><svg viewBox="0 0 20 20"><path d="M10 10c0-2 3-2 3 0s-2 4-4.5 3S5 8.500 7.500 6s7-2 8.500 1.500S15 17 9 17.500"/></svg><span>stir</span></button>
+  <button data-tool="4" title="Membrane (5)"><svg viewBox="0 0 20 20"><path d="M3 14c3-9 6 3 9-4s4-4 5-5M3 17c3-9 6 3 9-4s4-4 5-5"/></svg><span>wall</span></button>
+  <div class="sep"></div>
+  <button id="mute" title="Sound (M)"><svg viewBox="0 0 20 20"><path d="M3 8h3l4-3.500v11L6 12H3z"/><path class="wave" d="M13 7.500c1.500 1.400 1.500 3.600 0 5M15.500 5c3 2.800 3 7.200 0 10"/></svg><span>sound</span></button>
+  <button id="full" title="Full screen (F)"><svg viewBox="0 0 20 20"><path d="M3 7V3h4M13 3h4v4M17 13v4h-4M7 17H3v-4"/></svg><span>full</span></button>
+</nav>
+<div id="error" hidden></div>
+<script type="module" src="js/main.js"></script>
+</body>
+</html>

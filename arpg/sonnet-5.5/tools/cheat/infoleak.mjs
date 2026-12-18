@@ -1,0 +1,13 @@
+import { Client, sleep, randName, report, summary, walkTo } from './lib.mjs';
+const A = await new Client(randName('Il'), 'warden').connect();
+const B = await new Client(randName('Im'), 'warden').connect();
+await A.snap(1); await B.snap(1);
+await walkTo(B, A.x, A.y);
+B.send({ k: 'inspect', id: A.id });
+await sleep(200);
+const insp = B.msgs.find(m => m.k === 'insp');
+const raw = JSON.stringify(insp);
+report('inspect response does not leak token/th/key/gold/stash', !/"th":|token|"key"|"gold"|"stash"/.test(raw), raw);
+report('welcome does not include other-player or server-internal secrets', !/"th":|"key":|"token":/.test(JSON.stringify(A.welcome)), 'ok');
+summary();
+A.close(); B.close();

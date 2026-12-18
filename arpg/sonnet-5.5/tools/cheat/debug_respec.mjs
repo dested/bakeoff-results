@@ -1,0 +1,10 @@
+import { Client, sleep, randName, walkTo } from './lib.mjs';
+const c = await new Client(randName('Rs'), 'warden').connect();
+await c.snap(1);
+console.log('start pos', c.x, c.y);
+await walkTo(c, 160, 400, 20000);
+console.log('after walk pos', c.x, c.y);
+c.listeners.push((m)=>console.log('MSG', JSON.stringify(m)));
+c.send({ k: 'respec' });
+await sleep(300);
+c.close();

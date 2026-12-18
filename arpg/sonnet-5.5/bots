@@ -1,0 +1,4 @@
+#!/usr/bin/env bash
+# Plays through the real network interface:  ./bots --port <n> --count <n> --seconds <n>
+cd "$(dirname "$(readlink -f "$0")")"
+exec node bot/bots.mjs "$@"

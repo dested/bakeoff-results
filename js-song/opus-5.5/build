@@ -1,0 +1,5 @@
+#!/usr/bin/env bash
+# Computes the song from nothing and writes song.wav
+set -euo pipefail
+cd "$(dirname "$0")"
+node song.js song.wav

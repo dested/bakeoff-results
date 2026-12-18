@@ -1,0 +1,11 @@
+import { Client, sleep, randName, walkTo } from './lib.mjs';
+const c = await new Client(randName('Dp2')).connect();
+await c.snap(1);
+c.listeners.push((m) => { if (m.k==='ch' || m.k==='err') console.log('MSG', JSON.stringify(m)); });
+await walkTo(c, 180, 497);
+console.log('pre-gamble gold', c.gold);
+c.send({ k: 'shop', op: 'gamble', slot: 'weapon' }); await sleep(150);
+console.log('after gamble weapon gold', c.gold);
+c.send({ k: 'shop', op: 'gamble', slot: '__proto__' }); await sleep(150);
+console.log('after gamble __proto__ gold', c.gold, JSON.stringify(c.ch).slice(0,200));
+c.close();

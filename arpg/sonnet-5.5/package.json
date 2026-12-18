@@ -1,0 +1,12 @@
+{
+  "name": "candlewick",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Candlewick - an online isometric action RPG",
+  "dependencies": {
+    "esbuild": "0.25.10",
+    "three": "0.180.0",
+    "ws": "8.18.3"
+  }
+}

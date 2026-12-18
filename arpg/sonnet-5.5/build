@@ -1,0 +1,8 @@
+#!/usr/bin/env bash
+# Builds everything from a clean checkout (needs internet for the npm registry, once).
+set -euo pipefail
+cd "$(dirname "$(readlink -f "$0")")"
+if [ -f package-lock.json ]; then npm ci --include=dev --no-audit --no-fund; else npm install --include=dev --no-audit --no-fund; fi
+node scripts/build.mjs
+mkdir -p data
+echo "build complete"

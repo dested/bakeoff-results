@@ -1,0 +1,5 @@
+#!/usr/bin/env bash
+# Serves the game: ./run --port <n>
+cd "$(dirname "$0")"
+if [ ! -f dist/app.js ]; then ./build; fi
+exec node server/main.js "$@"

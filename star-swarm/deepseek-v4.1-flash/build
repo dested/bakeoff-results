@@ -1,0 +1,30 @@
+#!/usr/bin/env bash
+# Build Swarmsong: validate the sources and stage a self-contained static site in dist/.
+# No network, no dependencies. The output only needs a static file server (see ./run).
+set -euo pipefail
+cd "$(dirname "$0")"
+
+if ! command -v node >/dev/null 2>&1; then
+  echo "build: node is required" >&2
+  exit 1
+fi
+
+echo "build: checking sources"
+while IFS= read -r -d '' f; do
+  node --check "$f"
+done < <(find src -name '*.js' -print0)
+
+echo "build: staging dist/"
+rm -rf dist
+mkdir -p dist
+cp -R src/. dist/
+
+# Fail the build if anything in the shipped page would reach out to the network.
+if grep -RInE '(src|href)=["'"'"']https?://|@import[[:space:]]+url\(["'"'"']?https?://|url\(["'"'"']?https?://' dist --include='*.html' --include='*.css'; then
+  echo "build: external resource reference found in dist/" >&2
+  exit 1
+fi
+
+bytes=$(du -sb dist | cut -f1)
+files=$(find dist -type f | wc -l)
+echo "build: ok — $files files, $(( (bytes + 1023) / 1024 )) KiB in dist/"

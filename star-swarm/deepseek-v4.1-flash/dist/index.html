@@ -1,0 +1,128 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover">
+  <meta name="theme-color" content="#05070f">
+  <meta name="description" content="Swarmsong — a quiet real-time war of stars and swarms. One order: send.">
+  <title>Swarmsong</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+  <canvas id="gl" aria-label="The star map"></canvas>
+
+  <header id="hud" class="hud hidden" aria-live="off">
+    <div class="hud-left">
+      <div class="mark">SWARMSONG</div>
+      <div class="map-meta"><span id="hud-map"></span><span class="sep">/</span><span id="hud-time">00:00</span></div>
+    </div>
+    <div id="roster" class="roster"></div>
+    <div class="hud-actions">
+      <button id="btn-pause" class="icon-btn" aria-label="Pause" title="Pause (Space)">
+        <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"><path d="M9 6v12M15 6v12"/></svg>
+      </button>
+      <button id="btn-mute" class="icon-btn" aria-label="Sound" title="Sound (M)">
+        <svg class="ico-on" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M4 10v4h3l4 3V7l-4 3H4z"/><path d="M14.5 9.2a4 4 0 0 1 0 5.6M17 6.8a7.2 7.2 0 0 1 0 10.4"/></svg>
+        <svg class="ico-off" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M4 10v4h3l4 3V7l-4 3H4z"/><path d="M15 9.5l5 5M20 9.5l-5 5"/></svg>
+      </button>
+      <button id="btn-menu" class="icon-btn" aria-label="Menu" title="Menu">
+        <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"><path d="M5 8h14M5 12h14M5 16h8"/></svg>
+      </button>
+    </div>
+  </header>
+
+  <div id="hint" class="hint hidden">
+    <span class="hint-glow"></span>
+    <span><b>Press</b> a star you own and drag toward another. <b>Farther</b> sends more.</span>
+  </div>
+
+  <div id="drag-label" class="drag-label" aria-hidden="true"></div>
+
+  <section id="menu" class="menu screen" aria-label="Main menu">
+    <div class="menu-glow"></div>
+    <div class="menu-card">
+      <div class="eyebrow"><span class="eyebrow-line"></span> A QUIET WAR OF LIGHTS</div>
+      <h1 class="title">Swarm<span>song</span></h1>
+      <p class="tagline">A handful of stars. One order: <em>send</em>.<br>Be the last colour left.</p>
+
+      <div class="options">
+        <div class="opt-row">
+          <div class="opt-label">Sides</div>
+          <div class="seg" id="seg-sides" role="group" aria-label="Number of sides"></div>
+        </div>
+        <div class="opt-row">
+          <div class="opt-label">Opponents</div>
+          <div class="seg" id="seg-diff" role="group" aria-label="Opponent strength"></div>
+        </div>
+        <div class="opt-row">
+          <div class="opt-label">Star map</div>
+          <div class="map-picker">
+            <button id="map-prev" class="map-arrow" aria-label="Previous map">‹</button>
+            <div class="map-info">
+              <div class="map-title-row"><strong id="map-title">Grown from seed</strong><span id="map-tag" class="map-tag">SEEDED</span></div>
+              <span id="map-idea"></span>
+            </div>
+            <button id="map-next" class="map-arrow" aria-label="Next map">›</button>
+          </div>
+        </div>
+        <div class="opt-row seed-row" id="seed-row">
+          <div class="opt-label">Seed</div>
+          <div class="seed-box">
+            <input id="seed-input" type="text" spellcheck="false" autocomplete="off" maxlength="28" aria-label="Map seed">
+            <button id="seed-roll" class="seed-roll" title="Another seed" aria-label="Another seed">↻</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="menu-actions">
+        <button id="begin" class="primary">Begin</button>
+        <button id="watch" class="ghost">Watch a game</button>
+      </div>
+
+      <div class="howto">
+        <div class="how-item"><span class="how-mark drag"></span><span><b>Drag</b> from a star you own toward another</span></div>
+        <div class="how-item"><span class="how-mark long"></span><span><b>Farther</b> means more units sent</span></div>
+        <div class="how-item"><span class="how-mark dot"></span><span>Stars make swarms. Swarms take stars.</span></div>
+      </div>
+    </div>
+    <div class="menu-foot">Drag far to commit everything. Drag short to feint. Let the others bleed first.</div>
+  </section>
+
+  <section id="pause" class="overlay hidden" aria-label="Paused">
+    <div class="over-card small">
+      <div class="over-eyebrow">PAUSED</div>
+      <h2 class="over-title">The stars wait.</h2>
+      <p class="over-sub">Take your time. Nothing moves until you do.</p>
+      <div class="over-actions">
+        <button id="pause-resume" class="primary">Resume</button>
+        <button id="pause-restart" class="ghost">Restart</button>
+        <button id="pause-quit" class="ghost">Leave</button>
+      </div>
+    </div>
+  </section>
+
+  <section id="over" class="overlay hidden" aria-label="Match over">
+    <div class="over-card">
+      <div class="over-eyebrow" id="over-eyebrow">THE SKY FALLS QUIET</div>
+      <div class="over-winner"><span class="over-dot" id="over-dot"></span><h2 class="over-title" id="over-title">Lyra takes the sky</h2></div>
+      <p class="over-sub" id="over-sub"></p>
+      <div class="over-stats">
+        <div><span id="stat1-label">Time</span><strong id="stat1">00:00</strong></div>
+        <div><span id="stat2-label">Your orders</span><strong id="stat2">0</strong></div>
+        <div><span id="stat3-label">Units sent</span><strong id="stat3">0</strong></div>
+        <div><span id="stat4-label">Stars held</span><strong id="stat4">0</strong></div>
+      </div>
+      <div class="over-actions">
+        <button id="over-again" class="primary">Play again</button>
+        <button id="over-menu" class="ghost">Choose a map</button>
+      </div>
+    </div>
+  </section>
+
+  <div id="fatal" class="fatal hidden"></div>
+  <div id="loading" class="loading"><span>Waking the stars</span></div>
+
+  <script type="module" src="./main.js"></script>
+</body>
+</html>

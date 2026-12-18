@@ -1,0 +1,5 @@
+#!/usr/bin/env bash
+# Headless bots that play through the real network interface.
+# ./bots --port <n> --count <n> --seconds <n>
+cd "$(dirname "$0")"
+exec node botlib/bots.js "$@"

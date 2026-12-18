@@ -48,6 +48,7 @@ Paint one unforgettable scene with nothing but maths
 
 | Model | Checks passed | Cost | Time | Code |
 | --- | --- | --- | --- | --- |
+| DeepSeek V4.1 Flash | 4 of 4 | $0.34 | 31 min | [deepseek-v4.1-flash](shader-scene/deepseek-v4.1-flash) |
 | Gemini 4 Neon, xhigh | 4 of 4 | $5.94 | 40 min | [neon-4](shader-scene/neon-4) |
 | GLM-5.4 | 4 of 4 | $1.12 | 24 min | [glm-5.4](shader-scene/glm-5.4) |
 | GPT-6.3 Astra, xhigh | 4 of 4 | $6.77 | 31 min | [astra-6.3](shader-scene/astra-6.3) |
@@ -131,6 +132,7 @@ An online 3D action game for four, with a lantern-lit town, monsters and loot
 | --- | --- | --- | --- | --- |
 | Gemini 4 Neon, xhigh | 6 of 6 | $8.62 | 44 min | [neon-4](arpg/neon-4) |
 | GPT-6.3 Astra, xhigh | 6 of 6 | $15.29 | 48 min | [astra-6.3](arpg/astra-6.3) |
+| Opus 5.5, xhigh | 6 of 6 | $126.51 | 3 h 50 min | [opus-5.5](arpg/opus-5.5) |
 | Qwen4 35B | 6 of 6 | $0.41 | 1 h 43 min | [qwen4-35b](arpg/qwen4-35b) |
 
 ### Pinball
@@ -163,6 +165,8 @@ Take the stars with thousands of little ships and a single order
 
 | Model | Checks passed | Cost | Time | Code |
 | --- | --- | --- | --- | --- |
+| DeepSeek V4.1 Flash | 4 of 4 | $0.29 | 37 min | [deepseek-v4.1-flash](star-swarm/deepseek-v4.1-flash) |
+| Fable 5.2, xhigh | 4 of 4 | $40.83 | 1 h 32 min | [fable-5.2](star-swarm/fable-5.2) |
 | Gemini 4 Neon, xhigh | 4 of 4 | $10.30 | 1 h 8 min | [neon-4](star-swarm/neon-4) |
 | GPT-6.3 Astra, xhigh | 4 of 4 | $7.38 | 31 min | [astra-6.3](star-swarm/astra-6.3) |
 | Opus 5.5, xhigh | 4 of 4 | $31.34 | 1 h 30 min | [opus-5.5](star-swarm/opus-5.5) |
@@ -356,6 +360,7 @@ A giant monster with weight to it, in a 3D language the model has never seen
 | --- | --- | --- | --- | --- |
 | Gemini 4 Neon, xhigh | 5 of 5 | $4.63 | 26 min | [neon-4](cel-kaiju/neon-4) |
 | GPT-6.3 Astra, xhigh | 5 of 5 | $13.77 | 41 min | [astra-6.3](cel-kaiju/astra-6.3) |
+| Opus 5.5, xhigh | 5 of 5 | $5.68 | 38 min | [opus-5.5](cel-kaiju/opus-5.5) |
 | Qwen4 35B | 5 of 5 | $0.077 | 33 min | [qwen4-35b](cel-kaiju/qwen4-35b) |
 
 ### River otter
@@ -384,6 +389,7 @@ Sell a small brass lamp that knows who is home
 | Kimi K3.1 Pro | 6 of 6 | $1.24 | 25 min | [kimi-k3.1-pro](landing-page/kimi-k3.1-pro) |
 | Qwen4 35B | 6 of 6 | $0.026 | 12 min | [qwen4-35b](landing-page/qwen4-35b) |
 | Sonnet 5.5, xhigh | 6 of 6 | $2.86 | 19 min | [sonnet-5.5](landing-page/sonnet-5.5) |
+| DeepSeek V4.1 Flash | 5 of 6 | $0.23 | 57 min | [deepseek-v4.1-flash](landing-page/deepseek-v4.1-flash) |
 | GLM-5.4 | 5 of 6 | $1.16 | 16 min | [glm-5.4](landing-page/glm-5.4) |
 | Opus 5.5, xhigh | 5 of 6 | $2.01 | 9 min | [opus-5.5](landing-page/opus-5.5) |
 

@@ -1,0 +1,7 @@
+#!/usr/bin/env bash
+# MURMUR has no dependencies and no bundling step: the browser loads the ES modules in web/ as they are.
+# "Building" checks that every module parses and that a short headless match plays to the end.
+set -e
+cd "$(dirname "$0")"
+for f in server.js web/js/*.js; do node --check "$f"; done
+node -e "import('./web/js/match.js').then(m => { const r = m.play(1, ['hard','random']); if (r.winner !== 0 && r.winner !== 1) throw new Error('smoke match failed'); console.log('build ok — smoke match:', JSON.stringify(r)); })"

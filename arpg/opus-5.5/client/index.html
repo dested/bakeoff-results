@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Wickhollow</title>
+<link rel="stylesheet" href="/style.css">
+</head>
+<body>
+<div id="game"></div>
+<div id="labels"></div>
+<div id="vignette"></div>
+<div id="hud" class="hidden">
+  <div id="topleft"><div id="objective"></div><div id="party"></div></div>
+  <div id="topright">
+    <div id="zonename"></div>
+    <canvas id="minimap" width="220" height="220"></canvas>
+    <div id="netinfo"></div>
+  </div>
+  <div id="bosshp" class="hidden"><div class="bname"></div><div class="bbar"><div class="bfill"></div></div><div class="bphase"></div></div>
+  <div id="eventbar" class="hidden"><div class="ename"></div><div class="ebar"><div class="efill"></div></div></div>
+  <div id="target" class="hidden"><div class="tname"></div><div class="tbar"><div class="tfill"></div></div><div class="tmods"></div></div>
+  <div id="announce"></div>
+  <div id="banner"></div>
+  <div id="bottom">
+    <div id="orb-hp" class="orb"><div class="orbfill"></div><div class="orbshield"></div><div class="orbtext"></div></div>
+    <div id="center">
+      <div id="castbar" class="hidden"><div class="cfill"></div><div class="ctext"></div></div>
+      <div id="bar"></div>
+      <div id="xpbar"><div class="xfill"></div><div class="xtext"></div></div>
+    </div>
+    <div id="orb-mp" class="orb"><div class="orbfill"></div><div class="orbtext"></div></div>
+  </div>
+  <div id="menubtns"></div>
+  <div id="chat"><div id="chatlog"></div><input id="chatin" maxlength="200" placeholder="Press Enter to chat  ·  /p for party" autocomplete="off"></div>
+  <div id="panels"></div>
+  <div id="tooltip" class="hidden"></div>
+  <div id="prompts"></div>
+  <div id="deathscreen" class="hidden"><div class="dtitle">The dark takes you</div><div class="dsub"></div><button id="respawnbtn">Return to Wickhollow</button><div class="dhint">A party member can stand over you to pull you back.</div></div>
+</div>
+<div id="login">
+  <div class="title"><div class="t1">WICKHOLLOW</div><div class="t2">the last lantern burns</div></div>
+  <div class="lore">The sun has not risen in a generation. Beyond the gate the Gloam creeps closer every night, and something in the old cathedral is eating the light.</div>
+  <div id="chars"></div>
+  <div class="form">
+    <input id="nameIn" maxlength="16" placeholder="Your name" autocomplete="off">
+    <div id="classes"></div>
+    <button id="enterBtn">Enter Wickhollow</button>
+    <div id="loginErr"></div>
+  </div>
+  <div class="foot">Click to move · Click monsters to attack · Right-click, Q W E R for skills · 1 2 potions · T return to town · I inventory · K skills · Enter chat</div>
+</div>
+<div id="loading" class="hidden">Kindling…</div>
+<script type="module" src="/dist/app.js"></script>
+</body>
+</html>

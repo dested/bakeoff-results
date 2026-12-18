@@ -1,0 +1,186 @@
+<!doctype html>
+<html>
+<head>
+<meta charset="utf-8">
+<title>MURMUR renderer harness</title>
+<style>
+  html, body { margin: 0; height: 100%; background: #05070d; overflow: hidden; }
+  canvas { position: absolute; inset: 0; width: 100%; height: 100%; display: block; }
+  #info { position: absolute; left: 10px; bottom: 8px; color: #7d8aa5; font: 11px/1.4 ui-monospace, monospace; white-space: pre; pointer-events: none; }
+</style>
+</head>
+<body>
+<canvas id="c"></canvas>
+<div id="info"></div>
+<script type="module">
+// Dev harness for render.js: a FAKE sim (not the game) that produces the same data shape.
+// Query: ?n=6000 target units · ?warm=600 ticks simulated before the first frame · ?step=1 virtual 60 fps clock
+//        ?q=0 low quality · ?rot=1 rotated view · ?zoom=2&cx=800&cy=450 zoomed view · ?noinfo=1
+import { createRenderer } from '../js/render.js';
+const Q = new URLSearchParams(location.search);
+const FX = +(Q.get('fx') || 0);
+const TARGET = +(Q.get('n') || 6000), WARM = +(Q.get('warm') || 0), STEP = Q.get('step') === '1';
+const canvas = document.getElementById('c'), info = document.getElementById('info');
+if (Q.get('noinfo')) info.style.display = 'none';
+const R = createRenderer(canvas);
+if (Q.get('q') === '0') R.setQuality(0);
+
+let seed = 12345;
+const rnd = () => { seed |= 0; seed = seed + 0x6D2B79F5 | 0; let t = Math.imul(seed ^ seed >>> 15, 1 | seed); t = t + Math.imul(t ^ t >>> 7, 61 | t) ^ t; return ((t ^ t >>> 14) >>> 0) / 4294967296; };
+
+const CAP = 16384, DT = 1 / 30;
+const sim = {
+  W: 1600, H: 900, tick: 0, time: 0, n: 0,
+  ux: new Float32Array(CAP), uy: new Float32Array(CAP), uvx: new Float32Array(CAP), uvy: new Float32Array(CAP),
+  uo: new Uint8Array(CAP), useed: new Float32Array(CAP),
+  stars: [],
+  kills: { n: 0, x: new Float32Array(1024), y: new Float32Array(1024), a: new Uint8Array(1024), b: new Uint8Array(1024) },
+  events: [],
+};
+const ut = new Int16Array(CAP), ust = new Uint8Array(CAP);
+const SPOTS = [[190, 210, 20, 0, 3], [330, 520, 16, 0, 1], [240, 760, 12, 0, 1], [590, 300, 16, 1, 2], [560, 660, 16, -1, 1],
+  [800, 450, 22, -1, 1], [820, 150, 12, 2, 1], [1010, 300, 16, 2, 2], [1040, 640, 16, 3, 1], [1270, 380, 16, 4, 2],
+  [1410, 690, 20, 5, 3], [1360, 160, 12, 4, 1], [800, 780, 12, 3, 1], [1150, 820, 12, -1, 1]];
+for (const [x, y, r, owner, level] of SPOTS) {
+  const maxHp = 20 * level * (r / 16);
+  sim.stars.push({ x, y, r, owner, level, hp: maxHp * (0.5 + 0.5 * rnd()), maxHp, claim: 0, claimBy: -1, cost: 20, up: level < 3 ? rnd() * 30 : 0, upCost: level < 3 ? 40 : 0, acc: 0 });
+}
+sim.stars[4].claim = 13; sim.stars[4].claimBy = 1; sim.stars[13].claim = 5; sim.stars[13].claimBy = 3;
+
+function spawn(owner, si) {
+  if (sim.n >= CAP) return;
+  const s = sim.stars[si], i = sim.n++;
+  const a = rnd() * 6.283, d = s.r + 8 + rnd() * 30;
+  sim.ux[i] = s.x + Math.cos(a) * d; sim.uy[i] = s.y + Math.sin(a) * d;
+  sim.uvx[i] = -Math.sin(a) * 30; sim.uvy[i] = Math.cos(a) * 30;
+  sim.uo[i] = owner; sim.useed[i] = rnd(); ut[i] = si; ust[i] = 0;
+}
+function kill(i) {
+  const j = --sim.n;
+  if (i !== j) { sim.ux[i] = sim.ux[j]; sim.uy[i] = sim.uy[j]; sim.uvx[i] = sim.uvx[j]; sim.uvy[i] = sim.uvy[j]; sim.uo[i] = sim.uo[j]; sim.useed[i] = sim.useed[j]; ut[i] = ut[j]; ust[i] = ust[j]; }
+}
+const owned = sim.stars.filter(s => s.owner >= 0).length;
+for (let si = 0; si < sim.stars.length; si++) { const s = sim.stars[si]; if (s.owner >= 0) for (let k = 0; k < TARGET / owned * 0.8; k++) spawn(s.owner, si); }
+
+const cnt = new Int32Array(64 * 6);
+let nextLaunch = 1.0, killTotal = 0;
+function step() {
+  sim.events.length = 0; sim.kills.n = 0;
+  sim.tick++; sim.time += DT;
+  const S = sim.stars, NS = S.length;
+  cnt.fill(0);
+  for (let i = 0; i < sim.n; i++) if (ust[i] === 0) cnt[ut[i] * 6 + sim.uo[i]]++;
+  // production
+  for (let si = 0; si < NS; si++) { const s = S[si]; if (s.owner < 0) continue; s.acc += (0.8 + s.level) * 2.2 * DT; while (s.acc >= 1) { s.acc -= 1; if (sim.n < TARGET) spawn(s.owner, si); } if (s.hp < s.maxHp) s.hp = Math.min(s.maxHp, s.hp + DT * 0.4); if (s.upCost > 0 && rnd() < 0.004) { s.up += 1; if (s.up >= s.upCost) { s.level++; s.up = 0; s.upCost = s.level < 3 ? 40 * s.level : 0; s.maxHp = 20 * s.level * (s.r / 16); sim.events.push({ type: 'level', star: si }); } } }
+  // launches
+  if (sim.time > nextLaunch) {
+    nextLaunch = sim.time + 0.7 + rnd() * 1.2;
+    const src = (rnd() * NS) | 0, s = S[src];
+    if (s.owner >= 0 && cnt[src * 6 + s.owner] > 50) {
+      let dst = (rnd() * NS) | 0; if (dst === src) dst = (dst + 1) % NS;
+      let sent = 0; const frac = 0.4 + rnd() * 0.6;
+      for (let i = 0; i < sim.n; i++) if (ut[i] === src && sim.uo[i] === s.owner && ust[i] === 0 && rnd() < frac) { ut[i] = dst; ust[i] = 1; sent++; }
+      sim.events.push({ type: 'launch', from: src, to: dst, owner: s.owner, n: sent });
+    }
+  }
+  // movement
+  const ux = sim.ux, uy = sim.uy, vx = sim.uvx, vy = sim.uvy, uo = sim.uo, us = sim.useed;
+  for (let i = sim.n - 1; i >= 0; i--) {
+    const s = S[ut[i]], o = uo[i];
+    const dx = ux[i] - s.x, dy = uy[i] - s.y, d = Math.sqrt(dx * dx + dy * dy) + 1e-4;
+    const nx = dx / d, ny = dy / d;
+    let dvx, dvy;
+    const friendly = s.owner === o;
+    const spread = 14 + 2.4 * Math.sqrt(cnt[ut[i] * 6 + o] + 1);
+    if (friendly && d < s.r + spread + 30) {
+      ust[i] = 0;
+      const want = s.r + 8 + Math.sqrt(us[i]) * spread;
+      const sp = 22 + 16 * ((us[i] * 7.3) % 1);
+      dvx = -ny * sp + nx * (want - d) * 1.6; dvy = nx * sp + ny * (want - d) * 1.6;
+    } else {
+      const wob = Math.sin(sim.time * (1.5 + us[i] * 2) + us[i] * 40) * 22;
+      dvx = -nx * 70 - ny * wob; dvy = -ny * 70 + nx * wob;
+      if (!friendly && d < s.r) {
+        sim.events.push({ type: 'absorb', star: ut[i], owner: o, x: ux[i], y: uy[i] });
+        if (s.owner < 0) {
+          if (s.claimBy === o || s.claim <= 0) { s.claimBy = o; s.claim++; } else s.claim--;
+          if (s.claim >= s.cost) { s.owner = o; s.level = 1; s.maxHp = 20 * (s.r / 16); s.hp = s.maxHp * 0.5; s.claim = 0; s.claimBy = -1; s.up = 0; s.upCost = 40; sim.events.push({ type: 'capture', star: ut[i], owner: o }); }
+        } else {
+          s.hp -= 1;
+          if (s.hp <= 0) { sim.events.push({ type: 'fall', star: ut[i], prev: s.owner }); s.owner = -1; s.claim = 0; s.claimBy = -1; s.hp = 0; }
+        }
+        kill(i); continue;
+      }
+    }
+    vx[i] += (dvx - vx[i]) * 0.12; vy[i] += (dvy - vy[i]) * 0.12;
+    ux[i] += vx[i] * DT; uy[i] += vy[i] * DT;
+  }
+  // fake fights: units of different owners near the same star cancel in pairs
+  const K = sim.kills;
+  for (let i = sim.n - 1; i >= 0 && K.n < 300; i--) {
+    if (i >= sim.n) continue;
+    const s = S[ut[i]];
+    if (s.owner === uo[i] || s.owner < 0) continue;
+    const dx = ux[i] - s.x, dy = uy[i] - s.y;
+    if (dx * dx + dy * dy > 85 * 85) continue;
+    if (rnd() > 0.3) continue;
+    // find a defender
+    for (let t = 0; t < 40; t++) {
+      const j = (rnd() * sim.n) | 0;
+      if (j !== i && ut[j] === ut[i] && uo[j] === s.owner) {
+        K.x[K.n] = (ux[i] * 0.7 + ux[j] * 0.3); K.y[K.n] = (uy[i] * 0.7 + uy[j] * 0.3); K.a[K.n] = uo[i]; K.b[K.n] = uo[j]; K.n++;
+        const hi = Math.max(i, j), lo = Math.min(i, j); kill(hi); kill(lo); break;
+      }
+    }
+  }
+  killTotal += K.n;
+  // ?fx=N: synthetic effects so sparks and shockwaves can be judged at any moment
+  if (FX > 0) {
+    const c = S[5];
+    for (let k = 0; k < FX && K.n < 1000; k++) {
+      const a = rnd() * 6.283, d = 20 + rnd() * 55;
+      K.x[K.n] = c.x + Math.cos(a) * d - 40; K.y[K.n] = c.y + Math.sin(a) * d * 0.7 + 20; K.a[K.n] = 0; K.b[K.n] = 4; K.n++;
+    }
+    if (sim.tick % 45 === 0) {
+      const which = (sim.tick / 45) % 3 | 0, si = [3, 7, 8][which];
+      sim.events.push(which === 0 ? { type: 'capture', star: si, owner: S[si].owner } : which === 1 ? { type: 'level', star: si } : { type: 'fall', star: si, prev: S[si].owner });
+    }
+  }
+}
+
+function fit() {
+  const dpr = Math.min(window.devicePixelRatio || 1, 2);
+  const w = Math.round(innerWidth * dpr), h = Math.round(innerHeight * dpr);
+  canvas.width = w; canvas.height = h;
+  R.resize(w, h);
+  const rot = Q.get('rot') === '1';
+  const zoom = +(Q.get('zoom') || 1), cx = +(Q.get('cx') || 800), cy = +(Q.get('cy') || 450);
+  if (rot) { const s = Math.min(w / sim.H, h / sim.W); R.setView(s, (w - sim.H * s) / 2, (h - sim.W * s) / 2, true); }
+  else { const s = Math.min(w / sim.W, h / sim.H) * zoom; R.setView(s, w / 2 - cx * s, h / 2 - cy * s, false); }
+}
+addEventListener('resize', fit); fit();
+
+for (let i = 0; i < WARM; i++) { step(); R.ingest(sim); }
+
+let last = performance.now() / 1000, acc = 0, vnow = 0, frames = 0, ftAvg = 0, cpuAvg = 0;
+function raf() {
+  const real = performance.now() / 1000;
+  const fdt = Math.min(0.1, real - last); last = real;
+  const dt = STEP ? 1 / 60 : fdt;
+  vnow += dt; acc += dt;
+  let guard = 0;
+  while (acc >= DT && guard++ < 4) { acc -= DT; step(); R.ingest(sim); }
+  if (guard >= 4) acc = 0;
+  const c0 = performance.now();
+  R.frame(sim, acc, STEP ? vnow : real);
+  cpuAvg += (performance.now() - c0 - cpuAvg) * 0.05;
+  ftAvg += (fdt * 1000 - ftAvg) * 0.05; frames++;
+  if (frames % 20 === 0) info.textContent = `units ${sim.n}   frame ${ftAvg.toFixed(1)} ms   frame() cpu ${cpuAvg.toFixed(2)} ms   hdr ${R.hdr}   kills ${killTotal}   ${canvas.width}x${canvas.height}`;
+  if (frames % 120 === 0) console.log(info.textContent);
+  window.__frames = frames;
+  requestAnimationFrame(raf);
+}
+requestAnimationFrame(raf);
+</script>
+</body>
+</html>

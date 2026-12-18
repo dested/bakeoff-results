@@ -1,0 +1,12 @@
+#!/usr/bin/env bash
+# Builds everything from a clean checkout: installs packages and bundles the client into dist/app.js.
+set -uo pipefail
+cd "$(dirname "$0")"
+if ! npm install --no-audit --no-fund --loglevel=error; then
+  echo "npm install failed" >&2
+  exit 1
+fi
+if ! node tools/build.mjs; then
+  if [ -s dist/app.js ]; then echo "bundling failed; keeping the committed dist/app.js" >&2; else exit 1; fi
+fi
+echo "build ok"

@@ -1,0 +1,799 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Porchlight — A little light that says someone’s home</title>
+  <meta name="description" content="A small brass lamp for the front hall. Six switches, one for each person. No app, no account, no internet. Made by eleven people in Duluth, Minnesota. Orders open on the 1st.">
+  <meta name="theme-color" content="#f3ecdf">
+  <meta property="og:title" content="Porchlight — A little light that says someone’s home">
+  <meta property="og:description" content="A small brass lamp with a switch for everyone in the family. No app. No account. No internet. Made in Duluth, Minnesota.">
+  <meta property="og:type" content="website">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="preload" href="/fonts/fraunces-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/fonts/fraunces-italic.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/fonts/instrument-sans.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/assets/lamp-poster.webp" as="image" type="image/webp" fetchpriority="high">
+  <link rel="stylesheet" href="/assets/styles.css">
+  <script type="module" src="/assets/main.js"></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <div class="wrap header__inner">
+      <a class="brand" href="#top" aria-label="Porchlight — back to top">
+        <svg class="brand__mark" viewBox="0 0 32 32" aria-hidden="true">
+          <path d="M5.5 26.5V14.6C5.5 8.8 9.9 4.4 16 4.4s10.5 4.4 10.5 10.2v11.9" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/>
+          <rect x="10.4" y="17.2" width="2.3" height="8" rx="1.15" fill="currentColor"/>
+          <rect x="14.85" y="13.8" width="2.3" height="11.4" rx="1.15" fill="#d78b35"/>
+          <rect x="19.3" y="17.2" width="2.3" height="8" rx="1.15" fill="currentColor"/>
+          <rect x="4" y="26" width="24" height="2.7" rx="1.35" fill="currentColor"/>
+        </svg>
+        <span class="brand__word">Porchlight</span>
+      </a>
+
+      <nav class="nav" aria-label="Primary">
+        <a href="#how">How it works</a>
+        <a href="#story">Why Porchlight</a>
+        <a href="#details">Details</a>
+        <a href="#questions">Questions</a>
+      </nav>
+
+      <a class="header__cta" href="#order">
+        <span class="header__cta-long">Leave your email</span>
+        <span class="header__cta-short">Get updates</span>
+      </a>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero" id="top" aria-labelledby="hero-title">
+      <div class="wrap hero__grid">
+        <div class="hero__copy">
+          <p class="eyebrow hero__eyebrow">
+            <span class="eyebrow__pip" aria-hidden="true"></span>
+            Made in Duluth, Minnesota
+          </p>
+          <h1 class="hero__title" id="hero-title">
+            <span class="hero__line">A little light</span>
+            <span class="hero__line">that says</span>
+            <em class="hero__line">someone’s home.</em>
+          </h1>
+          <p class="hero__lede">Porchlight is a small brass lamp with a switch for everyone in the family. Press yours when you come in. Press it again when you leave. The glass glows warm — you can see it from the top of the stairs.</p>
+
+          <ul class="triplet" aria-label="No app, no account, no internet">
+            <li>No app</li>
+            <li>No account</li>
+            <li>No internet</li>
+          </ul>
+
+          <form class="signup" data-signup novalidate>
+            <div class="signup__field">
+              <label class="sr-only" for="email-hero">Email address</label>
+              <input id="email-hero" name="email" type="email" inputmode="email" autocomplete="email" autocapitalize="off" spellcheck="false" placeholder="you@example.com" aria-describedby="hero-note hero-error" required>
+              <button class="btn btn--ink" type="submit">
+                <span class="btn__text">Tell me when</span>
+                <svg class="btn__arrow" viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10h11M11 5.5 15.5 10 11 14.5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              </button>
+            </div>
+            <p class="signup__error" id="hero-error" role="alert" hidden></p>
+            <p class="signup__note" id="hero-note">Orders open on the 1st. We’ll write once, when they do.</p>
+          </form>
+
+          <div class="hero__meta">
+            <p class="hero__price"><strong>$140</strong> <span>or two for $250</span></p>
+            <span class="hero__rule" aria-hidden="true"></span>
+            <p class="hero__ship">Ships next month</p>
+          </div>
+        </div>
+
+        <div class="hero__visual">
+          <div class="stage" data-stage data-variant="brass">
+            <div class="stage__arch">
+              <div class="stage__halo" aria-hidden="true"></div>
+              <p class="stage__hint" aria-hidden="true">
+                <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3.5 2.2 12 8l-4 .9-1.8 3.6z" fill="currentColor"/></svg>
+                Try it — press a switch
+              </p>
+              <img class="stage__poster" src="/assets/lamp-poster.webp" width="1000" height="1250" alt="The Porchlight lamp: a small brass lantern with six glass panes and six numbered switches along its base. Two panes are glowing warm." fetchpriority="high" decoding="async">
+              <canvas class="stage__canvas" data-lamp-canvas aria-hidden="true"></canvas>
+            </div>
+            <div class="stage__console">
+              <div class="stage__row">
+                <div class="switches" role="group" aria-label="Try the six switches">
+                  <button type="button" class="switch" data-switch="0" aria-pressed="false" aria-label="Switch 1"><span>1</span></button>
+                  <button type="button" class="switch" data-switch="1" aria-pressed="true" aria-label="Switch 2"><span>2</span></button>
+                  <button type="button" class="switch" data-switch="2" aria-pressed="false" aria-label="Switch 3"><span>3</span></button>
+                  <button type="button" class="switch" data-switch="3" aria-pressed="false" aria-label="Switch 4"><span>4</span></button>
+                  <button type="button" class="switch" data-switch="4" aria-pressed="true" aria-label="Switch 5"><span>5</span></button>
+                  <button type="button" class="switch" data-switch="5" aria-pressed="false" aria-label="Switch 6"><span>6</span></button>
+                </div>
+                <p class="stage__status" data-status role="status" aria-live="polite">Two people are home.</p>
+              </div>
+              <div class="stage__row stage__row--bottom">
+                <p class="stage__caption">Six switches. One for each person.</p>
+                <div class="finish" role="group" aria-label="Finish">
+                  <button type="button" class="finish__btn" data-finish="brass" aria-pressed="true"><span class="finish__swatch finish__swatch--brass" aria-hidden="true"></span>Brass</button>
+                  <button type="button" class="finish__btn" data-finish="black" aria-pressed="false"><span class="finish__swatch finish__swatch--black" aria-hidden="true"></span>Black</button>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="creed" aria-label="The short version">
+      <div class="wrap creed__inner">
+        <p class="creed__claim">No app. <span>No account.</span> <em>No internet.</em></p>
+        <p class="creed__sub">Just a small lamp that tells the truth about who’s home.</p>
+      </div>
+    </section>
+
+    <section class="section how" id="how" aria-labelledby="how-title">
+      <div class="wrap">
+        <header class="section-head reveal">
+          <p class="eyebrow">How it works</p>
+          <div class="section-head__row">
+            <h2 class="display" id="how-title">One press. <em>That’s the whole interface.</em></h2>
+            <p class="section-head__lede">No menus. No notifications. Nothing to remember except which switch is yours.</p>
+          </div>
+        </header>
+
+        <ol class="steps">
+          <li class="step reveal">
+            <div class="step__art step__art--sand" aria-hidden="true">
+              <svg class="step__svg" viewBox="0 0 400 270" role="presentation">
+                <defs>
+                  <linearGradient id="s1-bg" x1="0" y1="0" x2="1" y2="1">
+                    <stop offset="0" stop-color="#f1e4ca"/>
+                    <stop offset="1" stop-color="#dfcba7"/>
+                  </linearGradient>
+                  <linearGradient id="s1-brass" x1="0" y1="0" x2="0" y2="1">
+                    <stop offset="0" stop-color="#f2d191"/>
+                    <stop offset="0.42" stop-color="#cc9750"/>
+                    <stop offset="1" stop-color="#99672b"/>
+                  </linearGradient>
+                  <linearGradient id="s1-key" x1="0" y1="0" x2="0" y2="1">
+                    <stop offset="0" stop-color="#f7dda7"/>
+                    <stop offset="1" stop-color="#b77a36"/>
+                  </linearGradient>
+                  <linearGradient id="s1-key-on" x1="0" y1="0" x2="0" y2="1">
+                    <stop offset="0" stop-color="#fff0c9"/>
+                    <stop offset="1" stop-color="#ee9f45"/>
+                  </linearGradient>
+                  <filter id="s1-blur" x="-40%" y="-40%" width="180%" height="180%">
+                    <feGaussianBlur stdDeviation="12"/>
+                  </filter>
+                  <filter id="s1-shadow" x="-30%" y="-30%" width="160%" height="180%">
+                    <feDropShadow dx="0" dy="10" stdDeviation="9" flood-color="#4e3315" flood-opacity="0.32"/>
+                  </filter>
+                </defs>
+                <rect width="400" height="270" fill="url(#s1-bg)"/>
+                <circle cx="320" cy="42" r="96" fill="#fff5df" opacity="0.45"/>
+                <path d="M0 236C84 220 148 244 220 238s116-18 180-6v38H0z" fill="#c7ab7f" opacity="0.5"/>
+                <ellipse cx="200" cy="233" rx="166" ry="17" fill="#4e3315" opacity="0.26" filter="url(#s1-blur)"/>
+                <g filter="url(#s1-shadow)">
+                  <rect x="34" y="92" width="332" height="122" rx="32" fill="url(#s1-brass)"/>
+                  <rect x="34" y="92" width="332" height="15" rx="7.5" fill="#ffe7b5" opacity="0.5"/>
+                  <rect x="34" y="199" width="332" height="15" rx="7.5" fill="#6f4719" opacity="0.35"/>
+                </g>
+                <g font-family="'Instrument Sans', sans-serif" font-weight="650" font-size="17" text-anchor="middle">
+                  <g>
+                    <rect x="58" y="114" width="39" height="64" rx="14" fill="url(#s1-key)"/>
+                    <text x="77.5" y="152" fill="#5d3b15">1</text>
+                  </g>
+                  <g>
+                    <ellipse cx="118" cy="146" rx="42" ry="46" fill="#ffb65d" opacity="0.55" filter="url(#s1-blur)"/>
+                    <rect x="99" y="115" width="39" height="64" rx="14" fill="url(#s1-key-on)" stroke="#fff3d5" stroke-width="1.5"/>
+                    <circle cx="118.5" cy="129" r="4.2" fill="#fff8e6"/>
+                    <text x="118.5" y="157" fill="#4a2a0c">2</text>
+                  </g>
+                  <g>
+                    <rect x="140" y="114" width="39" height="64" rx="14" fill="url(#s1-key)"/>
+                    <text x="159.5" y="152" fill="#5d3b15">3</text>
+                  </g>
+                  <g>
+                    <rect x="181" y="114" width="39" height="64" rx="14" fill="url(#s1-key)"/>
+                    <text x="200.5" y="152" fill="#5d3b15">4</text>
+                  </g>
+                  <g>
+                    <rect x="222" y="114" width="39" height="64" rx="14" fill="url(#s1-key)"/>
+                    <text x="241.5" y="152" fill="#5d3b15">5</text>
+                  </g>
+                  <g>
+                    <rect x="263" y="114" width="39" height="64" rx="14" fill="url(#s1-key)"/>
+                    <text x="282.5" y="152" fill="#5d3b15">6</text>
+                  </g>
+                </g>
+                <g fill="#5d3b15" opacity="0.5">
+                  <circle cx="184" cy="193" r="2.2"/><circle cx="200" cy="193" r="2.2"/><circle cx="216" cy="193" r="2.2"/>
+                </g>
+              </svg>
+            </div>
+            <div class="step__body">
+              <span class="step__num">01</span>
+              <h3 class="step__title">Claim your switch.</h3>
+              <p>Six keys on the front, numbered one to six. Everyone in the house picks one — up to six people.</p>
+            </div>
+          </li>
+
+          <li class="step reveal" style="--reveal-delay:90ms">
+            <div class="step__art step__art--spruce" aria-hidden="true">
+              <svg class="step__svg" viewBox="0 0 400 270" role="presentation">
+                <defs>
+                  <radialGradient id="s2-halo" cx="50%" cy="48%" r="52%">
+                    <stop offset="0" stop-color="#ffca80" stop-opacity="0.7"/>
+                    <stop offset="0.5" stop-color="#f08a32" stop-opacity="0.24"/>
+                    <stop offset="1" stop-color="#f08a32" stop-opacity="0"/>
+                  </radialGradient>
+                  <linearGradient id="s2-pane" x1="0" y1="0" x2="0" y2="1">
+                    <stop offset="0" stop-color="#fff6e2"/>
+                    <stop offset="0.45" stop-color="#ffc57a"/>
+                    <stop offset="1" stop-color="#eb8730"/>
+                  </linearGradient>
+                  <linearGradient id="s2-metal" x1="0" y1="0" x2="0" y2="1">
+                    <stop offset="0" stop-color="#f0c77e"/>
+                    <stop offset="1" stop-color="#895f2d"/>
+                  </linearGradient>
+                  <filter id="s2-blur" x="-50%" y="-50%" width="200%" height="200%">
+                    <feGaussianBlur stdDeviation="17"/>
+                  </filter>
+                  <filter id="s2-glow" x="-80%" y="-30%" width="260%" height="160%">
+                    <feGaussianBlur stdDeviation="8"/>
+                  </filter>
+                </defs>
+                <rect width="400" height="270" fill="#1b2721"/>
+                <rect width="400" height="270" fill="none"/>
+                <circle cx="200" cy="134" r="168" fill="url(#s2-halo)"/>
+                <ellipse cx="200" cy="236" rx="148" ry="16" fill="#0b120f" opacity="0.65" filter="url(#s2-blur)"/>
+                <g>
+                  <rect x="56" y="206" width="288" height="24" rx="12" fill="url(#s2-metal)"/>
+                  <rect x="58" y="206" width="284" height="5" rx="2.5" fill="#ffe6b3" opacity="0.5"/>
+                  <rect x="52" y="34" width="296" height="22" rx="11" fill="url(#s2-metal)"/>
+                  <rect x="84" y="22" width="232" height="17" rx="8.5" fill="#b58543"/>
+                  <rect x="84" y="22" width="232" height="4" rx="2" fill="#ffe7b8" opacity="0.45"/>
+                </g>
+                <g>
+                  <rect x="74" y="62" width="32" height="140" rx="16" fill="#d9d0bd" opacity="0.28"/>
+                  <rect x="114" y="62" width="32" height="140" rx="16" fill="url(#s2-pane)" filter="url(#s2-glow)" opacity="0.85"/>
+                  <rect x="114" y="62" width="32" height="140" rx="16" fill="url(#s2-pane)"/>
+                  <rect x="121" y="74" width="6" height="106" rx="3" fill="#fffaf0" opacity="0.4"/>
+                  <rect x="154" y="62" width="32" height="140" rx="16" fill="#d9d0bd" opacity="0.28"/>
+                  <rect x="194" y="62" width="32" height="140" rx="16" fill="#d9d0bd" opacity="0.28"/>
+                  <rect x="234" y="62" width="32" height="140" rx="16" fill="url(#s2-pane)" filter="url(#s2-glow)" opacity="0.85"/>
+                  <rect x="234" y="62" width="32" height="140" rx="16" fill="url(#s2-pane)"/>
+                  <rect x="241" y="74" width="6" height="106" rx="3" fill="#fffaf0" opacity="0.4"/>
+                  <rect x="274" y="62" width="32" height="140" rx="16" fill="#d9d0bd" opacity="0.28"/>
+                </g>
+                <g fill="none" stroke="#c89652" stroke-width="3" stroke-linecap="round" opacity="0.9">
+                  <path d="M65 62v140M107 62v140M149 62v140M191 62v140M233 62v140M275 62v140M317 62v140" opacity="0.5"/>
+                </g>
+                <g fill="#ffe4b4">
+                  <path d="M116 42l2.4 6.2 6.2 2.4-6.2 2.4-2.4 6.2-2.4-6.2-6.2-2.4 6.2-2.4z" opacity="0.85"/>
+                  <path d="M292 186l1.7 4.3 4.3 1.7-4.3 1.7-1.7 4.3-1.7-4.3-4.3-1.7 4.3-1.7z" opacity="0.65"/>
+                  <circle cx="262" cy="42" r="2" opacity="0.55"/><circle cx="330" cy="94" r="1.6" opacity="0.45"/>
+                </g>
+              </svg>
+            </div>
+            <div class="step__body">
+              <span class="step__num">02</span>
+              <h3 class="step__title">Press it when you walk in.</h3>
+              <p>Your pane turns warm. Press it again when you leave, and it goes dark. The glow is warm, and you can see it from the top of the stairs.</p>
+            </div>
+          </li>
+
+          <li class="step reveal" style="--reveal-delay:180ms">
+            <div class="step__art step__art--sage" aria-hidden="true">
+              <svg class="step__svg" viewBox="0 0 400 270" role="presentation">
+                <defs>
+                  <radialGradient id="s3-warm" cx="50%" cy="50%" r="50%">
+                    <stop offset="0" stop-color="#ffd28b" stop-opacity="0.85"/>
+                    <stop offset="1" stop-color="#ffb45c" stop-opacity="0"/>
+                  </radialGradient>
+                  <linearGradient id="s3-roof" x1="0" y1="0" x2="0" y2="1">
+                    <stop offset="0" stop-color="#34483d"/>
+                    <stop offset="1" stop-color="#1e2c25"/>
+                  </linearGradient>
+                  <filter id="s3-blur" x="-50%" y="-50%" width="200%" height="200%">
+                    <feGaussianBlur stdDeviation="12"/>
+                  </filter>
+                </defs>
+                <rect width="400" height="270" fill="#d6dccd"/>
+                <circle cx="92" cy="54" r="86" fill="#f7f2e3" opacity="0.55"/>
+                <path d="M0 226c72-16 130 4 200-2s132-18 200-6v52H0z" fill="#b8c3b1"/>
+                <g>
+                  <ellipse cx="121" cy="221" rx="92" ry="14" fill="#1e2c25" opacity="0.22" filter="url(#s3-blur)"/>
+                  <rect x="76" y="122" width="106" height="94" rx="3" fill="#f1e7d4"/>
+                  <path d="M62 128 129 64l67 64z" fill="url(#s3-roof)"/>
+                  <rect x="152" y="78" width="16" height="38" rx="2" fill="#2a3b32"/>
+                  <rect x="147" y="73" width="26" height="8" rx="3" fill="#3b5145"/>
+                  <rect x="85" y="134" width="88" height="82" fill="none" stroke="#c9b99e" stroke-width="1" opacity="0.6"/>
+                  <rect x="116" y="173" width="26" height="43" rx="3" fill="#2c3e34"/>
+                  <circle cx="136" cy="195" r="2.2" fill="#e7b667"/>
+                  <g>
+                    <ellipse cx="101" cy="160" rx="46" ry="42" fill="url(#s3-warm)" filter="url(#s3-blur)" opacity="0.9"/>
+                    <rect x="89" y="146" width="54" height="46" rx="4" fill="#26372e"/>
+                    <rect x="93" y="150" width="13.5" height="17" rx="3" fill="#e3d7c2"/>
+                    <rect x="109.3" y="150" width="13.5" height="17" rx="3" fill="#ffc97c"/>
+                    <rect x="125.6" y="150" width="13.5" height="17" rx="3" fill="#e3d7c2"/>
+                    <rect x="93" y="170" width="13.5" height="17" rx="3" fill="#e3d7c2"/>
+                    <rect x="109.3" y="170" width="13.5" height="17" rx="3" fill="#f3b25e"/>
+                    <rect x="125.6" y="170" width="13.5" height="17" rx="3" fill="#ffd898"/>
+                  </g>
+                </g>
+                <g>
+                  <ellipse cx="300" cy="219" rx="66" ry="11" fill="#1e2c25" opacity="0.2" filter="url(#s3-blur)"/>
+                  <rect x="264" y="139" width="72" height="74" rx="3" fill="#f1e7d4"/>
+                  <path d="M253 144 300 100l47 44z" fill="url(#s3-roof)"/>
+                  <rect x="308" y="112" width="11" height="26" rx="2" fill="#2a3b32"/>
+                  <g>
+                    <ellipse cx="296" cy="170" rx="36" ry="34" fill="url(#s3-warm)" filter="url(#s3-blur)" opacity="0.85"/>
+                    <rect x="277" y="154" width="42" height="38" rx="4" fill="#26372e"/>
+                    <rect x="280" y="157" width="10.5" height="14" rx="2.5" fill="#e3d7c2"/>
+                    <rect x="293" y="157" width="10.5" height="14" rx="2.5" fill="#ffc97c"/>
+                    <rect x="306" y="157" width="10.5" height="14" rx="2.5" fill="#e3d7c2"/>
+                    <rect x="280" y="174" width="10.5" height="14" rx="2.5" fill="#e3d7c2"/>
+                    <rect x="293" y="174" width="10.5" height="14" rx="2.5" fill="#f3b25e"/>
+                    <rect x="306" y="174" width="10.5" height="14" rx="2.5" fill="#ffd898"/>
+                  </g>
+                </g>
+                <path d="M129 68Q215 4 300 106" fill="none" stroke="#9b5a22" stroke-width="3.4" stroke-linecap="round" stroke-dasharray="1 11"/>
+                <circle cx="129" cy="68" r="4.5" fill="#9b5a22"/><circle cx="300" cy="106" r="4.5" fill="#9b5a22"/>
+                <g>
+                  <rect x="157" y="22" width="100" height="32" rx="16" fill="#1e2c25"/>
+                  <text x="207" y="43" text-anchor="middle" font-family="'Instrument Sans', sans-serif" font-weight="600" font-size="13.5" letter-spacing="0.02em" fill="#f5ecdb">up to 3 km</text>
+                </g>
+                <g fill="#6f8575">
+                  <circle cx="42" cy="222" r="15"/><circle cx="56" cy="216" r="12"/><circle cx="358" cy="223" r="14"/><circle cx="345" cy="218" r="10"/>
+                </g>
+              </svg>
+            </div>
+            <div class="step__body">
+              <span class="step__num">03</span>
+              <h3 class="step__title">She’ll see it from her hall.</h3>
+              <p>A second Porchlight, at Grandma’s or a neighbour’s, shows the same lights over its own radio — up to three kilometres away. No internet needed.</p>
+            </div>
+          </li>
+        </ol>
+
+        <div class="how__pair reveal">
+          <p class="how__pair-title">One for your hall. <em>One for hers.</em></p>
+          <p class="how__pair-copy">Two Porchlights are $250. They share their lights over their own radio; there is nothing to set up on your Wi-Fi.</p>
+          <a class="text-link" href="#order">Leave your email for the 1st
+            <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10h11M11 5.5 15.5 10 11 14.5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <section class="story" id="story" aria-labelledby="story-title">
+      <div class="wrap story__grid">
+        <div class="story__copy reveal">
+          <p class="eyebrow eyebrow--light">Why Porchlight exists</p>
+          <h2 class="display display--light" id="story-title">It started with her kids, <em>asking if she was home.</em></h2>
+          <div class="story__body">
+            <p>Ines Okafor is a nurse who works night shifts. Her kids wanted to know when she was home — without waking her up to ask.</p>
+            <p>So she made a lamp for the front hall. One switch for each of them. A warm glow you can see from the top of the stairs. The answer was there before anyone had to knock on her door.</p>
+          </div>
+          <div class="story__workshop">
+            <div class="eleven" aria-hidden="true">
+              <i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i>
+            </div>
+            <p><strong>Eleven people in Duluth, Minnesota</strong> make every Porchlight in their workshop. Ines is still a nurse on night shifts.</p>
+          </div>
+        </div>
+
+        <figure class="story__figure reveal" style="--reveal-delay:120ms">
+          <div class="night">
+            <svg viewBox="0 0 560 600" role="img" aria-labelledby="night-title night-desc">
+              <title id="night-title">Two houses at night, connected by a radio signal</title>
+              <desc id="night-desc">A larger house on the left and a smaller house on the right each have a six-pane window with the same pattern of warm, lit panes. A dotted arc between their roofs is labelled up to 3 km.</desc>
+              <defs>
+                <linearGradient id="n-sky" x1="0" y1="0" x2="0.3" y2="1">
+                  <stop offset="0" stop-color="#101915"/>
+                  <stop offset="0.55" stop-color="#1b2a23"/>
+                  <stop offset="1" stop-color="#263a30"/>
+                </linearGradient>
+                <radialGradient id="n-glow" cx="50%" cy="50%" r="50%">
+                  <stop offset="0" stop-color="#ffca7f" stop-opacity="0.82"/>
+                  <stop offset="0.45" stop-color="#ffa24c" stop-opacity="0.3"/>
+                  <stop offset="1" stop-color="#ff9a3c" stop-opacity="0"/>
+                </radialGradient>
+                <radialGradient id="n-moon" cx="50%" cy="50%" r="50%">
+                  <stop offset="0" stop-color="#f7ecd4" stop-opacity="0.22"/>
+                  <stop offset="1" stop-color="#f7ecd4" stop-opacity="0"/>
+                </radialGradient>
+                <linearGradient id="n-ground" x1="0" y1="0" x2="0" y2="1">
+                  <stop offset="0" stop-color="#1a2922"/>
+                  <stop offset="1" stop-color="#0c1411"/>
+                </linearGradient>
+                <filter id="n-blur" x="-60%" y="-60%" width="220%" height="220%">
+                  <feGaussianBlur stdDeviation="18"/>
+                </filter>
+                <clipPath id="n-clip"><rect width="560" height="600" rx="30"/></clipPath>
+              </defs>
+              <g clip-path="url(#n-clip)">
+                <rect width="560" height="600" fill="url(#n-sky)"/>
+                <circle cx="410" cy="96" r="140" fill="url(#n-moon)"/>
+                <circle cx="438" cy="82" r="22" fill="#f5e9d0" opacity="0.9"/>
+                <circle cx="430" cy="76" r="22" fill="#18251f" opacity="0.88"/>
+                <g fill="#f5e9d0">
+                  <circle cx="52" cy="76" r="1.7" opacity="0.7"/><circle cx="112" cy="128" r="1.2" opacity="0.5"/>
+                  <circle cx="188" cy="52" r="1.6" opacity="0.65"/><circle cx="248" cy="104" r="1.1" opacity="0.45"/>
+                  <circle cx="310" cy="44" r="1.5" opacity="0.6"/><circle cx="352" cy="158" r="1.2" opacity="0.45"/>
+                  <circle cx="496" cy="172" r="1.6" opacity="0.55"/><circle cx="526" cy="62" r="1.2" opacity="0.45"/>
+                  <circle cx="72" cy="188" r="1.3" opacity="0.45"/><circle cx="146" cy="216" r="1" opacity="0.35"/>
+                  <circle cx="506" cy="262" r="1.2" opacity="0.35"/><circle cx="30" cy="256" r="1.4" opacity="0.4"/>
+                </g>
+                <path d="M0 512c82-34 146-20 220-6 92 18 180-24 340-12v106H0z" fill="#15241d"/>
+                <path d="M0 548c120-22 232-4 330 4s156-2 230-18v66H0z" fill="url(#n-ground)"/>
+
+                <!-- left house -->
+                <g>
+                  <ellipse cx="190" cy="512" rx="150" ry="22" fill="#060b09" opacity="0.6" filter="url(#n-blur)"/>
+                  <rect x="98" y="338" width="184" height="174" rx="6" fill="#e9dfcb"/>
+                  <rect x="98" y="338" width="184" height="174" rx="6" fill="#c9b896" opacity="0.35"/>
+                  <path d="M74 348 190 208l116 140z" fill="#2e4337"/>
+                  <path d="M190 208 306 348h-18L190 232l-98 116H74z" fill="#3d5748"/>
+                  <rect x="246" y="252" width="28" height="86" rx="3" fill="#31463a"/>
+                  <rect x="240" y="244" width="40" height="11" rx="4" fill="#41594b"/>
+                  <g stroke="#b5a588" stroke-width="1.4" opacity="0.55">
+                    <path d="M98 388h184M98 438h184M98 486h184"/>
+                  </g>
+                  <rect x="168" y="444" width="44" height="68" rx="4" fill="#263a30"/>
+                  <rect x="173" y="450" width="34" height="24" rx="2" fill="#3d5748" opacity="0.65"/>
+                  <circle cx="204" cy="482" r="2.8" fill="#ecc079"/>
+                  <rect x="156" y="514" width="68" height="8" rx="3" fill="#3b5144"/>
+
+                  <!-- left window with warm glow -->
+                  <ellipse cx="148" cy="404" rx="92" ry="76" fill="url(#n-glow)" filter="url(#n-blur)" opacity="0.95"/>
+                  <g transform="translate(108 368)">
+                    <rect x="-6" y="-6" width="98" height="106" rx="6" fill="#263a30"/>
+                    <rect x="0" y="0" width="26" height="30" rx="3.5" fill="#d8cdb8"/>
+                    <rect x="30" y="0" width="26" height="30" rx="3.5" fill="#ffd38d"/>
+                    <rect x="60" y="0" width="26" height="30" rx="3.5" fill="#d8cdb8"/>
+                    <rect x="0" y="34" width="26" height="30" rx="3.5" fill="#d8cdb8"/>
+                    <rect x="30" y="34" width="26" height="30" rx="3.5" fill="#f5b662"/>
+                    <rect x="60" y="34" width="26" height="30" rx="3.5" fill="#ffd38d"/>
+                    <rect x="30" y="38" width="26" height="22" rx="4" fill="#fff4da" opacity="0.5"/>
+                  </g>
+                  <rect x="98" y="475" width="184" height="6" fill="#9a8768" opacity="0.5"/>
+
+                  <!-- little fence -->
+                  <g fill="#0f1a15">
+                    <rect x="42" y="478" width="6" height="42" rx="2"/><rect x="56" y="478" width="6" height="42" rx="2"/>
+                    <rect x="70" y="478" width="6" height="42" rx="2"/><rect x="84" y="478" width="6" height="42" rx="2"/>
+                    <rect x="36" y="488" width="60" height="5" rx="2"/><rect x="36" y="502" width="60" height="5" rx="2"/>
+                  </g>
+                </g>
+
+                <!-- dotted radio path -->
+                <path d="M196 204C270 106 368 134 436 292" fill="none" stroke="#f4b463" stroke-width="3.6" stroke-linecap="round" stroke-dasharray="1 12"/>
+                <circle cx="196" cy="204" r="6" fill="#f4b463"/>
+                <circle cx="196" cy="204" r="13" fill="none" stroke="#f4b463" stroke-width="1.6" opacity="0.45"/>
+                <circle cx="436" cy="292" r="6" fill="#f4b463"/>
+                <circle cx="436" cy="292" r="13" fill="none" stroke="#f4b463" stroke-width="1.6" opacity="0.45"/>
+                <g>
+                  <rect x="234" y="92" width="108" height="38" rx="19" fill="#f3e9d5"/>
+                  <text x="288" y="116.5" text-anchor="middle" font-family="'Instrument Sans', sans-serif" font-weight="650" font-size="15" letter-spacing="0.01em" fill="#1c2a23">up to 3 km</text>
+                </g>
+
+                <!-- right house -->
+                <g>
+                  <ellipse cx="438" cy="512" rx="96" ry="16" fill="#060b09" opacity="0.55" filter="url(#n-blur)"/>
+                  <rect x="386" y="404" width="108" height="108" rx="5" fill="#dcd2bd"/>
+                  <path d="M368 412 440 318l72 94z" fill="#2e4337"/>
+                  <path d="M440 318 512 412h-14l-58-76-58 76h-14z" fill="#3d5748"/>
+                  <rect x="472" y="348" width="17" height="46" rx="2.5" fill="#31463a"/>
+                  <rect x="468" y="342" width="25" height="8" rx="3" fill="#41594b"/>
+                  <rect x="449" y="474" width="28" height="38" rx="3" fill="#263a30"/>
+                  <circle cx="454" cy="494" r="2" fill="#ecc079"/>
+                  <g stroke="#b5a588" stroke-width="1.1" opacity="0.5"><path d="M386 450h108"/></g>
+
+                  <ellipse cx="436" cy="452" rx="58" ry="50" fill="url(#n-glow)" filter="url(#n-blur)" opacity="0.95"/>
+                  <g transform="translate(409 424)">
+                    <rect x="-5" y="-5" width="73" height="68" rx="5" fill="#263a30"/>
+                    <rect x="0" y="0" width="18.5" height="18.5" rx="2.5" fill="#d8cdb8"/>
+                    <rect x="22" y="0" width="18.5" height="18.5" rx="2.5" fill="#ffd38d"/>
+                    <rect x="44" y="0" width="18.5" height="18.5" rx="2.5" fill="#d8cdb8"/>
+                    <rect x="0" y="22" width="18.5" height="18.5" rx="2.5" fill="#d8cdb8"/>
+                    <rect x="22" y="22" width="18.5" height="18.5" rx="2.5" fill="#f5b662"/>
+                    <rect x="44" y="22" width="18.5" height="18.5" rx="2.5" fill="#ffd38d"/>
+                  </g>
+                </g>
+
+                <!-- tree -->
+                <g fill="#0e1914">
+                  <path d="M522 498c-30-28-34-74-10-108 6-38 42-56 60-38v176h-64z"/>
+                  <rect x="536" y="490" width="12" height="52" rx="3" fill="#0a120e"/>
+                </g>
+                <g fill="#0b1410" opacity="0.9">
+                  <ellipse cx="284" cy="556" rx="12" ry="4"/><ellipse cx="318" cy="570" rx="9" ry="3.4"/>
+                  <ellipse cx="254" cy="576" rx="8" ry="3"/><ellipse cx="350" cy="546" rx="7" ry="2.6"/>
+                </g>
+              </g>
+            </svg>
+          </div>
+          <figcaption>One lamp in your hall. One in hers. The same lights, up to three kilometres apart.</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section class="section details" id="details" aria-labelledby="details-title">
+      <div class="wrap">
+        <header class="section-head reveal">
+          <p class="eyebrow">The particulars</p>
+          <div class="section-head__row">
+            <h2 class="display" id="details-title">Everything it does. <em>Nothing it doesn’t.</em></h2>
+            <p class="section-head__lede">A short list, because Porchlight is a short list. No app, no account, no internet — and nothing blinking at you from the hall at 2 a.m.</p>
+          </div>
+        </header>
+
+        <div class="details__layout">
+          <div class="finishes reveal">
+            <div class="finish-card">
+              <div class="finish-card__art finish-card__art--brass" aria-hidden="true">
+                <svg viewBox="0 0 160 200" role="presentation">
+                  <defs>
+                    <radialGradient id="f1-halo" cx="50%" cy="50%" r="50%">
+                      <stop offset="0" stop-color="#ffd693" stop-opacity="0.65"/><stop offset="1" stop-color="#ffb45c" stop-opacity="0"/>
+                    </radialGradient>
+                    <linearGradient id="f1-base" x1="0" y1="0" x2="0" y2="1">
+                      <stop offset="0" stop-color="#f3d395"/><stop offset="0.48" stop-color="#c8914a"/><stop offset="1" stop-color="#8d5a24"/>
+                    </linearGradient>
+                    <linearGradient id="f1-glass" x1="0" y1="0" x2="0" y2="1">
+                      <stop offset="0" stop-color="#fff8e8"/><stop offset="0.5" stop-color="#ffcb82"/><stop offset="1" stop-color="#e88730"/>
+                    </linearGradient>
+                    <linearGradient id="f1-off" x1="0" y1="0" x2="0" y2="1">
+                      <stop offset="0" stop-color="#eee6d5"/><stop offset="1" stop-color="#c5bba8"/>
+                    </linearGradient>
+                  </defs>
+                  <ellipse cx="80" cy="92" rx="70" ry="76" fill="url(#f1-halo)"/>
+                  <ellipse cx="80" cy="185" rx="52" ry="7" fill="#1c1813" opacity="0.2"/>
+                  <rect x="34" y="54" width="92" height="102" rx="8" fill="url(#f1-base)"/>
+                  <g>
+                    <rect x="39.5" y="62" width="11.4" height="86" rx="5" fill="url(#f1-off)"/>
+                    <rect x="53.4" y="62" width="11.4" height="86" rx="5" fill="url(#f1-glass)"/>
+                    <rect x="67.3" y="62" width="11.4" height="86" rx="5" fill="url(#f1-off)"/>
+                    <rect x="81.2" y="62" width="11.4" height="86" rx="5" fill="url(#f1-off)"/>
+                    <rect x="95.1" y="62" width="11.4" height="86" rx="5" fill="url(#f1-glass)"/>
+                    <rect x="109" y="62" width="11.4" height="86" rx="5" fill="url(#f1-off)"/>
+                  </g>
+                  <path d="M39 52h82a8 8 0 0 1 8 8v6H31v-6a8 8 0 0 1 8-8z" fill="url(#f1-base)"/>
+                  <rect x="50" y="40" width="60" height="15" rx="7" fill="url(#f1-base)"/>
+                  <rect x="24" y="150" width="112" height="10" rx="5" fill="url(#f1-base)"/>
+                  <rect x="24" y="158" width="112" height="25" rx="11" fill="url(#f1-base)"/>
+                  <rect x="34" y="160" width="92" height="4" rx="2" fill="#ffe9bd" opacity="0.55"/>
+                  <g>
+                    <circle cx="40" cy="171" r="3.3" fill="#5b3c18"/><circle cx="56" cy="171" r="3.3" fill="#ffbe68"/>
+                    <circle cx="72" cy="171" r="3.3" fill="#5b3c18"/><circle cx="88" cy="171" r="3.3" fill="#5b3c18"/>
+                    <circle cx="104" cy="171" r="3.3" fill="#ffbe68"/><circle cx="120" cy="171" r="3.3" fill="#5b3c18"/>
+                  </g>
+                  <rect x="58" y="74" width="2.6" height="62" rx="1.3" fill="#fff" opacity="0.4"/>
+                  <rect x="98" y="74" width="2.6" height="62" rx="1.3" fill="#fff" opacity="0.4"/>
+                </svg>
+              </div>
+              <p class="finish-card__label"><span class="finish-card__swatch finish-card__swatch--brass" aria-hidden="true"></span>Brass</p>
+            </div>
+            <div class="finish-card">
+              <div class="finish-card__art finish-card__art--black" aria-hidden="true">
+                <svg viewBox="0 0 160 200" role="presentation">
+                  <defs>
+                    <radialGradient id="f2-halo" cx="50%" cy="50%" r="50%">
+                      <stop offset="0" stop-color="#ffd693" stop-opacity="0.55"/><stop offset="1" stop-color="#ffb45c" stop-opacity="0"/>
+                    </radialGradient>
+                    <linearGradient id="f2-base" x1="0" y1="0" x2="0" y2="1">
+                      <stop offset="0" stop-color="#5d5c56"/><stop offset="0.35" stop-color="#2b2b29"/><stop offset="1" stop-color="#111110"/>
+                    </linearGradient>
+                    <linearGradient id="f2-glass" x1="0" y1="0" x2="0" y2="1">
+                      <stop offset="0" stop-color="#fff8e8"/><stop offset="0.5" stop-color="#ffcb82"/><stop offset="1" stop-color="#e88730"/>
+                    </linearGradient>
+                    <linearGradient id="f2-off" x1="0" y1="0" x2="0" y2="1">
+                      <stop offset="0" stop-color="#d8d5cc"/><stop offset="1" stop-color="#a7a399"/>
+                    </linearGradient>
+                  </defs>
+                  <ellipse cx="80" cy="92" rx="70" ry="76" fill="url(#f2-halo)"/>
+                  <ellipse cx="80" cy="185" rx="52" ry="7" fill="#1c1813" opacity="0.2"/>
+                  <rect x="34" y="54" width="92" height="102" rx="8" fill="url(#f2-base)"/>
+                  <g>
+                    <rect x="39.5" y="62" width="11.4" height="86" rx="5" fill="url(#f2-off)"/>
+                    <rect x="53.4" y="62" width="11.4" height="86" rx="5" fill="url(#f2-glass)"/>
+                    <rect x="67.3" y="62" width="11.4" height="86" rx="5" fill="url(#f2-off)"/>
+                    <rect x="81.2" y="62" width="11.4" height="86" rx="5" fill="url(#f2-off)"/>
+                    <rect x="95.1" y="62" width="11.4" height="86" rx="5" fill="url(#f2-glass)"/>
+                    <rect x="109" y="62" width="11.4" height="86" rx="5" fill="url(#f2-off)"/>
+                  </g>
+                  <path d="M39 52h82a8 8 0 0 1 8 8v6H31v-6a8 8 0 0 1 8-8z" fill="url(#f2-base)"/>
+                  <rect x="50" y="40" width="60" height="15" rx="7" fill="url(#f2-base)"/>
+                  <rect x="24" y="150" width="112" height="10" rx="5" fill="url(#f2-base)"/>
+                  <rect x="24" y="158" width="112" height="25" rx="11" fill="url(#f2-base)"/>
+                  <rect x="34" y="160" width="92" height="3.4" rx="1.7" fill="#fff" opacity="0.3"/>
+                  <g>
+                    <circle cx="40" cy="171" r="3.3" fill="#0a0a09"/><circle cx="56" cy="171" r="3.3" fill="#ffbe68"/>
+                    <circle cx="72" cy="171" r="3.3" fill="#0a0a09"/><circle cx="88" cy="171" r="3.3" fill="#0a0a09"/>
+                    <circle cx="104" cy="171" r="3.3" fill="#ffbe68"/><circle cx="120" cy="171" r="3.3" fill="#0a0a09"/>
+                  </g>
+                  <rect x="58" y="74" width="2.6" height="62" rx="1.3" fill="#fff" opacity="0.4"/>
+                  <rect x="98" y="74" width="2.6" height="62" rx="1.3" fill="#fff" opacity="0.4"/>
+                </svg>
+              </div>
+              <p class="finish-card__label"><span class="finish-card__swatch finish-card__swatch--black" aria-hidden="true"></span>Black</p>
+            </div>
+          </div>
+
+          <div class="spec reveal" style="--reveal-delay:100ms">
+            <dl class="spec__list">
+              <div class="spec__row">
+                <dt>Price</dt>
+                <dd><span class="spec__strong">$140</span> for one <span class="spec__sep">·</span> <span class="spec__strong">$250</span> for two</dd>
+              </div>
+              <div class="spec__row">
+                <dt>Switches</dt>
+                <dd>Six — one for each person, up to six people</dd>
+              </div>
+              <div class="spec__row">
+                <dt>Finish</dt>
+                <dd>Brass, or black</dd>
+              </div>
+              <div class="spec__row">
+                <dt>Batteries</dt>
+                <dd>A year on four AA batteries</dd>
+              </div>
+              <div class="spec__row">
+                <dt>Between lamps</dt>
+                <dd>Up to three kilometres, over their own radio</dd>
+              </div>
+              <div class="spec__row">
+                <dt>Internet</dt>
+                <dd>None. No app, no account, no Wi-Fi</dd>
+              </div>
+              <div class="spec__row">
+                <dt>Made in</dt>
+                <dd>Duluth, Minnesota, by a workshop of eleven people</dd>
+              </div>
+              <div class="spec__row">
+                <dt>Timing</dt>
+                <dd>Orders open on the 1st. Ships next month.</dd>
+              </div>
+            </dl>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section faq" id="questions" aria-labelledby="faq-title">
+      <div class="wrap faq__grid">
+        <div class="faq__intro reveal">
+          <p class="eyebrow">Questions, answered plainly</p>
+          <h2 class="display" id="faq-title">Good questions. <em>Short answers.</em></h2>
+          <p class="section-head__lede">Still wondering something? Leave your email below and we’ll write when orders open on the 1st.</p>
+        </div>
+
+        <div class="faq__list reveal" style="--reveal-delay:90ms">
+          <details class="qa" open>
+            <summary><span>Does Porchlight need Wi-Fi?</span><span class="qa__icon" aria-hidden="true"></span></summary>
+            <div class="qa__answer"><p>No. It never touches the internet. There is no app and no account. Two Porchlights share their lights over their own radio signal, up to three kilometres apart.</p></div>
+          </details>
+          <details class="qa">
+            <summary><span>How many people can have a switch?</span><span class="qa__icon" aria-hidden="true"></span></summary>
+            <div class="qa__answer"><p>Up to six. Each person gets one switch on the front of the lamp, and one pane of glass that glows when they press it.</p></div>
+          </details>
+          <details class="qa">
+            <summary><span>What keeps it running?</span><span class="qa__icon" aria-hidden="true"></span></summary>
+            <div class="qa__answer"><p>Four AA batteries. They last a year. No cable trailing across the hall.</p></div>
+          </details>
+          <details class="qa">
+            <summary><span>Can a second lamp really be three kilometres away?</span><span class="qa__icon" aria-hidden="true"></span></summary>
+            <div class="qa__answer"><p>Yes. A second Porchlight in another hall shows the same lights over its own radio, up to three kilometres away. If Grandma lives two streets away, hers will show the same lights.</p></div>
+          </details>
+          <details class="qa">
+            <summary><span>What colours does it come in?</span><span class="qa__icon" aria-hidden="true"></span></summary>
+            <div class="qa__answer"><p>Brass, and black. The glass and the glow are the same in both.</p></div>
+          </details>
+          <details class="qa">
+            <summary><span>Where is it made?</span><span class="qa__icon" aria-hidden="true"></span></summary>
+            <div class="qa__answer"><p>In Duluth, Minnesota, in a workshop of eleven people.</p></div>
+          </details>
+          <details class="qa">
+            <summary><span>When can I order one?</span><span class="qa__icon" aria-hidden="true"></span></summary>
+            <div class="qa__answer"><p>Orders open on the 1st, and the lamp ships next month. Leave your email and we’ll write once, when orders open.</p></div>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <section class="order" id="order" aria-labelledby="order-title">
+      <div class="order__halo" aria-hidden="true"></div>
+      <div class="wrap order__grid">
+        <div class="order__copy reveal">
+          <p class="eyebrow eyebrow--light">Orders open on the 1st</p>
+          <h2 class="display display--light" id="order-title">A light for your hall. <em>And maybe hers.</em></h2>
+          <p class="order__lede">Leave your email and we’ll write once, when orders open on the 1st. Porchlight ships next month, from Duluth.</p>
+
+          <form class="signup signup--dark" data-signup novalidate>
+            <div class="signup__field">
+              <label class="sr-only" for="email-order">Email address</label>
+              <input id="email-order" name="email" type="email" inputmode="email" autocomplete="email" autocapitalize="off" spellcheck="false" placeholder="you@example.com" aria-describedby="order-note order-error" required>
+              <button class="btn btn--amber" type="submit">
+                <span class="btn__text">Tell me when</span>
+                <svg class="btn__arrow" viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10h11M11 5.5 15.5 10 11 14.5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              </button>
+            </div>
+            <p class="signup__error" id="order-error" role="alert" hidden></p>
+            <p class="signup__note" id="order-note">One email, when orders open. Nothing else.</p>
+          </form>
+        </div>
+
+        <aside class="order__card reveal" style="--reveal-delay:110ms" aria-label="Porchlight prices">
+          <div class="order__card-head">
+            <svg class="order__mark" viewBox="0 0 32 32" aria-hidden="true">
+              <path d="M5.5 26.5V14.6C5.5 8.8 9.9 4.4 16 4.4s10.5 4.4 10.5 10.2v11.9" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/>
+              <rect x="10.4" y="17.2" width="2.3" height="8" rx="1.15" fill="currentColor"/>
+              <rect x="14.85" y="13.8" width="2.3" height="11.4" rx="1.15" fill="#b86e25"/>
+              <rect x="19.3" y="17.2" width="2.3" height="8" rx="1.15" fill="currentColor"/>
+              <rect x="4" y="26" width="24" height="2.7" rx="1.35" fill="currentColor"/>
+            </svg>
+            <p>Porchlight</p>
+          </div>
+          <div class="order__prices">
+            <div class="order__price-block">
+              <span class="order__price">$140</span>
+              <span class="order__for">one lamp</span>
+            </div>
+            <span class="order__or">or</span>
+            <div class="order__price-block">
+              <span class="order__price">$250</span>
+              <span class="order__for">two lamps</span>
+            </div>
+          </div>
+          <p class="order__card-copy">One for your front hall. One for someone else’s.</p>
+          <ul class="order__list">
+            <li><svg viewBox="0 0 16 16" aria-hidden="true"><path d="m3 8.4 3.1 3.1L13 4.8" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>Six switches, up to six people</li>
+            <li><svg viewBox="0 0 16 16" aria-hidden="true"><path d="m3 8.4 3.1 3.1L13 4.8" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>Brass or black</li>
+            <li><svg viewBox="0 0 16 16" aria-hidden="true"><path d="m3 8.4 3.1 3.1L13 4.8" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>One year on four AA batteries</li>
+            <li><svg viewBox="0 0 16 16" aria-hidden="true"><path d="m3 8.4 3.1 3.1L13 4.8" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>Radio range up to three kilometres</li>
+            <li><svg viewBox="0 0 16 16" aria-hidden="true"><path d="m3 8.4 3.1 3.1L13 4.8" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>Made by eleven people in Duluth, Minnesota</li>
+          </ul>
+          <div class="order__card-foot">
+            <span class="order__pulse" aria-hidden="true"></span>
+            <span>Orders open on the 1st</span><span class="order__foot-extra" aria-hidden="true">·</span><span class="order__foot-extra">Ships next month</span>
+          </div>
+        </aside>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer__top">
+      <div class="footer__brand">
+        <a class="brand brand--light" href="#top" aria-label="Porchlight — back to top">
+          <svg class="brand__mark" viewBox="0 0 32 32" aria-hidden="true">
+            <path d="M5.5 26.5V14.6C5.5 8.8 9.9 4.4 16 4.4s10.5 4.4 10.5 10.2v11.9" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/>
+            <rect x="10.4" y="17.2" width="2.3" height="8" rx="1.15" fill="currentColor"/>
+            <rect x="14.85" y="13.8" width="2.3" height="11.4" rx="1.15" fill="#e9a24b"/>
+            <rect x="19.3" y="17.2" width="2.3" height="8" rx="1.15" fill="currentColor"/>
+            <rect x="4" y="26" width="24" height="2.7" rx="1.35" fill="currentColor"/>
+          </svg>
+          <span class="brand__word">Porchlight</span>
+        </a>
+        <p>A small lamp that says someone’s home.</p>
+      </div>
+      <nav class="footer__nav" aria-label="Footer">
+        <a href="#how">How it works</a>
+        <a href="#story">Why Porchlight</a>
+        <a href="#details">Details</a>
+        <a href="#questions">Questions</a>
+        <a href="#order">Leave your email</a>
+      </nav>
+      <p class="footer__made">Made by eleven people in Duluth, Minnesota.<br>Brass or black. $140, or two for $250.</p>
+    </div>
+    <div class="wrap footer__bottom">
+      <p>© 2026 Porchlight</p>
+      <p>No app. No account. No internet.</p>
+      <a href="#top">Back to top <span aria-hidden="true">↑</span></a>
+    </div>
+  </footer>
+</body>
+</html>

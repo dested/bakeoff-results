@@ -1,0 +1,11 @@
+#!/usr/bin/env bash
+set -euo pipefail
+cd "$(dirname "$0")"
+# No third-party dependencies: the whole piece is static files + one shader.
+chmod +x build run server.mjs
+node --check app.js
+node --check audio.js
+node --check server.mjs
+test -s scene.glsl
+test -s index.html
+printf 'build ok: %s\n' "$(wc -l < scene.glsl) lines of GLSL, zero runtime dependencies"

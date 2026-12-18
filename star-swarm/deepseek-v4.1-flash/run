@@ -1,0 +1,11 @@
+#!/usr/bin/env bash
+# Run Swarmsong's built static site.  Usage: ./run [--port 8080] [--host 127.0.0.1]
+set -euo pipefail
+cd "$(dirname "$0")"
+
+if [ ! -f dist/index.html ]; then
+  echo "run: dist/ is missing — running ./build first" >&2
+  ./build
+fi
+
+exec node tools/serve.mjs "$@"
